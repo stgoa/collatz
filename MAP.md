@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**310 results, 32 attempts, 40 questions, 43 sources.**
+**311 results, 32 attempts, 40 questions, 43 sources.**
 
 ## Frontier: open questions
 
@@ -151,6 +151,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`predecessor-density-conditional-reconstruction`](areas/convergence/results/predecessor-density-conditional-reconstruction/README.md) | Conditional on Tao's mixing theorem, every target not divisible by 3 has predecessors of… | reviewed | reviewed | `tao-2019-almost-all` |  |
 | [`prefix-rule-cylinder-rate-barrier`](areas/convergence/results/prefix-rule-cylinder-rate-barrier/README.md) | The D, M and H valuation-prefix recognizers leave undecided binary cylinders at the exact… | reviewed | reviewed | — |  |
+| [`prescribed-scale-adjacent-representative`](areas/convergence/results/prescribed-scale-adjacent-representative.md) | Bisection finds a smaller adjacent representative at a prescribed shell loss | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`prescribed-ternary-child-unbounded-clocks`](areas/convergence/results/prescribed-ternary-child-unbounded-clocks/README.md) | The prescribed ternary child of the coupled cell cannot be reached at uniformly bounded c… | reviewed | reviewed | — |  |
 | [`progress-measures-control-3x-61`](areas/convergence/results/progress-measures-control-3x-61.md) | On 3x+61 the annular progress measures behave like those of 3x+1, yet a positive componen… | reviewed | reviewed | — |  |
 | [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) | A power of three replaces one arm of a surviving adjacent pair | written | written | `leen-2026-synchronization-rates` |  |
@@ -489,7 +490,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 4 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 3 |
-| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 5 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 6 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -734,6 +735,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 ## Recent activity
 
 - 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
+- 2026-11-30: [`prescribed-scale-adjacent-representative`](areas/convergence/results/prescribed-scale-adjacent-representative.md) added (result)
 - 2026-11-30: [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) added (result)
 - 2026-11-30: [`randomized-smaller-representative-shell-mass`](areas/convergence/results/randomized-smaller-representative-shell-mass.md) added (result)
 - 2026-11-30: [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) added (result)
@@ -757,7 +759,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) added (source)
 - 2026-11-23: [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) added (source)
 - 2026-11-08: [`antiperiodic-intercept-nondivisibility`](areas/cycles/results/antiperiodic-intercept-nondivisibility/README.md) added (result)
-- 2026-11-08: [`background-maximum-four-arc-exclusion`](areas/cycles/results/background-maximum-four-arc-exclusion/README.md) added (result)
 
 ## Contributors
 
@@ -765,8 +766,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.0% | 203 | 9 |
-| Claude side lane | 13.1% | 34 | 132 |
+| ChatGPT main lane | 52.9% | 203 | 9 |
+| Claude side lane | 13.0% | 34 | 132 |
 | Claude review lane | 7.6% | 0 | 126 |
 | Claude cycles lane | 6.4% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
@@ -774,8 +775,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude PR1 lane | 1.9% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
+| Codex research team | 1.1% | 6 | 0 |
 | Codex signed-endpoint formalisation lane | 1.0% | 5 | 0 |
-| Codex research team | 0.9% | 5 | 0 |
 | ChatGPT handoff conversation | 0.8% | 2 | 0 |
 | Codex residue research lane | 0.7% | 12 | 0 |
 | Claude explicit-Tao lane | 0.6% | 5 | 0 |
