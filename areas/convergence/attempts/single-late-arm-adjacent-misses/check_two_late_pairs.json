@@ -1,0 +1,141 @@
+{
+  "d": 1,
+  "target": 2,
+  "k": 26,
+  "horizon": 312,
+  "witnesses": [
+    {
+      "n": 72073382,
+      "root_clocks": [
+        336,
+        317
+      ],
+      "first_common_state": 29,
+      "meeting_clocks": [
+        324,
+        305
+      ],
+      "attachments_state_clock": [
+        [
+          76965086,
+          11
+        ],
+        [
+          121623835,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 108110074,
+      "root_clocks": [
+        335,
+        316
+      ],
+      "first_common_state": 29,
+      "meeting_clocks": [
+        323,
+        304
+      ],
+      "attachments_state_clock": [
+        [
+          76965086,
+          10
+        ],
+        [
+          121623835,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 108110075,
+      "root_clocks": [
+        316,
+        335
+      ],
+      "first_common_state": 29,
+      "meeting_clocks": [
+        304,
+        323
+      ],
+      "attachments_state_clock": [
+        [
+          121623835,
+          3
+        ],
+        [
+          76965086,
+          10
+        ]
+      ]
+    },
+    {
+      "n": 121623835,
+      "root_clocks": [
+        313,
+        332
+      ],
+      "first_common_state": 29,
+      "meeting_clocks": [
+        301,
+        320
+      ],
+      "attachments_state_clock": [
+        [
+          121623835,
+          0
+        ],
+        [
+          76965086,
+          7
+        ]
+      ]
+    }
+  ],
+  "shared_trajectories": {
+    "starts": [
+      121623835,
+      76965086
+    ],
+    "first_common_state": 29,
+    "clocks": [
+      301,
+      313
+    ]
+  },
+  "controls": [
+    {
+      "d": 5,
+      "n": 65,
+      "k": 6,
+      "horizon": 72,
+      "both_late": true,
+      "paths_disjoint": true
+    },
+    {
+      "d": 7,
+      "n": 112,
+      "k": 6,
+      "horizon": 72,
+      "both_late": true,
+      "paths_disjoint": true
+    },
+    {
+      "d": 13,
+      "n": 78,
+      "k": 6,
+      "horizon": 72,
+      "both_late": true,
+      "paths_disjoint": true
+    },
+    {
+      "d": 61,
+      "n": 244,
+      "k": 7,
+      "horizon": 84,
+      "both_late": true,
+      "paths_disjoint": true
+    }
+  ]
+}
