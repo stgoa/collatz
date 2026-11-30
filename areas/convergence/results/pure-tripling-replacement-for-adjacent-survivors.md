@@ -8,8 +8,9 @@ claim: >
   deadline s≤k, a rule using binary residues through time s finds a time t, actual ordered
   states x,y of n,n+1 at t, and h=O(s^(2/3)) such that 3^h x and y have equal states
   and equal additional odd-input counts by time s, except with probability O(exp(−c s^(1/3))).
-  Conditional on the two original traces being disjoint through k, for each fixed D>0
-  one may take s=O_D((log k)^3), h=O_D((log k)^2), and failure probability O_D(k^(−D)).
+  The same stretched-exponential order holds conditional on the two original traces being
+  disjoint through k, uniformly for 1≤s≤k/2 and large k. Thus each fixed D>0 permits
+  s=O_D((log k)^3), h=O_D((log k)^2), and conditional failure probability O_D(k^(−D)).
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 assumes: [leen-2026-synchronization-rates]
@@ -33,7 +34,7 @@ There are absolute constants `c,C>0` and a rule testing successive disjoint time
 
 The decision is made from `n mod 2^e` at the end of the first qualifying block. From original time `e` onward, the ordered original trajectories and the trajectories started at time `t` from `(x,3^h x)` coincide arm by arm. Thus any comparison between the two trajectories at two times both at least `e` is preserved.
 
-Conditional on `A_k`, every fixed `D>0` admits a deadline `s=O_D((log k)^3)` at which this succeeds with probability at least `1−O_D(k^(−D))` as `k→∞`. Its exponent satisfies `1≤h=O_D((log k)^2)` on success. In the original, unconditioned shell law, fixing a successful terminal residue still leaves all `k−e` higher binary digits free. Conditioning on `A_k` can change their law.
+Uniformly for `1≤s≤k/2` and sufficiently large `k`, the conditional failure probability given `A_k` is at most `C′ exp(−c′ s^(1/3))` for absolute positive constants. In particular any fixed confidence level can be achieved with a deadline independent of `k`. Every fixed `D>0` admits a deadline `s=O_D((log k)^3)` at which this succeeds conditional on `A_k` with probability at least `1−O_D(k^(−D))` as `k→∞`. Its exponent satisfies `1≤h=O_D((log k)^2)` on success. In the original, unconditioned shell law, fixing a successful terminal residue still leaves all `k−e` higher binary digits free. Conditioning on `A_k` can change their law.
 
 ## Proof
 
@@ -69,7 +70,25 @@ On this event every prefix state is at least `3^((1/2−η)k)`. In fact `T^i(v)�
 0 ≤ log(T^i(v)/v) − o_i(v) log 3 + i log 2 ≤ k 3^(−(1/2−η)k).
 ```
 
-Suppose two prefixes meet. Put `a=i−j`, `b=o_i(n)−o_j(n+1)`, `z=b log 3−a log 2`. Comparing the two logarithms gives `|z|≤2^(−k)+2k 3^(−(1/2−η)k)`, and the count bounds give `|b−a/2|≤2ηk`. Since `g=log 2−(log 3)/2>0`, we obtain `g|a|≤2ηk log 3+|z|` and `|b|≤|a|/2+2ηk`. If `z≠0`, the numerator and denominator of `exp(z)` are distinct positive integers at most `2^|a| 3^|b|`; the mean value theorem for `log` yields `|z|≥1/(2^|a| 3^|b|)`. The displayed bounds give `|a| log 2+|b| log 3 ≤ Cηk+o(1)` with `C` independent of `η`. Choose `η` small enough that `Cη < (1/2−η) log 3` and `Cη < log 2`. For large `k` this lower bound contradicts the exponentially smaller upper bound on `|z|`. Therefore `z=0`, and unique factorization gives `a=b=0`. Every meeting on the good event is counted. It follows that `Pr(W_k \ A_k)` is exponentially small. Theorem A in the same Leen source gives `Pr(W_k) ~ κ/√k` with `0<κ<∞`, using the exact cylinder count on this shell. Because `A_k⊆W_k`, this proves the conditioning mass. Consequently the conditional probability of failure is at most `C′ √k exp(−c s^(1/3))` for large `k`. Taking `s=ceil(b_D (log k)^3)` with `c b_D^(1/3)>D+1/2` proves the conditional claim. The trials used the unconditioned shell law throughout.
+Suppose two prefixes meet. Put `a=i−j`, `b=o_i(n)−o_j(n+1)`, `z=b log 3−a log 2`. Comparing the two logarithms gives `|z|≤2^(−k)+2k 3^(−(1/2−η)k)`, and the count bounds give `|b−a/2|≤2ηk`. Since `g=log 2−(log 3)/2>0`, we obtain `g|a|≤2ηk log 3+|z|` and `|b|≤|a|/2+2ηk`. If `z≠0`, the numerator and denominator of `exp(z)` are distinct positive integers at most `2^|a| 3^|b|`; the mean value theorem for `log` yields `|z|≥1/(2^|a| 3^|b|)`. The displayed bounds give `|a| log 2+|b| log 3 ≤ Cηk+o(1)` with `C` independent of `η`. Choose `η` small enough that `Cη < (1/2−η) log 3` and `Cη < log 2`. For large `k` this lower bound contradicts the exponentially smaller upper bound on `|z|`. Therefore `z=0`, and unique factorization gives `a=b=0`. Every meeting on the good event is counted. It follows that `Pr(W_k \ A_k)` is exponentially small. Theorem A in the same Leen source gives `Pr(W_k) ~ κ/√k` with `0<κ<∞`, using the exact cylinder count on this shell. Because `A_k⊆W_k`, this proves the conditioning mass.
+
+**Prefix probabilities under survival.** For an arbitrary `0≤t≤k/2`, fix a residue of `n mod 2^t` and use its oriented states `x,y=3^h x+d`. Write `L=k−t`. Except with probability at most `K sqrt((1+log(1+|d|))/L)` on this residue, `y` and `3^h x` agree after another `L` steps by the single-trial estimate.
+
+To compare `x` with `3^h x`, put `v=v_2(x)` and `u=x/2^v`. Since `x` is uniform modulo `2^L`, the probability that `v>floor(L/2)` is at most `2^(−floor(L/2))`. On the complement, for each fixed `v` the root `u` is uniform among odd residues modulo `2^(L−v)`. Each `a_j=3^j u`, `1≤j≤h`, has the same marginal property. Apply the translate bound with gap one and `L−v` steps to each pair `a_j,a_j+1`, multiplying the bound by two for the restriction to odd residues. Their failure probabilities are each `O(L^(−1/2))`. For `h=0` no such pair is needed.
+
+For odd `u`, the identity `T(3^(j−1)u)=T(a_j+1)` shows that counted merger of `a_j,a_j+1` by `L−v≥1` implies equality of the endpoints from `3^(j−1)u` and `3^j u` at that same time. When every link succeeds, transitivity gives `T^(L−v)(u)=T^(L−v)(3^h u)`. Restoring the initial `v` halvings gives `T^L(x)=T^L(3^h x)`. If the first comparison also succeeds, the two original arms meet at time `k`. A union bound therefore yields
+
+```
+Pr(A_k | n mod 2^t) ≤ C (1+h+sqrt(log(1+|d|))) / sqrt(k−t).
+```
+
+This bound is uniform on every time-`t` residue. Indeed `h≤t` and `log(1+|d|)=O(1+t)` since the intercept recursion gives `B_t≤(3/2)^t−1`, hence `|d|≤3^t·3(3/2)^t`. Together with `Pr(A_k) ~ κ/√k` it follows that any event `E` determined by `n mod 2^t` satisfies
+
+```
+Pr(E | A_k) ≤ C′(1+t) Pr(E)              (t≤k/2, k sufficiently large).
+```
+
+Apply this to the event that the rule with deadline `s` fails. The factor `1+s` is absorbed by decreasing the constant in the stretched-exponential exponent. Taking `s=ceil(b_D (log k)^3)` for sufficiently large `b_D` proves the power-precision claim. All fair-residue estimates precede the conditioning on `A_k`.
 
 ## Remarks
 
