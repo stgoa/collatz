@@ -18,6 +18,7 @@ authors:
 created: 2026-11-30
 depends_on: [pure-tripling-replacement-for-adjacent-survivors]
 assumes: [leen-2026-synchronization-rates, leen-2026-late-synchronization]
+evidence: [explore_selected_child_law.py, explore_selected_child_law.json]
 tags: [convergence, adjacent-orbits, coalescence, conditioning, tripling, recursion]
 ---
 
@@ -48,7 +49,7 @@ Taking `s=floor(k^β)` gives an exceptional proportion `O_(p,β)(k^(−δ))` con
 
 **Three paths with different initial counts.** On Haar-uniform binary input `u∈ℤ₂`, consider the paths starting at `3^i u` for integers `0≤i≤h`. At time `m` label path `i` by the pair consisting of its endpoint and `i+o_m(3^i u)`, where `o_m` counts odd inputs through step `m`, excluding the terminal state. Equal labels stay equal. On fixing the first `m` bits of `u`, each endpoint is an integer intercept plus `3^(i+o_m)U` for one fresh common Haar coordinate `U`. A pair whose ordered effective counts differ by `g` therefore has the canonical form `(x,3^g x+D)` with an integer offset and a fresh Haar base. The same assertion holds at revealed finite stopping times, by partitioning into their finite histories.
 
-Consider three indices `i<j<l≤h`. Let `σ` denote the first time any two of their labels agree and fix `0<α<1`. Each constituent pair starts with positive gap at most `h` and offset zero. At its first return to gap zero, the raw offset `Δ` satisfies `E|Δ|^α≤b_∞`, uniformly in the initial gap. Indeed the term involving the initial normalized offset in Leen's raw-return bound vanishes. From `Δ` the number `M` of zero-gap departures and the total number `C` of zero-gap even-offset steps prior to pair absorption satisfy `E exp(λ_α M)≤K_α(1+b_∞)` and `E C≤B_α(1+b_∞)`. No such departures or steps occur before that first return. These are Leen's raw-return and boundary-reward estimates together with his exponential departure lemma. [Exact rates](../../../sources/leen-2026-synchronization-rates.md) · [Late synchronization](../../../sources/leen-2026-late-synchronization.md)
+Consider three indices `i<j<l≤h`. Let `σ` denote the first time any two of their labels agree and fix `0<α<1`. Each constituent pair starts with positive gap at most `h` and offset zero. At its first return to gap zero, the raw offset `Δ` satisfies `E|Δ|^α≤b_∞`, uniformly in the initial gap. Indeed the term involving the initial normalized offset in Leen's raw-return bound vanishes. From `Δ` the number `M` of zero-gap departures and the total number `C` of zero-gap even-offset steps prior to pair absorption satisfy `E exp(λ_α M)≤K_α(1+b_∞)` and `E C≤B_α(1+b_∞)`. No such departures or steps occur before that first return. These are Leen's raw-return and boundary-reward estimates together with his exponential departure lemma. [Exact rates](../../../../sources/leen-2026-synchronization-rates.md) · [Late synchronization](../../../../sources/leen-2026-late-synchronization.md)
 
 Split the time up to `σ` into steps starting with a tie of effective counts and intervals of strictly ordered counts. Before `σ`, every tie step contributes a departure or an even-offset step to a nonabsorbed pair. Each strict interval after the initial interval begins when one pair leaves a tie with gap one, charging a distinct departure. Thus the total tie time has bounded expectation and the number `J` of later strict intervals has all fixed moments bounded, uniformly in the three indices.
 
@@ -62,7 +63,7 @@ E σ^p ≤ C_p(1+h)^(2p).
 
 Three different surviving labels in the whole family must have three original representatives that have never merged. A union bound and Markov's inequality give probability at most `C_p(1+h)^(3+2p) L^(−p)` at step `L≥1`. The bound doubles for Haar `u` restricted to odd residues. It transfers exactly to complete binary cylinders through `L`: labels with different effective counts cannot be equal, and equal effective counts give equal slopes on a cylinder, making endpoint equality constant on that cylinder.
 
-**Replacing one arm and testing the family.** Use the disjoint trials of the [pure-tripling replacement](pure-tripling-replacement-for-adjacent-survivors.md), shifted to start at `ceil(s/4)`. For clarity take `m=floor(ε₀ s^(1/3))` and block length `b=floor(s/(3m))` for a sufficiently small absolute `ε₀>0`. All block starts satisfy `s/4≤t≤3s/4` for large `s`. At a start let `x,y` be the two original states in order of increasing odd count, with original arm first at a tie, and write `y=3^h x+D`. The linked proof bounds the chance of either guard `h≤s^(2/3)`, `|D|/3^h≤exp(s^(2/3))` failing by `O(exp(−c s^(1/3)))` at every deterministic start. Given a guarded prefix, its trial fails to counted-merge `y` with `3^h x` by the block end with probability at most one half. These bounds hold at the shifted starts because they use only `t≤s`, the block length, and the unspent bits of the same shell. Accept the earliest guarded success. If `P_j` means the first `j` trials failed to qualify, then
+**Replacing one arm and testing the family.** Use the disjoint trials of the [pure-tripling replacement](../pure-tripling-replacement-for-adjacent-survivors.md), shifted to start at `ceil(s/4)`. For clarity take `m=floor(ε₀ s^(1/3))` and block length `b=floor(s/(3m))` for a sufficiently small absolute `ε₀>0`. All block starts satisfy `s/4≤t≤3s/4` for large `s`. At a start let `x,y` be the two original states in order of increasing odd count, with original arm first at a tie, and write `y=3^h x+D`. The linked proof bounds the chance of either guard `h≤s^(2/3)`, `|D|/3^h≤exp(s^(2/3))` failing by `O(exp(−c s^(1/3)))` at every deterministic start. Given a guarded prefix, its trial fails to counted-merge `y` with `3^h x` by the block end with probability at most one half. These bounds hold at the shifted starts because they use only `t≤s`, the block length, and the unspent bits of the same shell. Accept the earliest guarded success. If `P_j` means the first `j` trials failed to qualify, then
 
 ```
 Pr(P_j) ≤ 2^(−j) + O(j exp(−c s^(1/3))),        Σ_(j<m) sqrt(Pr(P_j)) = O(1).
@@ -83,6 +84,19 @@ k−t−v ≤ k' ≤ k−t/8−v.
 ```
 
 Here the integer lower bound survives the floor in `k'`. Using `t≥s/4`, `v≤s` gives the claimed reduction in shell index. Adding `a` to the two ends of the child's clock interval gives `a+k'≥k` and `a+12k'≤12k`. Its two full observed state sets are subsets of the parent's two post-`k` sets in corresponding order. For any deterministic map, a meeting at clocks `i,j≤k` advances by `k−min(i,j)` common steps to another meeting at clocks `k` and `k+|i−j|` in some order. Both lie in `[k,2k]⊆[k,12k]`. Consequently `F_k⊆A_k` pointwise.
+
+## Finite selection pilot
+
+The [exploration](explore_selected_child_law.py) enumerates every adjacent pair in two shells. It uses the deterministic trial times `4,6,8,10`. Among parents in `A_k` it takes the first time and first ladder index that match both endpoints at `k` and satisfy the shifted-window inclusion. This finite rule tests endpoint equality directly. The asymptotic proof uses counted mergers, count guards and a growing schedule.
+
+| Parent shell | Parents in `A_k` / all | Selected / parents in `A_k` | Selected parent misses / all parent `F_k` misses | Child `F_d` misses / selections | Child `F_d` misses / distinct children |
+|---:|---:|---:|---:|---:|---:|
+| 16 | 40,295 / 65,536 | 9,520 / 40,295 | 6 / 72 | 10 / 9,520 | 7 / 4,336 |
+| 18 | 158,786 / 262,144 | 40,270 / 158,786 | 6 / 207 | 45 / 40,270 | 23 / 17,432 |
+
+To compare like children, the script groups them by their own shell `d` and exact `3`-adic valuation. In each occupied group it computes the `F_d` fraction among **all** odd integers in that group and multiplies this fraction by the number of selections in the group. Summing gives reference counts of 12.30 and 48.95, respectively, for the observed 10 and 45. Restricting both counts and reference fractions to children in `A_d` gives reference counts of 14.77 and 60.30 for the same 10 of 8,893 and 45 of 38,247 surviving selections. Giving each distinct child unit weight gives reference counts of 5.59 and 20.83 for the observed 7 and 23. These are finite standardized counts. Both the parent selection rate and the number of parents selecting the same child affect the comparison.
+
+The [receipt](explore_selected_child_law.json) gives the exact rational reference counts, the full table of incoming multiplicities, the individual strata and literal trajectory checks. In the node directory, `python3 explore_selected_child_law.py` regenerates the default receipt. For a separate census, use for example `python3 explore_selected_child_law.py --shells 20 --output shell20.json`. The script is an exploration outside CI.
 
 ## Scope
 
