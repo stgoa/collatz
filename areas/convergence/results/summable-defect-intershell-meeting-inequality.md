@@ -10,7 +10,8 @@ claim: >
   For a representative in shell k−m, its unconditional mass on any prescribed subset
   is at most C exp(−c m^(1/3)) times that subset's uniform shell probability. A miss in
   the parent window [k,12k] forces a child miss in [k−m−3m,12(k−m)+3m]. This yields
-  a sufficient contraction criterion for summability of the actual two-clock misses.
+  a sufficient contraction criterion for summability of the actual two-clock misses. Every
+  summable majorant valid for arbitrary lower-shell subsets has total mass at least one.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-11-30
@@ -38,7 +39,7 @@ r_k ≤ C k^(−1−η) + Σ_(1≤m≤k/8) μ_k(G_(k−m,3m))
     ≤ C k^(−1−η) + Σ_(1≤m≤k/8) K_m P_(k−m)(G_(k−m,3m)).
 ```
 
-The first term is summable and the comparison kernel has every fixed polynomial moment. The mass required for contraction is specified below.
+The first term is summable and the comparison kernel has every fixed polynomial moment. Every summable nonnegative kernel satisfying property 3 for this rule has `Σ_m K_m≥1`. The mass required for contraction on the meeting target is specified below.
 
 ## Proof
 
@@ -86,6 +87,24 @@ P_k(return w with fixed j,i) ≤ C exp(−cj)/w.
 
 For `4m≤t_j≤9m`, we have `j` of order `m^(1/3)`. There are `O(1+m^(1/3))` possible indices `j` and `O(1+m^(2/3))` possible indices `i` for each. Absorbing these powers into a smaller exponential constant gives `μ_k({w})≤C exp(−c m^(1/3))/w`. Summing over `w∈E⊆I_d` gives the stated kernel since `1/w≤2^(−d)`. This proves the inequalities for `r_k` by splitting according to success and using the padded-window implication.
 
+**Why the comparison for arbitrary sets has mass at least one.** Write `a_k=P_k(A_k)`. Under Haar binary input let `q_L` be the probability that the adjacent pair has had no equal-time, equal-count merger through `L`. Leen gives `q_L∼κ/√L`, and exact parity cylinders give the same probability on `I_d` for `L≤d`. The [early survival estimate](pure-tripling-replacement-for-adjacent-survivors.md) gives `a_k∼κ/√k` with the same `κ>0`. [Leen's counted-merger asymptotic](../../../sources/leen-2026-synchronization-rates.md)
+
+At a returned child the endpoints differ at local time `k−t`. They therefore could not have counted-merged earlier. For `m≤k/8`, set `d=k−m`, `L=max(floor(d/2),d−8m)`, and let `W_L` mean counted nonmerger through `L` in this child shell. Then `L≤k−t` by `t≤k/2` and `t≤9m`; also `L≤d`. Each returned child belongs to `W_L`. Its uniform shell probability is `q_L`. Hence
+
+```
+a_k−C k^(−1−η) ≤ μ_k(all children) ≤ Σ_(1≤m≤k/8) K_m q_L.
+```
+
+For fixed `m`, `q_L/a_k→1`. Throughout the sum this ratio is bounded by an absolute constant since `L≥7k/16−1`. Divide by `a_k` and apply dominated convergence to obtain `1≤Σ_m K_m` for every summable kernel that bounds the returned mass of arbitrary sets.
+
+The actual law nearly preserves the amount of early survival as well. Since `A_d⊆W_L`, the returned mass in `I_d` outside `A_d` is bounded by `K_m(q_L−a_d)`. For fixed `m`, this difference divided by `a_k` tends to zero, with the same domination. Summing over `m` shows that a fraction tending to one of returned children lies in its own early survival set. For a column version put `μ_k=0` when `k<k₀`, and write `a_d θ_d^A=Σ_(1≤m≤d/7) μ_(d+m)(A_d)`, assigning `θ_d^A=0` if `a_d=0`. Then
+
+```
+(Σ_(d≤N) a_d θ_d^A)/(Σ_(d≤N) a_d) → 1.
+```
+
+Indeed the mass from `k≤N` with early-surviving children is asymptotic to `Σ_(k≤N) a_k`, which diverges. The extra terms in the column sum have `k>N`, `d=k−m≤N`, and `d≥7k/8`. For each `m` there are at most `m` such `k`, and `a_d≤C/√N` throughout. Their total is `O(N^(−1/2) Σ_m mK_m)` using the kernel already constructed above.
+
 ## What would give contraction
 
 Use `μ_k=0` for the finitely many `k<k₀`. For each `d` with `r_d>0`, let
@@ -102,7 +121,7 @@ Set `θ_d=0` when `r_d=0`, since every numerator term then vanishes. This quanti
 
 If `limsup_(d→∞) θ_d<1`, then `Σ_k r_k<∞`. Indeed sum the first inequality over `k≤N`, change variables to `d=k−m`, and enlarge each nonnegative inner sum to its full range. The summable defects and the finitely many initial shells cost `O(1)`. Every sufficiently large `r_d` on the right has coefficient at most a constant strictly below one and can be absorbed. The same hypothesis gives `Σ_k k^γ r_k<∞` for every `0≤γ<η`. The defects stay summable after weighting. The added column coefficient from replacing `d^γ` by `(d+m)^γ` is at most `Σ_m K_m ((1+m/d)^γ−1)=o(1)` by dominated convergence using the stretched-exponential kernel.
 
-Conversely, divergence of `Σ_k r_k` would force `liminf_(N→∞) (Σ_(d≤N) r_d θ_d)/(Σ_(d≤N) r_d)≥1` by the same finite-sum inequality. Bounding `θ_d` is a question about where the returned pairs lie relative to the actual extra time to a two-clock meeting. The estimate on the kernel's total mass establishes finiteness. Its value relative to one and the requisite target-specific contraction remain open.
+Conversely, divergence of `Σ_k r_k` would force `liminf_(N→∞) (Σ_(d≤N) r_d θ_d)/(Σ_(d≤N) r_d)≥1` by the same finite-sum inequality. Bounding `θ_d` is a question about where the returned pairs lie relative to the actual extra time to a two-clock meeting. The arbitrary-set comparison necessarily has total mass at least one. Its restriction to these padded misses could have a smaller incoming coefficient. A strict bound for that coefficient remains open.
 
 ## Scope
 
