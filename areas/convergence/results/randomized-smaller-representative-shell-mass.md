@@ -9,8 +9,8 @@ claim: >
   a smaller adjacent representative sharing both future trajectories, with conditional
   failure O_epsilon(k^(-1/2+epsilon)). Its shell index lies between k−s and k−s/32,
   where s=O_epsilon((log k)^3). Under the unconditioned shell and auxiliary randomness,
-  the mass of any one returned integer w is O_epsilon((log k)^2/w). For arbitrary
-  lower-shell sets the total returned mass is at most O_epsilon((log k)^5) times
+  the mass of any one returned integer w is O_epsilon(sqrt(log k)/w). For arbitrary
+  lower-shell sets the total returned mass is at most O_epsilon((log k)^(7/2)) times
   the largest uniform probability of those sets on the relevant shells.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
@@ -36,22 +36,22 @@ k−s ≤ d ≤ k−s/32,                 t+[d,12d] ⊆ [k,12k],
 In particular `n∈F_k` implies `w∈F_d` on success. For the unconditioned mass `μ_k(w)=P_k(the rule returns w)` we have
 
 ```
-μ_k(w) ≤ C_ε (log k)^2 / w.
+μ_k(w) ≤ C_ε sqrt(log k) / w.
 ```
 
 Consequently any sets `E_d⊆I_d` in the indicated shell range satisfy
 
 ```
 P_k(success and w∈E_d in its shell)
- ≤ C_ε (log k)^2 Σ_d P_d(E_d)
- ≤ C'_ε (log k)^5 max_d P_d(E_d).
+ ≤ C_ε sqrt(log k) Σ_d P_d(E_d)
+ ≤ C'_ε (log k)^(7/2) max_d P_d(E_d).
 ```
 
 The corresponding law under `A_k` divides these probabilities by `P_k(A_k)∼κ/√k`. In particular, putting `f_d=P_d(F_d)/P_d(A_d)`, the implication gives
 
 ```
-f_k ≤ C_ε k^(−1/2+ε) + C'_ε (log k)^2 Σ_d f_d
-    ≤ C_ε k^(−1/2+ε) + C''_ε (log k)^5 max_d f_d.
+f_k ≤ C_ε k^(−1/2+ε) + C'_ε sqrt(log k) Σ_d f_d
+    ≤ C_ε k^(−1/2+ε) + C''_ε (log k)^(7/2) max_d f_d.
 ```
 
 Here `F_k⊆A_k` by advancing both clocks of any meeting through `k` until one reaches `k`. This puts both in `[k,2k]`.
@@ -82,14 +82,14 @@ For an edge of index `1≤i≤h` we have `|w−3^i x|≤3^i`, and `x≥2^(k−t)
 
 **Controlling the mass at a specified integer.** Fix a test start `t`, segment index `i`, and positive integer `w` in the allowed shells. Given `n`, the probability that `w` can be a smaller endpoint of that segment is at most `4·3^(1−i)`, from the uniform law of `S_(i−1)` and the four possible values of `b`. In retaining such candidates we may discard the selection conditions except for the deterministic requirements on the source and its start. This calculation uses the digits drawn for this test before any selection. There are at most three integer possibilities for `x`, since `|x−w/3^i|≤1`.
 
-For a fixed such `x`, either initial seed `v=n,n+1` satisfies `x=3^a v/2^t+B_t`, with `0≤B_t≤R` and `2^k≤v≤2^(k+1)`. The possible values of `3^a` lie in a positive interval of endpoint ratio at most `2x/(x−R)<3` for large `k`, so there is at most one exponent. The admissible integers `v` lie in an interval of length `R 2^t/3^a≤R 2^(k+1)/(x−R)`. Thus their number, allowing both arms and endpoints of the shell, is `O(R 2^k/x)` since `x≤2^k` here. Multiplying the fraction of candidate sources by the digit probability gives mass `O(R/w)` for this fixed `t,i`.
+For a fixed such `x`, either initial seed `v=n,n+1` satisfies `x=3^a v/2^t+B_t`, with `0≤B_t≤R` and `2^k≤v≤2^(k+1)`. The possible values of `3^a` lie in a positive interval of endpoint ratio at most `2x/(x−R)<3` for large `k`, so there is at most one exponent. The admissible integers `v` lie in an interval of length `R 2^t/3^a≤R 2^(k+1)/(x−R)`. On the count guard `a≤t/2+H`, this full inverse interval has length `I=R 2^t/3^a≥2^(t/8)` for sufficiently large `k`, as `H=o(t)`. Put `z=floor(t/10)`. The parents of a returned `w` belong to `A_k`, hence cannot have equal endpoints and equal odd counts by time `z`. This latter nonmerger is periodic in the original `n` modulo `2^z`, and the fraction of its residues is `O(1/√z)` by Leen's adjacent tail and cylinder dictionary. Cover the full inverse interval for `n` (translated by minus one when `v=n+1`) by at most `I/2^z+2` complete periods. Since `I≥2^z`, it contains at most `C I/√t` eligible integers. Intersecting it with the original shell only decreases that number. There are therefore at most `C R 2^k/(x√t)` eligible parents, allowing both arms. Multiplying their fraction in the shell by the digit probability gives mass `O(R/(w√t))` at this fixed `t,i`. [Adjacent tail and exact cylinders](../../../sources/leen-2026-synchronization-rates.md)
 
 It remains to count the possible times for the specified `w`. The lower arm has `|a−t/2|≤H`. The bounded intercept, `|w−3^i x|≤3^i`, and `2^k≤v≤2^(k+1)` imply
 ```
 |d−(k−g t+i log₂3)| ≤ C(H+1),       g=1−(log₂3)/2>0.
 ```
-Since `i≤2H` and the times are spaced by `2L≥H/(6e_0)`, at most an absolute number of times qualify for a given `d`, uniformly in `k`. Summing over those times and the `O(H)` indices gives `μ_k(w)≤C H/w` because `R` is absolute. Summing this over prescribed subsets of each shell proves both mass estimates. Finally `P_d(A_d)/P_k(A_k)` is bounded on the indicated lower-shell range because `s=o(k)`. Applying the bound with `E_d=F_d`, and charging the conditional failure probability, proves the displayed inequality for `f_k`.
+Since `i≤2H` and the times are spaced by `2L≥H/(6e_0)`, at most an absolute number of times qualify for a given `d`, uniformly in `k`. Summing over those times and the `O(H)` indices gives `μ_k(w)≤C H/(w√s)=C s^(1/6)/w` because `t≥s/4` and `R` is absolute. Summing this over prescribed subsets of each shell proves both mass estimates. Finally `P_d(A_d)/P_k(A_k)` is bounded on the indicated lower-shell range because `s=o(k)`. Applying the bound with `E_d=F_d`, and charging the conditional failure probability, proves the displayed inequality for `f_k`.
 
 ## Scope
 
-The bound concerns the actual randomized return law and holds for arbitrary subsets, including sets chosen in advance to contain every exceptional child in a lower shell. The logarithmic factor in the comparison leaves open whether disjointness through `12k` becomes polynomially rarer after conditioning on survival through `k`. The bridge between odd `q` and `3q+1` uses the `3x+1` map. Novelty undetermined.
+The bound concerns the actual randomized return law and holds for arbitrary subsets, including sets chosen in advance to contain every exceptional child in a lower shell. The logarithmic factor in the comparison leaves open whether disjointness through `12k` becomes polynomially rarer after conditioning on survival through `k`. For the control maps `3x+d` with `d=5,7,13,61`, divisibility by `d` persists under each step, and the bridge that identifies the successors of odd `q` and even `3q+1` uses `d=1`. Novelty undetermined.
