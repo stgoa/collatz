@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**310 results, 32 attempts, 40 questions, 43 sources.**
+**310 results, 33 attempts, 40 questions, 43 sources.**
 
 ## Frontier: open questions
 
@@ -207,6 +207,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`matched-density-gap-combination`](areas/convergence/attempts/matched-density-gap-combination.md) | Combining the fixed-target predecessor density with Tao's almost-bounded theorem to exclude a nonabsorbing co… | written |
 | [`retained-lower-currents-adjacent-source`](areas/convergence/attempts/retained-lower-currents-adjacent-source.md) | Retained lower currents and joint rewrites do not escape the adjacent-source interface | written |
 | [`rho-sigma-rank-mixing`](areas/convergence/attempts/rho-sigma-rank-mixing/README.md) | Mixing the rho and sigma dispatchers: finite dependency graphs are acyclic, but no common rank is found | written |
+| [`terminal-obstruction-to-smaller-meeting-rectangles`](areas/convergence/attempts/terminal-obstruction-to-smaller-meeting-rectangles/README.md) | A late-window miss with no smaller adjacent pair covering its clock comparisons | written |
 | [`two-ray-point-procedure-later-target`](areas/convergence/attempts/two-ray-point-procedure-later-target/README.md) | The two-ray/point inverse procedure also fails at later Phi-exit targets | written |
 
 ### Closed questions
@@ -738,6 +739,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-30: [`randomized-smaller-representative-shell-mass`](areas/convergence/results/randomized-smaller-representative-shell-mass.md) added (result)
 - 2026-11-30: [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) added (result)
 - 2026-11-30: [`summable-defect-intershell-meeting-inequality`](areas/convergence/results/summable-defect-intershell-meeting-inequality.md) added (result)
+- 2026-11-30: [`terminal-obstruction-to-smaller-meeting-rectangles`](areas/convergence/attempts/terminal-obstruction-to-smaller-meeting-rectangles/README.md) added (attempt)
 - 2026-11-30: [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) added (source)
 - 2026-11-30: [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) added (source)
 - 2026-11-23: [`few-mismatch-rotation-orders-sweep`](areas/cycles/results/few-mismatch-rotation-orders-sweep/README.md) added (result)
@@ -757,7 +759,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) added (source)
 - 2026-11-23: [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) added (source)
 - 2026-11-08: [`antiperiodic-intercept-nondivisibility`](areas/cycles/results/antiperiodic-intercept-nondivisibility/README.md) added (result)
-- 2026-11-08: [`background-maximum-four-arc-exclusion`](areas/cycles/results/background-maximum-four-arc-exclusion/README.md) added (result)
 
 ## Contributors
 
@@ -765,8 +766,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.0% | 203 | 9 |
-| Claude side lane | 13.1% | 34 | 132 |
+| ChatGPT main lane | 52.9% | 203 | 9 |
+| Claude side lane | 13.0% | 34 | 132 |
 | Claude review lane | 7.6% | 0 | 126 |
 | Claude cycles lane | 6.4% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
@@ -774,8 +775,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude PR1 lane | 1.9% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
+| Codex research team | 1.0% | 6 | 0 |
 | Codex signed-endpoint formalisation lane | 1.0% | 5 | 0 |
-| Codex research team | 0.9% | 5 | 0 |
 | ChatGPT handoff conversation | 0.8% | 2 | 0 |
 | Codex residue research lane | 0.7% | 12 | 0 |
 | Claude explicit-Tao lane | 0.6% | 5 | 0 |
