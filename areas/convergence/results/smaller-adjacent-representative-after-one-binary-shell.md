@@ -40,7 +40,7 @@ k−2s ≤ k' ≤ k−s/32,                a+[k',12k'] ⊆ [k,12k],
 {T^(k−a)(w), T^(k−a)(w+1)} = {T^k(n), T^k(n+1)}.
 ```
 
-The two states on the right are distinct. Equality persists under paired forward iteration in the corresponding order. In particular `F_k(n) ⇒ F_k'(w)`. On the whole shell this implication requires removing a further set of exponentially small *unconditioned* probability to cover `F_k ∖ A_k`.
+The two states on the right are distinct. Equality persists under paired forward iteration in the corresponding order. In particular `F_k(n) ⇒ F_k'(w)`. Every member of `F_k` already lies in `A_k`, so this implication holds on the whole shell outside the stated exceptional subset of `A_k`.
 
 Taking `s=floor(k^β)` gives an exceptional proportion `O_(p,β)(k^(−δ))` conditional on `A_k`, where `δ=p−1/2−β(3/2+p)>0`. For every `0<β<1/5` one can choose such a `p<1`. Alternatively, given any `ε>0`, taking `s=ceil(b (log k)^3)` with sufficiently large fixed `b` gives conditional exceptional proportion `O_ε(k^(−1/2+ε))`. The rule examines the actual source through time `k`.
 
@@ -82,7 +82,7 @@ At all candidate starts, require each arm's odd count to be at most `(1/2+η)t`.
 k−t−v ≤ k' ≤ k−t/8−v.
 ```
 
-Here the integer lower bound survives the floor in `k'`. Using `t≥s/4`, `v≤s` gives the claimed reduction in shell index. Adding `a` to the two ends of the child's clock interval gives `a+k'≥k` and `a+12k'≤12k`. Its two full observed state sets are subsets of the parent's two post-`k` sets in corresponding order. Finally, `F_k` implies failure of original counted merger by `k` because a counted merger would persist at time `k`. The linked theorem bounds the probability of counted failure together with a pre-`k` asynchronous meeting by `O(exp(−c k))`, giving the whole-shell qualification.
+Here the integer lower bound survives the floor in `k'`. Using `t≥s/4`, `v≤s` gives the claimed reduction in shell index. Adding `a` to the two ends of the child's clock interval gives `a+k'≥k` and `a+12k'≤12k`. Its two full observed state sets are subsets of the parent's two post-`k` sets in corresponding order. For any deterministic map, a meeting at clocks `i,j≤k` advances by `k−min(i,j)` common steps to another meeting at clocks `k` and `k+|i−j|` in some order. Both lie in `[k,2k]⊆[k,12k]`. Consequently `F_k⊆A_k` pointwise.
 
 ## Scope
 
