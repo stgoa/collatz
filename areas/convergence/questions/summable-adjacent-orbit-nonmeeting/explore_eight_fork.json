@@ -1,0 +1,29 @@
+[
+  {
+    "k": 12,
+    "pairs": 4096,
+    "horizon": 144,
+    "different_visit_five": 280,
+    "on_time_first_meeting_at_eight": 280,
+    "different_visit_five_and_missed": 0,
+    "all_missed": 5
+  },
+  {
+    "k": 16,
+    "pairs": 65536,
+    "horizon": 192,
+    "different_visit_five": 4364,
+    "on_time_first_meeting_at_eight": 4353,
+    "different_visit_five_and_missed": 11,
+    "all_missed": 72
+  },
+  {
+    "k": 18,
+    "pairs": 262144,
+    "horizon": 216,
+    "different_visit_five": 16986,
+    "on_time_first_meeting_at_eight": 16935,
+    "different_visit_five_and_missed": 51,
+    "all_missed": 207
+  }
+]

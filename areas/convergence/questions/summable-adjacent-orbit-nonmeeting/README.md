@@ -11,8 +11,8 @@ claim: >
   theorem, such a bound would imply that every positive starting value reaches 1.
 created: 2026-11-30
 depends_on: [nonabsorbing-set-linear-lower-density]
-assumes: [lau-2026-positive-density, leen-2026-synchronization-rates]
-evidence: [explore_adjacent_meetings.py, explore_adjacent_meetings.json]
+assumes: [lau-2026-positive-density, leen-2026-synchronization-rates, lean-assurance-lab-2026-affine-branch-separation]
+evidence: [explore_adjacent_meetings.py, explore_adjacent_meetings.json, explore_eight_fork.py, explore_eight_fork.json]
 tags: [convergence, coalescence, density, shortcut]
 ---
 
@@ -121,6 +121,48 @@ modulo d. A pair with exactly one member divisible by d can never meet.
 Those n fill two classes modulo d. The missed fraction therefore has
 limit inferior at least 2/d for every clock budget. The same reasoning
 allows additional disjoint components among the other classes.
+
+## First meetings at 8
+
+A summable answer would require nonsummable shell frequencies of **on-time
+first meetings at 8**. Write `h(n)` for the indicator that the raw shortcut
+path ever visits 5, and `V_k` for the fraction of `n ∈ I_k` with
+`h(n) ≠ h(n+1)`. The series `Σ V_k` diverges. This follows from
+lean_assurance_lab's finite-defect sibling criterion and its visit-to-five
+example. The only defective edge is 5→8. Predecessors of 5 and of 85 have
+positive lower density and carry opposite labels, since
+85→128→64→32→16→8→4→2→1 and the path from 5 never reaches 85.
+Both density targets are odd. The sibling disagreement fraction on
+`I_(k−1)` is at most `2 V_k`, by restricting the lower endpoint in
+`I_k` to even integers.
+[Source and scope](../../../../sources/lean-assurance-lab-2026-affine-branch-separation.md)
+
+Let `M_k(C)` be the fraction whose first common state in path order is 8
+and whose two first-arrival clocks there are at most `floor(Ck)`. For
+`k≥4`, two paths with different labels that meet must first meet at 8.
+A common state before the visit to 5 would force both labels to be one.
+After 5 the path passes through 8,4,2,1, and every start above 8 reaching
+that tail first passes 8. Conversely, a first common state at 8 has distinct
+incoming states, necessarily 5 and 16. Only one arm has visited 5. A meeting
+by the deadline also puts both arrivals at their first common state within
+the deadline. Thus `V_k−M_k(C)` is exactly the fraction with different
+labels that miss each other by the deadline, and
+
+    0 ≤ V_k − M_k(C) ≤ e_k(C).
+
+Consequently `Σ e_k(C)<∞` implies `Σ M_k(C)=∞`. A proof that discards
+all pairs entering 8 on different branches as exceptions would lose a
+nonsummable term even if the desired estimate holds.
+
+The [finite census](explore_eight_fork.json) uses `C=12`. It follows every
+sampled arm to its first 8 to determine the visit-to-five label and counts
+meetings on the original two independent clocks.
+
+| k | Pairs | Different labels | First meeting at 8 by 12k | Different labels and missed | All missed |
+|---:|---:|---:|---:|---:|---:|
+| 12 | 4,096 | 280 | 280 | 0 | 5 |
+| 16 | 65,536 | 4,364 | 4,353 | 11 | 72 |
+| 18 | 262,144 | 16,986 | 16,935 | 51 | 207 |
 
 ## Suggested attacks
 
