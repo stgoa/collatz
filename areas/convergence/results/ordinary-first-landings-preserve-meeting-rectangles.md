@@ -5,9 +5,9 @@ title: Ordinary first landings preserve two-clock meetings up to any prescribed 
 status: written
 claim: >
   For the positive 3x+1 shortcut map, draw n uniformly from [2^k,2^(k+1)). For each fixed
-  K≥10 and D>0 there is a fixed B such that the first entries of n and n+1 at or below
-  floor(k^B) occur at gamma k+O(sqrt(k log k)), gamma=2 log(2)/log(4/3). Except with
-  probability O(k^(−D)), simultaneously on all two-clock rectangles with separate lower
+  K≥10 and D>0 there is a fixed B such that, except with probability O(k^(−D)), the
+  first entries of n and n+1 at or below floor(k^B) occur at gamma k+O(sqrt(k log k)),
+  gamma=2 log(2)/log(4/3), and simultaneously on all two-clock rectangles with separate lower
   endpoints in [0,k] and upper endpoints in [10k,Kk], a meeting occurs exactly when the
   two actual landing states meet within their respective remaining shortcut clocks. The
   same error bound holds conditional on disjoint traces through k. The proof also gives
@@ -50,7 +50,7 @@ To localize the first entrance at the fixed cutoff `Y`, use the construction in 
 O(sqrt(k log k/(L+1)) 2^(−κL) + k^(−N) + R_k^(−1)) = O(k^(−Q)).
 ```
 
-On success, (6.31) gives a time `γk+O_B,D(sqrt(k log k))`. Equation (6.32) puts the final rank `q` in `[L−2,L]`. The direct-passage identity immediately following (6.32) identifies that time as the **first** visit at or below `2^q`, including the endpoint-halving case. The threshold for `L⁻` is below `Y`, and the threshold for `L⁺` exceeds `Y`. Monotonicity of the ordinary first entrance in its threshold brackets `τ(v_i,Y)` between the two witness times. Taking both schedules on both arms and increasing `C` puts every `τ_i` in `[ℓ,H]` and both witnesses at or below `a` at times at most `H`. A first downward crossing is an even halving from above `Y`, so its value exceeds `Y/2`. [Shaik, Proposition 6.4 and its proof, equations (6.24), (6.31)–(6.33)](https://shaikidris.github.io/polylog/paper/)
+On success, (6.31) gives a time `γk+O_{B,D}(sqrt(k log k))`. Equation (6.32) puts the final rank `q` in `[L−2,L]`. The direct-passage identity immediately following (6.32) identifies that time as the **first** visit at or below `2^q`, including the endpoint-halving case. The threshold for `L⁻` is below `Y`, and the threshold for `L⁺` exceeds `Y`. Monotonicity of the ordinary first entrance in its threshold brackets `τ(v_i,Y)` between the two witness times. Taking both schedules on both arms and increasing `C` puts every `τ_i` in `[ℓ,H]` and both witnesses at or below `a` at times at most `H`. A first downward crossing is an even halving from above `Y`, so its value exceeds `Y/2`. [Shaik, Proposition 6.4 and its proof, equations (6.24), (6.31)–(6.33)](https://shaikidris.github.io/polylog/paper/)
 
 **Avoiding the future of small states before entrance.** Form the deterministic finite set
 
