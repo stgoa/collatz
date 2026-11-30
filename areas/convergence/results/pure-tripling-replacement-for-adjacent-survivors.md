@@ -11,6 +11,8 @@ claim: >
   The same stretched-exponential order holds conditional on the two original traces being
   disjoint through k, uniformly for 1≤s≤k/2 and large k. Thus each fixed D>0 permits
   s=O_D((log k)^3), h=O_D((log k)^2), and conditional failure probability O_D(k^(−D)).
+  On success the replacement preserves both first landing values and global times for
+  every threshold below 2^(k−s).
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 assumes: [leen-2026-synchronization-rates]
@@ -35,6 +37,8 @@ There are absolute constants `c,C>0` and a rule testing successive disjoint time
 The decision is made from `n mod 2^e` at the end of the first qualifying block. From original time `e` onward, the ordered original trajectories and the trajectories started at time `t` from `(x,3^h x)` coincide arm by arm. Thus any comparison between the two trajectories at two times both at least `e` is preserved.
 
 Uniformly for `1≤s≤k/2` and sufficiently large `k`, the conditional failure probability given `A_k` is at most `C′ exp(−c′ s^(1/3))` for absolute positive constants. In particular any fixed confidence level can be achieved with a deadline independent of `k`. Every fixed `D>0` admits a deadline `s=O_D((log k)^3)` at which this succeeds conditional on `A_k` with probability at least `1−O_D(k^(−D))` as `k→∞`. Its exponent satisfies `1≤h=O_D((log k)^2)` on success. In the original, unconditioned shell law, fixing a successful terminal residue still leaves all `k−e` higher binary digits free. Conditioning on `A_k` can change their law.
+
+For any threshold `Y<2^(k−s)`, the successful replacement preserves the first value at most `Y` on each arm and its original clock time. This holds jointly for all such thresholds and all observation deadlines, with a cemetery value for a missed landing. If a replacement arm lands at its local step `j`, its original time is `t+j`. Restore the original arm order using the recorded orientation. In particular the conclusion applies to `Y=k^A` for every fixed `A>0`, uniformly for `s≤k/2` and all sufficiently large `k`.
 
 ## Proof
 
@@ -90,6 +94,10 @@ Pr(E | A_k) ≤ C′(1+t) Pr(E)              (t≤k/2, k sufficiently large).
 
 Apply this to the event that the rule with deadline `s` fails. The factor `1+s` is absorbed by decreasing the constant in the stretched-exponential exponent. Taking `s=ceil(b_D (log k)^3)` for sufficiently large `b_D` proves the power-precision claim. All fair-residue estimates precede the conditioning on `A_k`.
 
+**First landings and the selected law.** Each shortcut step takes a positive integer to a value at least half as large. Thus the original arms remain at least `2^(k−s)` through global time `s`. The synthetic arm starts at time `t` from `3^h x≥x≥2^(k−t)`, so it too stays at least `2^(k−s)` through `s`. No compared arm has yet landed at or below `Y` by the successful block end. The aligned true suffixes prove the first-landing statement, including the case in which an arm never reaches the threshold.
+
+More precisely, an accepted residue `r mod 2^e` with `0≤r<2^e` has unconditioned mass `2^(−e)`. These first-acceptance residues are disjoint even when their lengths differ. Within one such residue the original seed has the form `n=r+2^e q` with `2^(k−e)≤q<2^(k−e+1)` uniform. Under `A_k`, the residue receives mass `Pr(A_k, n≡r mod 2^e)/Pr(A_k)`, and within it only lifts satisfying `A_k` are counted, with equal weights. This is the sampling law of the surrogate, obtained from the same `n`. Assigning a separate failure symbol to unsuccessful blocks at the deadline yields joint landing-record laws at total variation distance at most the conditional failure probability.
+
 ## Remarks
 
-The rule can select seeds with different probabilities. It gives no distributional identification of `(x,3^h x)` with an unconditioned multiplicative pair. The suffix comparison leaves open the probability that the two original traces remain disjoint through a later linear deadline such as `12k`. The fixed-translate estimate is specific to `3x+1`: under the `3x+d` controls with `d=5,7,13,61`, divisibility by `d` is preserved at each shortcut step and adjacent inputs can differ in divisibility. Novelty undetermined.
+The rule can select seeds with different probabilities. It gives no distributional identification of `(x,3^h x)` with an unconditioned multiplicative pair. The suffix comparison leaves open the probability that the two original traces remain disjoint through a later linear deadline such as `12k`. The fixed-translate estimate is specific to `3x+1`: under the `3x+d` controls with `d=5,7,13,61`, divisibility by `d` is preserved at each shortcut step and adjacent inputs can differ in divisibility. Lyapunov Weaver's Lemma 2, equation (6), already supplies the all-prefix upper bound for the stronger event of counted nonmerger. Theorems 5 and 7 there compare higher trajectories under survival at diffusive deadlines for an initially positive, prescribed count gap. The present construction starts from the two actual adjacent integers, selects its positive exponent and start by successive trials, and controls the loss under disjointness of their integer traces. Novelty undetermined. [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124)
