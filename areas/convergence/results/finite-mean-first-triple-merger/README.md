@@ -1,14 +1,15 @@
 ---
 id: finite-mean-first-triple-merger
 kind: result
-title: Three affine Collatz trajectories have a finite mean time to their first counted merger
+title: The first counted merger of three affine Collatz trajectories has a moment above one
 status: written
 claim: >
   For the 3x+1 shortcut map on one Haar-uniform binary root u, start three
   paths from 3^a_i u+b_i with formal odd counts a_i≥0 and integer b_i.
   If all initial canonical offsets divided by 3 to the corresponding count gap
-  have absolute value at most R, the mean first time that any two endpoints
-  and effective counts agree is at most C_R(1+max a_i−min a_i)^2.
+  have absolute value at most R, the first time σ that any two endpoints and
+  effective counts agree satisfies E σ^(1+η) ≤ C_R(1+max a_i−min a_i)^(2+2η)
+  for some absolute η>0.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-11-30
@@ -18,19 +19,19 @@ evidence: [check_middle_parity.json]
 tags: [coalescence, shortcut, affine, stopping-time, parity]
 ---
 
-# Three affine Collatz trajectories have a finite mean time to their first counted merger
+# The first counted merger of three affine Collatz trajectories has a moment above one
 
 ## Statement
 
 Let `T` be the `3x+1` shortcut on the binary integers: `T(x)=x/2` if even and `T(x)=(3x+1)/2` if odd. Sample one Haar-uniform binary integer `u`. For `i=1,2,3`, choose nonnegative integers `a_i` and integers `b_i`. At time zero set `X_i=3^(a_i)u+b_i` and give it formal count `a_i`. At each step apply `T` to all three paths and increase each path's count by one if its input was odd. A label consists of its endpoint and its current count. Write `σ` for the first time at which **any two labels agree**, with `σ=0` if this holds initially.
 
-Let `h=max_i a_i−min_i a_i`. For each pair order its indices so that `a_i≤a_j`, and write `g=a_j−a_i` and `D=b_j−3^g b_i`. If `|D|/3^g≤R` for each pair, then
+Let `h=max_i a_i−min_i a_i`. For each pair order its indices so that `a_i≤a_j`, and write `g=a_j−a_i` and `D=b_j−3^g b_i`. There exists an absolute `η>0` such that if `|D|/3^g≤R` for each pair, then
 
 ```
-E σ ≤ C_R(1+h)^2.
+E σ^(1+η) ≤ C_R(1+h)^(2+2η).
 ```
 
-In particular the first merger has finite mean for every fixed triple of integer translates of the common root, with equal starting counts. This statement concerns the earliest merger among three paths. The simultaneous merger of all three has a different tail.
+In particular this moment is finite for every fixed triple of integer translates of the common root, with equal starting counts. This statement concerns the earliest merger among three paths. The simultaneous merger of all three has a different tail.
 
 ## Proof
 
@@ -98,8 +99,40 @@ u_N ≤ C_R(1+h)^2 + C_R E[J (1+G_N)^(3/2)]
     ≤ C_R(1+h)^2 + C_R [ (1+h)^2 + u_N ]^(3/4).
 ```
 
-The sublinear power can be absorbed, giving `u_N≤C'_R(1+h)^2` uniformly in `N`. Monotone convergence proves the claim.
+The sublinear power can be absorbed, giving `u_N≤C'_R(1+h)^2` uniformly in `N`. Monotone convergence gives the asserted finite first moment. It also gives `E G²≤C_R(1+h)^2` for the maximum pair gap, plus one, up to the full first-merger time.
+
+**Doubling the total gap before a count tie.** In a strict sector let `S=P+Q`, the signed difference between the two outer counts, with initial value `s≥2`. Stopped at the next tie `τ` it is a martingale with increments of magnitude at most one. The strict-sector mean bound gives `E_z τ≤A s²` with an absolute `A≥1`, uniformly over the full entrance state `z`. Orthogonality of the increments up to `τ∧N` and the squared maximal inequality give `E_z M²≤4(1+A)s²` for `M=sup_(n<τ) S_n`, on sending `N→∞`.
+
+Define `V(z)=E_z Σ_(l≥0) 4^l 1_(M≥2^l s)`. The pathwise geometric sum is at most `(4/3)(M/s)^2`, so `1≤V(z)≤K` for an absolute `K>1` at every strict entrance. Write `H` for the first hit of `2s` strictly before the tie, with `H=∞` if the sector ends first or at that hit. On a successful hit the gap is exactly `2s`, because it changes by at most one. For a nonnegative state function `f` define `Qf(z)=E_z[1_(H<∞) f(Z_H)]` using the revealed triple state at the hit. This state records the counts and current affine charts on the common fresh coordinate. Conditional future laws are those of the actual entrance state. Separating the initial term of the sum at the first doubling gives `V=1+4QV`, hence `4QV≤ρV` with `ρ=1−1/K<1`. Positivity permits iteration:
+
+```
+P_z(M≥2^l s) = Q^l 1(z) ≤ Q^l V(z) ≤ K (ρ/4)^l.
+```
+
+Writing `γ=−log₂ρ>0`, this bounds `P_z(M≥r)≤C(s/r)^(2+γ)` for every real `r≥s`. To return to the physical clock, stop at the tie or on reaching height `r`, whichever comes first. At every earlier history the conditional remaining mean time to the tie is at most `Ar²`. Markov's inequality applied in blocks of `ceil(2Ar²)` steps gives a tail at most `2^(−floor(n/ceil(2Ar²)))` for this stopped time. For `n≥s²`, put `u=n/s²` and `r=s u^a` with `1/(2+γ)<a<1/2`. If the sector survives to `n`, then either `M≥r` or its stopped time exceeds `n`. Thus
+
+```
+P_z(τ>n) ≤ C u^(−a(2+γ)) + C exp(−c u^(1−2a)).
+```
+
+Tail integration gives `E_z τ^(1+η₀)≤C s^(2+2η₀)` for a fixed absolute `0<η₀<a(2+γ)−1`.
+
+**Combining the sectors above the first moment.** For a later sector duration `L` entered with gaps `1,q`, we have both `E L≤C(1+q)log(2+q)` and `E L^(1+η₀)≤C(1+q)^(2+2η₀)` conditionally on its entrance. Interpolating these moments by Hölder gives, for sufficiently small fixed `0<θ<1`, `p=1+θη₀` and some `b<2`,
+
+```
+E L^p ≤ C ((1+q)log(2+q))^(1−θ) (1+q)^((2+2η₀)θ) ≤ C'(1+q)^b.
+```
+
+The initial sector, if present, has `p`-moment bounded by `C(1+h)^(2p)` directly from the generic higher sector moment. At the later entrances, sum the conditional bounds above. Hölder's inequality with `E G²≤C_R(1+h)^2` and the bounded fixed moments of `J` gives `E[J(1+G)^b]≤C_R(1+h)^b`. Thus the sum of all sector `p`-moments is at most `C_R(1+h)^(2p)`. With `p'=(1+p)/2>1`, the deterministic inequality
+
+```
+(Σ L_i)^p' ≤ (J+1)^(p'(1−1/p)) (Σ L_i^p)^(p'/p)
+```
+
+and Hölder with exponents `p/p'` and its conjugate give `E(Σ L_i)^p'≤C_R(1+h)^(2p')`.
+
+For completeness the tie steps also have bounded `p'`-moment. For each pair let `Δ_i` include the initial zero-gap entry (either its starting offset or the raw first return) and the raw offsets on all further returns. The same raw-return and finite-boundary-reward estimates used above give `E Σ_i |Δ_i|^α≤C_R`; the latter estimate bounds the sum over all departure excursions starting from the initial zero-gap entry. There are at most `M+1` entries. A zero-gap even-offset coast from a nonzero `Δ_i` has length at most `v₂(Δ_i)` as its valuation drops one per step, and an offset zero is already absorbed. The total coast is therefore at most `C_α(M+1)log(2+Σ_i |Δ_i|^α)`. The exponential departure moment and the integrable raw-offset sum bound each fixed moment of the coast by Hölder. The tie-time bound by the three pairs' coasts and departures now completes the proof with `η=p'−1>0`.
 
 ## Scope
 
-Leen proves all first-merger moments of order strictly below one for a fixed triple of integer translates. The argument here uses a finite parity witness and a one-sided correction for visits to rare gap levels to obtain the first moment. Its probability space is one binary Haar source; integer shell transfer at a specified deadline requires the corresponding finite residue information. For the control maps `3x+d` with `d=5,7,13,61`, divisibility by `d` persists on integer trajectories. The parity certificate and scalar absorption inputs here use `d=1`. Novelty undetermined.
+Leen proves all first-merger moments of order strictly below one for a fixed triple of integer translates. The argument here uses a finite parity witness and a one-sided correction for visits to rare gap levels to obtain the first moment, then a uniform doubling estimate to pass above it. Its probability space is one binary Haar source; integer shell transfer at a specified deadline requires the corresponding finite residue information. For the control maps `3x+d` with `d=5,7,13,61`, divisibility by `d` persists on integer trajectories. The parity certificate and scalar absorption inputs here use `d=1`. Novelty undetermined.
