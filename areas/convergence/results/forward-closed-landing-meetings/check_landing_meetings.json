@@ -1,0 +1,83 @@
+{
+  "cores": [
+    {
+      "d": 1,
+      "height": 31,
+      "size": 95,
+      "maximum": 4616,
+      "independent_clock_pairs_checked": 4608
+    },
+    {
+      "d": 5,
+      "height": 31,
+      "size": 51,
+      "maximum": 274,
+      "independent_clock_pairs_checked": 4608
+    },
+    {
+      "d": 7,
+      "height": 31,
+      "size": 49,
+      "maximum": 236,
+      "independent_clock_pairs_checked": 4608
+    },
+    {
+      "d": 13,
+      "height": 31,
+      "size": 83,
+      "maximum": 2786,
+      "independent_clock_pairs_checked": 4608
+    },
+    {
+      "d": 61,
+      "height": 31,
+      "size": 90,
+      "maximum": 668,
+      "independent_clock_pairs_checked": 4608
+    }
+  ],
+  "raw_interval_witness": {
+    "n": 4373448,
+    "horizon": 264,
+    "left_entry": [
+      220,
+      31
+    ],
+    "right_entry": [
+      146,
+      23
+    ],
+    "meeting_times": [
+      227,
+      97
+    ],
+    "meeting_state": 182,
+    "regions": {
+      "pre_pre": false,
+      "pre_post": false,
+      "post_pre": true,
+      "post_post": false
+    }
+  },
+  "unequal_remaining_budgets_witness": {
+    "n": 4197534,
+    "horizon": 264,
+    "left_entry": [
+      226,
+      38
+    ],
+    "right_entry": [
+      107,
+      41
+    ],
+    "ancestor": 20,
+    "required_steps": [
+      9,
+      63
+    ],
+    "remaining_steps": [
+      38,
+      157
+    ]
+  }
+}
