@@ -11,7 +11,8 @@ claim: >
   where s=O_epsilon((log k)^3). Under the unconditioned shell and auxiliary randomness,
   the mass of any one returned integer w is O_epsilon(sqrt(log k)/w). For arbitrary
   lower-shell sets the total returned mass is at most O_epsilon((log k)^(7/2)) times
-  the largest uniform probability of those sets on the relevant shells.
+  the largest uniform probability of those sets on the relevant shells. The smaller
+  pair's disjointness test extends floor(s/8) steps earlier and later than its shell window.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-11-30
@@ -26,14 +27,14 @@ tags: [adjacent-orbits, coalescence, multiplicity, recursion, shortcut]
 
 Use the positive shortcut map `T(n)=n/2` for even inputs and `(3n+1)/2` for odd inputs. Let `P_k` sample one integer uniformly in `I_k=[2^k,2^(k+1))`, with independent auxiliary digits as specified below. Write `A_k` for disjointness of the state sets of `n,n+1` at times in `[0,k]`, and `F_k` for disjointness at times in `[k,12k]`. Disjointness permits different times on the two trajectories. The same notation with index `d` uses the shell `I_d`. All times are integer and logarithms are natural unless marked otherwise.
 
-Fix `0<ε<1/2`. For sufficiently large `k` take `s=ceil(b_ε (log k)^3)` with a sufficiently large constant. The rule returns an integer `w` or a failure symbol. On `A_k` its failure probability is `O_ε(k^(−1/2+ε))`. Off `A_k` it returns the failure symbol. On success, writing `d=floor(log₂ w)`, the rule gives a time `s/4≤t≤3s/4` and an ordering with
+Fix `0<ε<1/2`. For sufficiently large `k` take `s=ceil(b_ε (log k)^3)` with a sufficiently large constant. The rule returns an integer `w` or a failure symbol. On `A_k` its failure probability is `O_ε(k^(−1/2+ε))`. Off `A_k` it returns the failure symbol. On success, writing `d=floor(log₂ w)` and `b=floor(s/8)`, the rule gives a time `s/4≤t≤3s/4` and an ordering with
 
 ```
-k−s ≤ d ≤ k−s/32,                 t+[d,12d] ⊆ [k,12k],
+k−s ≤ d ≤ k−s/32,                 t+[d−b,12d+b] ⊆ [k,12k],
 {T^(k−t)(w), T^(k−t)(w+1)} = {T^k(n), T^k(n+1)}.
 ```
 
-In particular `n∈F_k` implies `w∈F_d` on success. For the unconditioned mass `μ_k(w)=P_k(the rule returns w)` we have
+Write `G_(d,b)` for disjointness of the two child state sets at times `d−b,d−b+1,...,12d+b`. In particular `n∈F_k` implies `w∈G_(d,b)⊆F_d` on success. For the unconditioned mass `μ_k(w)=P_k(the rule returns w)` we have
 
 ```
 μ_k(w) ≤ C_ε sqrt(log k) / w.
@@ -47,11 +48,11 @@ P_k(success and w∈E_d in its shell)
  ≤ C'_ε (log k)^(7/2) max_d P_d(E_d).
 ```
 
-The corresponding law under `A_k` divides these probabilities by `P_k(A_k)∼κ/√k`. In particular, putting `f_d=P_d(F_d)/P_d(A_d)`, the implication gives
+The corresponding law under `A_k` divides these probabilities by `P_k(A_k)∼κ/√k`. In particular, putting `f_d=P_d(F_d|A_d)` and `g_(d,b)=P_d(G_(d,b)|A_d)`, the implication gives
 
 ```
-f_k ≤ C_ε k^(−1/2+ε) + C'_ε sqrt(log k) Σ_d f_d
-    ≤ C_ε k^(−1/2+ε) + C''_ε (log k)^(7/2) max_d f_d.
+f_k ≤ C_ε k^(−1/2+ε) + C'_ε sqrt(log k) Σ_d g_(d,b)
+    ≤ C_ε k^(−1/2+ε) + C''_ε (log k)^(7/2) max_d g_(d,b).
 ```
 
 Here `F_k⊆A_k` by advancing both clocks of any meeting through `k` until one reaches `k`. This puts both in `[k,2k]`.
@@ -78,7 +79,7 @@ Take the first qualifying test. The probability of no qualification is at most `
 
 **Extracting the endpoints and locating their shell.** On `A_k` and a successful test, `x,q_h` have the two distinct actual endpoints at local step `k−t`. With at most two formal labels, some adjacent edge of the concatenated family has those two endpoints. Select the first such edge in increasing segment order and increasing integer order within each segment, and return its smaller endpoint `w`. The test-start oddness ensures the equal-label identifications used in concatenation. If there is no qualifying test or more than two labels, report failure; likewise off `A_k`.
 
-For an edge of index `1≤i≤h` we have `|w−3^i x|≤3^i`, and `x≥2^(k−t)`. In particular `w≥x` for large `k`. The higher original odd count is at most `t/2+H`. Since the lower-arm intercept is at most `R`, we get `w≤(n+1)3^(t/2+H)/2^t+3^h(R+1)`. As `H=o(t)` and `1−(log₂3)/2>1/8`, this gives `w≤2^(k−t/8)` for large `k`. Thus `k−t≤d≤k−t/8`, and both the shell bounds and the stated clock inclusion follow. The unordered endpoint equality persists along corresponding tails.
+For an edge of index `1≤i≤h` we have `|w−3^i x|≤3^i`, and `x≥2^(k−t)`. In particular `w≥x` for large `k`. The higher original odd count is at most `t/2+H`. Since the lower-arm intercept is at most `R`, we get `w≤(n+1)3^(t/2+H)/2^t+3^h(R+1)`. As `H=o(t)` and `1−(log₂3)/2>1/8`, this gives `w≤2^(k−t/8)` for large `k`. Thus `k−t≤d≤k−t/8` and the shell bounds follow. More precisely, the lower arm has odd count `a≥t/2−H`, so `w≥x≥2^(k−t)3^a` gives `d−(k−t)≥(t/2−H)log₂3−1≥t/2` for large `k`. The upper bound gives `12k−t−12d≥t/2`. As `t/2≥s/8`, both ends of the child observation window can be extended by `b`. The unordered endpoint equality persists along corresponding tails.
 
 **Controlling the mass at a specified integer.** Fix a test start `t`, segment index `i`, and positive integer `w` in the allowed shells. Given `n`, the probability that `w` can be a smaller endpoint of that segment is at most `4·3^(1−i)`, from the uniform law of `S_(i−1)` and the four possible values of `b`. In retaining such candidates we may discard the selection conditions except for the deterministic requirements on the source and its start. This calculation uses the digits drawn for this test before any selection. There are at most three integer possibilities for `x`, since `|x−w/3^i|≤1`.
 
@@ -88,7 +89,7 @@ It remains to count the possible times for the specified `w`. The lower arm has 
 ```
 |d−(k−g t+i log₂3)| ≤ C(H+1),       g=1−(log₂3)/2>0.
 ```
-Since `i≤2H` and the times are spaced by `2L≥H/(6e_0)`, at most an absolute number of times qualify for a given `d`, uniformly in `k`. Summing over those times and the `O(H)` indices gives `μ_k(w)≤C H/(w√s)=C s^(1/6)/w` because `t≥s/4` and `R` is absolute. Summing this over prescribed subsets of each shell proves both mass estimates. Finally `P_d(A_d)/P_k(A_k)` is bounded on the indicated lower-shell range because `s=o(k)`. Applying the bound with `E_d=F_d`, and charging the conditional failure probability, proves the displayed inequality for `f_k`.
+Since `i≤2H` and the times are spaced by `2L≥H/(6e_0)`, at most an absolute number of times qualify for a given `d`, uniformly in `k`. Summing over those times and the `O(H)` indices gives `μ_k(w)≤C H/(w√s)=C s^(1/6)/w` because `t≥s/4` and `R` is absolute. Summing this over prescribed subsets of each shell proves both mass estimates. Finally `P_d(A_d)/P_k(A_k)` is bounded on the indicated lower-shell range because `s=o(k)`. Applying the bound with `E_d=G_(d,b)`, and charging the conditional failure probability, proves the displayed inequality for `f_k`.
 
 ## Scope
 
