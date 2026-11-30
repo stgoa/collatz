@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**305 results, 32 attempts, 40 questions, 41 sources.**
+**306 results, 32 attempts, 40 questions, 43 sources.**
 
 ## Frontier: open questions
 
@@ -105,6 +105,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`fifteen-family-rho-dispatcher`](areas/convergence/results/fifteen-family-rho-dispatcher/README.md) | Fifteen conditional strict-rank families under one fixed-priority dispatcher | reviewed | reviewed | — |  |
 | [`finite-anchor-history-classification`](areas/convergence/results/finite-anchor-history-classification/README.md) | A finite absorbing anchor table classifies every smaller canonical history within a terna… | reviewed | reviewed | — |  |
 | [`finite-current-certificate-identity`](areas/convergence/results/finite-current-certificate-identity/README.md) | A finite signed current with (I − P)J = μ controls the stopping work of μ at every horizon | reviewed | reviewed | — |  |
+| [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) | Three affine Collatz trajectories have a finite mean time to their first counted merger | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`finite-rational-cone-integer-certificate`](areas/convergence/results/finite-rational-cone-integer-certificate/README.md) | A finite rational cone compiles supplied five-ray packet certificates into an exact integ… | reviewed | reviewed | — |  |
 | [`five-ray-current-criterion`](areas/convergence/results/five-ray-current-criterion/README.md) | Finite current certificates on five dyadic rays of cutoffs are equivalent to Collatz conv… | reviewed | reviewed | — |  |
 | [`five-ray-profile-completion-suffices`](areas/convergence/results/five-ray-profile-completion-suffices/README.md) | Completing the complementary outer profile at every interleaved five-ray cutoff would pro… | written | written | — |  |
@@ -483,6 +484,8 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 4 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
+| [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 1 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 1 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -726,6 +729,9 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
+- 2026-11-30: [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) added (source)
+- 2026-11-30: [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) added (source)
 - 2026-11-23: [`few-mismatch-rotation-orders-sweep`](areas/cycles/results/few-mismatch-rotation-orders-sweep/README.md) added (result)
 - 2026-11-23: [`free-four-cut-eighteen-rotation-obstruction`](areas/cycles/results/free-four-cut-eighteen-rotation-obstruction/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-11-23: [`half-period-four-mismatch-finiteness`](areas/cycles/results/half-period-four-mismatch-finiteness/README.md) added (result)
@@ -748,9 +754,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-08: [`balanced-third-period-integer-cycle-exclusion`](areas/cycles/results/balanced-third-period-integer-cycle-exclusion/README.md) added (result)
 - 2026-11-08: [`bounded-unequal-half-defect-exclusion`](areas/cycles/results/bounded-unequal-half-defect-exclusion/README.md) added (result)
 - 2026-11-08: [`closed-negative-prefix-mersenne-denominator-law`](areas/cycles/results/closed-negative-prefix-mersenne-denominator-law/README.md) added (result)
-- 2026-11-08: [`clustered-arc-three-order-inequality-obstruction`](areas/cycles/results/clustered-arc-three-order-inequality-obstruction/README.md) added (result)
-- 2026-11-08: [`clustered-two-maximum-arcs-exclusion`](areas/cycles/results/clustered-two-maximum-arcs-exclusion/README.md) added (result)
-- 2026-11-08: [`contiguous-maximum-four-arc-exclusion`](areas/cycles/results/contiguous-maximum-four-arc-exclusion/README.md) added (result)
 
 ## Contributors
 
@@ -758,9 +761,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.5% | 203 | 9 |
+| ChatGPT main lane | 53.4% | 203 | 9 |
 | Claude side lane | 13.2% | 34 | 132 |
-| Claude review lane | 7.7% | 0 | 126 |
+| Claude review lane | 7.6% | 0 | 126 |
 | Claude cycles lane | 6.5% | 29 | 0 |
 | Claude Lean lane | 4.9% | 3 | 69 |
 | Codex cycle research lane | 3.2% | 22 | 0 |
@@ -783,6 +786,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex research lane | 0.1% | 1 | 0 |
+| Codex research team | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
