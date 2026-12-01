@@ -13,10 +13,9 @@ def step(x, d):
     return (3*x+d)//2 if x % 2 else x//2
 
 
-def affine_rows():
-    row = [(128, 88+i, 0) for i in range(3)]
+def affine_trace(row, steps):
     rows = [row]
-    for _ in range(7):
+    for _ in range(steps):
         after = []
         for slope, offset, count in row:
             require(slope % 2 == 0, 'parity varies within the cylinder')
@@ -26,9 +25,27 @@ def affine_rows():
                 after.append((slope//2, offset//2, count))
         row = after
         rows.append(row)
+    return rows
+
+
+def affine_rows():
+    rows = affine_trace([(128, 88+i, 0) for i in range(3)], 7)
     require(rows[4] == [(24,17,1), (216,152,3), (24,17,1)], 'bad clock four')
     require(rows[7] == [(27,20,3), (27,19,3), (27,20,3)], 'bad clock seven')
     return rows
+
+
+def steering():
+    good = []
+    for residue in range(16):
+        rows = affine_trace([(16,residue,0), (48,3*residue+1,1)], 4)
+        x, y = rows[-1]
+        if x[0] == y[0] and x[2] == y[2] and abs(x[1]-y[1]) == 1:
+            good.append(residue)
+        if residue == 12:
+            require((x,y) == ((9,8,2),(9,7,2)), 'wrong four-step steering word')
+    require(12 in good, 'missing nonabsorbing continuation')
+    return dict(base_modulus=16, four_step_equal_grade_adjacent_residues=good)
 
 
 def trace(x, d, deadline):
@@ -86,6 +103,7 @@ def controls():
 
 def main():
     result = dict(affine_rows_slope_offset_count=affine_rows(),
+                  return_from_grade_one_offset_one=steering(),
                   positive=[positive_example(1049176, [82,90,82], 84),
                             positive_example(1051224, [109,117,109], 111)],
                   controls=controls())

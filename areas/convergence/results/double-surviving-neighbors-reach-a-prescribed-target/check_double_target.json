@@ -137,6 +137,12 @@
       ]
     ]
   ],
+  "return_from_grade_one_offset_one": {
+    "base_modulus": 16,
+    "four_step_equal_grade_adjacent_residues": [
+      12
+    ]
+  },
   "positive": [
     {
       "left_start": 1049176,

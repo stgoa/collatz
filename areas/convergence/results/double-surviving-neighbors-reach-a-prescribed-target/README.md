@@ -11,7 +11,9 @@ claim: >
   coprime to three on all three arms before the descent clock minus H√k.
   Another fixed share still misses on both edges after the descent clock
   plus H√k and subsequently meets on both by 12k. Here H is any fixed
-  positive constant. The late share is obtained within the basin of 1.
+  positive constant. The timed rescues have positive conditional
+  probability on every fixed binary history where the two outer
+  counted paths have merged and the middle one is still distinct.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
@@ -56,6 +58,15 @@ the exhibited population. Both differences can be attained within
 the basin of 1 by pairs that never meet at equal time *and* equal
 cumulative odd count. Thus limsup B_k(12k)/B_k(k)<1. Whether this
 ratio tends to zero remains open.
+
+The same two timed populations occur on **every fixed binary history**
+of v on which the two outer counted labels have merged and the middle
+one remains different. On any such history the lower limit of √k times
+the fraction of starts exhibiting each population is bounded below by
+one positive constant depending only on z,H,ℓ. Relative to the genuine
+double survivors on the history, the lower bound is c/Φ, where Φ is the
+harmonic capacity of its remaining pair, defined below. The rank from
+which these bounds apply can depend on the history.
 
 ## Proof
 
@@ -186,13 +197,79 @@ each minimizer is available on both edges, giving equal deadlines.
 The first displayed drop follows directly from the early visits.
 [Tracking genuine uncounted meetings](../first-uncounted-meetings-track-the-later-entrance/README.md)
 
+**Every fixed outer merger.** Fix v modulo 2^r, with r fixed as k
+increases. At original clock r+1 the high integer q ranges over the
+whole octave I_(k−r−1). Suppose the outer labels coincide and the
+middle label differs. In increasing order of effective odd count, the
+two remaining values are X and Y=3^h X+d, where h≥0, d is an integer,
+and X has odd slope 3^a in q. Ties can be oriented arbitrarily.
+The pair state w=(h,d) is different from (0,0).
+
+Under the fresh binary law counted fusion is almost sure from each
+fixed integer state. The only live immediate predecessor is s=(1,1).
+Indeed, from a tie, equal parities apply the same injective branch to
+both sites, and opposite parities produce different grades. Shrinking
+a gap of one to zero needs the lower-count arm odd and the other even;
+the new offset is (d−1)/2. Hence the first-hit words for s (including
+the empty word at s) are disjoint and have total probability one.
+Keep finitely many of them of total probability at least 1/2.
+
+At their ends prescribe X≡12 modulo 16, which costs exactly 1/16
+since X has odd slope in the remaining binary root. Writing X=16t+12,
+the next four steps send X,3X+1 to 9t+8,9t+7 respectively. The
+counts added are two and one, so the effective grades now agree.
+Each of the selected continuations therefore gives consecutive
+starts 3^b Q+C,3^b Q+C+1 at some fixed original clock m, with the
+new Q uniform on I_(k−m). This follows by writing the preceding
+binary root as 16Q+p at the guard: t has the former slope of X in Q.
+The constant C is nonnegative. At high root Q=0 the original affine
+forms start nonnegative and iteration preserves nonnegativity; the
+value X≡12 modulo 16 at the guard is therefore at least 12.
+
+The preceding target proof has one common asymptotic lower constant
+for all these *fixed* consecutive progressions. Replace 27 by 3^b,
+19 by C, 7 by m, and J by k−m. Multiplication by 3^b still permutes
+the complete binary residue. Use probes with exponents a_i+b, so
+their clock centers gain only the fixed shift m−γm+γαb; select the
+original slabs with an additional fixed √k margin. The logarithm of
+the affine offset is O(u)+O_(m,b,C)(1), with the coefficient of u
+absolute. The deterministic pre-target bounds use the nonnegative
+intercepts as before. Thus the target-slab,
+two-count and coupling constants can be chosen before the progression;
+only the minimum rank changes. The transfer of both genuine tests and
+of the uncounted-meeting comparison back to this fixed history costs
+at most a fixed density factor in the exceptional probabilities. For
+the late exact equality, the identical outer tails now start at fixed
+clock r+1, and a preceding common value would still exceed 2^(k−r−1).
+Sum the lower bounds on the retained finite family, whose total measure
+is at least 1/32 in the original history.
+
+For the normalization, the number of remaining clocks to k is precisely
+k−r−1. Thus the unconditioned Q octave gives a full period of the
+six-row counted-pair process started at w. Its survival probability is
+asymptotic to 2Φ(w)/√(πk), where Φ(w)=h+E_w N and N counts the
+departures from grade zero with odd offset before absorption. For both
+original edges together the error in replacing genuine by counted
+survival, given the fixed history, is O(2^(r+1)exp(−c k)). This proves
+the claimed lower bound after conditioning. The dependence on capacity
+is relevant: in the limiting law of fixed histories conditioned on
+counted survival, the probability of ever reaching s is exactly
+Φ(s)/Φ(w). Each finite first-hit word has its original probability
+multiplied by this ratio under the harmonic change of measure, and
+their original probabilities sum to one. A method requiring that
+return cannot give a fixed conditional lower bound as Φ(w) grows.
+This calculation concerns the limiting history law; the positive
+integer inequalities above used only a finite collection of words.
+[Leen, harmonic capacity and conditioned histories](../../../../sources/leen-2026-synchronization-rates.md)
+
 ## Finite checks and scope
 
 At rank 20 two explicit left starts are 1,049,176 and 1,051,224.
 Their three first clocks at 1 are respectively (82,90,82) and
 (109,117,109); the two adjacent first meeting bounds are (84,84) and
 (111,111). The certificate iterates the literal paths and compares
-all pairs of visited sites. Under each control 3x+d with
+all pairs of visited sites. It also checks the four-step return from
+the only state immediately preceding fusion. Under each control 3x+d with
 d=5,7,13,61 the same cylinder has a subprogression with d dividing
 the middle seed 128b+89, while neither neighbor is divisible. Those
 triples can never meet on either edge. The seven-step formulas and
