@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**314 results, 32 attempts, 40 questions, 46 sources.**
+**315 results, 32 attempts, 40 questions, 46 sources.**
 
 ## Frontier: open questions
 
@@ -148,6 +148,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`nonabsorbing-set-linear-lower-density`](areas/convergence/results/nonabsorbing-set-linear-lower-density/README.md) | A nonempty nonabsorbing set inherits every fixed-target predecessor lower bound, so it is… | reviewed | reviewed | `krasikov-2003-predecessors`, `lau-2026-positive-density` | yes |
 | [`nonselected-multiples-inverse-interface`](areas/convergence/results/nonselected-multiples-inverse-interface/README.md) | A complete two-block inverse interface for nonselected multiples of three in W5 | reviewed | reviewed | — |  |
 | [`odd-h-pair-interface-compiler`](areas/convergence/results/odd-h-pair-interface-compiler/README.md) | Every odd-h paired run has one exact tripling child, shrinking for h >= 7, and the missin… | reviewed | written | — |  |
+| [`one-integer-encodes-a-late-adjacent-meeting-test`](areas/convergence/results/one-integer-encodes-a-late-adjacent-meeting-test/README.md) | A single integer encodes a meeting test for surviving adjacent orbits | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) | At least one arm of a surviving adjacent pair reaches small values on time | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`orbit-component-current-criterion`](areas/convergence/results/orbit-component-current-criterion/README.md) | A finite current exists exactly when every nonabsorbing orbit component has the right tot… | reviewed | reviewed | — |  |
 | [`outer-profile-closure-obstruction`](areas/convergence/results/outer-profile-closure-obstruction/README.md) | Forward pushforwards of the annulus need ever finer ternary moduli, so no fixed-modulus p… | reviewed | reviewed | — |  |
@@ -742,6 +743,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 - 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
 - 2026-12-01: [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) added (result)
+- 2026-12-01: [`one-integer-encodes-a-late-adjacent-meeting-test`](areas/convergence/results/one-integer-encodes-a-late-adjacent-meeting-test/README.md) added (result)
 - 2026-12-01: [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) added (result)
 - 2026-12-01: [`subdiffusive-windows-for-adjacent-meeting-deadlines`](areas/convergence/results/subdiffusive-windows-for-adjacent-meeting-deadlines/README.md) added (result)
 - 2026-12-01: [`surviving-adjacent-orbits-visit-one-prescribed-target`](areas/convergence/results/surviving-adjacent-orbits-visit-one-prescribed-target/README.md) added (result)
@@ -764,7 +766,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`half-period-six-mismatch-local-law`](areas/cycles/results/half-period-six-mismatch-local-law/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) reviewed by Claude review lane (Fable 5.2; fresh-context subagent with an adversarial brief; directed by Santiago Armstrong)
-- 2026-11-23: [`near-circuit-rotation-forced-relation`](areas/cycles/results/near-circuit-rotation-forced-relation/README.md) added (result)
 
 ## Contributors
 
@@ -772,13 +773,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 52.5% | 203 | 9 |
+| ChatGPT main lane | 52.3% | 203 | 9 |
 | Claude side lane | 12.9% | 34 | 132 |
 | Claude review lane | 7.5% | 0 | 126 |
 | Claude cycles lane | 6.3% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
 | Codex cycle research lane | 3.1% | 22 | 0 |
-| Codex research team | 1.9% | 9 | 0 |
+| Codex research team | 2.1% | 10 | 0 |
 | Claude PR1 lane | 1.8% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
