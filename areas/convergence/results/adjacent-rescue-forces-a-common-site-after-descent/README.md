@@ -40,6 +40,8 @@ there is ε>0 such that
 
 Markov's inequality also gives one site reached by at least a 1−O(k^(−ε/2)) fraction of offsets in all but an O(k^(−ε/2)) fraction of windows. The witness site and each arm's arrival time can vary. The proof uses the original finite adjacent-clock premise directly and works without first deducing global convergence.
 
+The upper bound is uniform over a larger range of widths. For any fixed max(1/2,1/(1+2δ))<ρ<1, it holds at the same ω for every integer 1≤W≤2^(k−k^ρ), with constants independent of W. These windows can grow faster than every fixed power 2^(βk) with β<1. The assertion for all widths is an upper bound; a test at W=1 alone is vacuous.
+
 In particular the existence of a positive power for the rank averages of r_j, for the pointwise r_k, for b_k(12k), and for a_k(12k) are all equivalent, with possible exponent loss. Indeed (1) gives the stronger earlier horizon; b_k(t)≤2a_k(t); the [ordinary comparison](../ordinary-power-width-pairs-test-adjacent-survival/README.md) gives r_k≤C(b_k(12k)+1/k)^d for some d>0; a pointwise rate gives the rank-average rate. Together with (1) these implications close the finite-power reverse direction left open there. The [meeting onset result](../meeting-onset-in-power-length-windows/README.md) gives a positive lower limiting ordinary miss probability through γk+H√k for every fixed H. Neither the adjacent power premise nor the decay conclusion of (1) has been established unconditionally.
 
 The same equivalence allows dyadic rank averages of b_k(12k) or a_k(12k) as the starting test. Reduce d to at most one and average the ordinary comparison using concavity. The resulting rank-average bound for r is the premise of (1).
@@ -99,6 +101,8 @@ Under the dyadic rank-average premise, A(K)=O(K^(−δ)) by a bounded covering o
     max(1/2,1/(1+2δ)) < θ < 2ω−1.
 
 Then choose η>0 sufficiently small that η<θ/8, η+1/2<θ(1/2+δ) and η+(1+θ)/2<ω. All terms in (4) save a positive power, giving (1).
+
+For the uniform width extension also take θ<ρ. The two uses of W are the single-arm shift error W/2^k and the row-width bound W·3^a/2^t≤1. The former is at most 2^(−k^ρ), and the latter has base-two logarithm at most −k^ρ+2K+O(sqrt(k log k))<0 at every enumerated grade. The rest of (4) is uniform.
 
 ## Scope and controls
 
