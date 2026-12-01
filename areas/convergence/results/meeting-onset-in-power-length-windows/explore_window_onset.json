@@ -1,0 +1,1179 @@
+{
+  "clock": "positive unabsorbed shortcut, includes time zero",
+  "complete_pairs": "all ordered offsets with replacement",
+  "sample_pairs": "all ordered pairs of distinct iid sample indices",
+  "triples": "unordered triples of distinct indices; exact full rows omit repeats",
+  "classes": "exact endpoint and accumulated odd count",
+  "rows": [
+    {
+      "d": 1,
+      "rank": 8,
+      "width_bits": 4,
+      "sampling": "all anchors, all offsets",
+      "anchors": 256,
+      "offsets_per_anchor": 16,
+      "horizons": {
+        "below_width_center": {
+          "clock": 14,
+          "classes_total": 1930,
+          "largest_class_total": 1241,
+          "counted_pairs": 12574,
+          "pairs": 65536,
+          "genuine_pairs": 15866,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 76348,
+          "triples": 143360
+        },
+        "width_center": {
+          "clock": 19,
+          "classes_total": 1762,
+          "largest_class_total": 1336,
+          "counted_pairs": 13894,
+          "pairs": 65536,
+          "genuine_pairs": 21516,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 54125,
+          "triples": 143360
+        },
+        "between_centers": {
+          "clock": 28,
+          "classes_total": 1653,
+          "largest_class_total": 1364,
+          "counted_pairs": 14616,
+          "pairs": 65536,
+          "genuine_pairs": 31988,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 16910,
+          "triples": 143360
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 41,
+          "classes_total": 1636,
+          "largest_class_total": 1364,
+          "counted_pairs": 14676,
+          "pairs": 65536,
+          "genuine_pairs": 39226,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 1169,
+          "triples": 143360
+        },
+        "original_deadline": {
+          "clock": 96,
+          "classes_total": 1636,
+          "largest_class_total": 1364,
+          "counted_pairs": 14676,
+          "pairs": 65536,
+          "genuine_pairs": 65536,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 143360
+        }
+      }
+    },
+    {
+      "d": 5,
+      "rank": 8,
+      "width_bits": 4,
+      "sampling": "all anchors, all offsets",
+      "anchors": 256,
+      "offsets_per_anchor": 16,
+      "horizons": {
+        "below_width_center": {
+          "clock": 14,
+          "classes_total": 2844,
+          "largest_class_total": 678,
+          "counted_pairs": 7090,
+          "pairs": 65536,
+          "genuine_pairs": 11930,
+          "opposite_divisibility_pairs": 20886,
+          "disjoint_triples": 94904,
+          "triples": 143360
+        },
+        "width_center": {
+          "clock": 19,
+          "classes_total": 2791,
+          "largest_class_total": 693,
+          "counted_pairs": 7248,
+          "pairs": 65536,
+          "genuine_pairs": 15564,
+          "opposite_divisibility_pairs": 20886,
+          "disjoint_triples": 77299,
+          "triples": 143360
+        },
+        "between_centers": {
+          "clock": 28,
+          "classes_total": 2653,
+          "largest_class_total": 749,
+          "counted_pairs": 7732,
+          "pairs": 65536,
+          "genuine_pairs": 18142,
+          "opposite_divisibility_pairs": 20886,
+          "disjoint_triples": 66152,
+          "triples": 143360
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 41,
+          "classes_total": 2608,
+          "largest_class_total": 760,
+          "counted_pairs": 7856,
+          "pairs": 65536,
+          "genuine_pairs": 20610,
+          "opposite_divisibility_pairs": 20886,
+          "disjoint_triples": 57842,
+          "triples": 143360
+        },
+        "original_deadline": {
+          "clock": 96,
+          "classes_total": 2608,
+          "largest_class_total": 760,
+          "counted_pairs": 7856,
+          "pairs": 65536,
+          "genuine_pairs": 22580,
+          "opposite_divisibility_pairs": 20886,
+          "disjoint_triples": 49240,
+          "triples": 143360
+        }
+      }
+    },
+    {
+      "d": 7,
+      "rank": 8,
+      "width_bits": 4,
+      "sampling": "all anchors, all offsets",
+      "anchors": 256,
+      "offsets_per_anchor": 16,
+      "horizons": {
+        "below_width_center": {
+          "clock": 14,
+          "classes_total": 3134,
+          "largest_class_total": 591,
+          "counted_pairs": 6188,
+          "pairs": 65536,
+          "genuine_pairs": 12376,
+          "opposite_divisibility_pairs": 15964,
+          "disjoint_triples": 92466,
+          "triples": 143360
+        },
+        "width_center": {
+          "clock": 19,
+          "classes_total": 3122,
+          "largest_class_total": 591,
+          "counted_pairs": 6212,
+          "pairs": 65536,
+          "genuine_pairs": 18540,
+          "opposite_divisibility_pairs": 15964,
+          "disjoint_triples": 66360,
+          "triples": 143360
+        },
+        "between_centers": {
+          "clock": 28,
+          "classes_total": 3023,
+          "largest_class_total": 602,
+          "counted_pairs": 6450,
+          "pairs": 65536,
+          "genuine_pairs": 33130,
+          "opposite_divisibility_pairs": 15964,
+          "disjoint_triples": 26031,
+          "triples": 143360
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 41,
+          "classes_total": 3019,
+          "largest_class_total": 602,
+          "counted_pairs": 6458,
+          "pairs": 65536,
+          "genuine_pairs": 44144,
+          "opposite_divisibility_pairs": 15964,
+          "disjoint_triples": 7932,
+          "triples": 143360
+        },
+        "original_deadline": {
+          "clock": 96,
+          "classes_total": 3019,
+          "largest_class_total": 602,
+          "counted_pairs": 6458,
+          "pairs": 65536,
+          "genuine_pairs": 49572,
+          "opposite_divisibility_pairs": 15964,
+          "disjoint_triples": 0,
+          "triples": 143360
+        }
+      }
+    },
+    {
+      "d": 13,
+      "rank": 8,
+      "width_bits": 4,
+      "sampling": "all anchors, all offsets",
+      "anchors": 256,
+      "offsets_per_anchor": 16,
+      "horizons": {
+        "below_width_center": {
+          "clock": 14,
+          "classes_total": 3808,
+          "largest_class_total": 463,
+          "counted_pairs": 4672,
+          "pairs": 65536,
+          "genuine_pairs": 10016,
+          "opposite_divisibility_pairs": 9240,
+          "disjoint_triples": 106080,
+          "triples": 143360
+        },
+        "width_center": {
+          "clock": 19,
+          "classes_total": 3802,
+          "largest_class_total": 463,
+          "counted_pairs": 4684,
+          "pairs": 65536,
+          "genuine_pairs": 14426,
+          "opposite_divisibility_pairs": 9240,
+          "disjoint_triples": 83076,
+          "triples": 143360
+        },
+        "between_centers": {
+          "clock": 28,
+          "classes_total": 3802,
+          "largest_class_total": 463,
+          "counted_pairs": 4684,
+          "pairs": 65536,
+          "genuine_pairs": 20344,
+          "opposite_divisibility_pairs": 9240,
+          "disjoint_triples": 57632,
+          "triples": 143360
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 41,
+          "classes_total": 3793,
+          "largest_class_total": 467,
+          "counted_pairs": 4702,
+          "pairs": 65536,
+          "genuine_pairs": 21218,
+          "opposite_divisibility_pairs": 9240,
+          "disjoint_triples": 53246,
+          "triples": 143360
+        },
+        "original_deadline": {
+          "clock": 96,
+          "classes_total": 3793,
+          "largest_class_total": 467,
+          "counted_pairs": 4702,
+          "pairs": 65536,
+          "genuine_pairs": 21242,
+          "opposite_divisibility_pairs": 9240,
+          "disjoint_triples": 53078,
+          "triples": 143360
+        }
+      }
+    },
+    {
+      "d": 61,
+      "rank": 8,
+      "width_bits": 4,
+      "sampling": "all anchors, all offsets",
+      "anchors": 256,
+      "offsets_per_anchor": 16,
+      "horizons": {
+        "below_width_center": {
+          "clock": 14,
+          "classes_total": 4096,
+          "largest_class_total": 256,
+          "counted_pairs": 4096,
+          "pairs": 65536,
+          "genuine_pairs": 10392,
+          "opposite_divisibility_pairs": 1920,
+          "disjoint_triples": 103810,
+          "triples": 143360
+        },
+        "width_center": {
+          "clock": 19,
+          "classes_total": 4096,
+          "largest_class_total": 256,
+          "counted_pairs": 4096,
+          "pairs": 65536,
+          "genuine_pairs": 15182,
+          "opposite_divisibility_pairs": 1920,
+          "disjoint_triples": 79543,
+          "triples": 143360
+        },
+        "between_centers": {
+          "clock": 28,
+          "classes_total": 4096,
+          "largest_class_total": 256,
+          "counted_pairs": 4096,
+          "pairs": 65536,
+          "genuine_pairs": 24564,
+          "opposite_divisibility_pairs": 1920,
+          "disjoint_triples": 43638,
+          "triples": 143360
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 41,
+          "classes_total": 4096,
+          "largest_class_total": 256,
+          "counted_pairs": 4096,
+          "pairs": 65536,
+          "genuine_pairs": 35418,
+          "opposite_divisibility_pairs": 1920,
+          "disjoint_triples": 20126,
+          "triples": 143360
+        },
+        "original_deadline": {
+          "clock": 96,
+          "classes_total": 4096,
+          "largest_class_total": 256,
+          "counted_pairs": 4096,
+          "pairs": 65536,
+          "genuine_pairs": 58514,
+          "opposite_divisibility_pairs": 1920,
+          "disjoint_triples": 686,
+          "triples": 143360
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 24,
+      "width_bits": 6,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 21,
+          "classes_total": 228,
+          "largest_class_total": 118,
+          "counted_pairs": 512,
+          "pairs": 4224,
+          "genuine_pairs": 512,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 4774,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 28,
+          "classes_total": 213,
+          "largest_class_total": 127,
+          "counted_pairs": 600,
+          "pairs": 4224,
+          "genuine_pairs": 600,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 4444,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 72,
+          "classes_total": 158,
+          "largest_class_total": 160,
+          "counted_pairs": 1000,
+          "pairs": 4224,
+          "genuine_pairs": 1112,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 2862,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 120,
+          "classes_total": 144,
+          "largest_class_total": 174,
+          "counted_pairs": 1146,
+          "pairs": 4224,
+          "genuine_pairs": 2380,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 593,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 288,
+          "classes_total": 142,
+          "largest_class_total": 175,
+          "counted_pairs": 1160,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 24,
+      "width_bits": 12,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 43,
+          "classes_total": 307,
+          "largest_class_total": 78,
+          "counted_pairs": 212,
+          "pairs": 4224,
+          "genuine_pairs": 212,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6050,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 57,
+          "classes_total": 257,
+          "largest_class_total": 101,
+          "counted_pairs": 376,
+          "pairs": 4224,
+          "genuine_pairs": 382,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 5288,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 86,
+          "classes_total": 223,
+          "largest_class_total": 120,
+          "counted_pairs": 546,
+          "pairs": 4224,
+          "genuine_pairs": 990,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 3275,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 120,
+          "classes_total": 215,
+          "largest_class_total": 122,
+          "counted_pairs": 580,
+          "pairs": 4224,
+          "genuine_pairs": 2324,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 842,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 288,
+          "classes_total": 208,
+          "largest_class_total": 122,
+          "counted_pairs": 598,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 24,
+      "width_bits": 18,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 65,
+          "classes_total": 336,
+          "largest_class_total": 73,
+          "counted_pairs": 136,
+          "pairs": 4224,
+          "genuine_pairs": 170,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6262,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 86,
+          "classes_total": 301,
+          "largest_class_total": 88,
+          "counted_pairs": 242,
+          "pairs": 4224,
+          "genuine_pairs": 686,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 4300,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 101,
+          "classes_total": 286,
+          "largest_class_total": 91,
+          "counted_pairs": 276,
+          "pairs": 4224,
+          "genuine_pairs": 1174,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 2843,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 120,
+          "classes_total": 273,
+          "largest_class_total": 93,
+          "counted_pairs": 314,
+          "pairs": 4224,
+          "genuine_pairs": 2072,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 1266,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 288,
+          "classes_total": 261,
+          "largest_class_total": 96,
+          "counted_pairs": 352,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 96,
+      "width_bits": 24,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 86,
+          "classes_total": 346,
+          "largest_class_total": 64,
+          "counted_pairs": 92,
+          "pairs": 4224,
+          "genuine_pairs": 92,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6598,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 115,
+          "classes_total": 302,
+          "largest_class_total": 83,
+          "counted_pairs": 224,
+          "pairs": 4224,
+          "genuine_pairs": 224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 5986,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 289,
+          "classes_total": 165,
+          "largest_class_total": 161,
+          "counted_pairs": 986,
+          "pairs": 4224,
+          "genuine_pairs": 986,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 3186,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 135,
+          "largest_class_total": 190,
+          "counted_pairs": 1352,
+          "pairs": 4224,
+          "genuine_pairs": 2484,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 635,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 134,
+          "largest_class_total": 191,
+          "counted_pairs": 1364,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 96,
+      "width_bits": 48,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 173,
+          "classes_total": 380,
+          "largest_class_total": 36,
+          "counted_pairs": 8,
+          "pairs": 4224,
+          "genuine_pairs": 8,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 7000,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 231,
+          "classes_total": 330,
+          "largest_class_total": 68,
+          "counted_pairs": 134,
+          "pairs": 4224,
+          "genuine_pairs": 134,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6400,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 346,
+          "classes_total": 216,
+          "largest_class_total": 133,
+          "counted_pairs": 654,
+          "pairs": 4224,
+          "genuine_pairs": 660,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 4338,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 183,
+          "largest_class_total": 161,
+          "counted_pairs": 934,
+          "pairs": 4224,
+          "genuine_pairs": 2154,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 1037,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 178,
+          "largest_class_total": 161,
+          "counted_pairs": 958,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 96,
+      "width_bits": 72,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 260,
+          "classes_total": 377,
+          "largest_class_total": 39,
+          "counted_pairs": 16,
+          "pairs": 4224,
+          "genuine_pairs": 16,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6962,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 346,
+          "classes_total": 328,
+          "largest_class_total": 69,
+          "counted_pairs": 146,
+          "pairs": 4224,
+          "genuine_pairs": 180,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6228,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 404,
+          "classes_total": 284,
+          "largest_class_total": 93,
+          "counted_pairs": 298,
+          "pairs": 4224,
+          "genuine_pairs": 718,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 4344,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 256,
+          "largest_class_total": 102,
+          "counted_pairs": 382,
+          "pairs": 4224,
+          "genuine_pairs": 1824,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 1723,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 248,
+          "largest_class_total": 104,
+          "counted_pairs": 404,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 256,
+      "width_bits": 64,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 231,
+          "classes_total": 383,
+          "largest_class_total": 33,
+          "counted_pairs": 2,
+          "pairs": 4224,
+          "genuine_pairs": 2,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 7030,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 308,
+          "classes_total": 339,
+          "largest_class_total": 64,
+          "counted_pairs": 104,
+          "pairs": 4224,
+          "genuine_pairs": 104,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6534,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 771,
+          "classes_total": 155,
+          "largest_class_total": 168,
+          "counted_pairs": 1044,
+          "pairs": 4224,
+          "genuine_pairs": 1044,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 2984,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 1249,
+          "classes_total": 129,
+          "largest_class_total": 202,
+          "counted_pairs": 1492,
+          "pairs": 4224,
+          "genuine_pairs": 2570,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 547,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 3072,
+          "classes_total": 129,
+          "largest_class_total": 202,
+          "counted_pairs": 1492,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 256,
+      "width_bits": 128,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 462,
+          "classes_total": 384,
+          "largest_class_total": 32,
+          "counted_pairs": 0,
+          "pairs": 4224,
+          "genuine_pairs": 0,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 7040,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 616,
+          "classes_total": 336,
+          "largest_class_total": 71,
+          "counted_pairs": 134,
+          "pairs": 4224,
+          "genuine_pairs": 134,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6418,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 925,
+          "classes_total": 187,
+          "largest_class_total": 130,
+          "counted_pairs": 712,
+          "pairs": 4224,
+          "genuine_pairs": 712,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 3956,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 1249,
+          "classes_total": 151,
+          "largest_class_total": 162,
+          "counted_pairs": 1074,
+          "pairs": 4224,
+          "genuine_pairs": 2148,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 910,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 3072,
+          "classes_total": 146,
+          "largest_class_total": 163,
+          "counted_pairs": 1098,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 1,
+      "rank": 256,
+      "width_bits": 192,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 693,
+          "classes_total": 384,
+          "largest_class_total": 32,
+          "counted_pairs": 0,
+          "pairs": 4224,
+          "genuine_pairs": 0,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 7040,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 925,
+          "classes_total": 341,
+          "largest_class_total": 67,
+          "counted_pairs": 116,
+          "pairs": 4224,
+          "genuine_pairs": 116,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 6502,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 1079,
+          "classes_total": 276,
+          "largest_class_total": 93,
+          "counted_pairs": 306,
+          "pairs": 4224,
+          "genuine_pairs": 384,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 5301,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 1249,
+          "classes_total": 242,
+          "largest_class_total": 111,
+          "counted_pairs": 448,
+          "pairs": 4224,
+          "genuine_pairs": 1856,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 1673,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 3072,
+          "classes_total": 237,
+          "largest_class_total": 112,
+          "counted_pairs": 464,
+          "pairs": 4224,
+          "genuine_pairs": 4224,
+          "opposite_divisibility_pairs": 0,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 5,
+      "rank": 96,
+      "width_bits": 48,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 173,
+          "classes_total": 379,
+          "largest_class_total": 37,
+          "counted_pairs": 10,
+          "pairs": 4224,
+          "genuine_pairs": 10,
+          "opposite_divisibility_pairs": 1618,
+          "disjoint_triples": 6990,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 231,
+          "classes_total": 365,
+          "largest_class_total": 49,
+          "counted_pairs": 42,
+          "pairs": 4224,
+          "genuine_pairs": 42,
+          "opposite_divisibility_pairs": 1618,
+          "disjoint_triples": 6834,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 346,
+          "classes_total": 324,
+          "largest_class_total": 70,
+          "counted_pairs": 142,
+          "pairs": 4224,
+          "genuine_pairs": 154,
+          "opposite_divisibility_pairs": 1618,
+          "disjoint_triples": 6302,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 302,
+          "largest_class_total": 76,
+          "counted_pairs": 192,
+          "pairs": 4224,
+          "genuine_pairs": 874,
+          "opposite_divisibility_pairs": 1618,
+          "disjoint_triples": 3750,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 297,
+          "largest_class_total": 78,
+          "counted_pairs": 208,
+          "pairs": 4224,
+          "genuine_pairs": 1584,
+          "opposite_divisibility_pairs": 1618,
+          "disjoint_triples": 1696,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 7,
+      "rank": 96,
+      "width_bits": 48,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 173,
+          "classes_total": 379,
+          "largest_class_total": 37,
+          "counted_pairs": 10,
+          "pairs": 4224,
+          "genuine_pairs": 10,
+          "opposite_divisibility_pairs": 1116,
+          "disjoint_triples": 6990,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 231,
+          "classes_total": 364,
+          "largest_class_total": 48,
+          "counted_pairs": 40,
+          "pairs": 4224,
+          "genuine_pairs": 40,
+          "opposite_divisibility_pairs": 1116,
+          "disjoint_triples": 6840,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 346,
+          "classes_total": 341,
+          "largest_class_total": 61,
+          "counted_pairs": 92,
+          "pairs": 4224,
+          "genuine_pairs": 112,
+          "opposite_divisibility_pairs": 1116,
+          "disjoint_triples": 6496,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 322,
+          "largest_class_total": 69,
+          "counted_pairs": 144,
+          "pairs": 4224,
+          "genuine_pairs": 1342,
+          "opposite_divisibility_pairs": 1116,
+          "disjoint_triples": 2657,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 320,
+          "largest_class_total": 69,
+          "counted_pairs": 150,
+          "pairs": 4224,
+          "genuine_pairs": 3108,
+          "opposite_divisibility_pairs": 1116,
+          "disjoint_triples": 0,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 13,
+      "rank": 96,
+      "width_bits": 48,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 173,
+          "classes_total": 383,
+          "largest_class_total": 33,
+          "counted_pairs": 2,
+          "pairs": 4224,
+          "genuine_pairs": 2,
+          "opposite_divisibility_pairs": 718,
+          "disjoint_triples": 7030,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 231,
+          "classes_total": 377,
+          "largest_class_total": 37,
+          "counted_pairs": 14,
+          "pairs": 4224,
+          "genuine_pairs": 14,
+          "opposite_divisibility_pairs": 718,
+          "disjoint_triples": 6970,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 346,
+          "classes_total": 368,
+          "largest_class_total": 45,
+          "counted_pairs": 34,
+          "pairs": 4224,
+          "genuine_pairs": 46,
+          "opposite_divisibility_pairs": 718,
+          "disjoint_triples": 6812,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 360,
+          "largest_class_total": 51,
+          "counted_pairs": 50,
+          "pairs": 4224,
+          "genuine_pairs": 600,
+          "opposite_divisibility_pairs": 718,
+          "disjoint_triples": 4550,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 358,
+          "largest_class_total": 52,
+          "counted_pairs": 54,
+          "pairs": 4224,
+          "genuine_pairs": 1172,
+          "opposite_divisibility_pairs": 718,
+          "disjoint_triples": 2660,
+          "triples": 7040
+        }
+      }
+    },
+    {
+      "d": 61,
+      "rank": 96,
+      "width_bits": 48,
+      "sampling": "one anchor per 32 strata, 12 iid offsets",
+      "anchors": 32,
+      "offsets_per_anchor": 12,
+      "horizons": {
+        "below_width_center": {
+          "clock": 173,
+          "classes_total": 383,
+          "largest_class_total": 33,
+          "counted_pairs": 2,
+          "pairs": 4224,
+          "genuine_pairs": 2,
+          "opposite_divisibility_pairs": 44,
+          "disjoint_triples": 7030,
+          "triples": 7040
+        },
+        "width_center": {
+          "clock": 231,
+          "classes_total": 380,
+          "largest_class_total": 36,
+          "counted_pairs": 10,
+          "pairs": 4224,
+          "genuine_pairs": 10,
+          "opposite_divisibility_pairs": 44,
+          "disjoint_triples": 6992,
+          "triples": 7040
+        },
+        "between_centers": {
+          "clock": 346,
+          "classes_total": 378,
+          "largest_class_total": 38,
+          "counted_pairs": 18,
+          "pairs": 4224,
+          "genuine_pairs": 42,
+          "opposite_divisibility_pairs": 44,
+          "disjoint_triples": 6842,
+          "triples": 7040
+        },
+        "one_arm_center_plus_sqrt_k": {
+          "clock": 472,
+          "classes_total": 376,
+          "largest_class_total": 40,
+          "counted_pairs": 24,
+          "pairs": 4224,
+          "genuine_pairs": 1588,
+          "opposite_divisibility_pairs": 44,
+          "disjoint_triples": 2249,
+          "triples": 7040
+        },
+        "original_deadline": {
+          "clock": 1152,
+          "classes_total": 375,
+          "largest_class_total": 41,
+          "counted_pairs": 26,
+          "pairs": 4224,
+          "genuine_pairs": 3820,
+          "opposite_divisibility_pairs": 44,
+          "disjoint_triples": 10,
+          "triples": 7040
+        }
+      }
+    }
+  ]
+}
