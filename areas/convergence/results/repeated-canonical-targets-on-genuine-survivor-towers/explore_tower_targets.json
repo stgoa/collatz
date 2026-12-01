@@ -1,0 +1,200 @@
+{
+  "label": "Deterministic stratified orbit replay; no inference about the unsampled integers.",
+  "positive": [
+    {
+      "ranks": [
+        8,
+        64,
+        4096
+      ],
+      "common_real_strata": 256,
+      "addition": 1,
+      "high_rows": [
+        {
+          "rank": 64,
+          "native_ranks": [
+            8
+          ],
+          "in_physical_octave": 108,
+          "early_survivors": 53,
+          "early_survivors_with_meeting_by_deadline": 33,
+          "finite_status_unresolved_at_deadline": 20,
+          "survivors_both_visit_one_in_fast_window": 16,
+          "opposite_divisibility": 0,
+          "capture_count_histogram_among_survivors": [
+            44,
+            9
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            44,
+            9
+          ],
+          "captures_by_native_rank_among_survivors": [
+            9
+          ]
+        },
+        {
+          "rank": 4096,
+          "native_ranks": [
+            8,
+            64
+          ],
+          "in_physical_octave": 136,
+          "early_survivors": 27,
+          "early_survivors_with_meeting_by_deadline": 22,
+          "finite_status_unresolved_at_deadline": 5,
+          "survivors_both_visit_one_in_fast_window": 14,
+          "opposite_divisibility": 0,
+          "capture_count_histogram_among_survivors": [
+            7,
+            6,
+            14
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            7,
+            13,
+            7
+          ],
+          "captures_by_native_rank_among_survivors": [
+            20,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "ranks": [
+        8,
+        64
+      ],
+      "common_real_strata": 512,
+      "addition": 5,
+      "high_rows": [
+        {
+          "rank": 64,
+          "native_ranks": [
+            8
+          ],
+          "in_physical_octave": 217,
+          "early_survivors": 217,
+          "early_survivors_with_meeting_by_deadline": 41,
+          "finite_status_unresolved_at_deadline": 90,
+          "survivors_both_visit_one_in_fast_window": 4,
+          "opposite_divisibility": 86,
+          "capture_count_histogram_among_survivors": [
+            212,
+            5
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            212,
+            5
+          ],
+          "captures_by_native_rank_among_survivors": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "ranks": [
+        8,
+        64
+      ],
+      "common_real_strata": 512,
+      "addition": 7,
+      "high_rows": [
+        {
+          "rank": 64,
+          "native_ranks": [
+            8
+          ],
+          "in_physical_octave": 217,
+          "early_survivors": 217,
+          "early_survivors_with_meeting_by_deadline": 88,
+          "finite_status_unresolved_at_deadline": 63,
+          "survivors_both_visit_one_in_fast_window": 39,
+          "opposite_divisibility": 66,
+          "capture_count_histogram_among_survivors": [
+            193,
+            24
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            193,
+            24
+          ],
+          "captures_by_native_rank_among_survivors": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "ranks": [
+        8,
+        64
+      ],
+      "common_real_strata": 512,
+      "addition": 13,
+      "high_rows": [
+        {
+          "rank": 64,
+          "native_ranks": [
+            8
+          ],
+          "in_physical_octave": 217,
+          "early_survivors": 217,
+          "early_survivors_with_meeting_by_deadline": 45,
+          "finite_status_unresolved_at_deadline": 141,
+          "survivors_both_visit_one_in_fast_window": 24,
+          "opposite_divisibility": 31,
+          "capture_count_histogram_among_survivors": [
+            212,
+            5
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            212,
+            5
+          ],
+          "captures_by_native_rank_among_survivors": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "ranks": [
+        8,
+        64
+      ],
+      "common_real_strata": 512,
+      "addition": 61,
+      "high_rows": [
+        {
+          "rank": 64,
+          "native_ranks": [
+            8
+          ],
+          "in_physical_octave": 217,
+          "early_survivors": 217,
+          "early_survivors_with_meeting_by_deadline": 109,
+          "finite_status_unresolved_at_deadline": 99,
+          "survivors_both_visit_one_in_fast_window": 35,
+          "opposite_divisibility": 9,
+          "capture_count_histogram_among_survivors": [
+            189,
+            28
+          ],
+          "distinct_sites_histogram_among_survivors": [
+            189,
+            28
+          ],
+          "captures_by_native_rank_among_survivors": [
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}
