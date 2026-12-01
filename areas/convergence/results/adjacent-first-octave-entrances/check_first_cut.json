@@ -1,0 +1,336 @@
+{
+  "ballot_totals_checked": 90,
+  "positive": [
+    {
+      "k": 9,
+      "d": 1,
+      "cohort": "genuine k-survivors",
+      "eligible": 342,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 5
+        },
+        {
+          "clock": 39,
+          "odds": 24,
+          "gain": "282429536481/274877906944",
+          "rows": 4
+        },
+        {
+          "clock": 28,
+          "odds": 17,
+          "gain": "129140163/134217728",
+          "rows": 1
+        },
+        {
+          "clock": 9,
+          "odds": 5,
+          "gain": "243/256",
+          "rows": 26
+        },
+        {
+          "clock": 12,
+          "odds": 7,
+          "gain": "2187/2048",
+          "rows": 16
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "3/191",
+        "n": 763,
+        "even_landing": 382,
+        "odd_landing": 388,
+        "clock": 20,
+        "odds": 12
+      }
+    },
+    {
+      "k": 12,
+      "d": 1,
+      "cohort": "genuine k-survivors",
+      "eligible": 2620,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 66,
+          "odds": 41,
+          "gain": "36472996377170786403/36893488147419103232",
+          "rows": 2
+        },
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 48
+        },
+        {
+          "clock": 47,
+          "odds": 29,
+          "gain": "68630377364883/70368744177664",
+          "rows": 11
+        },
+        {
+          "clock": 39,
+          "odds": 24,
+          "gain": "282429536481/274877906944",
+          "rows": 12
+        },
+        {
+          "clock": 28,
+          "odds": 17,
+          "gain": "129140163/134217728",
+          "rows": 15
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "37/3443",
+        "n": 6886,
+        "even_landing": 3443,
+        "odd_landing": 3406,
+        "clock": 66,
+        "odds": 41
+      }
+    },
+    {
+      "k": 15,
+      "d": 1,
+      "cohort": "genuine k-survivors",
+      "eligible": 20318,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 85,
+          "odds": 53,
+          "gain": "19383245667680019896796723/19342813113834066795298816",
+          "rows": 2
+        },
+        {
+          "clock": 66,
+          "odds": 41,
+          "gain": "36472996377170786403/36893488147419103232",
+          "rows": 18
+        },
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 388
+        },
+        {
+          "clock": 131,
+          "odds": 82,
+          "gain": "1330279464729113309844748891857449678409/1361129467683753853853498429727072845824",
+          "rows": 2
+        },
+        {
+          "clock": 47,
+          "odds": 29,
+          "gain": "68630377364883/70368744177664",
+          "rows": 45
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "67/31056",
+        "n": 62111,
+        "even_landing": 31056,
+        "odd_landing": 31123,
+        "clock": 85,
+        "odds": 53
+      }
+    }
+  ],
+  "permanently_distinct_controls": [
+    {
+      "k": 12,
+      "d": 5,
+      "cohort": "d divides n",
+      "eligible": 819,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 16
+        },
+        {
+          "clock": 39,
+          "odds": 24,
+          "gain": "282429536481/274877906944",
+          "rows": 1
+        },
+        {
+          "clock": 28,
+          "odds": 17,
+          "gain": "129140163/134217728",
+          "rows": 8
+        },
+        {
+          "clock": 93,
+          "odds": 58,
+          "gain": "4710128697246244834921603689/4951760157141521099596496896",
+          "rows": 1
+        },
+        {
+          "clock": 9,
+          "odds": 5,
+          "gain": "243/256",
+          "rows": 44
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "26/1799",
+        "n": 7195,
+        "even_landing": 3598,
+        "odd_landing": 3650,
+        "clock": 20,
+        "odds": 12
+      }
+    },
+    {
+      "k": 12,
+      "d": 7,
+      "cohort": "d divides n",
+      "eligible": 585,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 5
+        },
+        {
+          "clock": 39,
+          "odds": 24,
+          "gain": "282429536481/274877906944",
+          "rows": 2
+        },
+        {
+          "clock": 28,
+          "odds": 17,
+          "gain": "129140163/134217728",
+          "rows": 4
+        },
+        {
+          "clock": 9,
+          "odds": 5,
+          "gain": "243/256",
+          "rows": 35
+        },
+        {
+          "clock": 12,
+          "odds": 7,
+          "gain": "2187/2048",
+          "rows": 15
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "59/3945",
+        "n": 7889,
+        "even_landing": 3945,
+        "odd_landing": 4004,
+        "clock": 20,
+        "odds": 12
+      }
+    },
+    {
+      "k": 12,
+      "d": 13,
+      "cohort": "d divides n",
+      "eligible": 315,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 20,
+          "odds": 12,
+          "gain": "531441/524288",
+          "rows": 7
+        },
+        {
+          "clock": 28,
+          "odds": 17,
+          "gain": "129140163/134217728",
+          "rows": 4
+        },
+        {
+          "clock": 58,
+          "odds": 36,
+          "gain": "150094635296999121/144115188075855872",
+          "rows": 1
+        },
+        {
+          "clock": 9,
+          "odds": 5,
+          "gain": "243/256",
+          "rows": 16
+        },
+        {
+          "clock": 74,
+          "odds": 46,
+          "gain": "8862938119652501095929/9444732965739290427392",
+          "rows": 1
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "68/3887",
+        "n": 7774,
+        "even_landing": 3887,
+        "odd_landing": 3955,
+        "clock": 20,
+        "odds": 12
+      }
+    },
+    {
+      "k": 12,
+      "d": 61,
+      "cohort": "d divides n",
+      "eligible": 67,
+      "no_cut_by_32k": 0,
+      "five_nearest_observed_gains": [
+        {
+          "clock": 47,
+          "odds": 29,
+          "gain": "68630377364883/70368744177664",
+          "rows": 1
+        },
+        {
+          "clock": 9,
+          "odds": 5,
+          "gain": "243/256",
+          "rows": 5
+        },
+        {
+          "clock": 12,
+          "odds": 7,
+          "gain": "2187/2048",
+          "rows": 1
+        },
+        {
+          "clock": 31,
+          "odds": 19,
+          "gain": "1162261467/1073741824",
+          "rows": 1
+        },
+        {
+          "clock": 50,
+          "odds": 31,
+          "gain": "617673396283947/562949953421312",
+          "rows": 1
+        }
+      ],
+      "closest_actual_cut": {
+        "relative_gap": "30/3691",
+        "n": 7381,
+        "even_landing": 3691,
+        "odd_landing": 3721,
+        "clock": 47,
+        "odds": 29
+      }
+    }
+  ]
+}
