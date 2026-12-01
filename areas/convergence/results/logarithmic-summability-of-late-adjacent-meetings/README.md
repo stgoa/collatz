@@ -9,6 +9,7 @@ claim: >
   after 12k and by Ck have a summable q-th power with weight 1/k for some q<2.
   A nondecreasing deadline ratio F(k)/k at least 12 gives weight
   1/[k(1+log(F(k)/k+6))], hence weight comparable to 1/(k log k) for k^A, A>1.
+  The weight 1/k also works in fixed bands of size k^α above drift for 1/2<α≤1.
   These are unconditional estimates for genuine late meeting bands,
   relative to the cited synchronization and first-passage inputs.
 authors:
@@ -34,6 +35,10 @@ Let `p>1` be a fixed exponent in the averaged affine triple-merger estimate and 
 Here `b_k(Ck)` and `b_k(k^A)` denote the two indicated choices of F. More generally, if `F(k)/k≥12` is nondecreasing, set `ℓ(k)=1+log(6+F(k)/k)`. Then `Σ b_k(F)^q/(kℓ(k))≤C_q`, with a constant independent of F. The quadratic and other power cases follow by taking `F(k)=max(12k,k^A)`. Since θ exceeds one half, q can be taken strictly below two. The first two weighted means up to N are `O((log N)^(−1/q))` and `O((log log N)^(−1/q))`, respectively, by Hölder's inequality. The general result yields a decaying weighted mean whenever `Σ 1/(kℓ(k))` diverges, including `F(k)=max(12k,k^(log log k))`.
 
 All finite misses can be included by weighting their actual first meeting deadlines. For every `s>1/q`, put `w_k=E_A[(1+log(M/k))^(−s); 12k<M<∞]`. Then `Σ w_k^q/k<∞`. The estimate supplies no rate for the unweighted mass of all finite meetings after `12k` or of permanent separation.
+
+The same logarithmic summability holds closer to the typical descent clock. For each fixed `1/2<α≤1` and `0<a<b`, put `γ=2 ln 2/ln(4/3)`. Then
+
+    Σ_(k≥2) P_A(γk+a k^α < M ≤ γk+b k^α)^q/k < ∞.
 
 ## Proof
 
@@ -93,6 +98,14 @@ If `b_k(F)>ε`, (1) forces either a marked landing or a late one. Apply (4) with
 Here `1+1/(2p−1)=1/θ`. Equations (2) and (3) bound the weighted number of ranks in (5). The smaller ranks have total weight `O(log(2R))` in either measure. Hence for every `h>1/θ` the weight of `{k:b_k(F)>ε}` is `O_h(ε^(−h))` in the corresponding measure, absorbing powers of `log(2R)` and choosing δ smaller than `h−1/θ`. For `q>1/θ` choose `1/θ<h<q` and integrate this level-set estimate against `qε^(q−1)dε` up to 1. All constants for (3) are independent of F.
 
 To include all finite deadlines, apply the uniform bound at `F(k)=k exp(x)`, `x≥log 12`. The `L^q` norm of `b_k(F)` with respect to the discrete measure `1/k` is at most `C_q(1+x)^(1/q)`. For every finite late deadline, its weight is the integral of `s(1+x)^(−1−s)` over `x≥log(M/k)`. Interchange the nonnegative integral and the expectation, then use the integral triangle inequality in `L^q`. The resulting bound is finite since `s>1/q`.
+
+### Bands above the drift clock
+
+Keep the level ε, low cutoff R and `k≥R²` as above. Use the known two-arm first-landing estimate at both R and `U=k⁴`. Outside conditional mass `O(R^(−c)+k^(−c))`, both arms’ first clocks at each cutoff lie in `γk±C√(k log k)`, and both first U-landings avoid every state reached in at most `Bk` steps from sites at most R. Here `B>2γ+b+2` is fixed. The forbidden set has size at most `R(1+floor(Bk))`, so its fraction in `(U/2,U]` is `O_B(k^(−5/2))`. Apply the first-landing estimate with this mark at U and the empty mark at R, absorbing its subpower factors. Enlarge the exponent H in `R=ceil(ε^(−H))` so this cost is at most `ε/4` for small ε. [Two-arm time and landing-site estimate (2)](../both-surviving-arms-reach-small-values/README.md)
+
+Suppose M belongs to the displayed band. For sufficiently large k the arm realizing clock M is past its R-landing. If the other's clock at that contact is before its U-landing, advance both arms to the latter landing. This reaches a forbidden U-site from the first arm's low site within `M+γk+C√(k log k)≤Bk`, a contradiction. Thus both contact clocks are at or after their own U-landings. Advance them equally, if needed, to put both past their R-landings at cost `O(√(k log k))`. The minimum global deadline using just the two low suffixes is therefore within this amount of M. Writing x,y for their first R sites, the deadline of any suffix contact differs from `γk` plus its local deadline by at most `C√(k log k)`, since the two entrance clocks are individually in the stated window. Minimization gives `|M−γk−d(x,y)|≤C′√(k log k)`. The condition `α>1/2` now puts `a k^α/2<d(x,y)≤2b k^α` for all sufficiently large k.
+
+Repeat the marked-component construction with thresholds `a k^α/(2R)` and `2b k^α`. A given jump d can occur only for `(d/(2b))^(1/α)≤k<(2Rd/a)^(1/α)`, of harmonic weight `O_(a,b,α)(log(2R))`. This gives (2) for the new covers. Use (4) for their marked sites and absorb the additional `ε/4` by decreasing the fixed error allocations in (5). Integrating the same level estimate proves the drift-band series.
 
 ## Finite exploration and scope
 
