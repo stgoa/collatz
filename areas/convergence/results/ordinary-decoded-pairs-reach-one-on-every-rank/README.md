@@ -4,13 +4,14 @@ kind: result
 title: A positive fraction of ordinary decoded pairs reaches 1 on every large rank
 status: written
 claim: >
-  For the positive 3x+1 shortcut and every sufficiently large ordinary binary
-  rank j, a fixed positive fraction of u in that shell has decoded gap
+  For the positive 3x+1 shortcut and any dyadic q_j with q_j/sqrt(j) tending
+  to infinity and q_j/j tending to zero, on each large ordinary binary rank
+  j a fixed positive fraction of u in that shell has decoded gap
   g >= c q_j and first visits of u and P(u) to 1 at gamma*j + O(sqrt(j))
   and gamma*(j−g*log2(3)) + O(sqrt(j)), respectively. Both reach 1 by
   6j. These pairs never merge at one clock with equal odd counts when
   the upper input starts with g extra odd counts. In particular the
-  ordinary finite miss fraction b_j is uniformly bounded away from one.
+  ordinary miss fraction at every deadline at least 6j is bounded away from one.
 authors:
   - Codex arithmetic lane (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
@@ -25,11 +26,9 @@ tags: [convergence, adjacent-orbits, coalescence, ternary, first-passage]
 
 Use the positive shortcut T, with T(2v)=v and T(2v+1)=3v+2. Set
 α=log₂3 and γ=1/(1−α/2). Give each integer u∈I_j=[2^j,2^(j+1))
-equal probability. Put s=bitlength(j), and let q=q_j be the largest
-power of two at most max(1,⌊4j/(s·bitlength(s))⌋). For integer a≥0
-write p_a(u)=ceil(u/3^a). The [ordinary decoder](../one-integer-encodes-a-late-adjacent-meeting-test/README.md)
-takes g(u)=u mod q and P(u)=p_g(u). Thus q is comparable to
-j/(log j log log j), so q/√j tends to infinity and q/j tends to zero.
+equal probability. Let q=q_j be a power of two with q/√j tending to
+infinity and q/j tending to zero as j increases. For integer a≥0 write
+p_a(u)=ceil(u/3^a). The ordinary decoder takes g(u)=u mod q and P(u)=p_g(u).
 
 Write t₁(x) for the first visit to 1. There are c,B>0 such that, on
 every sufficiently large j, a proportion at least c of I_j satisfies
@@ -43,11 +42,21 @@ accumulated odd counts **when u starts with g(u) extra counts**. This
 initial difference is the exponent of the relative slope in the
 decoded pair.
 
-The ordinary statistic b_j uses the minimax meeting clock and the
-deadline F(j)=max(12j,⌊j²/s⁴⌋). Since F(j)≥12j, (1) proves
-b_j≤1−c on each sufficiently large rank. Its decay to zero remains
-open. The probability in this statement has no conditioning on
-survival of the original adjacent pair.
+For any integer deadline F(j)≥6j let b_j(F) be the ordinary mass for
+which the two paths through F(j) are disjoint. Then b_j(F)≤1−c on each
+sufficiently large rank. The constants c,B can be chosen uniformly in the
+modulus sequence. The starting rank may depend on the two limits above.
+Two specific choices are covered.
+
+* The [original decoder](../one-integer-encodes-a-late-adjacent-meeting-test/README.md)
+  takes s=bitlength(j) and the largest power of two q≤max(1,⌊4j/(s·bitlength(s))⌋).
+  Its ordinary b_j uses F(j)=max(12j,⌊j²/s⁴⌋).
+* With the smallest power of two q≥√(j log j) log log j for j≥16,
+  the linear deadline F(j)=12j also gives b_j(F)≤1−c. Here log is natural.
+  The value of q at the finitely many smaller ranks does not affect (1).
+
+Decay of either ordinary miss fraction remains open. The probability here
+is unconditional on the survival of an original adjacent pair.
 
 ## Several starts in the same shell
 
@@ -160,17 +169,57 @@ subsequent weighted counted merger.
 ## Exact finite checks and controls
 
 The [certificate](check_decoded_clocks.py) follows complete ordinary
-shells at ranks 12 and 16 and deterministic stratified samples at larger
-ranks. It measures both first-1 clocks through 6j and checks eventual
+shells for the original decoder at ranks 12 and 16 and deterministic
+stratified samples at larger ranks for both specified moduli. It measures both first-1 clocks through 6j and checks eventual
 weighted counted agreement directly from the first-1 phases and their
 odd counts. The diagnostic uses g≥q/4 and rational clock centers 4.819j
 and 4.819j−7.638g, each within a fixed 12√j tolerance. On the complete rank 16, 13,842 of 65,536 roots meet this diagnostic, have positive lag, and never weighted-count merge. On the stratified rank 8,192 sample, 127 of 256 meet those same checks and all 256 reach 1 on both arms by 6j. The proof of (1) supplies its own constants.
 
-For the 3x+d controls with d=5,7,13,61, divisibility by d is preserved
-at every step. The certificate counts actual opposite-divisibility
-decoded pairs and literal visits to 1 in complete small shells. Such
-opposite-divisibility pairs remain disjoint. The asymptotic proof uses
-the positive 3x+1 fixed-target and synchronization inputs.
+With the smaller asymptotic modulus √(j log j) log log j rounded up to a
+power of two, the rank-8,192 sample had 136 of 256 roots in the same
+diagnostic and permanent weighted-nonmerger class with positive lag.
 [Generated finite counts](check_decoded_clocks.json)
+
+### Positive rescues can coexist with permanently disjoint pairs
+
+For each shortcut control with d=5,7,13,61, conclusion (1) holds with first
+visits to d on a positive ordinary mass of decoded pairs in dℕ. Both
+signed lag and weighted nonmerger persist. On the same control the limiting
+fraction of opposite-divisibility pairs is 2(d−1)/d², and these remain
+permanently disjoint. [Divisibility count](../one-integer-encodes-a-late-adjacent-meeting-test/README.md)
+
+For the first assertion use the independent-depth step above with X
+uniform on the real octave I_j/d and a uniform on [0,q). Dividing all
+endpoints of the common Y interval by the fixed d gives the same atom
+bounds up to constants depending on d. The central time shifts by only
+γ log₂ d. Thus a positive mass has a≥cq and the claimed two first-1
+clocks for X and p_a(X). Discard X within 3^q of a shell end, of total
+mass O_d(3^q 2^−j).
+
+Write m=3^a, y=p_a(X), and sample X′ uniformly among integers between
+my−m/(2d) and my−m/(4d) satisfying dX′≡a mod q. There are at least
+c_d m/q such integers on each retained depth for large j. Consequently
+p_a(dX′)=dy exactly. For fixed a and displacement r=X′−X, the sampling
+weight is at most C_d q/m, and compatibility forces just one source
+class X mod q, of mass O_d(1/q). Within that class the first ℓ=log₂q
+binary steps of X,X+r are fixed. Their resulting slopes in the free
+integer are powers of three with count gap ≤ℓ, and the logarithm of the
+absolute offset plus two is O(a+ℓ): the two initial intercepts have
+size O(q+m) and only ℓ steps have been taken. Complete binary periods
+through clock ⌊j/3⌋ and the scalar estimate proved above bound the
+conditional failure to coincide by O((1+ℓ+√q)/√j). Summing the weights
+over |r|≤m costs only O_d(1). Hence outside o(1) absolute probability,
+X′ inherits X's exact first-1 time, since neither can reach 1 by j/3.
+
+For a fixed output X′ and a, at most m original values X in its ceiling
+cell contribute, each with ordinary mass O_d(2^−j) and the sampling
+weight above. The conditional output atom is at most C_d q2^−j.
+The depth of U=dX′ is uniquely a=U mod q. Averaging over the independent
+source depth cancels q and bounds each unconditioned output atom by
+C_d 2^−j. Thus the target event has positive ordinary shell mass.
+The shortcut identity T_d(dv)=d T(v) preserves both clocks and parity.
+Applying the weighted-count calculation to X′,y gives the stated
+nonmerger. The certificate also checks which control trajectories on
+the complete rank 12 visit d on both arms from inside dℕ.
 
 Novelty undetermined.

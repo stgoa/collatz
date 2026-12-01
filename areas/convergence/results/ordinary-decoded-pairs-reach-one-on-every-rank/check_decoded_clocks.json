@@ -79,6 +79,60 @@
       "median_positive_lag_in_last_class_upper_middle": 2547
     }
   ],
+  "square_root_modulus": [
+    {
+      "rank": 128,
+      "modulus": 64,
+      "count": 256,
+      "complete": false,
+      "diagonal": 7,
+      "gap_at_least_q_over_4": 189,
+      "both_first_one_by_6j": 243,
+      "clock_diagnostic": 157,
+      "diagnostic_and_never_weighted_merge": 156,
+      "diagnostic_and_never_weighted_merge_and_positive_lag": 155,
+      "median_positive_lag_in_last_class_upper_middle": 317
+    },
+    {
+      "rank": 512,
+      "modulus": 128,
+      "count": 256,
+      "complete": false,
+      "diagonal": 3,
+      "gap_at_least_q_over_4": 191,
+      "both_first_one_by_6j": 256,
+      "clock_diagnostic": 145,
+      "diagnostic_and_never_weighted_merge": 141,
+      "diagnostic_and_never_weighted_merge_and_positive_lag": 141,
+      "median_positive_lag_in_last_class_upper_middle": 626
+    },
+    {
+      "rank": 2048,
+      "modulus": 256,
+      "count": 256,
+      "complete": false,
+      "diagonal": 2,
+      "gap_at_least_q_over_4": 188,
+      "both_first_one_by_6j": 256,
+      "clock_diagnostic": 134,
+      "diagnostic_and_never_weighted_merge": 131,
+      "diagnostic_and_never_weighted_merge_and_positive_lag": 131,
+      "median_positive_lag_in_last_class_upper_middle": 1249
+    },
+    {
+      "rank": 8192,
+      "modulus": 1024,
+      "count": 256,
+      "complete": false,
+      "diagonal": 0,
+      "gap_at_least_q_over_4": 193,
+      "both_first_one_by_6j": 256,
+      "clock_diagnostic": 136,
+      "diagnostic_and_never_weighted_merge": 136,
+      "diagnostic_and_never_weighted_merge_and_positive_lag": 136,
+      "median_positive_lag_in_last_class_upper_middle": 4923
+    }
+  ],
   "control_shortcuts": [
     {
       "rank": 12,
@@ -86,7 +140,9 @@
       "count": 4096,
       "both_first_one_by_6j": 228,
       "true_misses_by_6j": 2054,
-      "permanently_disjoint_by_divisibility": 911
+      "permanently_disjoint_by_divisibility": 911,
+      "distinct_in_dN_both_visit_d_by_6j": 105,
+      "of_which_never_weighted_merge": 83
     },
     {
       "rank": 12,
@@ -94,7 +150,9 @@
       "count": 4096,
       "both_first_one_by_6j": 1975,
       "true_misses_by_6j": 845,
-      "permanently_disjoint_by_divisibility": 672
+      "permanently_disjoint_by_divisibility": 672,
+      "distinct_in_dN_both_visit_d_by_6j": 71,
+      "of_which_never_weighted_merge": 66
     },
     {
       "rank": 12,
@@ -102,7 +160,9 @@
       "count": 4096,
       "both_first_one_by_6j": 1232,
       "true_misses_by_6j": 2017,
-      "permanently_disjoint_by_divisibility": 387
+      "permanently_disjoint_by_divisibility": 387,
+      "distinct_in_dN_both_visit_d_by_6j": 34,
+      "of_which_never_weighted_merge": 28
     },
     {
       "rank": 12,
@@ -110,7 +170,9 @@
       "count": 4096,
       "both_first_one_by_6j": 1604,
       "true_misses_by_6j": 899,
-      "permanently_disjoint_by_divisibility": 80
+      "permanently_disjoint_by_divisibility": 80,
+      "distinct_in_dN_both_visit_d_by_6j": 7,
+      "of_which_never_weighted_merge": 6
     }
   ],
   "sample_seed": "20261201 + rank, one per equal contiguous stratum; controls complete",
