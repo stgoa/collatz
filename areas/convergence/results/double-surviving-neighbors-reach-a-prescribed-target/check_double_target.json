@@ -1,0 +1,240 @@
+{
+  "affine_rows_slope_offset_count": [
+    [
+      [
+        128,
+        88,
+        0
+      ],
+      [
+        128,
+        89,
+        0
+      ],
+      [
+        128,
+        90,
+        0
+      ]
+    ],
+    [
+      [
+        64,
+        44,
+        0
+      ],
+      [
+        192,
+        134,
+        1
+      ],
+      [
+        64,
+        45,
+        0
+      ]
+    ],
+    [
+      [
+        32,
+        22,
+        0
+      ],
+      [
+        96,
+        67,
+        1
+      ],
+      [
+        96,
+        68,
+        1
+      ]
+    ],
+    [
+      [
+        16,
+        11,
+        0
+      ],
+      [
+        144,
+        101,
+        2
+      ],
+      [
+        48,
+        34,
+        1
+      ]
+    ],
+    [
+      [
+        24,
+        17,
+        1
+      ],
+      [
+        216,
+        152,
+        3
+      ],
+      [
+        24,
+        17,
+        1
+      ]
+    ],
+    [
+      [
+        36,
+        26,
+        2
+      ],
+      [
+        108,
+        76,
+        3
+      ],
+      [
+        36,
+        26,
+        2
+      ]
+    ],
+    [
+      [
+        18,
+        13,
+        2
+      ],
+      [
+        54,
+        38,
+        3
+      ],
+      [
+        18,
+        13,
+        2
+      ]
+    ],
+    [
+      [
+        27,
+        20,
+        3
+      ],
+      [
+        27,
+        19,
+        3
+      ],
+      [
+        27,
+        20,
+        3
+      ]
+    ]
+  ],
+  "positive": [
+    {
+      "left_start": 1049176,
+      "rank": 20,
+      "first_one_clocks": [
+        82,
+        90,
+        82
+      ],
+      "odd_counts_at_latest_first_one": [
+        43,
+        44,
+        43
+      ],
+      "first_contacts": [
+        {
+          "deadline": 84,
+          "left_clock": 76,
+          "right_clock": 84,
+          "value": 20
+        },
+        {
+          "deadline": 84,
+          "left_clock": 84,
+          "right_clock": 76,
+          "value": 20
+        }
+      ]
+    },
+    {
+      "left_start": 1051224,
+      "rank": 20,
+      "first_one_clocks": [
+        109,
+        117,
+        109
+      ],
+      "odd_counts_at_latest_first_one": [
+        60,
+        61,
+        60
+      ],
+      "first_contacts": [
+        {
+          "deadline": 111,
+          "left_clock": 103,
+          "right_clock": 111,
+          "value": 20
+        },
+        {
+          "deadline": 111,
+          "left_clock": 111,
+          "right_clock": 103,
+          "value": 20
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "addend": 5,
+      "b_residue_mod_d": 2,
+      "rank_20_left_start": 1048664,
+      "residues": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "addend": 7,
+      "b_residue_mod_d": 1,
+      "rank_20_left_start": 1049432,
+      "residues": [
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "addend": 13,
+      "b_residue_mod_d": 12,
+      "rank_20_left_start": 1049944,
+      "residues": [
+        12,
+        0,
+        1
+      ]
+    },
+    {
+      "addend": 61,
+      "b_residue_mod_d": 36,
+      "rank_20_left_start": 1050968,
+      "residues": [
+        60,
+        0,
+        1
+      ]
+    }
+  ]
+}
