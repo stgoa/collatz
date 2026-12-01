@@ -1,0 +1,924 @@
+{
+  "clock": "positive shortcut, inclusive independent clocks",
+  "selection": "disjoint paths through k, including starting values",
+  "visits": "first ever visit to the target lies in [k,12k] on each arm",
+  "early_late": "center=floor(4.81884*k), gap=ceil(sqrt(k)); both at least gap to same side and clocks at least gap apart",
+  "quantiles": "empirical 10th, 50th, 90th at floor((count-1)*p); empty if no visits",
+  "rows": [
+    {
+      "d": 1,
+      "k": 12,
+      "sampling": "complete",
+      "pairs": 4096,
+      "survivors": 2620,
+      "misses_by_12k": 5,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 87,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            777,
+            1039,
+            2608
+          ],
+          "left_steps_left_quantiles": [
+            44,
+            90,
+            117
+          ],
+          "right_steps_left_quantiles": [
+            44,
+            90,
+            117
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            30,
+            73
+          ],
+          "both_early_with_separated_clocks": 350,
+          "both_late_with_separated_clocks": 401
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            691,
+            963,
+            2314
+          ],
+          "left_steps_left_quantiles": [
+            47,
+            89,
+            120
+          ],
+          "right_steps_left_quantiles": [
+            47,
+            91,
+            120
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            30,
+            73
+          ],
+          "both_early_with_separated_clocks": 324,
+          "both_late_with_separated_clocks": 339
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            2,
+            2,
+            2
+          ],
+          "left_steps_left_quantiles": [
+            127,
+            127,
+            127
+          ],
+          "right_steps_left_quantiles": [
+            127,
+            127,
+            127
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 281,
+        "synchronous_with_permanent_count_gap": 1163,
+        "forever_opposite_cycle_phase": 1164
+      }
+    },
+    {
+      "d": 5,
+      "k": 12,
+      "sampling": "complete",
+      "pairs": 4096,
+      "survivors": 4096,
+      "misses_by_12k": 3122,
+      "permanently_separated_by_divisibility": 1638,
+      "opposite_visits_to_5_and_85": 0,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            59,
+            66,
+            70
+          ],
+          "left_steps_left_quantiles": [
+            85,
+            109,
+            122
+          ],
+          "right_steps_left_quantiles": [
+            84,
+            111,
+            125
+          ],
+          "absolute_clock_difference_quantiles": [
+            8,
+            16,
+            35
+          ],
+          "both_early_with_separated_clocks": 47,
+          "both_late_with_separated_clocks": 0
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            0,
+            0,
+            0
+          ],
+          "left_steps_left_quantiles": [],
+          "right_steps_left_quantiles": [],
+          "absolute_clock_difference_quantiles": [],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            0,
+            0,
+            0
+          ],
+          "left_steps_left_quantiles": [],
+          "right_steps_left_quantiles": [],
+          "absolute_clock_difference_quantiles": [],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": null
+    },
+    {
+      "d": 7,
+      "k": 12,
+      "sampling": "complete",
+      "pairs": 4096,
+      "survivors": 4096,
+      "misses_by_12k": 1177,
+      "permanently_separated_by_divisibility": 1170,
+      "opposite_visits_to_5_and_85": 146,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            1129,
+            1548,
+            1897
+          ],
+          "left_steps_left_quantiles": [
+            70,
+            97,
+            118
+          ],
+          "right_steps_left_quantiles": [
+            73,
+            99,
+            117
+          ],
+          "absolute_clock_difference_quantiles": [
+            4,
+            16,
+            43
+          ],
+          "both_early_with_separated_clocks": 695,
+          "both_late_with_separated_clocks": 66
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            1858,
+            2398,
+            2911
+          ],
+          "left_steps_left_quantiles": [
+            73,
+            100,
+            119
+          ],
+          "right_steps_left_quantiles": [
+            73,
+            99,
+            119
+          ],
+          "absolute_clock_difference_quantiles": [
+            4,
+            16,
+            43
+          ],
+          "both_early_with_separated_clocks": 1178,
+          "both_late_with_separated_clocks": 80
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            1,
+            1,
+            1
+          ],
+          "left_steps_left_quantiles": [
+            125,
+            125,
+            125
+          ],
+          "right_steps_left_quantiles": [
+            106,
+            106,
+            106
+          ],
+          "absolute_clock_difference_quantiles": [
+            19,
+            19,
+            19
+          ],
+          "both_early_with_separated_clocks": 1,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": null
+    },
+    {
+      "d": 13,
+      "k": 12,
+      "sampling": "complete",
+      "pairs": 4096,
+      "survivors": 4094,
+      "misses_by_12k": 2995,
+      "permanently_separated_by_divisibility": 630,
+      "opposite_visits_to_5_and_85": 9,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            771,
+            839,
+            877
+          ],
+          "left_steps_left_quantiles": [
+            89,
+            106,
+            119
+          ],
+          "right_steps_left_quantiles": [
+            88,
+            107,
+            119
+          ],
+          "absolute_clock_difference_quantiles": [
+            2,
+            12,
+            31
+          ],
+          "both_early_with_separated_clocks": 530,
+          "both_late_with_separated_clocks": 0
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            73,
+            73,
+            77
+          ],
+          "left_steps_left_quantiles": [
+            101,
+            114,
+            122
+          ],
+          "right_steps_left_quantiles": [
+            95,
+            110,
+            125
+          ],
+          "absolute_clock_difference_quantiles": [
+            2,
+            7,
+            27
+          ],
+          "both_early_with_separated_clocks": 47,
+          "both_late_with_separated_clocks": 0
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            0,
+            0,
+            0
+          ],
+          "left_steps_left_quantiles": [],
+          "right_steps_left_quantiles": [],
+          "absolute_clock_difference_quantiles": [],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": null
+    },
+    {
+      "d": 61,
+      "k": 12,
+      "sampling": "complete",
+      "pairs": 4096,
+      "survivors": 4078,
+      "misses_by_12k": 534,
+      "permanently_separated_by_divisibility": 134,
+      "opposite_visits_to_5_and_85": 1,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            526,
+            988,
+            3501
+          ],
+          "left_steps_left_quantiles": [
+            37,
+            75,
+            106
+          ],
+          "right_steps_left_quantiles": [
+            37,
+            75,
+            107
+          ],
+          "absolute_clock_difference_quantiles": [
+            5,
+            27,
+            63
+          ],
+          "both_early_with_separated_clocks": 226,
+          "both_late_with_separated_clocks": 1121
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            0,
+            1,
+            1
+          ],
+          "left_steps_left_quantiles": [
+            108,
+            108,
+            108
+          ],
+          "right_steps_left_quantiles": [
+            81,
+            81,
+            81
+          ],
+          "absolute_clock_difference_quantiles": [
+            27,
+            27,
+            27
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            0,
+            0,
+            0
+          ],
+          "left_steps_left_quantiles": [],
+          "right_steps_left_quantiles": [],
+          "absolute_clock_difference_quantiles": [],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": null
+    },
+    {
+      "d": 1,
+      "k": 16,
+      "sampling": "complete",
+      "pairs": 65536,
+      "survivors": 40295,
+      "misses_by_12k": 72,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 1514,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            12571,
+            19609,
+            40128
+          ],
+          "left_steps_left_quantiles": [
+            69,
+            118,
+            152
+          ],
+          "right_steps_left_quantiles": [
+            69,
+            118,
+            152
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            30,
+            76
+          ],
+          "both_early_with_separated_clocks": 6107,
+          "both_late_with_separated_clocks": 5992
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            11201,
+            18113,
+            35496
+          ],
+          "left_steps_left_quantiles": [
+            71,
+            119,
+            155
+          ],
+          "right_steps_left_quantiles": [
+            71,
+            119,
+            154
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            30,
+            76
+          ],
+          "both_early_with_separated_clocks": 5778,
+          "both_late_with_separated_clocks": 5042
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            117,
+            117,
+            117
+          ],
+          "left_steps_left_quantiles": [
+            141,
+            160,
+            168
+          ],
+          "right_steps_left_quantiles": [
+            141,
+            160,
+            168
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 5151,
+        "synchronous_with_permanent_count_gap": 17217,
+        "forever_opposite_cycle_phase": 17760
+      }
+    },
+    {
+      "d": 1,
+      "k": 32,
+      "sampling": "stratified",
+      "pairs": 4096,
+      "survivors": 2325,
+      "misses_by_12k": 2,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 85,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            813,
+            1479,
+            2323
+          ],
+          "left_steps_left_quantiles": [
+            166,
+            232,
+            283
+          ],
+          "right_steps_left_quantiles": [
+            164,
+            232,
+            283
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            38,
+            111
+          ],
+          "both_early_with_separated_clocks": 356,
+          "both_late_with_separated_clocks": 334
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            762,
+            1377,
+            2074
+          ],
+          "left_steps_left_quantiles": [
+            168,
+            233,
+            286
+          ],
+          "right_steps_left_quantiles": [
+            165,
+            233,
+            285
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            38,
+            111
+          ],
+          "both_early_with_separated_clocks": 339,
+          "both_late_with_separated_clocks": 257
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            7,
+            7,
+            7
+          ],
+          "left_steps_left_quantiles": [
+            233,
+            287,
+            291
+          ],
+          "right_steps_left_quantiles": [
+            233,
+            287,
+            291
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 432,
+        "synchronous_with_permanent_count_gap": 961,
+        "forever_opposite_cycle_phase": 930
+      }
+    },
+    {
+      "d": 1,
+      "k": 64,
+      "sampling": "stratified",
+      "pairs": 4096,
+      "survivors": 2160,
+      "misses_by_12k": 0,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 87,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            848,
+            1622,
+            2160
+          ],
+          "left_steps_left_quantiles": [
+            367,
+            462,
+            538
+          ],
+          "right_steps_left_quantiles": [
+            369,
+            462,
+            539
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            49,
+            149
+          ],
+          "both_early_with_separated_clocks": 286,
+          "both_late_with_separated_clocks": 284
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            773,
+            1464,
+            1921
+          ],
+          "left_steps_left_quantiles": [
+            370,
+            465,
+            539
+          ],
+          "right_steps_left_quantiles": [
+            370,
+            463,
+            542
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            46,
+            149
+          ],
+          "both_early_with_separated_clocks": 284,
+          "both_late_with_separated_clocks": 242
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            13,
+            13,
+            13
+          ],
+          "left_steps_left_quantiles": [
+            475,
+            515,
+            548
+          ],
+          "right_steps_left_quantiles": [
+            475,
+            515,
+            548
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 522,
+        "synchronous_with_permanent_count_gap": 831,
+        "forever_opposite_cycle_phase": 807
+      }
+    },
+    {
+      "d": 1,
+      "k": 96,
+      "sampling": "stratified",
+      "pairs": 4096,
+      "survivors": 1921,
+      "misses_by_12k": 0,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 78,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            807,
+            1574,
+            1921
+          ],
+          "left_steps_left_quantiles": [
+            573,
+            694,
+            789
+          ],
+          "right_steps_left_quantiles": [
+            577,
+            691,
+            784
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            57,
+            195
+          ],
+          "both_early_with_separated_clocks": 239,
+          "both_late_with_separated_clocks": 214
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            757,
+            1434,
+            1725
+          ],
+          "left_steps_left_quantiles": [
+            574,
+            696,
+            791
+          ],
+          "right_steps_left_quantiles": [
+            579,
+            695,
+            788
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            57,
+            187
+          ],
+          "both_early_with_separated_clocks": 232,
+          "both_late_with_separated_clocks": 187
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            12,
+            14,
+            14
+          ],
+          "left_steps_left_quantiles": [
+            620,
+            732,
+            797
+          ],
+          "right_steps_left_quantiles": [
+            620,
+            732,
+            797
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 522,
+        "synchronous_with_permanent_count_gap": 755,
+        "forever_opposite_cycle_phase": 644
+      }
+    },
+    {
+      "d": 1,
+      "k": 256,
+      "sampling": "stratified",
+      "pairs": 2048,
+      "survivors": 812,
+      "misses_by_12k": 0,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 22,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            359,
+            777,
+            812
+          ],
+          "left_steps_left_quantiles": [
+            1666,
+            1842,
+            2010
+          ],
+          "right_steps_left_quantiles": [
+            1660,
+            1834,
+            1994
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            84,
+            298
+          ],
+          "both_early_with_separated_clocks": 82,
+          "both_late_with_separated_clocks": 73
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            342,
+            688,
+            717
+          ],
+          "left_steps_left_quantiles": [
+            1665,
+            1846,
+            2019
+          ],
+          "right_steps_left_quantiles": [
+            1664,
+            1841,
+            2001
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            65,
+            298
+          ],
+          "both_early_with_separated_clocks": 76,
+          "both_late_with_separated_clocks": 56
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            4,
+            8,
+            8
+          ],
+          "left_steps_left_quantiles": [
+            1643,
+            1762,
+            1926
+          ],
+          "right_steps_left_quantiles": [
+            1643,
+            1762,
+            1926
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 300,
+        "synchronous_with_permanent_count_gap": 259,
+        "forever_opposite_cycle_phase": 253
+      }
+    },
+    {
+      "d": 1,
+      "k": 1024,
+      "sampling": "stratified",
+      "pairs": 1024,
+      "survivors": 292,
+      "misses_by_12k": 0,
+      "permanently_separated_by_divisibility": 0,
+      "opposite_visits_to_5_and_85": 5,
+      "paired_target_visits": {
+        "1": {
+          "both_by_5k_6k_12k": [
+            197,
+            292,
+            292
+          ],
+          "left_steps_left_quantiles": [
+            6990,
+            7360,
+            7676
+          ],
+          "right_steps_left_quantiles": [
+            7004,
+            7378,
+            7710
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            103,
+            558
+          ],
+          "both_early_with_separated_clocks": 24,
+          "both_late_with_separated_clocks": 17
+        },
+        "5": {
+          "both_by_5k_6k_12k": [
+            183,
+            268,
+            268
+          ],
+          "left_steps_left_quantiles": [
+            6994,
+            7367,
+            7680
+          ],
+          "right_steps_left_quantiles": [
+            7007,
+            7386,
+            7738
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            76,
+            542
+          ],
+          "both_early_with_separated_clocks": 25,
+          "both_late_with_separated_clocks": 14
+        },
+        "85": {
+          "both_by_5k_6k_12k": [
+            1,
+            2,
+            2
+          ],
+          "left_steps_left_quantiles": [
+            6922,
+            6922,
+            6922
+          ],
+          "right_steps_left_quantiles": [
+            6922,
+            6922,
+            6922
+          ],
+          "absolute_clock_difference_quantiles": [
+            0,
+            0,
+            0
+          ],
+          "both_early_with_separated_clocks": 0,
+          "both_late_with_separated_clocks": 0
+        }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 132,
+        "synchronous_with_permanent_count_gap": 80,
+        "forever_opposite_cycle_phase": 80
+      }
+    }
+  ]
+}
