@@ -73,6 +73,8 @@ The minimum deadline after the two landings is thus the minimum, over these cand
 
 for some `δ>0`, proving (1).
 
+The two arms may also have different prescribed budgets `t_i=t_{i,k}(y₀,y₁)≥(γ+ξ)k`. Put `h=B₀ k^β`. Given `A`, the chance of meeting with clocks in `[l,t₀+h]×[l,t₁+h]` while missing `[l,t₀−h]×[l,t₁−h]` is `O(k^(−δ))` uniformly in both budget functions. On the good event an outer contact before both `R`-landings would give equal first `R` sites by following the common state, already a contact in the inner rectangle. Otherwise at least one coordinate is after or at its `R`-landing, so both are after or at their `H`-landings by orbit avoidance. Advance by at most `C log k` and take a dominating candidate from the two `R` sites. Each of its arrival clocks is at most `t_i+h+C log k`. At least one exceeds `t_i−h`, since the inner rectangle was empty. Subtract that coordinate's budget in the corresponding single-arm test above. This uses each actual arm's budget and requires no estimate for the joint distribution of `y₀,y₁`.
+
 **The excess implication.** Every meeting by `k` advances into `[k,2k]²`, hence `F⊆A`. The band estimate at `c=12`, `l=k` bounds `P(F and Δ≤B₀ k^β | A)`. Dividing by the stated lower fraction proves the miss estimate, since a miss on `[0,12k]²` also misses on `[k,12k]²`. If the conditional square-root moment is bounded by `C`, choose a fixed integer `B₀>4C²`. Once the cap exceeds `B₀`, Markov's inequality leaves at least half the misses with `Δ≤B₀`. This proves the moment consequence with `β=0`.
 
 ## Remarks
