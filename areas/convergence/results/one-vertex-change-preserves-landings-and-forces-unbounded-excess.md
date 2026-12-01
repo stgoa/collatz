@@ -6,7 +6,8 @@ status: written
 claim: >
   Change just the positive shortcut successor of 5 from 8 to 5. For every
   adjacent starting pair, its joint paths through the first individual
-  visits to [1,H] agree exactly with the original 3x+1 paths for H≥5.
+  visits to [1,H] agree exactly with the original 3x+1 paths for H≥5,
+  including under first-k-survivor conditioning for every k≥6.
   Nevertheless the modified map's conditional mean square-root upper
   excess, capped at 3 floor(k/7)+1 on independent-clock misses of [k,12k]
   in shell [2^k,2^(k+1)), is unbounded. A single modified successor can
@@ -29,6 +30,9 @@ two arms starting at `n,n+1` the ordered records of all values, first
 entry times and landing values therefore agree pointwise. In particular
 their joint laws agree for every polynomial threshold `H=floor(k^B)`
 with fixed `B>0` and all sufficiently large shell indices `k`.
+If both starts exceed `H≥10`, each first landing is greater than
+`H/2`. During the next `floor(log₂(H/10))` steps its states exceed
+5 by the halving lower bound, so those additional observations agree too.
 Shaik's polylogarithmic first-passage estimates through such growing
 thresholds apply on exactly the same successful starts.
 [Shaik, Proposition 6.4](../../../sources/shaik-2026-polylogarithmic-descent.md)
@@ -92,6 +96,21 @@ Consequently the finite tail inequality of the linked theorem holds with
 As `S_N→∞`, the same square-root tail summation gives
 `Σ_(k≤N) E_k[1_(F_k^S)√X]/S_N ≥ c log(2+S_N)−C`.
 In particular the conditional square-root means are unbounded.
+
+The first-landing records even have the same law **conditional on
+disjointness through clock k**. In fact `A_k^S=A_k^T` for `k≥6`.
+Only the neighbors of the exceptional `v=5·2^r`, `r=k−2`, need a check.
+The last two states on the path from `v` change from 8,4 to 5,5.
+For `0≤j≤r` its neighbors have respective states
+
+    T^j(v−1) = 5·2^(r−j)3^j − 1,
+    T^j(v+1) = 5·2^(r−j)3^ceil(j/2) + T^j(1).
+
+The first identity follows by taking odd steps up to `r`, and the second
+by following the parities of the cycle from 1. Both states are at least
+`5·3^(r/2)−1`. Even two further halvings leave a value greater than 8
+for `r≥4`. Thus neither neighbor visits a changed state through `k`,
+and every prefix intersection has the same truth value for both maps.
 
 ## Scope
 
