@@ -16,6 +16,7 @@ authors:
 depends_on: [both-surviving-arms-reach-small-values, one-surviving-arm-reaches-small-values]
 assumes: [leen-2026-brownian-collatz-orbits, weaver-2026-first-landing-power-bounds]
 created: 2026-12-01
+evidence: [explore_late_shell_samples.py, explore_late_shell_samples.cpp, explore_late_shell_samples.json]
 tags: [adjacent-orbits, first-passage, coalescence, conditioning, shortcut]
 ---
 
@@ -73,3 +74,16 @@ for some `δ>0`, proving (1).
 ## Remarks
 
 The result bounds finite meetings inside a band shorter than the square-root scale. The frequency of much later finite meetings, the permanently disjoint pairs, and the median excess of genuine misses remain open. The controls `3x+D`, `D=5,7,13,61`, have their own component separations and need their own passage law; (1) is proved for `3x+1`. Novelty undetermined.
+
+**Finite samples.** Two deterministic stratified designs select one shell start per stratum, with `2^22` and `2^23` strata. The table pools counts of draws from the two designs. The band column counts `|M_0−12k|≤floor(k^(1/3))` among early survivors. The last column is the median of `M_k−12k` among observed suffix misses. The observation period and estimator differ between the two columns. [Sampling script](explore_late_shell_samples.py) · [C++17 loop using 128-bit integers](explore_late_shell_samples.cpp) · [Full receipt](explore_late_shell_samples.json)
+
+| Shell rank | Early survivors | Meetings in the band | Full-window misses | Median excess on suffix misses |
+|---:|---:|---:|---:|---:|
+| 35 | 7,021,852 | 352 | 1,331 | 19 |
+| 40 | 6,900,299 | 183 | 674 | 21 |
+| 48 | 6,737,444 | 47 | 174 | 21 |
+| 56 | 6,589,521 | 10 | 60 | 17 |
+| 64 | 6,464,833 | 12 | 18 | 17 |
+| 72 | 6,349,043 | 1 | 5 | 9 |
+
+Both windows missed on the same draws at each sampled rank. No draw missed either window at ranks 80, 88 or 96. All sampled trajectories were traced into a verified table of distances to 2. The receipt describes these sampled starts and supplies no asymptotic estimate of the excess distribution.
