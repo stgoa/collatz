@@ -1,0 +1,232 @@
+{
+  "census": [
+    {
+      "height": 64,
+      "rank": 6,
+      "horizon": 36,
+      "control": 1,
+      "denominators_with_uncounted_witness": 32,
+      "roots": 1672,
+      "disjoint_through_rank": 1134,
+      "rescued_through_horizon": 728,
+      "uncounted_witness_among_survivors": 696,
+      "synchronized_with_permanent_count_gap_among_survivors": 91
+    },
+    {
+      "height": 64,
+      "rank": 6,
+      "horizon": 36,
+      "control": 5,
+      "denominators_with_uncounted_witness": 32,
+      "roots": 1672,
+      "disjoint_through_rank": 1579,
+      "rescued_through_horizon": 439,
+      "uncounted_witness_among_survivors": 439,
+      "synchronized_with_permanent_count_gap_among_survivors": 5
+    },
+    {
+      "height": 64,
+      "rank": 6,
+      "horizon": 36,
+      "control": 7,
+      "denominators_with_uncounted_witness": 32,
+      "roots": 1672,
+      "disjoint_through_rank": 1586,
+      "rescued_through_horizon": 499,
+      "uncounted_witness_among_survivors": 499,
+      "synchronized_with_permanent_count_gap_among_survivors": 27
+    },
+    {
+      "height": 64,
+      "rank": 6,
+      "horizon": 36,
+      "control": 13,
+      "denominators_with_uncounted_witness": 32,
+      "roots": 1672,
+      "disjoint_through_rank": 1610,
+      "rescued_through_horizon": 426,
+      "uncounted_witness_among_survivors": 426,
+      "synchronized_with_permanent_count_gap_among_survivors": 17
+    },
+    {
+      "height": 64,
+      "rank": 6,
+      "horizon": 36,
+      "control": 61,
+      "denominators_with_uncounted_witness": 28,
+      "roots": 1672,
+      "disjoint_through_rank": 1649,
+      "rescued_through_horizon": 249,
+      "uncounted_witness_among_survivors": 249,
+      "synchronized_with_permanent_count_gap_among_survivors": 8
+    },
+    {
+      "height": 128,
+      "rank": 7,
+      "horizon": 42,
+      "control": 1,
+      "denominators_with_uncounted_witness": 64,
+      "roots": 6685,
+      "disjoint_through_rank": 4457,
+      "rescued_through_horizon": 2850,
+      "uncounted_witness_among_survivors": 2644,
+      "synchronized_with_permanent_count_gap_among_survivors": 213
+    },
+    {
+      "height": 128,
+      "rank": 7,
+      "horizon": 42,
+      "control": 5,
+      "denominators_with_uncounted_witness": 63,
+      "roots": 6685,
+      "disjoint_through_rank": 6466,
+      "rescued_through_horizon": 1570,
+      "uncounted_witness_among_survivors": 1570,
+      "synchronized_with_permanent_count_gap_among_survivors": 26
+    },
+    {
+      "height": 128,
+      "rank": 7,
+      "horizon": 42,
+      "control": 7,
+      "denominators_with_uncounted_witness": 64,
+      "roots": 6685,
+      "disjoint_through_rank": 6502,
+      "rescued_through_horizon": 1687,
+      "uncounted_witness_among_survivors": 1687,
+      "synchronized_with_permanent_count_gap_among_survivors": 72
+    },
+    {
+      "height": 128,
+      "rank": 7,
+      "horizon": 42,
+      "control": 13,
+      "denominators_with_uncounted_witness": 64,
+      "roots": 6685,
+      "disjoint_through_rank": 6549,
+      "rescued_through_horizon": 1329,
+      "uncounted_witness_among_survivors": 1329,
+      "synchronized_with_permanent_count_gap_among_survivors": 51
+    },
+    {
+      "height": 128,
+      "rank": 7,
+      "horizon": 42,
+      "control": 61,
+      "denominators_with_uncounted_witness": 58,
+      "roots": 6685,
+      "disjoint_through_rank": 6632,
+      "rescued_through_horizon": 685,
+      "uncounted_witness_among_survivors": 685,
+      "synchronized_with_permanent_count_gap_among_survivors": 26
+    }
+  ],
+  "denominator_sieve": [
+    {
+      "height": 1024,
+      "horizon": 10,
+      "odd_denominators": 512,
+      "admissible_denominators": 323
+    },
+    {
+      "height": 1024,
+      "horizon": 60,
+      "odd_denominators": 512,
+      "admissible_denominators": 512
+    },
+    {
+      "height": 4096,
+      "horizon": 12,
+      "odd_denominators": 2048,
+      "admissible_denominators": 810
+    },
+    {
+      "height": 4096,
+      "horizon": 72,
+      "odd_denominators": 2048,
+      "admissible_denominators": 2048
+    },
+    {
+      "height": 16384,
+      "horizon": 14,
+      "odd_denominators": 8192,
+      "admissible_denominators": 1680
+    },
+    {
+      "height": 16384,
+      "horizon": 84,
+      "odd_denominators": 8192,
+      "admissible_denominators": 7912
+    },
+    {
+      "height": 65536,
+      "horizon": 16,
+      "odd_denominators": 32768,
+      "admissible_denominators": 3431
+    },
+    {
+      "height": 65536,
+      "horizon": 96,
+      "odd_denominators": 32768,
+      "admissible_denominators": 25794
+    }
+  ],
+  "prefix_distribution": [
+    {
+      "height": 64,
+      "bits": 6,
+      "occupied": 64,
+      "total_variation_numerator": 9488,
+      "total_variation_denominator": 214016
+    },
+    {
+      "height": 64,
+      "bits": 9,
+      "occupied": 472,
+      "total_variation_numerator": 305408,
+      "total_variation_denominator": 1712128
+    },
+    {
+      "height": 64,
+      "bits": 12,
+      "occupied": 1672,
+      "total_variation_numerator": 8105856,
+      "total_variation_denominator": 13697024
+    },
+    {
+      "height": 64,
+      "bits": 13,
+      "occupied": 1672,
+      "total_variation_numerator": 21802880,
+      "total_variation_denominator": 27394048
+    },
+    {
+      "height": 128,
+      "bits": 7,
+      "occupied": 128,
+      "total_variation_numerator": 54598,
+      "total_variation_denominator": 1711360
+    },
+    {
+      "height": 128,
+      "bits": 10,
+      "occupied": 984,
+      "total_variation_numerator": 1610672,
+      "total_variation_denominator": 13690880
+    },
+    {
+      "height": 128,
+      "bits": 14,
+      "occupied": 6685,
+      "total_variation_numerator": 129675630,
+      "total_variation_denominator": 219054080
+    },
+    {
+      "height": 128,
+      "bits": 15,
+      "occupied": 6685,
+      "total_variation_numerator": 348729710,
+      "total_variation_denominator": 438108160
+    }
+  ]
+}
