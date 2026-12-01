@@ -142,3 +142,30 @@ are units modulo `D`. These controls already force unbounded conditional
 square-root means by residue classes. The one-successor example above
 also preserves the original joint growing-threshold observations.
 Novelty undetermined.
+
+## A finite detour with the original components
+
+A different one-edge modification separates a finite deadline from eventual
+disjointness. For each integer `L≥100`, send 5 to `2^L` and use the
+original shortcut map at every other input. Every altered path that reaches
+5 descends along the powers of two to 8 and follows the original tail.
+The eventual-meeting classes are thus identical, and so are the two
+ordered paths through individual first entrance into `[1,H]` for `H≥5`.
+
+From 400 and 401 the original traces up to their first common value are
+
+    400,200,100,50,25,38,19,29,44,22,11,17,26,13,20,10,5,8
+    401,602,301,452,226,113,170,85,128,64,32,16,8.
+
+The original least common deadline is 17, with arrival clocks `(17,12)`.
+Under the modification, the first arm reaches `2^L` at clock 17. The
+largest power of two anywhere on the second path is 128, reached at
+clock 8, since everything after 8 follows `4,2,1,2,…`. No state on the
+first arm through 5 lies on that second path. Their new first common
+value is therefore 128 at clocks `(L+10,8)`. At shell rank 8, both maps
+select this pair as disjoint through 8. The modified pair misses the
+deadline `12·8=96` and eventually meets. Varying `L` varies the map.
+To place such a finite detour beyond all inputs in a specified finite
+calculation, use the `a` above and send it to `2^L` for `L>2j−1`.
+The powers of two then reach its genuine successor `2^(2j−1)`, with the
+same component preservation and pointwise stopped paths for `H≥a`.
