@@ -1,0 +1,126 @@
+{
+  "positive_chart": {
+    "rank": 22,
+    "start": 7906648,
+    "cutoff": 26471,
+    "arms": [
+      {
+        "entry_clock_and_site": [
+          18,
+          21988
+        ],
+        "first_one_clock": 85,
+        "number_of_strict_drops": 20,
+        "longest_drop_clock_start_peak": [
+          27,
+          4123,
+          35234
+        ]
+      },
+      {
+        "entry_clock_and_site": [
+          116,
+          26471
+        ],
+        "first_one_clock": 291,
+        "number_of_strict_drops": 20,
+        "longest_drop_clock_start_peak": [
+          72,
+          26471,
+          5501708
+        ]
+      }
+    ],
+    "contacts_deadline_site_left_clock_right_clock": [
+      [
+        285,
+        20,
+        79,
+        285
+      ],
+      [
+        285,
+        20,
+        285,
+        79
+      ]
+    ]
+  },
+  "positive_screens": [
+    {
+      "rank": 1024,
+      "cutoff": 64,
+      "strict_record_candidates": [
+        27,
+        31,
+        47,
+        63
+      ],
+      "low_pair_edges": [],
+      "upper_cut": 6144,
+      "pre_drop_upper_exits": []
+    },
+    {
+      "rank": 16384,
+      "cutoff": 256,
+      "strict_record_candidates": [],
+      "low_pair_edges": [],
+      "upper_cut": 98304,
+      "pre_drop_upper_exits": []
+    }
+  ],
+  "same_component_controls": [
+    {
+      "d": 5,
+      "forward_minima": [
+        3,
+        19
+      ],
+      "contact_deadline_site_left_clock_right_clock": [
+        5,
+        19,
+        5,
+        0
+      ]
+    },
+    {
+      "d": 7,
+      "forward_minima": [
+        1,
+        5
+      ],
+      "contact_deadline_site_left_clock_right_clock": [
+        1,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "d": 13,
+      "forward_minima": [
+        51,
+        115
+      ],
+      "contact_deadline_site_left_clock_right_clock": [
+        8,
+        179,
+        8,
+        1
+      ]
+    },
+    {
+      "d": 61,
+      "forward_minima": [
+        175,
+        235
+      ],
+      "contact_deadline_site_left_clock_right_clock": [
+        3,
+        235,
+        3,
+        0
+      ]
+    }
+  ]
+}
