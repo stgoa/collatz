@@ -1,0 +1,176 @@
+{
+  "map": "positive shortcut 3x+d",
+  "sampling": "complete binary shells",
+  "clock": "minimum of max(i,j) over common states; both endpoints included",
+  "low_tie_break": "retain a largest lower component, then its smallest vertex",
+  "rows": [
+    {
+      "k": 12,
+      "offset": 1,
+      "starts": 4096,
+      "survivors_at_k": 2620,
+      "misses_at_12k": 5,
+      "radius": 2048,
+      "bands": {
+        "linear": {
+          "deadline": 288,
+          "late_pairs": 5,
+          "both_low_by_6k": 3,
+          "covered_low_pairs": 3,
+          "marked_low_sites": 1023
+        },
+        "quadratic": {
+          "deadline": 144,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1023
+        }
+      }
+    },
+    {
+      "k": 12,
+      "offset": 5,
+      "starts": 4096,
+      "survivors_at_k": 4096,
+      "misses_at_12k": 3122,
+      "radius": 2048,
+      "bands": {
+        "linear": {
+          "deadline": 288,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1018
+        },
+        "quadratic": {
+          "deadline": 144,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1018
+        }
+      }
+    },
+    {
+      "k": 12,
+      "offset": 7,
+      "starts": 4096,
+      "survivors_at_k": 4096,
+      "misses_at_12k": 1177,
+      "radius": 2048,
+      "bands": {
+        "linear": {
+          "deadline": 288,
+          "late_pairs": 7,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1022
+        },
+        "quadratic": {
+          "deadline": 144,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1022
+        }
+      }
+    },
+    {
+      "k": 12,
+      "offset": 13,
+      "starts": 4096,
+      "survivors_at_k": 4094,
+      "misses_at_12k": 2995,
+      "radius": 2048,
+      "bands": {
+        "linear": {
+          "deadline": 288,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1014
+        },
+        "quadratic": {
+          "deadline": 144,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1014
+        }
+      }
+    },
+    {
+      "k": 12,
+      "offset": 61,
+      "starts": 4096,
+      "survivors_at_k": 4078,
+      "misses_at_12k": 534,
+      "radius": 2048,
+      "bands": {
+        "linear": {
+          "deadline": 288,
+          "late_pairs": 13,
+          "both_low_by_6k": 9,
+          "covered_low_pairs": 9,
+          "marked_low_sites": 1021
+        },
+        "quadratic": {
+          "deadline": 144,
+          "late_pairs": 0,
+          "both_low_by_6k": 0,
+          "covered_low_pairs": 0,
+          "marked_low_sites": 1021
+        }
+      }
+    },
+    {
+      "k": 14,
+      "offset": 1,
+      "starts": 16384,
+      "survivors_at_k": 10254,
+      "misses_at_12k": 14,
+      "radius": 8192,
+      "bands": {
+        "linear": {
+          "deadline": 336,
+          "late_pairs": 14,
+          "both_low_by_6k": 7,
+          "covered_low_pairs": 7,
+          "marked_low_sites": 4095
+        },
+        "quadratic": {
+          "deadline": 196,
+          "late_pairs": 14,
+          "both_low_by_6k": 7,
+          "covered_low_pairs": 7,
+          "marked_low_sites": 4095
+        }
+      }
+    },
+    {
+      "k": 16,
+      "offset": 1,
+      "starts": 65536,
+      "survivors_at_k": 40295,
+      "misses_at_12k": 72,
+      "radius": 8192,
+      "bands": {
+        "linear": {
+          "deadline": 384,
+          "late_pairs": 72,
+          "both_low_by_6k": 26,
+          "covered_low_pairs": 26,
+          "marked_low_sites": 4095
+        },
+        "quadratic": {
+          "deadline": 256,
+          "late_pairs": 72,
+          "both_low_by_6k": 26,
+          "covered_low_pairs": 26,
+          "marked_low_sites": 4095
+        }
+      }
+    }
+  ]
+}
