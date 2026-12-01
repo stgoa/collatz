@@ -28,7 +28,10 @@ def trajectory(start, d, k):
             continue
         if k <= t <= deadline:
             arrivals[target] = t
-    return early, first, arrivals
+    odds_to_one = None
+    if d == 1 and 1 in arrivals:
+        odds_to_one = sum(x % 2 for x, t in first.items() if t < arrivals[1])
+    return early, first, arrivals, odds_to_one
 
 
 def starts(k, sample):
@@ -58,6 +61,8 @@ def measure(k, d, sample=None):
     misses = 0
     permanent_by_divisibility = 0
     branches = 0
+    phase_classes = {"counted_by_later_visit": 0, "synchronous_with_permanent_count_gap": 0,
+                     "forever_opposite_cycle_phase": 0}
     observations = {target: [] for target in TARGETS}
     previous = None
     right = None
@@ -72,6 +77,17 @@ def measure(k, d, sample=None):
         permanent_by_divisibility += (n % d == 0) != ((n + 1) % d == 0)
         branches += ((5 in left[2] and 85 in right[2])
                      or (85 in left[2] and 5 in right[2]))
+        if left[3] is not None and right[3] is not None:
+            t, s = left[2][1], right[2][1]
+            if (t - s) % 2:
+                phase_classes["forever_opposite_cycle_phase"] += 1
+            else:
+                later = max(t, s)
+                left_count = left[3] + (later - t) // 2
+                right_count = right[3] + (later - s) // 2
+                key = ("counted_by_later_visit" if left_count == right_count
+                       else "synchronous_with_permanent_count_gap")
+                phase_classes[key] += 1
         for target, pairs in observations.items():
             if target in left[2] and target in right[2]:
                 pairs.append((left[2][target], right[2][target]))
@@ -94,7 +110,8 @@ def measure(k, d, sample=None):
     return {"d": d, "k": k, "sampling": "complete" if sample is None else "stratified",
             "pairs": (1 << k) if sample is None else sample, "survivors": survivors,
             "misses_by_12k": misses, "permanently_separated_by_divisibility": permanent_by_divisibility,
-            "opposite_visits_to_5_and_85": branches, "paired_target_visits": by_target}
+            "opposite_visits_to_5_and_85": branches, "paired_target_visits": by_target,
+            "paired_first_one_phase_classes": phase_classes if d == 1 else None}
 
 
 def main():

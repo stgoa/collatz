@@ -87,6 +87,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 281,
+        "synchronous_with_permanent_count_gap": 1163,
+        "forever_opposite_cycle_phase": 1164
       }
     },
     {
@@ -147,7 +152,8 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
-      }
+      },
+      "paired_first_one_phase_classes": null
     },
     {
       "d": 7,
@@ -231,7 +237,8 @@
           "both_early_with_separated_clocks": 1,
           "both_late_with_separated_clocks": 0
         }
-      }
+      },
+      "paired_first_one_phase_classes": null
     },
     {
       "d": 13,
@@ -303,7 +310,8 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
-      }
+      },
+      "paired_first_one_phase_classes": null
     },
     {
       "d": 61,
@@ -375,7 +383,8 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
-      }
+      },
+      "paired_first_one_phase_classes": null
     },
     {
       "d": 1,
@@ -459,6 +468,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 5151,
+        "synchronous_with_permanent_count_gap": 17217,
+        "forever_opposite_cycle_phase": 17760
       }
     },
     {
@@ -543,6 +557,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 432,
+        "synchronous_with_permanent_count_gap": 961,
+        "forever_opposite_cycle_phase": 930
       }
     },
     {
@@ -627,6 +646,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 522,
+        "synchronous_with_permanent_count_gap": 831,
+        "forever_opposite_cycle_phase": 807
       }
     },
     {
@@ -711,6 +735,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 522,
+        "synchronous_with_permanent_count_gap": 755,
+        "forever_opposite_cycle_phase": 644
       }
     },
     {
@@ -795,6 +824,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 300,
+        "synchronous_with_permanent_count_gap": 259,
+        "forever_opposite_cycle_phase": 253
       }
     },
     {
@@ -879,6 +913,11 @@
           "both_early_with_separated_clocks": 0,
           "both_late_with_separated_clocks": 0
         }
+      },
+      "paired_first_one_phase_classes": {
+        "counted_by_later_visit": 132,
+        "synchronous_with_permanent_count_gap": 80,
+        "forever_opposite_cycle_phase": 80
       }
     }
   ]
