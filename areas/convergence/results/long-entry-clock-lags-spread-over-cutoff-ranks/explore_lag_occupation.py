@@ -1,6 +1,5 @@
 """Literal first-entry lags at every cutoff rank in [k/16,k/8]."""
 
-from collections import Counter
 from hashlib import shake_256
 from math import isqrt
 from pathlib import Path
@@ -56,8 +55,8 @@ def summarize_seed(n, k, addition):
         return {"survived": False}
     t0, t1 = arrivals(left, low, high), arrivals(right, low, high)
     lags = [t1[m] - t0[m] for m in range(low, high + 1) if m in t0 and m in t1]
-    tlas = {m: t1[m] - t0[m] for m in t0.keys() & t1.keys()}
-    local = [tlas[m] for m in range(max(low, high - isqrt(k)), high + 1) if m in tlas]
+    lag_by_rank = {m: t1[m] - t0[m] for m in t0.keys() & t1.keys()}
+    local = [lag_by_rank[m] for m in range(max(low, high - isqrt(k)), high + 1) if m in lag_by_rank]
     # Radius floor(k^(3/16)), checked with integer powers.
     radius = round(k ** (3 / 16))
     while radius ** 16 > k**3:
@@ -79,14 +78,16 @@ def grouped(records):
     if not records:
         return {"pairs": 0}
 
-    def histogram(field):
-        return sorted([value, count] for value, count in Counter(r[field] for r in records).items())
+    def summary(field):
+        values = sorted(r[field] for r in records)
+        return {"min": values[0], "lower_median": values[(len(values) - 1) // 2],
+                "max": values[-1], "at_max": values.count(values[-1])}
 
     return {"pairs": len(records), "both_clocks_over_all_pairs": sum(r["both_clocks"] for r in records),
             "all_lags_present_and_zero": sum(r["all_lags_present_and_zero"] for r in records),
-            "different_lags_histogram": histogram("different_lags"),
-            "largest_exact_lag_count_histogram": histogram("largest_exact_lag_count"),
-            "largest_band_count_histogram": histogram("largest_band_count")}
+            "different_lags": summary("different_lags"),
+            "largest_exact_lag_count": summary("largest_exact_lag_count"),
+            "largest_band_count": summary("largest_band_count")}
 
 
 def run(k, addition, count):
