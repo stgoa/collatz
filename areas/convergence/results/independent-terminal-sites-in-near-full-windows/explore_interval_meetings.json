@@ -1,0 +1,844 @@
+{
+  "rows": [
+    {
+      "rank": 5,
+      "addition": 1,
+      "width": 8,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 32,
+        "max": 24,
+        "first_max_anchor": 48,
+        "sum": 438
+      },
+      "most_visited_site_count": {
+        "min": 6,
+        "first_min_anchor": 40,
+        "max": 8,
+        "first_max_anchor": 32,
+        "sum": 208
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 1,
+      "width": 16,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 28,
+        "first_min_anchor": 32,
+        "max": 80,
+        "first_max_anchor": 54,
+        "sum": 1742
+      },
+      "most_visited_site_count": {
+        "min": 12,
+        "first_min_anchor": 40,
+        "max": 14,
+        "first_max_anchor": 32,
+        "sum": 408
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 5,
+      "width": 8,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 26,
+        "first_min_anchor": 42,
+        "max": 46,
+        "first_max_anchor": 34,
+        "sum": 1270
+      },
+      "most_visited_site_count": {
+        "min": 3,
+        "first_min_anchor": 34,
+        "max": 6,
+        "first_max_anchor": 42,
+        "sum": 136
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 5,
+      "width": 16,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 142,
+        "first_min_anchor": 42,
+        "max": 178,
+        "first_max_anchor": 50,
+        "sum": 5212
+      },
+      "most_visited_site_count": {
+        "min": 7,
+        "first_min_anchor": 50,
+        "max": 10,
+        "first_max_anchor": 42,
+        "sum": 272
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 7,
+      "width": 8,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 14,
+        "first_min_anchor": 32,
+        "max": 24,
+        "first_max_anchor": 35,
+        "sum": 498
+      },
+      "most_visited_site_count": {
+        "min": 6,
+        "first_min_anchor": 35,
+        "max": 7,
+        "first_max_anchor": 32,
+        "sum": 219
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 7,
+      "width": 16,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 56,
+        "first_min_anchor": 32,
+        "max": 78,
+        "first_max_anchor": 34,
+        "sum": 2012
+      },
+      "most_visited_site_count": {
+        "min": 13,
+        "first_min_anchor": 34,
+        "max": 14,
+        "first_max_anchor": 32,
+        "sum": 438
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 13,
+      "width": 8,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 43,
+        "max": 38,
+        "first_max_anchor": 35,
+        "sum": 884
+      },
+      "most_visited_site_count": {
+        "min": 4,
+        "first_min_anchor": 35,
+        "max": 8,
+        "first_max_anchor": 43,
+        "sum": 180
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 13,
+      "width": 16,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 82,
+        "first_min_anchor": 43,
+        "max": 136,
+        "first_max_anchor": 50,
+        "sum": 3580
+      },
+      "most_visited_site_count": {
+        "min": 10,
+        "first_min_anchor": 50,
+        "max": 13,
+        "first_max_anchor": 43,
+        "sum": 365
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 61,
+      "width": 8,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 32,
+        "max": 20,
+        "first_max_anchor": 60,
+        "sum": 154
+      },
+      "most_visited_site_count": {
+        "min": 6,
+        "first_min_anchor": 60,
+        "max": 8,
+        "first_max_anchor": 32,
+        "sum": 239
+      }
+    },
+    {
+      "rank": 5,
+      "addition": 61,
+      "width": 16,
+      "anchors": 32,
+      "deadline": 60,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 32,
+        "max": 66,
+        "first_max_anchor": 60,
+        "sum": 796
+      },
+      "most_visited_site_count": {
+        "min": 12,
+        "first_min_anchor": 60,
+        "max": 16,
+        "first_max_anchor": 32,
+        "sum": 456
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 1,
+      "width": 64,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 256,
+        "max": 0,
+        "first_max_anchor": 256,
+        "sum": 0
+      },
+      "most_visited_site_count": {
+        "min": 64,
+        "first_min_anchor": 256,
+        "max": 64,
+        "first_max_anchor": 256,
+        "sum": 16384
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 1,
+      "width": 128,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 256,
+        "max": 0,
+        "first_max_anchor": 256,
+        "sum": 0
+      },
+      "most_visited_site_count": {
+        "min": 128,
+        "first_min_anchor": 256,
+        "max": 128,
+        "first_max_anchor": 256,
+        "sum": 32768
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 5,
+      "width": 64,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 2490,
+        "first_min_anchor": 261,
+        "max": 2998,
+        "first_max_anchor": 460,
+        "sum": 712890
+      },
+      "most_visited_site_count": {
+        "min": 28,
+        "first_min_anchor": 325,
+        "max": 37,
+        "first_max_anchor": 261,
+        "sum": 8185
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 5,
+      "width": 128,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 10732,
+        "first_min_anchor": 292,
+        "max": 11714,
+        "first_max_anchor": 488,
+        "sum": 2882374
+      },
+      "most_visited_site_count": {
+        "min": 58,
+        "first_min_anchor": 488,
+        "max": 68,
+        "first_max_anchor": 292,
+        "sum": 16126
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 7,
+      "width": 64,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 990,
+        "first_min_anchor": 256,
+        "max": 1080,
+        "first_max_anchor": 259,
+        "sum": 256770
+      },
+      "most_visited_site_count": {
+        "min": 54,
+        "first_min_anchor": 259,
+        "max": 55,
+        "first_max_anchor": 256,
+        "sum": 14043
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 7,
+      "width": 128,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 3960,
+        "first_min_anchor": 256,
+        "max": 4142,
+        "first_max_anchor": 258,
+        "sum": 1027228
+      },
+      "most_visited_site_count": {
+        "min": 109,
+        "first_min_anchor": 258,
+        "max": 110,
+        "first_max_anchor": 256,
+        "sum": 28086
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 13,
+      "width": 64,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 2616,
+        "first_min_anchor": 508,
+        "max": 2938,
+        "first_max_anchor": 380,
+        "sum": 725498
+      },
+      "most_visited_site_count": {
+        "min": 28,
+        "first_min_anchor": 273,
+        "max": 34,
+        "first_max_anchor": 408,
+        "sum": 7785
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 13,
+      "width": 128,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 11022,
+        "first_min_anchor": 438,
+        "max": 11658,
+        "first_max_anchor": 380,
+        "sum": 2907480
+      },
+      "most_visited_site_count": {
+        "min": 57,
+        "first_min_anchor": 282,
+        "max": 64,
+        "first_max_anchor": 344,
+        "sum": 15570
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 61,
+      "width": 64,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 250,
+        "first_min_anchor": 256,
+        "max": 818,
+        "first_max_anchor": 364,
+        "sum": 119646
+      },
+      "most_visited_site_count": {
+        "min": 57,
+        "first_min_anchor": 364,
+        "max": 62,
+        "first_max_anchor": 256,
+        "sum": 15394
+      }
+    },
+    {
+      "rank": 8,
+      "addition": 61,
+      "width": 128,
+      "anchors": 256,
+      "deadline": 96,
+      "ordered_misses": {
+        "min": 1480,
+        "first_min_anchor": 256,
+        "max": 2838,
+        "first_max_anchor": 361,
+        "sum": 501982
+      },
+      "most_visited_site_count": {
+        "min": 116,
+        "first_min_anchor": 361,
+        "max": 122,
+        "first_max_anchor": 256,
+        "sum": 30688
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 1,
+      "width": 256,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 1024,
+        "max": 0,
+        "first_max_anchor": 1024,
+        "sum": 0
+      },
+      "most_visited_site_count": {
+        "min": 256,
+        "first_min_anchor": 1024,
+        "max": 256,
+        "first_max_anchor": 1024,
+        "sum": 262144
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 1,
+      "width": 512,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 1024,
+        "max": 786,
+        "first_max_anchor": 2000,
+        "sum": 74148
+      },
+      "most_visited_site_count": {
+        "min": 511,
+        "first_min_anchor": 1952,
+        "max": 512,
+        "first_max_anchor": 1024,
+        "sum": 524192
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 5,
+      "width": 256,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 44564,
+        "first_min_anchor": 2018,
+        "max": 47984,
+        "first_max_anchor": 1736,
+        "sum": 47372256
+      },
+      "most_visited_site_count": {
+        "min": 110,
+        "first_min_anchor": 1735,
+        "max": 128,
+        "first_max_anchor": 1047,
+        "sum": 122455
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 5,
+      "width": 512,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 180794,
+        "first_min_anchor": 2047,
+        "max": 188176,
+        "first_max_anchor": 1705,
+        "sum": 189624080
+      },
+      "most_visited_site_count": {
+        "min": 231,
+        "first_min_anchor": 1624,
+        "max": 251,
+        "first_max_anchor": 2047,
+        "sum": 244907
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 7,
+      "width": 256,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 15840,
+        "first_min_anchor": 1024,
+        "max": 16206,
+        "first_max_anchor": 1026,
+        "sum": 16433904
+      },
+      "most_visited_site_count": {
+        "min": 219,
+        "first_min_anchor": 1026,
+        "max": 220,
+        "first_max_anchor": 1024,
+        "sum": 224696
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 7,
+      "width": 512,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 64094,
+        "first_min_anchor": 1024,
+        "max": 64824,
+        "first_max_anchor": 1029,
+        "sum": 65738836
+      },
+      "most_visited_site_count": {
+        "min": 438,
+        "first_min_anchor": 1029,
+        "max": 439,
+        "first_max_anchor": 1024,
+        "sum": 449390
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 13,
+      "width": 256,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 44116,
+        "first_min_anchor": 2034,
+        "max": 46878,
+        "first_max_anchor": 1517,
+        "sum": 46604896
+      },
+      "most_visited_site_count": {
+        "min": 113,
+        "first_min_anchor": 1517,
+        "max": 128,
+        "first_max_anchor": 1769,
+        "sum": 124383
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 13,
+      "width": 512,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 177922,
+        "first_min_anchor": 1775,
+        "max": 185406,
+        "first_max_anchor": 1270,
+        "sum": 186540416
+      },
+      "most_visited_site_count": {
+        "min": 235,
+        "first_min_anchor": 1260,
+        "max": 254,
+        "first_max_anchor": 1763,
+        "sum": 248759
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 61,
+      "width": 256,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 6390,
+        "first_min_anchor": 1264,
+        "max": 10898,
+        "first_max_anchor": 1758,
+        "sum": 8376518
+      },
+      "most_visited_site_count": {
+        "min": 233,
+        "first_min_anchor": 1758,
+        "max": 243,
+        "first_max_anchor": 1264,
+        "sum": 244824
+      }
+    },
+    {
+      "rank": 10,
+      "addition": 61,
+      "width": 512,
+      "anchors": 1024,
+      "deadline": 120,
+      "ordered_misses": {
+        "min": 28354,
+        "first_min_anchor": 2014,
+        "max": 38318,
+        "first_max_anchor": 1502,
+        "sum": 33659882
+      },
+      "most_visited_site_count": {
+        "min": 472,
+        "first_min_anchor": 1502,
+        "max": 482,
+        "first_max_anchor": 1063,
+        "sum": 489265
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 1,
+      "width": 1024,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 0,
+        "first_min_anchor": 4096,
+        "max": 4656,
+        "first_max_anchor": 6943,
+        "sum": 7527152
+      },
+      "most_visited_site_count": {
+        "min": 1020,
+        "first_min_anchor": 6400,
+        "max": 1024,
+        "first_max_anchor": 4096,
+        "sum": 4186016
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 1,
+      "width": 2048,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 248,
+        "first_min_anchor": 4096,
+        "max": 13914,
+        "first_max_anchor": 5950,
+        "sum": 35585684
+      },
+      "most_visited_site_count": {
+        "min": 2042,
+        "first_min_anchor": 5376,
+        "max": 2047,
+        "first_max_anchor": 4096,
+        "sum": 8370004
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 5,
+      "width": 1024,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 708380,
+        "first_min_anchor": 4998,
+        "max": 743504,
+        "first_max_anchor": 4564,
+        "sum": 2967277998
+      },
+      "most_visited_site_count": {
+        "min": 475,
+        "first_min_anchor": 4562,
+        "max": 517,
+        "first_max_anchor": 4991,
+        "sum": 2041498
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 5,
+      "width": 2048,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 2860858,
+        "first_min_anchor": 7081,
+        "max": 2933442,
+        "first_max_anchor": 4562,
+        "sum": 11862132786
+      },
+      "most_visited_site_count": {
+        "min": 976,
+        "first_min_anchor": 4560,
+        "max": 1020,
+        "first_max_anchor": 5696,
+        "sum": 4087812
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 7,
+      "width": 1024,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 256376,
+        "first_min_anchor": 4338,
+        "max": 262750,
+        "first_max_anchor": 8175,
+        "sum": 1060772510
+      },
+      "most_visited_site_count": {
+        "min": 873,
+        "first_min_anchor": 5487,
+        "max": 878,
+        "first_max_anchor": 4338,
+        "sum": 3586609
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 7,
+      "width": 2048,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 1030392,
+        "first_min_anchor": 6625,
+        "max": 1042434,
+        "first_max_anchor": 7230,
+        "sum": 4247519992
+      },
+      "most_visited_site_count": {
+        "min": 1748,
+        "first_min_anchor": 7826,
+        "max": 1753,
+        "first_max_anchor": 4341,
+        "sum": 7171154
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 13,
+      "width": 1024,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 714896,
+        "first_min_anchor": 4183,
+        "max": 740268,
+        "first_max_anchor": 6396,
+        "sum": 2979572290
+      },
+      "most_visited_site_count": {
+        "min": 476,
+        "first_min_anchor": 6071,
+        "max": 505,
+        "first_max_anchor": 4157,
+        "sum": 2015125
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 13,
+      "width": 2048,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 2876166,
+        "first_min_anchor": 4733,
+        "max": 2952136,
+        "first_max_anchor": 7823,
+        "sum": 11939004376
+      },
+      "most_visited_site_count": {
+        "min": 962,
+        "first_min_anchor": 7825,
+        "max": 1000,
+        "first_max_anchor": 4728,
+        "sum": 4019530
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 61,
+      "width": 1024,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 121882,
+        "first_min_anchor": 4576,
+        "max": 153838,
+        "first_max_anchor": 7116,
+        "sum": 558590556
+      },
+      "most_visited_site_count": {
+        "min": 937,
+        "first_min_anchor": 7108,
+        "max": 958,
+        "first_max_anchor": 4096,
+        "sum": 3888940
+      }
+    },
+    {
+      "rank": 12,
+      "addition": 61,
+      "width": 2048,
+      "anchors": 4096,
+      "deadline": 144,
+      "ordered_misses": {
+        "min": 505182,
+        "first_min_anchor": 5390,
+        "max": 586742,
+        "first_max_anchor": 7503,
+        "sum": 2245207612
+      },
+      "most_visited_site_count": {
+        "min": 1887,
+        "first_min_anchor": 7500,
+        "max": 1910,
+        "first_max_anchor": 5390,
+        "sum": 7773510
+      }
+    }
+  ]
+}
