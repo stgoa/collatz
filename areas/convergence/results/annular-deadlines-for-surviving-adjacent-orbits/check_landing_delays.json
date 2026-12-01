@@ -1,0 +1,149 @@
+{
+  "inclusive_seed_limit": 67108864,
+  "maximum_first_1": 592,
+  "maximum_first_8_over_seeds_at_least_9": 589,
+  "smallest_maximizing_seed": 63728127,
+  "last_strict_failures_for_k_at_least_16": {
+    "R=min(k,limit)": {
+      "1/4": {
+        "k": 351,
+        "site": 327,
+        "first_8": 88
+      },
+      "1/2": {
+        "k": 147,
+        "site": 129,
+        "first_8": 74
+      },
+      "1": {
+        "k": 67,
+        "site": 55,
+        "first_8": 68
+      },
+      "2": {
+        "k": 33,
+        "site": 27,
+        "first_8": 67
+      },
+      "3": null,
+      "6": null
+    },
+    "R=min(k^2,limit)": {
+      "1/4": {
+        "k": 1383,
+        "site": 1723519,
+        "first_8": 346
+      },
+      "1/2": {
+        "k": 549,
+        "site": 230631,
+        "first_8": 275
+      },
+      "1": {
+        "k": 200,
+        "site": 35655,
+        "first_8": 201
+      },
+      "2": {
+        "k": 80,
+        "site": 6171,
+        "first_8": 162
+      },
+      "3": {
+        "k": 37,
+        "site": 1161,
+        "first_8": 112
+      },
+      "6": null
+    }
+  },
+  "positive_witness": {
+    "k": 48,
+    "n": 440005771408603,
+    "radius": 48,
+    "landings": [
+      {
+        "site": 34,
+        "clock": 145
+      },
+      {
+        "site": 47,
+        "clock": 517
+      }
+    ],
+    "deadline": 576,
+    "first_meeting": {
+      "site": 20,
+      "clocks": [
+        149,
+        577
+      ]
+    }
+  },
+  "control_witnesses": {
+    "5": {
+      "k": 16,
+      "n": 65539,
+      "radius": 256,
+      "budget": 96,
+      "landings": [
+        {
+          "site": 149,
+          "clock": 50
+        },
+        {
+          "site": 245,
+          "clock": 16
+        }
+      ]
+    },
+    "7": {
+      "k": 16,
+      "n": 65540,
+      "radius": 256,
+      "budget": 96,
+      "landings": [
+        {
+          "site": 197,
+          "clock": 29
+        },
+        {
+          "site": 154,
+          "clock": 23
+        }
+      ]
+    },
+    "13": {
+      "k": 16,
+      "n": 65545,
+      "radius": 256,
+      "budget": 96,
+      "landings": [
+        {
+          "site": 244,
+          "clock": 16
+        },
+        {
+          "site": 247,
+          "clock": 16
+        }
+      ]
+    },
+    "61": {
+      "k": 16,
+      "n": 65574,
+      "radius": 256,
+      "budget": 96,
+      "landings": [
+        {
+          "site": 206,
+          "clock": 21
+        },
+        {
+          "site": 244,
+          "clock": 16
+        }
+      ]
+    }
+  }
+}
