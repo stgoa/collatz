@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**306 results, 32 attempts, 40 questions, 42 sources.**
+**307 results, 32 attempts, 40 questions, 42 sources.**
 
 ## Frontier: open questions
 
@@ -88,6 +88,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`delayed-release-cancellation`](areas/convergence/results/delayed-release-cancellation/README.md) | After an arbitrarily long isolation, two further negative sources cancel the three-source… | reviewed | reviewed | — |  |
 | [`depth-32-aggregate-exposure-obstruction`](areas/convergence/results/depth-32-aggregate-exposure-obstruction/README.md) | An exact inverse oracle finds a complete positive depth-32 exposed component of a require… | reviewed | reviewed | — |  |
 | [`depth-32-obstruction-infinite-family`](areas/convergence/results/depth-32-obstruction-infinite-family/README.md) | The complete depth-32 obstruction lifts to every cutoff N = 96 2^24 q with q = 1 mod 3^22 | reviewed | reviewed | — |  |
+| [`discounted-post-horizon-adjacent-mergers`](areas/convergence/results/discounted-post-horizon-adjacent-mergers/README.md) | A logarithmic mean for actual adjacent mergers after the binary horizon | written | written | `leen-2026-synchronization-rates` |  |
 | [`disjoint-annular-recursion`](areas/convergence/results/disjoint-annular-recursion/README.md) | Multiplying the cutoff by 64 adds a disjoint six-band annulus A_N to the right-aligned pa… | reviewed | reviewed | — |  |
 | [`divergent-orbit-itinerary-complexity`](areas/convergence/results/divergent-orbit-itinerary-complexity/README.md) | A nonrepeating odd-only orbit has valuation-itinerary complexity at least L/log2(3/2) asy… | reviewed | reviewed | — |  |
 | [`dyadic-cutoff-core-remainder`](areas/convergence/results/dyadic-cutoff-core-remainder/README.md) | At dyadic cutoffs N = 2^b the core remainder is 6-periodic in b, so the transfer error li… | reviewed | reviewed | — |  |
@@ -484,7 +485,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 4 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
-| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 1 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 2 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -728,6 +729,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-01: [`discounted-post-horizon-adjacent-mergers`](areas/convergence/results/discounted-post-horizon-adjacent-mergers/README.md) added (result)
 - 2026-11-30: [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) added (result)
 - 2026-11-30: [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) added (source)
 - 2026-11-23: [`few-mismatch-rotation-orders-sweep`](areas/cycles/results/few-mismatch-rotation-orders-sweep/README.md) added (result)
@@ -752,7 +754,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-08: [`balanced-third-period-integer-cycle-exclusion`](areas/cycles/results/balanced-third-period-integer-cycle-exclusion/README.md) added (result)
 - 2026-11-08: [`bounded-unequal-half-defect-exclusion`](areas/cycles/results/bounded-unequal-half-defect-exclusion/README.md) added (result)
 - 2026-11-08: [`closed-negative-prefix-mersenne-denominator-law`](areas/cycles/results/closed-negative-prefix-mersenne-denominator-law/README.md) added (result)
-- 2026-11-08: [`clustered-arc-three-order-inequality-obstruction`](areas/cycles/results/clustered-arc-three-order-inequality-obstruction/README.md) added (result)
 
 ## Contributors
 
@@ -760,10 +761,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.4% | 203 | 9 |
-| Claude side lane | 13.2% | 34 | 132 |
+| ChatGPT main lane | 53.3% | 203 | 9 |
+| Claude side lane | 13.1% | 34 | 132 |
 | Claude review lane | 7.6% | 0 | 126 |
-| Claude cycles lane | 6.5% | 29 | 0 |
+| Claude cycles lane | 6.4% | 29 | 0 |
 | Claude Lean lane | 4.9% | 3 | 69 |
 | Codex cycle research lane | 3.2% | 22 | 0 |
 | Claude PR1 lane | 1.9% | 6 | 9 |
@@ -777,6 +778,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex main research lane | 0.4% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
+| Codex research team | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
 | Codex formal research lane | 0.2% | 4 | 0 |
 | Codex directing research lane | 0.2% | 3 | 0 |
@@ -785,7 +787,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex research lane | 0.1% | 1 | 0 |
-| Codex research team | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
