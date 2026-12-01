@@ -17,7 +17,7 @@ created: 2026-12-01
 depends_on: [one-progression-tests-the-adjacent-meeting-rate, both-surviving-arms-reach-small-values, subdiffusive-windows-for-adjacent-meeting-deadlines]
 assumes: [leen-2026-synchronization-rates, leen-2026-late-synchronization, shaik-2026-polylogarithmic-descent, weaver-2026-first-landing-power-bounds]
 certificates: [check_record_drops.py]
-evidence: [check_record_drops.json]
+evidence: [check_record_drops.json, explore_chart_minima.py, explore_chart_minima.cpp, explore_chart_minima.json]
 tags: [convergence, shortcut, first-passage, adjacent-orbits, coalescence]
 ---
 
@@ -79,3 +79,21 @@ The [certificate](check_record_drops.py) replays w=7,906,648 at rank 22. Both ed
 At j=1,024 and R=64 the finite first-drop screen retains exactly 27, 31, 47 and 63, and the low-pair graph has no edges. At j=16,384 and R=256 both screens are empty. Taking H=6j, the single-site upper-exit screen U is empty in both cases, even though four first-drop candidates remain in the first. These are finite screens for low starts, without enumeration of the much larger shells at the indicated j.
 
 For each of 3x+5, 3x+7, 3x+13 and 3x+61 the certificate also proves two distinct starting values are each their own entire forward minimum yet belong to the same component. Following each orbit to its first repeated site certifies both minima and the exact independent-clock meeting. The positive-map probability inputs to (1)–(4) are specific to 3x+1. [Finite receipt](check_record_drops.json)
+
+## Complete progression check
+
+The optional [exploration](explore_chart_minima.py) scans **every** w≡88 mod 128 on the integer shells j=20,24,26,28 for each d=1,5,7,13,61, with R=j⁴. All maps use T_d(2v)=v, T_d(2v+1)=3v+(3+d)/2 on the same raw starts (w,w+1,w+2). The two outer states coincide at clock four for this residue on 3x+1; each control scan follows all three of its own actual paths.
+
+For each 12j double miss, classify each edge in this order. Distinct terminal cycles certify permanent separation. For a finite meeting, record a **late entry** if either first [1,R] visit is after 6j or absent. Otherwise record a **long descent** if either arm takes more than 2j additional steps after first entrance to reach its own global minimum. The remaining finite case has **different minima** reached within budget. Categories are retained as ordered left/right pairs.
+
+| d | Starts at j=28 | Both edges miss by j | Both miss by 12j | Both edges permanently separated |
+|---:|---:|---:|---:|---:|
+| 1 | 2,097,152 | 1,246,415 | 383 | 0 |
+| 5 | 2,097,152 | 2,097,152 | 1,211,775 | 1,211,599 |
+| 7 | 2,097,152 | 2,097,152 | 300,869 | 299,594 |
+| 13 | 2,097,152 | 2,097,152 | 1,135,302 | 1,134,986 |
+| 61 | 2,097,152 | 2,097,152 | 136,162 | 135,645 |
+
+At j=28 the positive map has 322 double misses with **late entry on both edges**, and 61 with **long descent on both edges**. All 383 eventually meet. The [complete receipt](explore_chart_minima.json) records the ordered categories and a first witness for each occupied cell, including control cases where just one edge is permanently separated.
+
+Run `python3 -O areas/convergence/results/late-chart-meetings-force-long-first-drops-or-distant-minima/explore_chart_minima.py` from the repository root. It builds the [C++17 scan](explore_chart_minima.cpp) in a temporary directory and regenerates the receipt. Every path must repeat a site before the step limit and every shortcut update must fit its checked integer arithmetic. The least site on the repeated cycle identifies the component, and the least site on the whole path identifies the individual forward minimum. The minimum, over all shared sites, of the larger of the two first-arrival clocks gives the true meeting deadline. The independent Python implementation replays every reported witness with unbounded integer arithmetic and recomputes every cell on the complete j=20 shell. These additional finite counts are exploration, outside the per-change certificate.
