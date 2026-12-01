@@ -1,0 +1,269 @@
+{
+  "sampling": "All anchors in [2^k,2^(k+1)), all ordered pairs of offsets from 0 through 2^u\u22121 with replacement; independent integer clocks. Top two classes sorted by multiplicity, then least offset. Controls count endpoint and class events only.",
+  "rows": [
+    {
+      "k": 12,
+      "u": 3,
+      "t": 7,
+      "increment": 1,
+      "anchors": 4096,
+      "ordered_pairs": 262144,
+      "different_endpoints": 185206,
+      "different_endpoints_from_top_two": 37044,
+      "outside_top_two_single_draws": 14016,
+      "outside_top_two_squared_numerators": 50112,
+      "three_different_early_labels": 883968,
+      "ordered_triples": 2097152,
+      "first_landings_from_time_k": [
+        {
+          "cutoff": 256,
+          "different_landings": 176762,
+          "different_landings_from_top_two": 35460
+        },
+        {
+          "cutoff": 64,
+          "different_landings": 161562,
+          "different_landings_from_top_two": 32552
+        },
+        {
+          "cutoff": 16,
+          "different_landings": 119368,
+          "different_landings_from_top_two": 23408
+        },
+        {
+          "cutoff": 8,
+          "different_landings": 75550,
+          "different_landings_from_top_two": 15268
+        },
+        {
+          "cutoff": 4,
+          "different_landings": 112,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 2,
+          "different_landings": 14,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 1,
+          "different_landings": 0,
+          "different_landings_from_top_two": 0
+        }
+      ]
+    },
+    {
+      "k": 15,
+      "u": 3,
+      "t": 9,
+      "increment": 1,
+      "anchors": 32768,
+      "ordered_pairs": 2097152,
+      "different_endpoints": 1433006,
+      "different_endpoints_from_top_two": 335832,
+      "outside_top_two_single_draws": 101312,
+      "outside_top_two_squared_numerators": 331840,
+      "three_different_early_labels": 6370560,
+      "ordered_triples": 16777216,
+      "first_landings_from_time_k": [
+        {
+          "cutoff": 256,
+          "different_landings": 1302110,
+          "different_landings_from_top_two": 306632
+        },
+        {
+          "cutoff": 64,
+          "different_landings": 1204800,
+          "different_landings_from_top_two": 282528
+        },
+        {
+          "cutoff": 16,
+          "different_landings": 899506,
+          "different_landings_from_top_two": 210346
+        },
+        {
+          "cutoff": 8,
+          "different_landings": 541948,
+          "different_landings_from_top_two": 126286
+        },
+        {
+          "cutoff": 4,
+          "different_landings": 112,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 2,
+          "different_landings": 14,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 1,
+          "different_landings": 0,
+          "different_landings_from_top_two": 0
+        }
+      ]
+    },
+    {
+      "k": 15,
+      "u": 3,
+      "t": 12,
+      "increment": 1,
+      "anchors": 32768,
+      "ordered_pairs": 2097152,
+      "different_endpoints": 1433006,
+      "different_endpoints_from_top_two": 393972,
+      "outside_top_two_single_draws": 90984,
+      "outside_top_two_squared_numerators": 276840,
+      "three_different_early_labels": 5655456,
+      "ordered_triples": 16777216,
+      "first_landings_from_time_k": [
+        {
+          "cutoff": 256,
+          "different_landings": 1302110,
+          "different_landings_from_top_two": 358634
+        },
+        {
+          "cutoff": 64,
+          "different_landings": 1204800,
+          "different_landings_from_top_two": 329464
+        },
+        {
+          "cutoff": 16,
+          "different_landings": 899506,
+          "different_landings_from_top_two": 244096
+        },
+        {
+          "cutoff": 8,
+          "different_landings": 541948,
+          "different_landings_from_top_two": 146010
+        },
+        {
+          "cutoff": 4,
+          "different_landings": 112,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 2,
+          "different_landings": 14,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 1,
+          "different_landings": 0,
+          "different_landings_from_top_two": 0
+        }
+      ]
+    },
+    {
+      "k": 15,
+      "u": 4,
+      "t": 12,
+      "increment": 1,
+      "anchors": 32768,
+      "ordered_pairs": 8388608,
+      "different_endpoints": 6643460,
+      "different_endpoints_from_top_two": 897302,
+      "outside_top_two_single_draws": 270488,
+      "outside_top_two_squared_numerators": 2295224,
+      "three_different_early_labels": 72292032,
+      "ordered_triples": 134217728,
+      "first_landings_from_time_k": [
+        {
+          "cutoff": 256,
+          "different_landings": 6048568,
+          "different_landings_from_top_two": 816744
+        },
+        {
+          "cutoff": 64,
+          "different_landings": 5593046,
+          "different_landings_from_top_two": 738360
+        },
+        {
+          "cutoff": 16,
+          "different_landings": 4175000,
+          "different_landings_from_top_two": 547902
+        },
+        {
+          "cutoff": 8,
+          "different_landings": 2522754,
+          "different_landings_from_top_two": 329220
+        },
+        {
+          "cutoff": 4,
+          "different_landings": 480,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 2,
+          "different_landings": 30,
+          "different_landings_from_top_two": 0
+        },
+        {
+          "cutoff": 1,
+          "different_landings": 0,
+          "different_landings_from_top_two": 0
+        }
+      ]
+    },
+    {
+      "k": 11,
+      "u": 3,
+      "t": 8,
+      "increment": 5,
+      "anchors": 2048,
+      "ordered_pairs": 131072,
+      "different_endpoints": 110362,
+      "different_endpoints_from_top_two": 8896,
+      "outside_top_two_single_draws": 10328,
+      "outside_top_two_squared_numerators": 53048,
+      "three_different_early_labels": 617280,
+      "ordered_triples": 1048576,
+      "first_landings_from_time_k": []
+    },
+    {
+      "k": 11,
+      "u": 3,
+      "t": 8,
+      "increment": 7,
+      "anchors": 2048,
+      "ordered_pairs": 131072,
+      "different_endpoints": 113246,
+      "different_endpoints_from_top_two": 5408,
+      "outside_top_two_single_draws": 11632,
+      "outside_top_two_squared_numerators": 66512,
+      "three_different_early_labels": 664512,
+      "ordered_triples": 1048576,
+      "first_landings_from_time_k": []
+    },
+    {
+      "k": 11,
+      "u": 3,
+      "t": 8,
+      "increment": 13,
+      "anchors": 2048,
+      "ordered_pairs": 131072,
+      "different_endpoints": 114688,
+      "different_endpoints_from_top_two": 4096,
+      "outside_top_two_single_draws": 12288,
+      "outside_top_two_squared_numerators": 73728,
+      "three_different_early_labels": 688128,
+      "ordered_triples": 1048576,
+      "first_landings_from_time_k": []
+    },
+    {
+      "k": 11,
+      "u": 3,
+      "t": 8,
+      "increment": 61,
+      "anchors": 2048,
+      "ordered_pairs": 131072,
+      "different_endpoints": 114688,
+      "different_endpoints_from_top_two": 4096,
+      "outside_top_two_single_draws": 12288,
+      "outside_top_two_squared_numerators": 73728,
+      "three_different_early_labels": 688128,
+      "ordered_triples": 1048576,
+      "first_landings_from_time_k": []
+    }
+  ]
+}
