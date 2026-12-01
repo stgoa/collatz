@@ -1,0 +1,96 @@
+{
+  "map": "positive 3x+1 shortcut",
+  "large_shells": [
+    {
+      "rank": 64,
+      "extra_clocks": 1,
+      "free_bits": 10,
+      "height_cut": 11,
+      "offset_cut": 1500,
+      "state_limit": 240,
+      "number_of_terminal_states": 240,
+      "low_height_charge": 65,
+      "rescue_numerator_lower": 4403656169414843,
+      "survivor_denominator_upper": 9494931614912799152,
+      "shell_size": 18446744073709551616
+    },
+    {
+      "rank": 64,
+      "extra_clocks": 5,
+      "free_bits": 11,
+      "height_cut": 14,
+      "offset_cut": 8000,
+      "state_limit": 260,
+      "number_of_terminal_states": 260,
+      "low_height_charge": 43745,
+      "rescue_numerator_lower": 53369173343207779,
+      "survivor_denominator_upper": 9479115609229365804,
+      "shell_size": 18446744073709551616
+    },
+    {
+      "rank": 128,
+      "extra_clocks": 1,
+      "free_bits": 10,
+      "height_cut": 11,
+      "offset_cut": 1500,
+      "state_limit": 240,
+      "number_of_terminal_states": 240,
+      "low_height_charge": 129,
+      "rescue_numerator_lower": 20449549086753231493857909919440848,
+      "survivor_denominator_upper": 161572598154832299710128959347588798975,
+      "shell_size": 340282366920938463463374607431768211456
+    },
+    {
+      "rank": 128,
+      "extra_clocks": 5,
+      "free_bits": 11,
+      "height_cut": 14,
+      "offset_cut": 8000,
+      "state_limit": 260,
+      "number_of_terminal_states": 260,
+      "low_height_charge": 349633,
+      "rescue_numerator_lower": 393311837942623126870784104356665150,
+      "survivor_denominator_upper": 158162562770786632668332823226544278410,
+      "shell_size": 340282366920938463463374607431768211456
+    },
+    {
+      "rank": 256,
+      "extra_clocks": 1,
+      "free_bits": 10,
+      "height_cut": 11,
+      "offset_cut": 1500,
+      "state_limit": 240,
+      "number_of_terminal_states": 240,
+      "low_height_charge": 257,
+      "rescue_numerator_lower": 435468741965742483559537302583939484465098386514425782311404921966824522,
+      "survivor_denominator_upper": 53251960444935323077869318514637705845978917600264100716212969851915126863655,
+      "shell_size": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+    },
+    {
+      "rank": 256,
+      "extra_clocks": 5,
+      "free_bits": 11,
+      "height_cut": 14,
+      "offset_cut": 8000,
+      "state_limit": 260,
+      "number_of_terminal_states": 260,
+      "low_height_charge": 2796417,
+      "rescue_numerator_lower": 23305183161592289925361515930953405013298793511987839160988136439729739038,
+      "survivor_denominator_upper": 50415952054793064352477799935553332278528207035773487116922227121271784460101,
+      "shell_size": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+    }
+  ],
+  "small_shell_bound": {
+    "rank": 16,
+    "extra_clocks": 1,
+    "free_bits": 10,
+    "height_cut": 8,
+    "offset_cut": 200,
+    "state_limit": 200,
+    "number_of_terminal_states": 24,
+    "low_height_charge": 17,
+    "rescue_numerator_lower": 76,
+    "survivor_denominator_upper": 40295,
+    "shell_size": 65536
+  }
+}

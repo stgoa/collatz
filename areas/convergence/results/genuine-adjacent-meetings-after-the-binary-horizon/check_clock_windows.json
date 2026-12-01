@@ -1,0 +1,42 @@
+{
+  "modulus": 4096,
+  "affine_slopes": 1024,
+  "first_counted_merger_residues": [
+    210,
+    562,
+    566,
+    1020,
+    1540,
+    1878,
+    1924,
+    1996,
+    2006,
+    2030,
+    2148,
+    2156,
+    2158,
+    2534,
+    2988,
+    3598,
+    4030
+  ],
+  "maximum_circular_gap": 1850,
+  "minimum_half_window_count": 1,
+  "live_return_lengths_and_base_roots": [
+    [
+      6,
+      28
+    ],
+    [
+      7,
+      60
+    ]
+  ],
+  "cycle_period_limit": 256,
+  "verified_below": 8192,
+  "maximum_core_depth": 165,
+  "literal_rank_16": {
+    "survivors": 40295,
+    "next_clock_counted_rescues": 317
+  }
+}
