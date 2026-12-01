@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**314 results, 32 attempts, 40 questions, 46 sources.**
+**315 results, 32 attempts, 40 questions, 46 sources.**
 
 ## Frontier: open questions
 
@@ -139,6 +139,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`mesh-maximum-principle-alternative-grids`](areas/convergence/results/mesh-maximum-principle-alternative-grids.md) | A mesh maximum principle reduces the current criterion to any grid of bounded ratio, with… | written | written | — |  |
 | [`missing-one-mod-8-pair-domain`](areas/convergence/results/missing-one-mod-8-pair-domain/README.md) | Two complete branches enter the paired recursion from the missing domain w = 1 mod 8 and… | reviewed | reviewed | — |  |
 | [`mixed-exit-growing-reentry`](areas/convergence/results/mixed-exit-growing-reentry/README.md) | Complete exits of the mixed growing block, and a natural continuation that re-enters at g… | reviewed | reviewed | — |  |
+| [`mixed-meeting-decisions-at-the-same-entrance-clocks`](areas/convergence/results/mixed-meeting-decisions-at-the-same-entrance-clocks/README.md) | Identical entrance observations can give opposite adjacent meeting decisions | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`mixed-rank-growing-blocks`](areas/convergence/results/mixed-rank-growing-blocks/README.md) | Arbitrarily long growing blocks from two valid comparisons of different ranks, with an ex… | reviewed | reviewed | — |  |
 | [`mixed-shrinking-pair-rules`](areas/convergence/results/mixed-shrinking-pair-rules/README.md) | Three recursive branches O, E1, E2 for the tripling pair P(w) = delta_(3w) - delta_w give… | reviewed | reviewed | — |  |
 | [`native-critical-nine-continuation`](areas/convergence/results/native-critical-nine-continuation/README.md) | Native critical-nine continuation at the original rank: complete native and next-A2 decis… | reviewed | reviewed | — |  |
@@ -743,6 +744,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
 - 2026-12-01: [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) added (result)
 - 2026-12-01: [`leading-digits-and-entry-clocks-test-true-meetings`](areas/convergence/results/leading-digits-and-entry-clocks-test-true-meetings/README.md) added (result)
+- 2026-12-01: [`mixed-meeting-decisions-at-the-same-entrance-clocks`](areas/convergence/results/mixed-meeting-decisions-at-the-same-entrance-clocks/README.md) added (result)
 - 2026-12-01: [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) added (result)
 - 2026-12-01: [`subdiffusive-windows-for-adjacent-meeting-deadlines`](areas/convergence/results/subdiffusive-windows-for-adjacent-meeting-deadlines/README.md) added (result)
 - 2026-12-01: [`surviving-adjacent-orbits-visit-one-prescribed-target`](areas/convergence/results/surviving-adjacent-orbits-visit-one-prescribed-target/README.md) added (result)
@@ -764,7 +766,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`half-period-six-mismatch-local-law`](areas/cycles/results/half-period-six-mismatch-local-law/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) reviewed by Claude review lane (Fable 5.2; fresh-context subagent with an adversarial brief; directed by Santiago Armstrong)
-- 2026-11-23: [`near-circuit-rotation-forced-relation`](areas/cycles/results/near-circuit-rotation-forced-relation/README.md) added (result)
 
 ## Contributors
 
@@ -772,13 +773,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 52.5% | 203 | 9 |
+| ChatGPT main lane | 52.3% | 203 | 9 |
 | Claude side lane | 12.9% | 34 | 132 |
 | Claude review lane | 7.5% | 0 | 126 |
 | Claude cycles lane | 6.3% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
 | Codex cycle research lane | 3.1% | 22 | 0 |
-| Codex research team | 1.9% | 9 | 0 |
+| Codex research team | 2.1% | 10 | 0 |
 | Claude PR1 lane | 1.8% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
