@@ -1,0 +1,75 @@
+---
+id: subdiffusive-windows-for-adjacent-meeting-deadlines
+kind: result
+title: Few surviving adjacent orbits first meet in a short window around a late deadline
+status: written
+claim: >
+  For positive shortcut 3x+1 on the complete dyadic shell of rank k, condition on
+  the adjacent paths being disjoint through k on independent clocks. For fixed
+  c above the typical first-landing coefficient and 0≤β<1/2, the probability
+  their least common deadline lies within k^β of ck is O(k^(−δ)) for some δ>0.
+  The same holds with either common lower clock 0 or k. If a positive fraction
+  of misses through 12k meet within a further k^β steps, the conditional miss
+  probability has a power upper bound.
+authors:
+  - Codex research team (GPT-6, directed by Santiago Armstrong)
+depends_on: [both-surviving-arms-reach-small-values, one-surviving-arm-reaches-small-values]
+assumes: [leen-2026-brownian-collatz-orbits, weaver-2026-first-landing-power-bounds]
+created: 2026-12-01
+tags: [adjacent-orbits, first-passage, coalescence, conditioning, shortcut]
+---
+
+# Few surviving adjacent orbits first meet in a short window around a late deadline
+
+## Statement
+
+Use the positive shortcut map `T(2x)=x`, `T(2x+1)=3x+2`. Draw `n` uniformly from `[2^k,2^(k+1))∩ℕ`. For `l=0` or `l=k`, let `M_l` be the least integer `t` for which some `l≤i,j≤t` satisfy `T^i(n)=T^j(n+1)`. Put `M_l=∞` if there is no such time. Write `A={M_0>k}` and `γ=2 ln(2)/ln(4/3)`.
+
+Fix `c>γ`, `0≤β<1/2`, and `B₀>0`. For some `δ>0` and all sufficiently large `k`,
+
+    P(|M_l−ck|≤B₀ k^β | A) = O(k^(−δ)),                 l∈{0,k}.       (1)
+
+In particular, write `F={M_k>12k}` and on `F` let `Δ=M_k−12k`, possibly infinite. If for some such `β,B₀` a fixed positive fraction of `F` has `Δ≤B₀ k^β` in every sufficiently large shell with `P(F)>0`, then both `P(F|A)` and `P(M_0>12k|A)` are `O(k^(−δ))`. A uniform conditional bound on the square-root moment of `min(Δ,3 floor(k/7)+1)` given `F` suffices.
+
+## Proof
+
+**Spreading a single-arm clock.** Fix a polynomial cutoff `R=floor(k^ε)` with `ε>0`. Let `λ(v)` be the first shortcut clock at or below `R`, with landing `y(v)`. A failed crossing gives no finite clock. For any `J` prescribed functions `f_j` on the integers in `[1,R]` with values in `ℤ∪{∞}`, and any interval `I` of `h` integer clocks, the ordinary shell mass of
+
+    λ(v)+f_j(y(v)) ∈ I for some j
+
+is `O_D(J(h+1)/sqrt(k)+k^(−D))` for every fixed `D>0`, uniformly in the functions and the interval. This allows each possible terminal state to carry a different additional time.
+
+To see this, split by the initial halving count `e=v₂(v)`. Discarding `e>k/2` costs exponentially little. The odd part `v′=v/2^e` is uniform among odd integers in `[Y,2Y)`, where `Y=2^(k−e)`. Put `α=1001/1000`, `x=Y^(1/α)`, and `L=ln x`, comparable to `k`. For large `k` we have `R<x`. Let `j` be the first Syracuse clock at or below `x`, and `P` its odd landing. A finite crossing of `R` entails such an odd landing since any even crossing value is followed by halvings to its odd part.
+
+Apply Leen's *Joint relative passage* theorem for arbitrary bounded tests of `(j,P)`. Its nonnegative comparison kernel uses indices `j=ln(Y/x)/ln(4/3)+O(L^(4/5))` and `s=floor(L^(4/5))`, so `j−s` is comparable to `k`. Each mixing index `m` prescribes a landing `P_m` and a weight `w_m`, with `Σ_m w_m=H_x(1)=O(1)`. For each `j,m` the kernel is bounded by a constant times `w_m` times a single atom of a sum of `j−s` independent positive geometric variables of mean two. The largest atom is `O(k^(−1/2))` by the negative-binomial formula and Stirling's bounds. The theorem bounds the actual test mass by a constant times its kernel sum plus `O_D(L^(−D))`. In particular, successful passages outside the displayed `j` range cost `O_D(k^(−D))`, and any test allowing at most `b` clocks for each `P` costs `O_D(b/sqrt(k)+k^(−D))`. [Leen's theorem, kernel and source intervals](../../../../sources/leen-2026-brownian-collatz-orbits.md)
+
+Let `U` be the shortcut clock to this odd landing from `v′`. If `S` is the odd Syracuse map, multiplication of the odd-step identities gives
+
+    U = j log₂3 + log₂(v′/P) + Σ_(i<j) log₂(1+1/(3 S^i(v′)))
+      = j log₂3 + log₂(Y/P) + O(1).
+
+Indeed `v′/Y∈[1,2)`, all preceding odd inputs exceed `x`, and the retained `j` are `O(k)`. When `P>R`, the path from `P` determines the additional time to the first `R`-crossing and its value. When `P≤R`, that crossing already occurred in the final halving run to `P`. It was at time `U−a` from `v′` and at state `2^aP`, where `a=floor(log₂(R/P))`. Thus at fixed `e` each time under test is `e+U` plus a function of `P` alone. Membership in `I` allows `O(J(h+1))` possible values of `j` per `P`, proving the stated single-arm estimate. For `v=n+1` the shift of one shell endpoint adds at most `2^(−k)`.
+
+The same test given `A` has probability `O_D((J(h+1)/sqrt(k)+k^(−D))^η)+O(exp(−c₁k))` for each arm separately, where `η>0` is the two-probe exponent. Evaluate the test from the time-`k` state with `k` added to its clock. Its event differs from the original one only if the arm reached `R` before `k`. This has exponentially small ordinary mass, also after division by `P(A)≍k^(−1/2)`: outside a binomial prefix exception the count through each `i≤k` exceeds `i/2−a₀k`, and `T^i(v)≥v 3^(o_i)/2^i` is exponentially large for small fixed `a₀>0`. Apply the two-probe marginal estimate to this actual future test. [Both single-arm conditional laws](../both-surviving-arms-reach-small-values/README.md)
+
+**Locating the common point.** Choose `0<ε<1/2−β` and a second cutoff `H=floor(k^b)` with `b` large and fixed. Write `τ_i,λ_i` for the first `H,R` crossings of the two arms and `y_i` for their `R`-landings. With conditional exceptional mass `O(k^(−δ₀))` for some `δ₀>0`, all four clocks are between `k` and `γk+O(sqrt(k log k))`, and `0≤λ_i−τ_i≤C log k`. For the latter estimate traverse the squared thresholds from `R` to `H` in descending order. The certified crossing times sum to `O(log H)`, and charging their failures at the original first landings gives ordinary error `O(exp(C sqrt(log R)) R^(−g)+H log H·2^(−k))` for fixed `g>0`. Both crossings occur after `k` off the same high-prefix exception, so this gap can also be tested from the specified time-`k` state and transferred under `A`. [Timed first entrances](../both-surviving-arms-reach-small-values/README.md) · [Certified stages and their ordinary exceptional mass](../one-surviving-arm-reaches-small-values/README.md)
+
+We give the required part of the two-cutoff rectangle argument explicitly. Choose a fixed `K>c+1` and form `Z={T^j(y):1≤y≤R, 0≤j≤Kk}`. It has `O(Rk)` elements. A pre-`H` state at any `i≤Kk` can equal a given `z∈Z` only if, for some odd count `o≤i`,
+
+    z = v 3^o 2^(−i) exp(E),               0≤E≤Kk/(3H).
+
+For fixed `z,i,o` the eligible initial seeds occupy an interval of length `O(2^k k/H)` if it meets either shell. Sum over the two arms, all `z,i,o` and divide by `P(A)` to obtain conditional error `O(sqrt(k) R k³(k/H+2^(−k)))`, a negative power after increasing `b`. Hence the pre-`H` traces avoid `Z` on the good event. If `M_l` lies in the claimed band, a minimizing witness has one clock at `M_l`, strictly later than both `R`-landings since `c>γ`. Its state belongs to `Z`. The other arm must already have crossed `H`. Advancing both clocks by at most `C log k` puts both past their `R`-landings. The least deadline when both small landings are required therefore lies between `M_l` and `M_l+C log k`, since `λ_i≥k≥l`.
+
+**Counting candidate clocks.** From two fixed landing sites any independent-clock contact is dominated by one of at most two contact pairs: both clock coordinates of a dominating pair are at most those of the original contact. For nonperiodic common futures the two paths share one ray with a first common point. The same applies when a common point occurs before reaching a shared cycle. If the two paths first meet on a cycle, only their two cycle entrance vertices can be undominated. Along either arc between them both first-arrival indices increase together. Disjoint paths give no candidates.
+
+The minimum deadline after the two landings is thus the minimum, over these candidates `(a,b′)`, of `max(λ₀+a,λ₁+b′)`. If this deadline is finite, it equals a candidate time on a single arm. For each fixed opposite starting site `z≤R`, prescribe the at most two candidate times from an arm as functions of its own landing `y`, padding absent candidates with infinity. Allowing all `z` costs at most `2R` functions. No independence of the two actual landing sites is used. Apply the single-arm estimate to both arms with `J=2R` and `h=O(k^β+log k)`. Together with the discarded events this gives
+
+    O(k^(−δ₀) + (R(k^β+log k)/sqrt(k))^η) = O(k^(−δ))
+
+for some `δ>0`, proving (1).
+
+**The excess implication.** Every meeting by `k` advances into `[k,2k]²`, hence `F⊆A`. The band estimate at `c=12`, `l=k` bounds `P(F and Δ≤B₀ k^β | A)`. Dividing by the stated lower fraction proves the miss estimate, since a miss on `[0,12k]²` also misses on `[k,12k]²`. If the conditional square-root moment is bounded by `C`, choose a fixed integer `B₀>4C²`. Once the cap exceeds `B₀`, Markov's inequality leaves at least half the misses with `Δ≤B₀`. This proves the moment consequence with `β=0`.
+
+## Remarks
+
+The result bounds finite meetings inside a band shorter than the square-root scale. The frequency of much later finite meetings, the permanently disjoint pairs, and the median excess of genuine misses remain open. The controls `3x+D`, `D=5,7,13,61`, have their own component separations and need their own passage law; (1) is proved for `3x+1`. Novelty undetermined.
