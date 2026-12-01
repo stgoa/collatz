@@ -1,0 +1,284 @@
+{
+  "scope": "all reported first contacts must occur by 12k, including both independent clock endpoints",
+  "uncounted_first": "a minimizing pair of arrivals differs in clock or accumulated odd-input count",
+  "finite_cutoff": "H=k^2; illustrative and not asserted to equal the proof cutoff",
+  "early_late": "first common deadline at least ceil(sqrt(k)) below or above floor(4.81884*k)",
+  "quantiles": "10th, 50th, 90th empirical quantiles at floor((count-1)*p); empty if no data",
+  "rows": [
+    {
+      "k": 12,
+      "d": 1,
+      "pairs": 4096,
+      "sampling": "complete",
+      "survivors": 2620,
+      "misses_by_12k": 5,
+      "uncounted_first_meetings_by_12k": 2334,
+      "uncounted_first_meetings_early_late": [
+        810,
+        1309
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        4,
+        17,
+        63
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 2327,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        39
+      ]
+    },
+    {
+      "k": 12,
+      "d": 5,
+      "pairs": 4096,
+      "sampling": "complete",
+      "survivors": 4096,
+      "misses_by_12k": 3122,
+      "uncounted_first_meetings_by_12k": 974,
+      "uncounted_first_meetings_early_late": [
+        756,
+        131
+      ],
+      "missing_at_least_one_k_squared_landing": 5,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        1,
+        13,
+        31
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 70,
+      "later_first_one_minus_meeting_quantiles": [
+        6,
+        8,
+        20
+      ]
+    },
+    {
+      "k": 12,
+      "d": 7,
+      "pairs": 4096,
+      "sampling": "complete",
+      "survivors": 4096,
+      "misses_by_12k": 1177,
+      "uncounted_first_meetings_by_12k": 2919,
+      "uncounted_first_meetings_early_late": [
+        1981,
+        602
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        2,
+        12,
+        25
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 1897,
+      "later_first_one_minus_meeting_quantiles": [
+        5,
+        11,
+        19
+      ]
+    },
+    {
+      "k": 12,
+      "d": 13,
+      "pairs": 4096,
+      "sampling": "complete",
+      "survivors": 4094,
+      "misses_by_12k": 2995,
+      "uncounted_first_meetings_by_12k": 1099,
+      "uncounted_first_meetings_early_late": [
+        974,
+        71
+      ],
+      "missing_at_least_one_k_squared_landing": 12,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        2,
+        11,
+        17
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 877,
+      "later_first_one_minus_meeting_quantiles": [
+        6,
+        6,
+        17
+      ]
+    },
+    {
+      "k": 12,
+      "d": 61,
+      "pairs": 4096,
+      "sampling": "complete",
+      "survivors": 4078,
+      "misses_by_12k": 534,
+      "uncounted_first_meetings_by_12k": 3544,
+      "uncounted_first_meetings_early_late": [
+        1559,
+        1619
+      ],
+      "missing_at_least_one_k_squared_landing": 9,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        1,
+        18,
+        56
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 3501,
+      "later_first_one_minus_meeting_quantiles": [
+        12,
+        24,
+        47
+      ]
+    },
+    {
+      "k": 16,
+      "d": 1,
+      "pairs": 65536,
+      "sampling": "complete",
+      "survivors": 40295,
+      "misses_by_12k": 72,
+      "uncounted_first_meetings_by_12k": 35071,
+      "uncounted_first_meetings_early_late": [
+        13155,
+        19187
+      ],
+      "missing_at_least_one_k_squared_landing": 3,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        6,
+        20,
+        65
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 34977,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        46
+      ]
+    },
+    {
+      "k": 32,
+      "d": 1,
+      "pairs": 4096,
+      "sampling": "stratified",
+      "survivors": 2325,
+      "misses_by_12k": 2,
+      "uncounted_first_meetings_by_12k": 1891,
+      "uncounted_first_meetings_early_late": [
+        602,
+        1088
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        9,
+        28,
+        73
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 1891,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        55
+      ]
+    },
+    {
+      "k": 64,
+      "d": 1,
+      "pairs": 4096,
+      "sampling": "stratified",
+      "survivors": 2160,
+      "misses_by_12k": 0,
+      "uncounted_first_meetings_by_12k": 1638,
+      "uncounted_first_meetings_early_late": [
+        438,
+        1025
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        14,
+        36,
+        83
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 1638,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        49
+      ]
+    },
+    {
+      "k": 96,
+      "d": 1,
+      "pairs": 4096,
+      "sampling": "stratified",
+      "survivors": 1921,
+      "misses_by_12k": 0,
+      "uncounted_first_meetings_by_12k": 1399,
+      "uncounted_first_meetings_early_late": [
+        378,
+        878
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        17,
+        39,
+        86
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 1399,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        55
+      ]
+    },
+    {
+      "k": 256,
+      "d": 1,
+      "pairs": 2048,
+      "sampling": "stratified",
+      "survivors": 812,
+      "misses_by_12k": 0,
+      "uncounted_first_meetings_by_12k": 512,
+      "uncounted_first_meetings_early_late": [
+        103,
+        364
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        27,
+        54,
+        102
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 512,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        39
+      ]
+    },
+    {
+      "k": 1024,
+      "d": 1,
+      "pairs": 1024,
+      "sampling": "stratified",
+      "survivors": 292,
+      "misses_by_12k": 0,
+      "uncounted_first_meetings_by_12k": 160,
+      "uncounted_first_meetings_early_late": [
+        29,
+        116
+      ],
+      "missing_at_least_one_k_squared_landing": 0,
+      "meeting_minus_later_k_squared_entrance_quantiles": [
+        39,
+        74,
+        128
+      ],
+      "both_visited_one_by_12k_among_uncounted_first": 160,
+      "later_first_one_minus_meeting_quantiles": [
+        3,
+        6,
+        60
+      ]
+    }
+  ]
+}
