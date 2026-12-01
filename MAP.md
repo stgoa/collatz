@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**314 results, 32 attempts, 40 questions, 46 sources.**
+**315 results, 32 attempts, 40 questions, 46 sources.**
 
 ## Frontier: open questions
 
@@ -79,6 +79,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`class-wise-obligation-equivalence`](areas/convergence/results/class-wise-obligation-equivalence.md) | The five-ray packet obligation splits class by class into "no nontrivial cycles" and "no… | reviewed | reviewed | — |  |
 | [`common-critical-rank-basis`](areas/convergence/results/common-critical-rank-basis/README.md) | Keeping both critical pair types lets sigma rules and rho rules share one strict rank aft… | reviewed | reviewed | — |  |
 | [`complementary-run-bridges`](areas/convergence/results/complementary-run-bridges/README.md) | Complete run-block bridges on the complementary family certify about 55.28% of its leadin… | reviewed | reviewed | — |  |
+| [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) | Adjacent first landings remain far from independent after conditioning | written | written | `shaik-2026-polylogarithmic-descent` |  |
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
 | [`critical-image-rank-composition`](areas/convergence/results/critical-image-rank-composition/README.md) | The critical-image rank rho(w) = nu(3w) bounds every formal request and composes strict-r… | reviewed | reviewed | — |  |
 | [`critical-nine-elimination`](areas/convergence/results/critical-nine-elimination/README.md) | Complete critical-nine elimination leaves the W5 tripling pairs as the only sufficient pa… | reviewed | reviewed | — |  |
@@ -506,7 +507,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 0 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
-| [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 2 |
+| [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 3 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
@@ -748,6 +749,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`surviving-adjacent-orbits-visit-one-prescribed-target`](areas/convergence/results/surviving-adjacent-orbits-visit-one-prescribed-target/README.md) added (result)
 - 2026-12-01: [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) added (source)
 - 2026-12-01: [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) added (source)
+- 2026-11-30: [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) added (result)
 - 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
 - 2026-11-30: [`local-reversal-of-adjacent-meeting-failures`](areas/convergence/results/local-reversal-of-adjacent-meeting-failures.md) added (result)
 - 2026-11-30: [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) added (result)
@@ -764,7 +766,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`half-period-six-mismatch-local-law`](areas/cycles/results/half-period-six-mismatch-local-law/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) reviewed by Claude review lane (Fable 5.2; fresh-context subagent with an adversarial brief; directed by Santiago Armstrong)
-- 2026-11-23: [`near-circuit-rotation-forced-relation`](areas/cycles/results/near-circuit-rotation-forced-relation/README.md) added (result)
 
 ## Contributors
 
@@ -772,14 +773,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 52.5% | 203 | 9 |
+| ChatGPT main lane | 52.4% | 203 | 9 |
 | Claude side lane | 12.9% | 34 | 132 |
 | Claude review lane | 7.5% | 0 | 126 |
 | Claude cycles lane | 6.3% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
 | Codex cycle research lane | 3.1% | 22 | 0 |
+| Codex research team | 1.9% | 10 | 0 |
 | Claude PR1 lane | 1.8% | 6 | 9 |
-| Codex research team | 1.8% | 9 | 0 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 1.0% | 5 | 0 |
