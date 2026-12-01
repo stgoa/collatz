@@ -57,6 +57,12 @@ Each positive N≤6^K has at most `exp(O(K/log(K+2)))` divisors. Indeed primes a
 
 odd denominators b≤H permit **any numerator** to give such a witness. This is `H^o(1)` for `K=o(log H log log H)`, in particular for K proportional to k. There are then at most `H^(1+o(1))` eligible reduced roots. Counted contacts satisfy the identity in (2) for every denominator.
 
+Even a longer deadline `K≤(ln H)^A`, for fixed A>1, gives a conditional probability at most `H^(−1/A+o(1))` for any uncounted witness given A_k. To see this, fix `1−1/A<σ<1`. Each candidate N≤6^K has O(K) distinct prime factors. Its number of divisors up to H is at most
+
+    H^σ ∏_{p|N}(1−p^(−σ))^(−1) ≤ H^σ exp(O_σ(K^(1−σ))) = H^(σ+o(1)).
+
+The logarithm of the product is bounded by a constant times the sum of `p^(−σ)` over these primes, in turn bounded by summing over the first O(K) positive integers. The union over candidate N and powers of three costs only a power of log H. Each remaining denominator admits at most H input numerators. Divide by the `Θ(H²/√k)` survivor count proved below, then let σ decrease to `1−1/A`.
+
 ## Why the rational model reproduces the early binary law
 
 For `q=2^s≥H`, first allow all representations with `1≤m,b≤B≤H` and odd b. Let F(r) count those with `m≡br mod q`, and put `L=ceil(B/2)`. In additive Fourier expansion of the congruence the zero mode is BL/q. At mode `1≤h<q`, the normalized m-sum has absolute value at most `C/min(h,q−h)` by the geometric-series formula. The b-sum is a progression of L terms with step two. Averaged in r its absolute value is bounded by
