@@ -92,6 +92,18 @@
           123,
           128
         ]
+      },
+      "first_8_unresolved": {
+        "records": 12,
+        "meet_by_6k": 11,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 16,
+          "median_lower": 70,
+          "max": 173
+        }
       }
     },
     {
@@ -162,7 +174,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 64,
@@ -232,7 +245,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 64,
@@ -302,7 +316,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 64,
@@ -372,7 +387,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 256,
@@ -480,6 +496,18 @@
           744,
           750
         ]
+      },
+      "first_8_unresolved": {
+        "records": 6,
+        "meet_by_6k": 6,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 54,
+          "median_lower": 138,
+          "max": 200
+        }
       }
     },
     {
@@ -562,7 +590,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 256,
@@ -644,7 +673,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 256,
@@ -726,7 +756,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 256,
@@ -808,7 +839,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 1024,
@@ -944,6 +976,18 @@
           2381,
           2361
         ]
+      },
+      "first_8_unresolved": {
+        "records": 5,
+        "meet_by_6k": 5,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 127,
+          "median_lower": 452,
+          "max": 612
+        }
       }
     },
     {
@@ -1050,7 +1094,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 1024,
@@ -1156,7 +1201,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 1024,
@@ -1262,7 +1308,8 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     },
     {
       "rank": 1024,
@@ -1368,7 +1415,57 @@
         }
       ],
       "last_entrance_to_one_permanent_count_gap": null,
-      "first_positive_witness": null
+      "first_positive_witness": null,
+      "first_8_unresolved": null
     }
-  ]
+  ],
+  "focused_first_8": {
+    "rank": 64,
+    "addition": 1,
+    "sample": 4096,
+    "deadline": 384,
+    "survivors": 2100,
+    "first_8_unresolved": {
+      "records": 125,
+      "meet_by_6k": 102,
+      "both_85_by_6k": 0,
+      "separated_85_with_permanent_count_gap": 0,
+      "example": null,
+      "meeting_wait_for_resolved_records": {
+        "min": 5,
+        "median_lower": 70,
+        "max": 200
+      }
+    }
+  },
+  "target_witness": {
+    "rank": 64,
+    "search_index": 191705,
+    "n": "24252407856950679195",
+    "first_small_clocks": [
+      315,
+      231
+    ],
+    "first_85_clocks": [
+      310,
+      226
+    ],
+    "first_one_clocks": [
+      318,
+      234
+    ],
+    "U": 231,
+    "both_values_at_U": [
+      9206699324,
+      8
+    ],
+    "M": 302,
+    "minimizing_sites": [
+      803
+    ],
+    "odd_counts_at_later_first_one": [
+      160,
+      149
+    ]
+  }
 }

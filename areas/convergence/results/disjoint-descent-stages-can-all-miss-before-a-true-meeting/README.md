@@ -10,7 +10,10 @@ claim: >
   reach 1 within O(log k) steps of their own last polynomial entrance and
   synchronize by 6k. The sum of the conditional meeting probabilities in
   the successive stages given failure so far stays bounded, even within
-  the population that truly meets by 6k.
+  the population that truly meets by 6k. A positive fraction is still
+  unresolved when the first arm enters at 8. On those records joint
+  visits to 5 are impossible, while a positive fraction first meets a
+  square-root number of clocks later.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
@@ -71,11 +74,31 @@ For the final clocks, the absolute $b_0$ can be chosen large enough to apply the
 
 This population belongs to $\{M\le6k\}$. Its probability stays at least $c$ under either law in the statement. The product $\prod_{i<m}(1-h_i)$ equals the probability all tests fail and hence is at least $c$. Taking logarithms proves the sum bound with no independence assumption. The same population is contained in the intersection of all stage failures and the final quick visits to 1. Dividing by the probability of those failures gives the last conditional lower bound.
 
+## A genuinely unresolved pair at the first small entrance
+
+Let $U$ be the earlier of the two first entrances to $[1,8]$, using infinity when both fail. Select arm 0 on an equal-time tie. Define $C$ by $k\le U\le6k$, entrance site 8 on the selected arm, and $M>U$. This event is observable from the two original paths through the common clock $U$. In particular it retains only pairs that still have no genuine contact by then.
+
+There are constants $p,c_1,c_2>0$ such that $P_A(C)\ge p$ on every sufficiently large rank. Given $A$ and $C$, the probability that both paths ever visit 5 is exactly zero. Yet with conditional probability at least $p$,
+$$
+ U+c_1\sqrt k<M\le U+c_2\sqrt k
+$$
+and the paths synchronize at 1 by $6k$. Thus on these genuinely unresolved records, a target with a positive rescue probability under $P_A$ can already be excluded. The positive result concerns the actual first meeting at independent clocks.
+
+To prove this, apply the prescribed-target theorem at 85 in the early band, with the first visits of equal parity and separated by at least $\sqrt k$. The path from 85 is $85,128,64,32,16,8,4,2,1$. A path visiting 85 cannot ever visit 5: the future of 5 misses 85 and the future of 85 misses 5. The other possible first entrances to $[1,8]$ are 5, 6 and 7, all of which subsequently visit 5. Therefore each selected arm first enters at 8 exactly three steps before its first visit to 1. Write $f_a$ for those first-1 clocks, eight beyond the respective first-85 clocks. Their gap is between $\sqrt k$ and a fixed multiple of $\sqrt k$, and their parity agrees. At the later first 1 the paths also have a permanent count difference: the first-1 product argument in the prescribed-target result gives its magnitude as $(\log_3 2-1/2)|f_1-f_0|+O(\log k)$. Its error uses the harmonic sum over the distinct states preceding a first visit to 1. A previous counted meeting would have persisted.
+
+Repeat the fixed-small-cutoff comparison in the proof above with the positive mass of this 85 population. On a retained fixed positive fraction, $f_a$ lies within $C'\log k$ after the corresponding first $H$ entrance. At a minimizing contact before both first visits to 1, both remaining times to 1 are identical. At least one witness clock has passed its own $H$ entrance by the two-logarithm argument, so that common remaining time is at most $C'\log k$. If a minimizing contact occurs at or after either first 1, its value is 1 or 2; the first 2 on either path is one step before its first 1. In all cases
+$$
+ \max_a f_a-C'\log k-1\le M\le\max_a f_a .
+$$
+Since $U=\min_a f_a-3$, the claimed positive population is in $C$ and has its first genuine contact in the stated window. Dividing its $P_A$-mass by $P_A(C)\le1$ proves the conditional lower bound. For *every* history in $C$, the winning arm cannot have seen 5 before its first small entrance and cannot see 5 on the forward orbit of 8. This proves the zero conditional probability without using the selected 85 population for that last assertion.
+
 ## Scope and evidence
 
 The result concerns actual independent-clock contacts between first entrances. It allows a positive chance of a later rescue at a single low cutoff. It gives no upper rate for the remaining true misses through $12k$ and assumes no global convergence.
 
 The [exploration](explore_stage_contacts.py) records first entrances, cross-stage contacts, and counts of never-counted pairs whose two arms synchronize at 1 by $6k$. Its finite cutoffs are specified directly because the analytic exponent $B_D$ has no numerical value here. At rank 1,024 there were 65 genuine early survivors among 256 stratified starts. All 65 met by 6,144. With cutoff ranks 512, 256, 128, 64, 32 and 16, 32 pairs still had disjoint full prefixes through the stage intervals. All 17 pairs certified to synchronize at 1 by the deadline with a permanent count difference were among these 32. Their individual first-1 clocks were 27 to 181 steps beyond the respective last entrances. The script also computes the four positive additive controls $d=5,7,13,61$, where opposite divisibility by $d$ forces permanent separation. [Finite stage records](explore_stage_contacts.json)
+
+In a separate rank-64 sample of 4,096 stratified starts, 2,100 were genuine early survivors. Of these, 125 were still unresolved when the first arm entered at 8. Among those 125, 102 met by clock 384, and none had both visited 85 by then. A targeted search produced a separate exact example, $n=24252407856950679195$. At clock 231 the two states were 9,206,699,324 and 8. The first genuine meeting had deadline 302 at site 803. The first visits to 85 occurred at clocks 310 and 226, and the first visits to 1 at 318 and 234. At clock 318 both states were 1, with odd counts 160 and 149. The exploration replays this witness separately from the sample.
 
 ## History
 
