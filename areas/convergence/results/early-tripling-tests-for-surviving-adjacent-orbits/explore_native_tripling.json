@@ -1,0 +1,2448 @@
+{
+  "clock": "Positive shortcut T(x)=x/2 or (3x+d)/2. The two clocks range independently from zero through their inclusive budget. Raw cycles continue.",
+  "ordinary_definition": "Each U in the whole indicated upper shell is counted once; lower=ceil(U/3), digit=3*lower-U. Graded counts add one to the upper arm.",
+  "ordinary_single_digit": [
+    {
+      "rank": 8,
+      "addend": 1,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          85,
+          85,
+          76,
+          76,
+          0,
+          0
+        ],
+        [
+          85,
+          85,
+          71,
+          71,
+          0,
+          0
+        ],
+        [
+          86,
+          86,
+          77,
+          77,
+          0,
+          0
+        ]
+      ],
+      "totals": [
+        256,
+        256,
+        224,
+        224,
+        0,
+        0
+      ],
+      "first_10rank_miss": null,
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": [
+        0,
+        0
+      ]
+    },
+    {
+      "rank": 10,
+      "addend": 1,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          341,
+          341,
+          285,
+          285,
+          4,
+          0
+        ],
+        [
+          341,
+          341,
+          274,
+          274,
+          1,
+          0
+        ],
+        [
+          342,
+          342,
+          301,
+          301,
+          2,
+          0
+        ]
+      ],
+      "totals": [
+        1024,
+        1024,
+        860,
+        860,
+        7,
+        0
+      ],
+      "first_10rank_miss": {
+        "upper": 1071,
+        "lower": 357,
+        "digit": 0,
+        "first_contact_through_12rank": {
+          "left_clock": 17,
+          "right_clock": 101,
+          "value": 20
+        }
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": [
+        2,
+        1
+      ]
+    },
+    {
+      "rank": 12,
+      "addend": 1,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          1365,
+          1365,
+          1109,
+          1109,
+          8,
+          0
+        ],
+        [
+          1365,
+          1365,
+          1074,
+          1074,
+          5,
+          0
+        ],
+        [
+          1366,
+          1366,
+          1171,
+          1171,
+          5,
+          0
+        ]
+      ],
+      "totals": [
+        4096,
+        4096,
+        3354,
+        3354,
+        18,
+        0
+      ],
+      "first_10rank_miss": {
+        "upper": 4233,
+        "lower": 1411,
+        "digit": 0,
+        "first_contact_through_12rank": {
+          "left_clock": 19,
+          "right_clock": 122,
+          "value": 20
+        }
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": [
+        5,
+        5
+      ]
+    },
+    {
+      "rank": 14,
+      "addend": 1,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          5461,
+          5461,
+          4324,
+          4324,
+          36,
+          0
+        ],
+        [
+          5461,
+          5461,
+          4234,
+          4234,
+          37,
+          0
+        ],
+        [
+          5462,
+          5462,
+          4586,
+          4586,
+          31,
+          0
+        ]
+      ],
+      "totals": [
+        16384,
+        16384,
+        13144,
+        13144,
+        104,
+        0
+      ],
+      "first_10rank_miss": {
+        "upper": 16623,
+        "lower": 5541,
+        "digit": 0,
+        "first_contact_through_12rank": {
+          "left_clock": 40,
+          "right_clock": 143,
+          "value": 20
+        }
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": [
+        38,
+        37
+      ]
+    },
+    {
+      "rank": 16,
+      "addend": 1,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          21845,
+          21845,
+          16980,
+          16980,
+          127,
+          0
+        ],
+        [
+          21845,
+          20480,
+          16673,
+          16673,
+          128,
+          0
+        ],
+        [
+          21846,
+          21846,
+          17979,
+          17979,
+          139,
+          0
+        ]
+      ],
+      "totals": [
+        65536,
+        64171,
+        51632,
+        51632,
+        394,
+        0
+      ],
+      "first_10rank_miss": {
+        "upper": 65839,
+        "lower": 21947,
+        "digit": 2,
+        "first_contact_through_12rank": {
+          "left_clock": 34,
+          "right_clock": 164,
+          "value": 20
+        }
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": [
+        148,
+        128
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 5,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          85,
+          85,
+          75,
+          70,
+          36,
+          0
+        ],
+        [
+          85,
+          85,
+          85,
+          84,
+          62,
+          34
+        ],
+        [
+          86,
+          86,
+          86,
+          84,
+          66,
+          34
+        ]
+      ],
+      "totals": [
+        256,
+        256,
+        246,
+        238,
+        164,
+        68
+      ],
+      "first_10rank_miss": {
+        "upper": 256,
+        "lower": 86,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 10,
+      "addend": 5,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          341,
+          341,
+          284,
+          279,
+          140,
+          0
+        ],
+        [
+          341,
+          341,
+          341,
+          341,
+          261,
+          137
+        ],
+        [
+          342,
+          342,
+          342,
+          337,
+          265,
+          136
+        ]
+      ],
+      "totals": [
+        1024,
+        1024,
+        967,
+        957,
+        666,
+        273
+      ],
+      "first_10rank_miss": {
+        "upper": 1024,
+        "lower": 342,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 12,
+      "addend": 5,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          1365,
+          1365,
+          1107,
+          1102,
+          534,
+          0
+        ],
+        [
+          1365,
+          1365,
+          1365,
+          1365,
+          1054,
+          546
+        ],
+        [
+          1366,
+          1366,
+          1366,
+          1366,
+          1061,
+          546
+        ]
+      ],
+      "totals": [
+        4096,
+        4096,
+        3838,
+        3833,
+        2649,
+        1092
+      ],
+      "first_10rank_miss": {
+        "upper": 4096,
+        "lower": 1366,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 8,
+      "addend": 7,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          85,
+          85,
+          75,
+          70,
+          0,
+          0
+        ],
+        [
+          85,
+          85,
+          85,
+          76,
+          24,
+          24
+        ],
+        [
+          86,
+          86,
+          86,
+          84,
+          25,
+          25
+        ]
+      ],
+      "totals": [
+        256,
+        256,
+        246,
+        230,
+        49,
+        49
+      ],
+      "first_10rank_miss": {
+        "upper": 259,
+        "lower": 87,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 10,
+      "addend": 7,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          341,
+          341,
+          287,
+          282,
+          0,
+          0
+        ],
+        [
+          341,
+          341,
+          341,
+          336,
+          97,
+          97
+        ],
+        [
+          342,
+          342,
+          342,
+          334,
+          98,
+          98
+        ]
+      ],
+      "totals": [
+        1024,
+        1024,
+        970,
+        952,
+        195,
+        195
+      ],
+      "first_10rank_miss": {
+        "upper": 1027,
+        "lower": 343,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 12,
+      "addend": 7,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          1365,
+          1365,
+          1108,
+          1103,
+          3,
+          0
+        ],
+        [
+          1365,
+          1365,
+          1365,
+          1363,
+          391,
+          390
+        ],
+        [
+          1366,
+          1366,
+          1366,
+          1363,
+          393,
+          390
+        ]
+      ],
+      "totals": [
+        4096,
+        4096,
+        3839,
+        3829,
+        787,
+        780
+      ],
+      "first_10rank_miss": {
+        "upper": 4102,
+        "lower": 1368,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 8,
+      "addend": 13,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          85,
+          85,
+          76,
+          61,
+          28,
+          0
+        ],
+        [
+          85,
+          85,
+          85,
+          83,
+          63,
+          14
+        ],
+        [
+          86,
+          86,
+          86,
+          81,
+          60,
+          13
+        ]
+      ],
+      "totals": [
+        256,
+        256,
+        247,
+        225,
+        151,
+        27
+      ],
+      "first_10rank_miss": {
+        "upper": 259,
+        "lower": 87,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 10,
+      "addend": 13,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          341,
+          341,
+          288,
+          260,
+          104,
+          0
+        ],
+        [
+          341,
+          341,
+          341,
+          340,
+          254,
+          52
+        ],
+        [
+          342,
+          342,
+          342,
+          341,
+          258,
+          53
+        ]
+      ],
+      "totals": [
+        1024,
+        1024,
+        971,
+        941,
+        616,
+        105
+      ],
+      "first_10rank_miss": {
+        "upper": 1024,
+        "lower": 342,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 12,
+      "addend": 13,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          1365,
+          1365,
+          1109,
+          1079,
+          457,
+          0
+        ],
+        [
+          1365,
+          1365,
+          1365,
+          1365,
+          1007,
+          210
+        ],
+        [
+          1366,
+          1366,
+          1366,
+          1363,
+          981,
+          210
+        ]
+      ],
+      "totals": [
+        4096,
+        4096,
+        3840,
+        3807,
+        2445,
+        420
+      ],
+      "first_10rank_miss": {
+        "upper": 4099,
+        "lower": 1367,
+        "digit": 2,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 8,
+      "addend": 61,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          85,
+          85,
+          76,
+          75,
+          4,
+          0
+        ],
+        [
+          85,
+          85,
+          85,
+          78,
+          7,
+          3
+        ],
+        [
+          86,
+          86,
+          86,
+          82,
+          6,
+          2
+        ]
+      ],
+      "totals": [
+        256,
+        256,
+        247,
+        235,
+        17,
+        5
+      ],
+      "first_10rank_miss": {
+        "upper": 293,
+        "lower": 98,
+        "digit": 1,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 10,
+      "addend": 61,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          341,
+          341,
+          288,
+          283,
+          28,
+          0
+        ],
+        [
+          341,
+          341,
+          341,
+          337,
+          47,
+          12
+        ],
+        [
+          342,
+          342,
+          342,
+          334,
+          45,
+          11
+        ]
+      ],
+      "totals": [
+        1024,
+        1024,
+        971,
+        954,
+        120,
+        23
+      ],
+      "first_10rank_miss": {
+        "upper": 1037,
+        "lower": 346,
+        "digit": 1,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    },
+    {
+      "rank": 12,
+      "addend": 61,
+      "columns": [
+        "starts",
+        "graded_distinct_at_quarter",
+        "graded_distinct_at_rank",
+        "genuinely_disjoint_at_rank",
+        "genuinely_disjoint_at_10rank",
+        "opposite_control_label"
+      ],
+      "rows_by_deleted_digit": [
+        [
+          1365,
+          1365,
+          1110,
+          1102,
+          108,
+          0
+        ],
+        [
+          1365,
+          1365,
+          1365,
+          1353,
+          181,
+          45
+        ],
+        [
+          1366,
+          1366,
+          1366,
+          1354,
+          192,
+          44
+        ]
+      ],
+      "totals": [
+        4096,
+        4096,
+        3841,
+        3809,
+        481,
+        89
+      ],
+      "first_10rank_miss": {
+        "upper": 4148,
+        "lower": 1383,
+        "digit": 1,
+        "first_contact_through_12rank": null
+      },
+      "positive_digit_one_odd_left_parent_misses_at_10rank_and_one_later": null
+    }
+  ],
+  "joint_edge_definition": "For every v in I_(k-1) the bits (L,R,C) mark disjoint inclusive shortcut traces for (2v,2v+1) by 12k, (2v+1,2v+2) by 12k, and (v,v+1) by 12k-1. The two clocks vary independently. Each double miss supplies two raw missed edges in I_k. Probability entries are exact [numerator,denominator].",
+  "joint_edge_complete_shells": [
+    {
+      "rank": 10,
+      "addend": 1,
+      "starts": 512,
+      "histogram": {
+        "000": 512,
+        "001": 0,
+        "010": 0,
+        "011": 0,
+        "100": 0,
+        "101": 0,
+        "110": 0,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        0,
+        0
+      ],
+      "first_xor_exception": null,
+      "xor_exceptions": 0,
+      "first_double_miss": null,
+      "observed_double_miss_probability": [
+        0,
+        512
+      ],
+      "product_of_marginal_probabilities": [
+        0,
+        262144
+      ],
+      "observed_minus_product": [
+        0,
+        262144
+      ],
+      "share_of_raw_missed_edges_from_double_misses": null
+    },
+    {
+      "rank": 12,
+      "addend": 1,
+      "starts": 2048,
+      "histogram": {
+        "000": 2044,
+        "001": 0,
+        "010": 1,
+        "011": 1,
+        "100": 1,
+        "101": 0,
+        "110": 1,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        2,
+        3
+      ],
+      "first_xor_exception": {
+        "v": 3085,
+        "bits": "100"
+      },
+      "xor_exceptions": 2,
+      "first_double_miss": {
+        "v": 3981,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        1,
+        2048
+      ],
+      "product_of_marginal_probabilities": [
+        6,
+        4194304
+      ],
+      "observed_minus_product": [
+        2042,
+        4194304
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        2,
+        5
+      ]
+    },
+    {
+      "rank": 14,
+      "addend": 1,
+      "starts": 8192,
+      "histogram": {
+        "000": 8184,
+        "001": 0,
+        "010": 1,
+        "011": 1,
+        "100": 0,
+        "101": 0,
+        "110": 6,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        6,
+        8
+      ],
+      "first_xor_exception": {
+        "v": 13311,
+        "bits": "010"
+      },
+      "xor_exceptions": 1,
+      "first_double_miss": {
+        "v": 8823,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        6,
+        8192
+      ],
+      "product_of_marginal_probabilities": [
+        48,
+        67108864
+      ],
+      "observed_minus_product": [
+        49104,
+        67108864
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        12,
+        14
+      ]
+    },
+    {
+      "rank": 16,
+      "addend": 1,
+      "starts": 32768,
+      "histogram": {
+        "000": 32718,
+        "001": 1,
+        "010": 2,
+        "011": 20,
+        "100": 4,
+        "101": 0,
+        "110": 23,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        27,
+        45
+      ],
+      "first_xor_exception": {
+        "v": 40112,
+        "bits": "010"
+      },
+      "xor_exceptions": 7,
+      "first_double_miss": {
+        "v": 37395,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        23,
+        32768
+      ],
+      "product_of_marginal_probabilities": [
+        1215,
+        1073741824
+      ],
+      "observed_minus_product": [
+        752449,
+        1073741824
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        46,
+        72
+      ]
+    },
+    {
+      "rank": 18,
+      "addend": 1,
+      "starts": 131072,
+      "histogram": {
+        "000": 130935,
+        "001": 1,
+        "010": 15,
+        "011": 26,
+        "100": 24,
+        "101": 0,
+        "110": 71,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        95,
+        112
+      ],
+      "first_xor_exception": {
+        "v": 135135,
+        "bits": "100"
+      },
+      "xor_exceptions": 40,
+      "first_double_miss": {
+        "v": 131551,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        71,
+        131072
+      ],
+      "product_of_marginal_probabilities": [
+        10640,
+        17179869184
+      ],
+      "observed_minus_product": [
+        9295472,
+        17179869184
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        142,
+        207
+      ]
+    },
+    {
+      "rank": 20,
+      "addend": 1,
+      "starts": 524288,
+      "histogram": {
+        "000": 523829,
+        "001": 19,
+        "010": 43,
+        "011": 120,
+        "100": 42,
+        "101": 16,
+        "110": 219,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        277,
+        382
+      ],
+      "first_xor_exception": {
+        "v": 526207,
+        "bits": "001"
+      },
+      "xor_exceptions": 104,
+      "first_double_miss": {
+        "v": 526143,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        219,
+        524288
+      ],
+      "product_of_marginal_probabilities": [
+        105814,
+        274877906944
+      ],
+      "observed_minus_product": [
+        114713258,
+        274877906944
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        438,
+        659
+      ]
+    },
+    {
+      "rank": 10,
+      "addend": 5,
+      "starts": 512,
+      "histogram": {
+        "000": 39,
+        "001": 0,
+        "010": 0,
+        "011": 80,
+        "100": 0,
+        "101": 75,
+        "110": 75,
+        "111": 243
+      },
+      "left_and_right_marginal_counts": [
+        393,
+        398
+      ],
+      "first_xor_exception": {
+        "v": 512,
+        "bits": "111"
+      },
+      "xor_exceptions": 243,
+      "first_double_miss": {
+        "v": 512,
+        "bits": "111"
+      },
+      "observed_double_miss_probability": [
+        318,
+        512
+      ],
+      "product_of_marginal_probabilities": [
+        156414,
+        262144
+      ],
+      "observed_minus_product": [
+        6402,
+        262144
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        636,
+        791
+      ]
+    },
+    {
+      "rank": 10,
+      "addend": 7,
+      "starts": 512,
+      "histogram": {
+        "000": 293,
+        "001": 0,
+        "010": 0,
+        "011": 73,
+        "100": 0,
+        "101": 73,
+        "110": 73,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        146,
+        146
+      ],
+      "first_xor_exception": null,
+      "xor_exceptions": 0,
+      "first_double_miss": {
+        "v": 514,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        73,
+        512
+      ],
+      "product_of_marginal_probabilities": [
+        21316,
+        262144
+      ],
+      "observed_minus_product": [
+        16060,
+        262144
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        146,
+        292
+      ]
+    },
+    {
+      "rank": 10,
+      "addend": 13,
+      "starts": 512,
+      "histogram": {
+        "000": 48,
+        "001": 0,
+        "010": 0,
+        "011": 85,
+        "100": 0,
+        "101": 83,
+        "110": 93,
+        "111": 203
+      },
+      "left_and_right_marginal_counts": [
+        379,
+        381
+      ],
+      "first_xor_exception": {
+        "v": 513,
+        "bits": "111"
+      },
+      "xor_exceptions": 203,
+      "first_double_miss": {
+        "v": 513,
+        "bits": "111"
+      },
+      "observed_double_miss_probability": [
+        296,
+        512
+      ],
+      "product_of_marginal_probabilities": [
+        144399,
+        262144
+      ],
+      "observed_minus_product": [
+        7153,
+        262144
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        592,
+        760
+      ]
+    },
+    {
+      "rank": 10,
+      "addend": 61,
+      "starts": 512,
+      "histogram": {
+        "000": 413,
+        "001": 0,
+        "010": 0,
+        "011": 32,
+        "100": 0,
+        "101": 32,
+        "110": 35,
+        "111": 0
+      },
+      "left_and_right_marginal_counts": [
+        67,
+        67
+      ],
+      "first_xor_exception": null,
+      "xor_exceptions": 0,
+      "first_double_miss": {
+        "v": 518,
+        "bits": "110"
+      },
+      "observed_double_miss_probability": [
+        35,
+        512
+      ],
+      "product_of_marginal_probabilities": [
+        4489,
+        262144
+      ],
+      "observed_minus_product": [
+        13431,
+        262144
+      ],
+      "share_of_raw_missed_edges_from_double_misses": [
+        70,
+        134
+      ]
+    }
+  ],
+  "ladder_definition": "Positive 3x+1 only. n=2^nu m, w_i=2^i m+1. The graded starts are m (grade 0) and T^i(w_i) (grade ceil(i/2)), all advanced s=floor(k/8) further steps. Rung i has upper 3*floor(n/2^(nu-i+1))+2, lower ceil(upper/3), rank j=floor(log2 upper), and deadline 11j. The original adjacent deadline is 12k.",
+  "binary_complete_shells": [
+    {
+      "rank": 10,
+      "early_clock": 1,
+      "cohorts": {
+        "even": {
+          "starts": 512,
+          "graded_nonmerger_through_k": 252,
+          "genuine_survivors_through_k": 252,
+          "survivors_with_two_early_classes": 0,
+          "misses_12k": 0,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        },
+        "odd_direct": {
+          "starts": 512,
+          "graded_nonmerger_through_k": 421,
+          "genuine_survivors_through_k": 421,
+          "survivors_with_two_early_classes": 421,
+          "misses_12k": 0,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        }
+      },
+      "graded_class_counts_among_misses": {},
+      "first_examples_by_type": {}
+    },
+    {
+      "rank": 12,
+      "early_clock": 1,
+      "cohorts": {
+        "even": {
+          "starts": 2048,
+          "graded_nonmerger_through_k": 981,
+          "genuine_survivors_through_k": 981,
+          "survivors_with_two_early_classes": 0,
+          "misses_12k": 2,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 1,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 1,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        },
+        "odd_direct": {
+          "starts": 2048,
+          "graded_nonmerger_through_k": 1639,
+          "genuine_survivors_through_k": 1639,
+          "survivors_with_two_early_classes": 1639,
+          "misses_12k": 3,
+          "misses_with_two_early_classes": 3,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 3,
+          "two_class_covered_crossings": 3,
+          "two_class_late_rungs": 3,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 3
+        }
+      },
+      "graded_class_counts_among_misses": {
+        "2": 3,
+        "3": 2
+      },
+      "first_examples_by_type": {
+        "even_more_classes": {
+          "n": "6170",
+          "rank": 12,
+          "valuation": 1,
+          "odd_part": "3085",
+          "early_clock": 1,
+          "prealigned_vertices": [
+            "3085",
+            "3086",
+            "6171"
+          ],
+          "aligned_values": [
+            "3085",
+            "3086",
+            "9257"
+          ],
+          "early_graded_labels": [
+            [
+              "4628",
+              1
+            ],
+            [
+              "1543",
+              0
+            ],
+            [
+              "13886",
+              2
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 1,
+              "upper": "4628",
+              "lower": "1543",
+              "rank": 12,
+              "crosses_early_classes": true,
+              "misses_11j": false,
+              "conservative_budget_margin": 10,
+              "odd_start": "3085",
+              "local_rank": 11,
+              "odd_misses_12_local_rank": false,
+              "digit_misses_12_local_rank_minus_one": false
+            },
+            {
+              "i": 1,
+              "l": 0,
+              "upper": "9257",
+              "lower": "3086",
+              "rank": 13,
+              "crosses_early_classes": true,
+              "misses_11j": false,
+              "conservative_budget_margin": -1,
+              "odd_start": "6171",
+              "local_rank": 12,
+              "odd_misses_12_local_rank": false,
+              "digit_misses_12_local_rank_minus_one": false
+            }
+          ]
+        },
+        "odd_direct": {
+          "n": "6943",
+          "rank": 12,
+          "valuation": 0,
+          "odd_part": "6943",
+          "early_clock": 1,
+          "prealigned_vertices": [
+            "6943",
+            "6944"
+          ],
+          "aligned_values": [
+            "6943",
+            "6944"
+          ],
+          "early_graded_labels": [
+            [
+              "10415",
+              1
+            ],
+            [
+              "3472",
+              0
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 0,
+              "upper": "10415",
+              "lower": "3472",
+              "rank": 13,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 0,
+              "odd_start": "6943",
+              "local_rank": 12,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 14,
+      "early_clock": 1,
+      "cohorts": {
+        "even": {
+          "starts": 8192,
+          "graded_nonmerger_through_k": 3838,
+          "genuine_survivors_through_k": 3838,
+          "survivors_with_two_early_classes": 0,
+          "misses_12k": 6,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        },
+        "odd_direct": {
+          "starts": 8192,
+          "graded_nonmerger_through_k": 6416,
+          "genuine_survivors_through_k": 6416,
+          "survivors_with_two_early_classes": 6416,
+          "misses_12k": 8,
+          "misses_with_two_early_classes": 8,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 8,
+          "two_class_covered_crossings": 8,
+          "two_class_late_rungs": 8,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 8
+        }
+      },
+      "graded_class_counts_among_misses": {
+        "2": 8,
+        "3": 4,
+        "4": 2
+      },
+      "first_examples_by_type": {
+        "even_more_classes": {
+          "n": "17646",
+          "rank": 14,
+          "valuation": 1,
+          "odd_part": "8823",
+          "early_clock": 1,
+          "prealigned_vertices": [
+            "8823",
+            "8824",
+            "17647"
+          ],
+          "aligned_values": [
+            "8823",
+            "8824",
+            "26471"
+          ],
+          "early_graded_labels": [
+            [
+              "13235",
+              1
+            ],
+            [
+              "4412",
+              0
+            ],
+            [
+              "39707",
+              2
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 1,
+              "upper": "13235",
+              "lower": "4412",
+              "rank": 13,
+              "crosses_early_classes": true,
+              "misses_11j": false,
+              "conservative_budget_margin": 23,
+              "odd_start": "8823",
+              "local_rank": 13,
+              "odd_misses_12_local_rank": false,
+              "digit_misses_12_local_rank_minus_one": false
+            },
+            {
+              "i": 1,
+              "l": 0,
+              "upper": "26471",
+              "lower": "8824",
+              "rank": 14,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 12,
+              "odd_start": "17647",
+              "local_rank": 14,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        },
+        "odd_direct": {
+          "n": "17647",
+          "rank": 14,
+          "valuation": 0,
+          "odd_part": "17647",
+          "early_clock": 1,
+          "prealigned_vertices": [
+            "17647",
+            "17648"
+          ],
+          "aligned_values": [
+            "17647",
+            "17648"
+          ],
+          "early_graded_labels": [
+            [
+              "26471",
+              1
+            ],
+            [
+              "8824",
+              0
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 0,
+              "upper": "26471",
+              "lower": "8824",
+              "rank": 14,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 13,
+              "odd_start": "17647",
+              "local_rank": 14,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 16,
+      "early_clock": 2,
+      "cohorts": {
+        "even": {
+          "starts": 32768,
+          "graded_nonmerger_through_k": 15083,
+          "genuine_survivors_through_k": 15083,
+          "survivors_with_two_early_classes": 0,
+          "misses_12k": 27,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 3,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 4,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        },
+        "odd_direct": {
+          "starts": 32768,
+          "graded_nonmerger_through_k": 25212,
+          "genuine_survivors_through_k": 25212,
+          "survivors_with_two_early_classes": 25212,
+          "misses_12k": 45,
+          "misses_with_two_early_classes": 45,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 45,
+          "two_class_covered_crossings": 45,
+          "two_class_late_rungs": 45,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 45
+        }
+      },
+      "graded_class_counts_among_misses": {
+        "2": 45,
+        "3": 22,
+        "4": 5
+      },
+      "first_examples_by_type": {
+        "odd_direct": {
+          "n": "68479",
+          "rank": 16,
+          "valuation": 0,
+          "odd_part": "68479",
+          "early_clock": 2,
+          "prealigned_vertices": [
+            "68479",
+            "68480"
+          ],
+          "aligned_values": [
+            "68479",
+            "68480"
+          ],
+          "early_graded_labels": [
+            [
+              "154079",
+              2
+            ],
+            [
+              "17120",
+              0
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 0,
+              "upper": "102719",
+              "lower": "34240",
+              "rank": 16,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 14,
+              "odd_start": "68479",
+              "local_rank": 16,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        },
+        "even_more_classes": {
+          "n": "74790",
+          "rank": 16,
+          "valuation": 1,
+          "odd_part": "37395",
+          "early_clock": 2,
+          "prealigned_vertices": [
+            "37395",
+            "37396",
+            "74791"
+          ],
+          "aligned_values": [
+            "37395",
+            "37396",
+            "112187"
+          ],
+          "early_graded_labels": [
+            [
+              "84140",
+              2
+            ],
+            [
+              "9349",
+              0
+            ],
+            [
+              "252422",
+              3
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 1,
+              "upper": "56093",
+              "lower": "18698",
+              "rank": 15,
+              "crosses_early_classes": true,
+              "misses_11j": false,
+              "conservative_budget_margin": 24,
+              "odd_start": "37395",
+              "local_rank": 15,
+              "odd_misses_12_local_rank": false,
+              "digit_misses_12_local_rank_minus_one": false
+            },
+            {
+              "i": 1,
+              "l": 0,
+              "upper": "112187",
+              "lower": "37396",
+              "rank": 16,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 13,
+              "odd_start": "74791",
+              "local_rank": 16,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 18,
+      "early_clock": 2,
+      "cohorts": {
+        "even": {
+          "starts": 131072,
+          "graded_nonmerger_through_k": 59442,
+          "genuine_survivors_through_k": 59442,
+          "survivors_with_two_early_classes": 0,
+          "misses_12k": 95,
+          "misses_with_two_early_classes": 0,
+          "misses_with_no_late_rung": 18,
+          "two_class_crossing_rungs": 0,
+          "two_class_covered_crossings": 0,
+          "two_class_late_rungs": 0,
+          "misses_with_no_own_rank_odd_miss": 23,
+          "two_class_crossings_with_own_rank_odd_miss": 0
+        },
+        "odd_direct": {
+          "starts": 131072,
+          "graded_nonmerger_through_k": 99344,
+          "genuine_survivors_through_k": 99344,
+          "survivors_with_two_early_classes": 99344,
+          "misses_12k": 112,
+          "misses_with_two_early_classes": 112,
+          "misses_with_no_late_rung": 0,
+          "two_class_crossing_rungs": 112,
+          "two_class_covered_crossings": 112,
+          "two_class_late_rungs": 112,
+          "misses_with_no_own_rank_odd_miss": 0,
+          "two_class_crossings_with_own_rank_odd_miss": 112
+        }
+      },
+      "graded_class_counts_among_misses": {
+        "2": 112,
+        "3": 69,
+        "4": 18,
+        "6": 6,
+        "8": 1,
+        "10": 1
+      },
+      "first_examples_by_type": {
+        "even_more_classes": {
+          "n": "263102",
+          "rank": 18,
+          "valuation": 1,
+          "odd_part": "131551",
+          "early_clock": 2,
+          "prealigned_vertices": [
+            "131551",
+            "131552",
+            "263103"
+          ],
+          "aligned_values": [
+            "131551",
+            "131552",
+            "394655"
+          ],
+          "early_graded_labels": [
+            [
+              "295991",
+              2
+            ],
+            [
+              "32888",
+              0
+            ],
+            [
+              "887975",
+              3
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 1,
+              "upper": "197327",
+              "lower": "65776",
+              "rank": 17,
+              "crosses_early_classes": true,
+              "misses_11j": false,
+              "conservative_budget_margin": 26,
+              "odd_start": "131551",
+              "local_rank": 17,
+              "odd_misses_12_local_rank": false,
+              "digit_misses_12_local_rank_minus_one": false
+            },
+            {
+              "i": 1,
+              "l": 0,
+              "upper": "394655",
+              "lower": "131552",
+              "rank": 18,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 15,
+              "odd_start": "263103",
+              "local_rank": 18,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        },
+        "odd_direct": {
+          "n": "263103",
+          "rank": 18,
+          "valuation": 0,
+          "odd_part": "263103",
+          "early_clock": 2,
+          "prealigned_vertices": [
+            "263103",
+            "263104"
+          ],
+          "aligned_values": [
+            "263103",
+            "263104"
+          ],
+          "early_graded_labels": [
+            [
+              "591983",
+              2
+            ],
+            [
+              "65776",
+              0
+            ]
+          ],
+          "rungs": [
+            {
+              "i": 0,
+              "l": 0,
+              "upper": "394655",
+              "lower": "131552",
+              "rank": 18,
+              "crosses_early_classes": true,
+              "misses_11j": true,
+              "conservative_budget_margin": 16,
+              "odd_start": "263103",
+              "local_rank": 18,
+              "odd_misses_12_local_rank": true,
+              "digit_misses_12_local_rank_minus_one": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "targeted_parent_design": "Individually selected literal misses, excluded from each complete-shell count. The final rank-96 example was sought using a prescribed repeating early class. These examples do not estimate frequencies.",
+  "targeted_parent_misses": [
+    {
+      "n": "95160455524848698",
+      "rank": 56,
+      "valuation": 1,
+      "odd_part": "47580227762424349",
+      "early_clock": 7,
+      "prealigned_vertices": [
+        "47580227762424349",
+        "47580227762424350",
+        "95160455524848699"
+      ],
+      "aligned_values": [
+        "47580227762424349",
+        "47580227762424350",
+        "142740683287273049"
+      ],
+      "early_graded_labels": [
+        [
+          "30109362880909160",
+          4
+        ],
+        [
+          "30109362880909160",
+          4
+        ],
+        [
+          "30109362880909159",
+          4
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 1,
+          "upper": "71370341643636524",
+          "lower": "23790113881212175",
+          "rank": 55,
+          "crosses_early_classes": false,
+          "misses_11j": false,
+          "conservative_budget_margin": 59,
+          "odd_start": "47580227762424349",
+          "local_rank": 55,
+          "odd_misses_12_local_rank": false,
+          "digit_misses_12_local_rank_minus_one": false
+        },
+        {
+          "i": 1,
+          "l": 0,
+          "upper": "142740683287273049",
+          "lower": "47580227762424350",
+          "rank": 56,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 48,
+          "odd_start": "95160455524848699",
+          "local_rank": 56,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "1324724683433224858355483",
+      "rank": 80,
+      "valuation": 0,
+      "odd_part": "1324724683433224858355483",
+      "early_clock": 10,
+      "prealigned_vertices": [
+        "1324724683433224858355483",
+        "1324724683433224858355484"
+      ],
+      "aligned_values": [
+        "1324724683433224858355483",
+        "1324724683433224858355484"
+      ],
+      "early_graded_labels": [
+        [
+          "25463433539078286022471679",
+          9
+        ],
+        [
+          "314363377025657852129281",
+          5
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 0,
+          "upper": "1987087025149837287533225",
+          "lower": "662362341716612429177742",
+          "rank": 80,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 70,
+          "odd_start": "1324724683433224858355483",
+          "local_rank": 80,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "1664738096058304168984575",
+      "rank": 80,
+      "valuation": 0,
+      "odd_part": "1664738096058304168984575",
+      "early_clock": 10,
+      "prealigned_vertices": [
+        "1664738096058304168984575",
+        "1664738096058304168984576"
+      ],
+      "aligned_values": [
+        "1664738096058304168984575",
+        "1664738096058304168984576"
+      ],
+      "early_graded_labels": [
+        [
+          "95997187338033987182002175",
+          10
+        ],
+        [
+          "1625720796931937665024",
+          0
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 0,
+          "upper": "2497107144087456253476863",
+          "lower": "832369048029152084492288",
+          "rank": 81,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 59,
+          "odd_start": "1664738096058304168984575",
+          "local_rank": 80,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "396820894391699599730262014",
+      "rank": 88,
+      "valuation": 1,
+      "odd_part": "198410447195849799865131007",
+      "early_clock": 11,
+      "prealigned_vertices": [
+        "198410447195849799865131007",
+        "198410447195849799865131008",
+        "396820894391699599730262015"
+      ],
+      "aligned_values": [
+        "198410447195849799865131007",
+        "198410447195849799865131008",
+        "595231341587549399595393023"
+      ],
+      "early_graded_labels": [
+        [
+          "17162019281935158445658380211",
+          11
+        ],
+        [
+          "96880101169848535090396",
+          0
+        ],
+        [
+          "51486057845805475336975140635",
+          12
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 1,
+          "upper": "297615670793774699797696511",
+          "lower": "99205223597924899932565504",
+          "rank": 87,
+          "crosses_early_classes": true,
+          "misses_11j": false,
+          "conservative_budget_margin": 87,
+          "odd_start": "198410447195849799865131007",
+          "local_rank": 87,
+          "odd_misses_12_local_rank": false,
+          "digit_misses_12_local_rank_minus_one": false
+        },
+        {
+          "i": 1,
+          "l": 0,
+          "upper": "595231341587549399595393023",
+          "lower": "198410447195849799865131008",
+          "rank": 88,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 76,
+          "odd_start": "396820894391699599730262015",
+          "local_rank": 88,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "359613839679449136992486247",
+      "rank": 88,
+      "valuation": 0,
+      "odd_part": "359613839679449136992486247",
+      "early_clock": 11,
+      "prealigned_vertices": [
+        "359613839679449136992486247",
+        "359613839679449136992486248"
+      ],
+      "aligned_values": [
+        "359613839679449136992486247",
+        "359613839679449136992486248"
+      ],
+      "early_graded_labels": [
+        [
+          "3456191018755174493858938879",
+          9
+        ],
+        [
+          "42669024922903388813073323",
+          5
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 0,
+          "upper": "539420759519173705488729371",
+          "lower": "179806919839724568496243124",
+          "rank": 88,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 77,
+          "odd_start": "359613839679449136992486247",
+          "local_rank": 88,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "140813163090892884329757019703",
+      "rank": 96,
+      "valuation": 0,
+      "odd_part": "140813163090892884329757019703",
+      "early_clock": 12,
+      "prealigned_vertices": [
+        "140813163090892884329757019703",
+        "140813163090892884329757019704"
+      ],
+      "aligned_values": [
+        "140813163090892884329757019703",
+        "140813163090892884329757019704"
+      ],
+      "early_graded_labels": [
+        [
+          "2029999137537630353219683168103",
+          10
+        ],
+        [
+          "25061717747378152508884977386",
+          6
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 0,
+          "upper": "211219744636339326494635529555",
+          "lower": "70406581545446442164878509852",
+          "rank": 97,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 73,
+          "odd_start": "140813163090892884329757019703",
+          "local_rank": 96,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "90919001926183897632407027710",
+      "rank": 96,
+      "valuation": 1,
+      "odd_part": "45459500963091948816203513855",
+      "early_clock": 12,
+      "prealigned_vertices": [
+        "45459500963091948816203513855",
+        "45459500963091948816203513856",
+        "90919001926183897632407027711"
+      ],
+      "aligned_values": [
+        "45459500963091948816203513855",
+        "45459500963091948816203513856",
+        "136378502889275846448610541567"
+      ],
+      "early_graded_labels": [
+        [
+          "5898203772296520598347659083775",
+          12
+        ],
+        [
+          "11098510977317370316455936",
+          0
+        ],
+        [
+          "17694611316889561795042977251327",
+          13
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 1,
+          "upper": "68189251444637923224305270783",
+          "lower": "22729750481545974408101756928",
+          "rank": 95,
+          "crosses_early_classes": true,
+          "misses_11j": false,
+          "conservative_budget_margin": 94,
+          "odd_start": "45459500963091948816203513855",
+          "local_rank": 95,
+          "odd_misses_12_local_rank": false,
+          "digit_misses_12_local_rank_minus_one": false
+        },
+        {
+          "i": 1,
+          "l": 0,
+          "upper": "136378502889275846448610541567",
+          "lower": "45459500963091948816203513856",
+          "rank": 96,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 83,
+          "odd_start": "90919001926183897632407027711",
+          "local_rank": 96,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    },
+    {
+      "n": "149543686086032813736802637160",
+      "rank": 96,
+      "valuation": 3,
+      "odd_part": "18692960760754101717100329645",
+      "early_clock": 12,
+      "prealigned_vertices": [
+        "18692960760754101717100329645",
+        "18692960760754101717100329646",
+        "37385921521508203434200659291",
+        "74771843043016406868401318581",
+        "149543686086032813736802637161"
+      ],
+      "aligned_values": [
+        "18692960760754101717100329645",
+        "18692960760754101717100329646",
+        "56078882282262305151300988937",
+        "56078882282262305151300988936",
+        "168236646846786915453902966807"
+      ],
+      "early_graded_labels": [
+        [
+          "3326945408835385779239780351",
+          6
+        ],
+        [
+          "3326945408835385779239780351",
+          6
+        ],
+        [
+          "9980836226506157337719341049",
+          7
+        ],
+        [
+          "3326945408835385779239780351",
+          6
+        ],
+        [
+          "9980836226506157337719341049",
+          7
+        ]
+      ],
+      "rungs": [
+        {
+          "i": 0,
+          "l": 3,
+          "upper": "28039441141131152575650494468",
+          "lower": "9346480380377050858550164823",
+          "rank": 94,
+          "crosses_early_classes": false,
+          "misses_11j": false,
+          "conservative_budget_margin": 103,
+          "odd_start": "18692960760754101717100329645",
+          "local_rank": 93,
+          "odd_misses_12_local_rank": false,
+          "digit_misses_12_local_rank_minus_one": false
+        },
+        {
+          "i": 1,
+          "l": 2,
+          "upper": "56078882282262305151300988937",
+          "lower": "18692960760754101717100329646",
+          "rank": 95,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 92,
+          "odd_start": "37385921521508203434200659291",
+          "local_rank": 94,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        },
+        {
+          "i": 2,
+          "l": 1,
+          "upper": "112157764564524610302601977872",
+          "lower": "37385921521508203434200659291",
+          "rank": 96,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 81,
+          "odd_start": "74771843043016406868401318581",
+          "local_rank": 95,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        },
+        {
+          "i": 3,
+          "l": 0,
+          "upper": "224315529129049220605203955742",
+          "lower": "74771843043016406868401318581",
+          "rank": 97,
+          "crosses_early_classes": true,
+          "misses_11j": true,
+          "conservative_budget_margin": 70,
+          "odd_start": "149543686086032813736802637161",
+          "local_rank": 96,
+          "odd_misses_12_local_rank": true,
+          "digit_misses_12_local_rank_minus_one": true
+        }
+      ]
+    }
+  ],
+  "control_scope": "The deterministic digit identity T(2m+1)=3m+2 becomes 3m+2+(d-1)/2 for the control addends. The ordinary decoder is still tested literally on each control.",
+  "control_opposite_label_counts_per_full_3d_period_by_digit": {
+    "5": [
+      0,
+      2,
+      2
+    ],
+    "7": [
+      0,
+      2,
+      2
+    ],
+    "13": [
+      0,
+      2,
+      2
+    ],
+    "61": [
+      0,
+      2,
+      2
+    ]
+  }
+}
