@@ -1,0 +1,142 @@
+[
+  {
+    "d": 1,
+    "divisible_middle_control": 0,
+    "genuine_double_survivors": 234,
+    "global_counted_outer_merger": {
+      "10": 3,
+      "4": 63,
+      "6": 15,
+      "7": 8,
+      "8": 4,
+      "9": 4,
+      "unseen": 137
+    },
+    "prefix_tree_confirmed": {
+      "10": 3,
+      "4": 63,
+      "6": 15,
+      "7": 8,
+      "8": 4,
+      "9": 4
+    },
+    "rank": 10,
+    "triples": 512
+  },
+  {
+    "d": 1,
+    "divisible_middle_control": 0,
+    "genuine_double_survivors": 3497,
+    "global_counted_outer_merger": {
+      "10": 48,
+      "11": 32,
+      "12": 32,
+      "13": 26,
+      "14": 22,
+      "4": 966,
+      "6": 214,
+      "7": 127,
+      "8": 46,
+      "9": 64,
+      "unseen": 1920
+    },
+    "prefix_tree_confirmed": {
+      "10": 48,
+      "11": 32,
+      "12": 32,
+      "13": 26,
+      "14": 22,
+      "4": 966,
+      "6": 214,
+      "7": 127,
+      "8": 46,
+      "9": 64
+    },
+    "rank": 14,
+    "triples": 8192
+  },
+  {
+    "d": 1,
+    "divisible_middle_control": 0,
+    "genuine_double_survivors": 53362,
+    "global_counted_outer_merger": {
+      "10": 767,
+      "11": 508,
+      "12": 509,
+      "13": 416,
+      "14": 348,
+      "15": 317,
+      "16": 284,
+      "17": 252,
+      "18": 223,
+      "4": 14958,
+      "6": 3241,
+      "7": 1972,
+      "8": 673,
+      "9": 989,
+      "unseen": 27905
+    },
+    "prefix_tree_confirmed": {
+      "10": 767,
+      "11": 508,
+      "12": 509,
+      "13": 416,
+      "14": 348,
+      "15": 317,
+      "16": 284,
+      "17": 252,
+      "18": 223,
+      "4": 14958,
+      "6": 3241,
+      "7": 1972,
+      "8": 673,
+      "9": 989
+    },
+    "rank": 18,
+    "triples": 131072
+  },
+  {
+    "d": 5,
+    "divisible_middle_control": 409,
+    "genuine_double_survivors": 2048,
+    "global_counted_outer_merger": {
+      "unseen": 2048
+    },
+    "prefix_tree_confirmed": {},
+    "rank": 12,
+    "triples": 2048
+  },
+  {
+    "d": 7,
+    "divisible_middle_control": 292,
+    "genuine_double_survivors": 2048,
+    "global_counted_outer_merger": {
+      "unseen": 2048
+    },
+    "prefix_tree_confirmed": {},
+    "rank": 12,
+    "triples": 2048
+  },
+  {
+    "d": 13,
+    "divisible_middle_control": 157,
+    "genuine_double_survivors": 2046,
+    "global_counted_outer_merger": {
+      "unseen": 2046
+    },
+    "prefix_tree_confirmed": {},
+    "rank": 12,
+    "triples": 2048
+  },
+  {
+    "d": 61,
+    "divisible_middle_control": 33,
+    "genuine_double_survivors": 2030,
+    "global_counted_outer_merger": {
+      "unseen": 2030
+    },
+    "prefix_tree_confirmed": {},
+    "rank": 12,
+    "triples": 2048
+  }
+]
