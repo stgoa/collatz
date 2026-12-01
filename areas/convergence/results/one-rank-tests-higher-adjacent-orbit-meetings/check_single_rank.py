@@ -2,6 +2,7 @@
 
 from collections import Counter
 from functools import lru_cache
+from math import gcd
 from pathlib import Path
 import json
 
@@ -126,8 +127,19 @@ def five_crossings(last_rank):
 
 
 def main():
+    crossings = five_crossings(18)
+    by_rank = {entry["rank"]: entry for entry in crossings}
+    approximants = []
+    for p, q in ((19, 12), (84, 53), (485, 306)):
+        # This exact inequality gives |log_2(3)-p/q| < 1/(2q^2).
+        scale = 2*p*q
+        require(gcd(p, q) == 1 and 1 << (scale - 1) < 3**(2*q*q) < 1 << (scale + 1),
+                "convergent certificate")
+        rank = (q*q).bit_length() - 1
+        approximants.append(dict(p=p, q=q, rank=rank,
+                                 visit_five_crossings=by_rank[rank]["exact_crossings"]))
     receipt = dict(physical_rows=check_rows(24, 8, 66, 80),
-                   complete_visit_five=five_crossings(18))
+                   complete_visit_five=crossings, convergent_ranks=approximants)
     Path(__file__).with_suffix(".json").write_text(
         json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
     print("Checked native lifts and clock alignment on five maps, and all visit-5 edges at ranks 6–18.")

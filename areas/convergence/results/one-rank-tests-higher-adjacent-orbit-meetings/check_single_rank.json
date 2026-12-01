@@ -130,5 +130,25 @@
       "starts": 262144,
       "exact_crossings": 16986
     }
+  ],
+  "convergent_ranks": [
+    {
+      "p": 19,
+      "q": 12,
+      "rank": 7,
+      "visit_five_crossings": 12
+    },
+    {
+      "p": 84,
+      "q": 53,
+      "rank": 11,
+      "visit_five_crossings": 144
+    },
+    {
+      "p": 485,
+      "q": 306,
+      "rank": 16,
+      "visit_five_crossings": 4364
+    }
   ]
 }
