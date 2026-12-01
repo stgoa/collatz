@@ -1,0 +1,65 @@
+{
+  "core": 65536,
+  "deadline": 49152,
+  "distinct_low_profiles": 90,
+  "genuinely_disjoint_through_deadline": 0,
+  "genuinely_disjoint_through_rank": 542488695,
+  "grade_guard": 25,
+  "high_records": 23040,
+  "largest_low_first_1_time": 374,
+  "latest_certified_core_entry": 21028,
+  "latest_certified_first_1": 21130,
+  "literal_replays": [
+    {
+      "first_1": [
+        19670,
+        19670
+      ],
+      "genuinely_disjoint_through_rank": true,
+      "q": 256,
+      "r": 1
+    },
+    {
+      "first_1": [
+        19670,
+        19670
+      ],
+      "genuinely_disjoint_through_rank": true,
+      "q": 256,
+      "r": 10
+    },
+    {
+      "first_1": [
+        19389,
+        19389
+      ],
+      "genuinely_disjoint_through_rank": true,
+      "q": 511,
+      "r": 4194304
+    }
+  ],
+  "native_minimum_grade": 2033,
+  "ordered_low_profile_pairs": 3852,
+  "permanently_disjoint_by_divisibility_on_control": {
+    "13": 165191049,
+    "5": 429496730,
+    "61": 35204652,
+    "7": 306783377
+  },
+  "q_inclusive": [
+    256,
+    511
+  ],
+  "r_inclusive": [
+    1,
+    4194304
+  ],
+  "rank": 4096,
+  "release_clock": 4088,
+  "total_adjacent_starts": 1073741824,
+  "whole_shell_cycle_carry_ceiling": {
+    "raw_mass_below_power_of_two": -1227,
+    "survivor_mass_below_power_of_two": -1221,
+    "whole_shell_survival_above": "0.01246618"
+  }
+}
