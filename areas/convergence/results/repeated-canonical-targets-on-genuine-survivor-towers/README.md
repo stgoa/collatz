@@ -11,13 +11,15 @@ claim: >
   zero, for every fixed q. The native ranks belong to the same set and lie
   between any fixed minimum and sqrt(k). All visits occur in the original
   interval from k through the drift clock plus twice k/log2(k+2), with
-  integer rounding specified below. Different native ranks can select the
+  integer rounding specified below. With the fixed-target density inputs, a
+  polynomial-cardinality menu from any unbounded set achieves fixed accuracy
+  on every sufficiently large high rank. Different native ranks can select the
   same physical site. No rate or exclusion of permanently disjoint pairs follows.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
 depends_on: [both-surviving-arms-reach-small-values, surviving-adjacent-orbits-visit-one-prescribed-target]
-assumes: [leen-2026-synchronization-rates]
+assumes: [leen-2026-synchronization-rates, leen-2026-brownian-collatz-orbits, wren-2026-fixed-valuation-syracuse-atoms]
 evidence: [explore_tower_targets.py, explore_tower_targets.json]
 tags: [convergence, adjacent-orbits, coalescence, first-passage, shortcut]
 ---
@@ -39,6 +41,12 @@ $$
  \lim_{k\to\infty,\ k\in\mathcal K}\Pr(M<\infty,\ N_k<q\mid A_k)=0.             \tag{1}
 $$
 Consequently $\Pr(N_k<q\mid A_k)=\Pr(M=\infty\mid A_k)+o(1)$. The same holds conditioned further on eventual meeting, in the sense that $N_k\to\infty$ in probability for each fixed $m_0$. The denominator for this last conditioning stays bounded below by the [prescribed-target result](../surviving-adjacent-orbits-visit-one-prescribed-target/README.md). One may take $\mathcal K$ to be all ranks, or an arbitrarily sparse fixed sequence. The statement supplies no uniform modulus as $\mathcal K,q,m_0$ vary.
+
+There is also a finite-menu bound using the target-density inputs below. For any $0<\varepsilon<1/2$, $q,m_0\ge1$ and any unbounded set $S$ of available native ranks, one can fix a single list of at most
+$$
+ C\varepsilon^{-B}\bigl(q+\log(2/\varepsilon)\bigr)                        \tag{3a}
+$$
+distinct elements of $S$ greater than $m_0$, for absolute $B,C$. At **every** sufficiently large integer $k$, the conditional mass of finite meetings with fewer than $q$ jointly successful ranks in this fixed list is at most $\varepsilon$. Here $k$ need not belong to $S$. The final high-rank onset involves finite physical meeting times with no uniform numerical bound.
 
 ## Proof
 
@@ -76,6 +84,28 @@ $$
 If $G_j(c)$, $F_i(c)$ and $B_i^c$ all hold, use the actual $O(k_i)$ meeting of $p$ and $Y_i$. If its site precedes the specified visit to $c$ on the $Y_i$ orbit, then $p$ visits $c$ within $O(k_i)$. If its site follows that visit, it is at most $Ck_i$ steps down the forward path of $c$. In both cases $Z_{k_j,k_i}=T^{L_{k_j}}p$ is on the forward path of $c$, at a distance at most $L_{k_j}+Ck_i$ from it, since $k_i\le\sqrt{k_j}=o(L_{k_j})$. Each high arm can therefore reach $Z_{k_j,k_i}$ during $[k_j,D_{k_j}]$. This reasoning works for a common site in any component, even when its forward path never repeats.
 
 **Counting first successes on the shared measure.** Fix $s$ and $q$. For each site $c$ let $D_j(c)$ be the event that fewer than $q$ of $F_i(c)$ occurred for $s\le i<j$. On every $\xi$, at most $q$ indices $j\ge s$ satisfy $F_j(c)\cap D_j(c)$. Consequently $\sum_{j\ge s}Q(F_j(c)\cap D_j(c))\le q$. Inequality (2) now gives $\mu_j(G_j(c)\cap D_j(c))\to0$ for each fixed $c$. Sum over $S_R$ and apply (4). On this subsequence the limsup conditional mass in (1) is bounded by $e(R)+C\sum_{i\ge s}k_i^{-1/2}$. Send $s$ and $R$ to infinity. This contradicts the choice of the offending subsequence and proves the all-rank statement.
+
+### A fixed finite menu for all large high ranks
+
+Choose a fixed integer $R\le C\varepsilon^{-B}$ sufficiently large that the two first-entry exceptions above cost at most $\varepsilon/4$ for large $k$. This is possible because their bound at a fixed cutoff is $C\exp(C\sqrt{\log R}) R^{-g\eta}$ for fixed $g,\eta>0$. Each $y\le R$ reaches an odd $u\le2R$ coprime to 3 in $O(1+\log R)$ steps: strip all powers of two, and if the remaining odd is divisible by 3, apply its odd shortcut and strip powers of two again.
+
+For every such unit, the set $P_u$ of initial points that ever visit $u$ has natural density $d_u\ge c/R$. Existence is Leen's *Every target* corollary; the uniform floor is Wren's Theorem 1, using odd $u$ so that shortcut and ordinary visits agree. The latter source takes its joint Syracuse mixing estimate as an external input. [Density of a fixed target](../../../../sources/leen-2026-brownian-collatz-orbits.md) · [Uniform predecessor floor](../../../../sources/wren-2026-fixed-valuation-syracuse-atoms.md)
+
+For an arbitrary native rank $m$ put $W(m)=2^{g(m)}3^{-g(m)/2}$, $g(m)=2\lfloor\gamma m/2\rfloor$, and let $f_m(u)=1_{P_u}(\lfloor W(m)\xi\rfloor)$. As $m\to\infty$, the average of $f_m(u)$ on every fixed real interval of positive length in $[1/2,3]$ tends to $d_u$ by subtracting cumulative counts at its endpoints. Approximation by finite unions of intervals gives the same limit on any fixed measurable set of positive $Q$-mass. In particular, on any unbounded native sequence, almost every $\xi$ samples $P_u$ infinitely often. Indeed a positive-mass set avoiding $P_u$ at all later ranks would contradict the interval approximation when tested on itself. This holds simultaneously for every fixed countable collection of units.
+
+Select $N=\lceil C R(q+\log(2R/\varepsilon))\rceil$ native ranks in $S$. At each selection there are only finitely many atoms determined by the previous selected labels at all units $u\le2R$. Choose the next rank so large that on every positive-mass atom each unit has conditional chance at least $c/(2R)$ of being visited. Also require the ranks to grow at least by squaring and their inverse square roots to sum to less than a sufficiently small multiple of $\varepsilon$. For each unit the probability of fewer than $q$ successes in $N$ trials is at most $\exp(q-c'N/R)$: at each step the conditional mean of the factor $\exp(-f_m(u))$ is at most $1-c'/R$. A union over the at most $2R$ units makes the total exceptional $Q$-mass less than an arbitrarily small constant times $\varepsilon$ by enlarging $C$. Different units can be dependent.
+
+One can specify sufficient spacing without finding those atoms. Leen's proof of the lemma *Densities*, part (b), at zero frequency gives ordinary cumulative counts $d_u X+O(X(\log X)^{-c_1})$ uniformly when $\log X\gg1+\log(2R)$. Indeed the test $P_u$ is invariant above $u$, and all its members enter $[1,u]$. Comparing two odd octave source logarithms in $[b,\alpha b]$ to the same intermediate threshold $\exp(b/\alpha)\ge u$, where the source has fixed $\alpha>1$, costs $O(b^{-c_1})$ uniformly in the test. Telescoping over the larger logarithms gives the same error to the limit. For an ordinary octave remove even factors $2^v$ first; $v> (\log_2 X)/4$ has exponentially small probability in $\log X$. Summing dyadic octaves down to $\sqrt X$ gives the cumulative bound after changing absolute constants. Thus for any interval of $\xi$, its unnormalized integral of $f_m(u)-d_u$ is $O(m^{-c_1})$. After the last selected rank $m'$, the weight $\exp(-\sum f_{m_i}(u))$ is piecewise constant in $[0,1]$ on $O(2^{m'})$ intervals by counting their floor boundaries. Multiplying its integral by the next factor therefore incurs an additive error at most $C2^{m'}m^{-c_1}$ beyond the ideal factor $1-(1-e^{-1})d_u$. Initialize the first rank sufficiently large, and take each next integer of $S$ above
+$$
+ \exp\bigl(C(m'+q+\log(2NR/\varepsilon))\bigr).
+$$
+Then the $N$ additive errors, even after multiplying by $e^q$ and summing over all units, cost at most $\varepsilon$ times any specified absolute constant. This gives an alternative selection rule, with existential constants. For an arbitrary sparse $S$ its next available element may lie arbitrarily far above the displayed threshold.
+
+With this finite menu fixed, use $b=2\max m_i$ leading mantissa bits at any sufficiently large high rank $k$. The coarse-tag bound in (2) charges the exceptional native labels and the union of the low comparison failures (3) by $O(\varepsilon)$ under the true high survivor law. The ambiguous floor cells cost $O(2^{-\max m_i})$. Choose the constants in the preceding steps to make the sum at most $\varepsilon/2$. The comparisons (3) apply to these native-high pairs regardless of membership of $k$ in $S$.
+
+On any retained finite-meeting high pair let $y,z\le R$ be its two first entries. The paths from $u=u(y)$ and $z$ meet at some pair of clocks bounded by $H_R$, a fixed finite maximum over all such intersecting pairs. There are also only finitely many native starts across the selected menu. Among those that ever visit the specified unit, the finite first-visit times have a finite maximum $H_{\rm menu}$. If a native sample visits $u$ and its comparison (3) succeeds, for all sufficiently large $k$ its prescribed target can be written $T^{L_k+d}u$ with $|d|\le H_{\rm menu}+C\max m_i$. This follows by aligning the $O(m_i)$ native meeting with the finite visit to $u$ on the same intermediate orbit, in either time order. Increasing $k$ puts $L_k+d>H_R$. Both low sites thus reach the target within $L_k+O_{R,\mathrm{menu}}(1)$ steps. Their high source clocks are $\gamma k+O(\sqrt{k\log k})$, so both visits fit in $[k,D_k]$. Every retained pair has at least $q$ such ranks. This proves (3a).
+
+If two components exist, choose an odd unit on a forward path in each. On almost every common-real sample the native histories represent **both** components infinitely often by the same density argument. Seeing many native representatives alone cannot determine that the two high orbits choose the same component.
 
 ## Remarks
 
