@@ -13,7 +13,8 @@ claim: >
   plus H√k and subsequently meets on both by 12k. Here H is any fixed
   positive constant. Among genuine double survivors the limiting
   lower target fraction is uniform over all fixed binary histories
-  where the outer counted paths have merged and the middle is distinct.
+  where the outer counted paths have merged and the middle is distinct,
+  even after also specifying any fixed number of leading binary digits.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
@@ -65,7 +66,9 @@ one remains different. Conditional on that history and on genuine
 double survival through k, the lower limit of the fraction exhibiting
 each population is at least one positive constant depending only on
 z,H,ℓ. The infimum over fixed histories is taken *after* the lower
-limit over k. The onset can depend on the history.
+limit over k. Any fixed number of leading digits of the real mantissa
+v/2^(k−1) can also be specified, with the same lower bound. The onset
+can depend on both specifications.
 
 ## Proof
 
@@ -329,16 +332,56 @@ The resulting lower bound for √k times the probability given the
 original history is c(h+E_w N)=cΦ(w). Division by its genuine double
 survival asymptotic proves the history-independent conditional bound.
 
-For example, within any fixed live outer-merger history take any
-subsequential joint law of the binary prefix and the mark “all three
-visit 5,” conditional on genuine double survival. On every fixed
-positive-mass subcylinder the mark has probability at least c₅; its
+**Leading digits as well as the trajectory history.** Also prescribe
+a fixed dyadic cell [a,b)⊆[1,2) of width 2^(−s) for v/2^(k−1).
+After any of the fixed histories used above and u new digits, the
+remaining root Q ranges over exactly [a 2^j,b 2^j) on the integers,
+j=k−m−u. Indeed the discarded lower digits occupy less than one unit
+in this quotient. For j≥s the endpoints are integers and the block is
+a complete period of length 2^(j−s).
+
+Each probe now fills [aY_i,bY_i) exactly. The fixed-target law gives
+natural density h_z(Φ_G(1)−Φ_G(−1)) to the set of starts whose first
+target clocks lie within one standard deviation of their own drift
+centers, with Φ_G the standard normal distribution function. Subtract
+the counting functions at bY_i and aY_i and divide by (b−a)Y_i:
+the limiting fraction is the same for *each fixed cell*, with no
+factor depending on its width. The centers differ from γ log₂Y_i by
+O(1), which fits the earlier slabs. The p filter uses only low bits
+and keeps its original mass. Use the Q period for both matched pairs
+and the maximal count bounds up to global clock k−s. The matches
+persist, and the protected gap of order √k at k−s cannot disappear
+in s further steps. The deterministic lower bounds through k still
+use Q≥2^j. The probabilities of fixed finite departure histories are
+unchanged by fixing the top digits. This gives the same lower target
+constants within the cell.
+[Leen, natural-density clock law for each fixed target](../../../../sources/leen-2026-brownian-collatz-orbits.md)
+
+To check normalization on this cell, at any fixed residual chart w
+starting at m, survival through k−s is read from exactly k−m−s low
+digits and is independent of the cell. Before restricting the
+mantissa, counted survival to k−s and to k differs by o(k^(−1/2))
+by the fixed-state asymptotic at these two clocks. Conditioning the
+error on the fixed cell costs at most 2^s, and the genuine tests
+have the same exponentially small errors as before with this extra
+fixed factor. Consequently, given an initial live outer-merger chart
+and genuine double survival, the limiting law of the remaining
+low-digit history and the mantissa is the harmonic conditioned
+history law times Lebesgue measure on [1,2]. This follows first on
+products of fixed cylinders by the two survival asymptotics, which
+determine the product probability measure.
+
+For instance, take any subsequential joint limit that also records
+the mark “all three visit 5.” On every such positive-mass product
+of cylinders the mark has conditional probability at least c₅; its
 complement has probability at least c₈₅ since 85 and 5 flow to 8
-on different branches and neither orbit visits the other. Conditional
-expectation convergence on the increasing finite-prefix sigma fields
-preserves both bounds given the entire limiting prefix. In particular
-every fixed-prefix binary predictor has a limiting error of at least
-min(c₅,c₈₅) along that subsequence.
+on different branches and neither orbit visits the other. The
+mantissa has no atoms at cell boundaries. Conditional expectation
+convergence on the increasing finite-digit sigma fields preserves
+both bounds given the entire limiting low-digit history and real
+mantissa together. Thus every fixed finite-digit binary predictor
+of the mark has limiting error at least min(c₅,c₈₅) along that
+subsequence.
 
 ## Finite checks and scope
 
