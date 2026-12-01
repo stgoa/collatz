@@ -1,0 +1,232 @@
+{
+  "rows": [
+    {
+      "rank": 64,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 768,
+      "early_survivors": 249,
+      "opposite_divisibility": 0,
+      "cutoff": 8,
+      "require_eight": true,
+      "unresolved_at_observation": 13,
+      "causal_meetings_by_deadline": 13,
+      "finite_wait": {
+        "minimum": 5,
+        "median_lower": 70,
+        "maximum": 238
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -81.9178,
+        "median_lower": -25.4644,
+        "maximum": 66.9549
+      },
+      "other_first_one_recorded": 13,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 2.0165,
+        "median_lower": 2.7513,
+        "maximum": 5.0348
+      }
+    },
+    {
+      "rank": 64,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 768,
+      "early_survivors": 249,
+      "opposite_divisibility": 0,
+      "cutoff": 64,
+      "require_eight": false,
+      "unresolved_at_observation": 188,
+      "causal_meetings_by_deadline": 188,
+      "finite_wait": {
+        "minimum": 3,
+        "median_lower": 77,
+        "maximum": 426
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -92.227,
+        "median_lower": -20.8562,
+        "maximum": 239.9712
+      },
+      "other_first_one_recorded": 188,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 1.6205,
+        "median_lower": 3.0998,
+        "maximum": 12.5442
+      }
+    },
+    {
+      "rank": 256,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 3072,
+      "early_survivors": 198,
+      "opposite_divisibility": 0,
+      "cutoff": 8,
+      "require_eight": true,
+      "unresolved_at_observation": 3,
+      "causal_meetings_by_deadline": 3,
+      "finite_wait": {
+        "minimum": 116,
+        "median_lower": 146,
+        "maximum": 181
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -58.8184,
+        "median_lower": -47.2743,
+        "maximum": 17.0228
+      },
+      "other_first_one_recorded": 3,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 2.0069,
+        "median_lower": 2.3277,
+        "maximum": 2.7148
+      }
+    },
+    {
+      "rank": 256,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 3072,
+      "early_survivors": 198,
+      "opposite_divisibility": 0,
+      "cutoff": 256,
+      "require_eight": false,
+      "unresolved_at_observation": 114,
+      "causal_meetings_by_deadline": 114,
+      "finite_wait": {
+        "minimum": 15,
+        "median_lower": 209,
+        "maximum": 690
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -202.9779,
+        "median_lower": -12.4863,
+        "maximum": 170.8455
+      },
+      "other_first_one_recorded": 114,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 1.869,
+        "median_lower": 2.8122,
+        "maximum": 8.5388
+      }
+    },
+    {
+      "rank": 1024,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 12288,
+      "early_survivors": 134,
+      "opposite_divisibility": 0,
+      "cutoff": 8,
+      "require_eight": true,
+      "unresolved_at_observation": 3,
+      "causal_meetings_by_deadline": 3,
+      "finite_wait": {
+        "minimum": 43,
+        "median_lower": 249,
+        "maximum": 631
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -132.0649,
+        "median_lower": -2.2186,
+        "maximum": 28.5042
+      },
+      "other_first_one_recorded": 3,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 1.7068,
+        "median_lower": 2.0455,
+        "maximum": 4.1648
+      }
+    },
+    {
+      "rank": 1024,
+      "addition": 1,
+      "sample": 512,
+      "deadline": 12288,
+      "early_survivors": 134,
+      "opposite_divisibility": 0,
+      "cutoff": 1024,
+      "require_eight": false,
+      "unresolved_at_observation": 72,
+      "causal_meetings_by_deadline": 72,
+      "finite_wait": {
+        "minimum": 50,
+        "median_lower": 330,
+        "maximum": 870
+      },
+      "signed_actual_minus_prediction": {
+        "minimum": -157.4571,
+        "median_lower": -19.8686,
+        "maximum": 130.5928
+      },
+      "other_first_one_recorded": 72,
+      "max_scaled_error_per_complete_clock_interval": {
+        "minimum": 1.6207,
+        "median_lower": 2.4636,
+        "maximum": 4.4954
+      }
+    },
+    {
+      "rank": 64,
+      "addition": 5,
+      "sample": 128,
+      "deadline": 768,
+      "early_survivors": 128,
+      "opposite_divisibility": 53,
+      "cutoff": 64,
+      "require_eight": false,
+      "unresolved_at_observation": 127,
+      "causal_meetings_by_deadline": 25
+    },
+    {
+      "rank": 64,
+      "addition": 7,
+      "sample": 128,
+      "deadline": 768,
+      "early_survivors": 128,
+      "opposite_divisibility": 36,
+      "cutoff": 64,
+      "require_eight": false,
+      "unresolved_at_observation": 127,
+      "causal_meetings_by_deadline": 91
+    },
+    {
+      "rank": 64,
+      "addition": 13,
+      "sample": 128,
+      "deadline": 768,
+      "early_survivors": 128,
+      "opposite_divisibility": 18,
+      "cutoff": 64,
+      "require_eight": false,
+      "unresolved_at_observation": 116,
+      "causal_meetings_by_deadline": 31
+    },
+    {
+      "rank": 64,
+      "addition": 61,
+      "sample": 128,
+      "deadline": 768,
+      "early_survivors": 128,
+      "opposite_divisibility": 4,
+      "cutoff": 64,
+      "require_eight": false,
+      "unresolved_at_observation": 126,
+      "causal_meetings_by_deadline": 110
+    }
+  ],
+  "previous_target_witness": {
+    "n": "24252407856950679195",
+    "U": 231,
+    "first_site": 8,
+    "other_value": "9206699324",
+    "finite_by_cap": true,
+    "M": 302,
+    "wait": 71,
+    "predicted_wait": 159.5038,
+    "maximum_scaled_error": 4.8013,
+    "other_first_one": 318
+  }
+}
