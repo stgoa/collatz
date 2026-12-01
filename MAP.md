@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**305 results, 32 attempts, 40 questions, 41 sources.**
+**306 results, 32 attempts, 40 questions, 42 sources.**
 
 ## Frontier: open questions
 
@@ -175,6 +175,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`sigma-rank-removes-absorption-overhead`](areas/convergence/results/sigma-rank-removes-absorption-overhead/README.md) | A separate rank sigma removes the absorption-bound overhead and certifies a further forwa… | reviewed | reviewed | — |  |
 | [`signed-pair-frontier-normalisation`](areas/convergence/results/signed-pair-frontier-normalisation/README.md) | Exact normalisation and cancellation of signed pair frontiers by two pair identities | reviewed | reviewed | — |  |
 | [`signed-path-collapse-capacity`](areas/convergence/results/signed-path-collapse-capacity/README.md) | The restricted graph E0 is a union of paths; signed collapse and intermediate capacity be… | written | written | — |  |
+| [`small-predecessor-gains-with-prescribed-first-drop`](areas/convergence/results/small-predecessor-gains-with-prescribed-first-drop/README.md) | Small predecessor gains along climbs with prescribed first-drop times | written | written | `freelan-lab-2026-predecessor-density-growth` |  |
 | [`sparse-paired-exact-current-criterion`](areas/convergence/results/sparse-paired-exact-current-criterion/README.md) | Exact currents at arbitrarily sparse pairs of cutoffs N_j, N_j − 1 imply Collatz converge… | reviewed | reviewed | — |  |
 | [`supplied-path-saturation-core`](areas/convergence/results/supplied-path-saturation-core/README.md) | Supplied absorption paths through N saturate to an infinite target set whose first Syracu… | reviewed | reviewed | — |  |
 | [`tao-printed-window-vacuity`](areas/convergence/results/tao-printed-window-vacuity/README.md) | With its printed parameters, Tao's first-passage window is empty below log x ≈ 6.27·10^13… | reviewed | reviewed | `tao-2019-almost-all` |  |
@@ -474,6 +475,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`everett-1977-stopping-time`](sources/everett-1977-stopping-time.md) | Everett (1977): density one of integers with finite stopping time | cited | 0 |
 | [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) | Evertse: vanishing sums of integers with small parts outside a fixed set of primes | cited | 1 |
 | [`fourier-wren-2026-two-periodic-stretches`](sources/fourier-wren-2026-two-periodic-stretches.md) | fourier_wren (2026): Collatz cycles with two periodic stretches | cited | 0 |
+| [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 1 |
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`knight-2026-high-cycles`](sources/knight-2026-high-cycles.md) | Knight: Collatz high cycles do not exist | cited | 0 |
@@ -726,6 +728,8 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-01: [`small-predecessor-gains-with-prescribed-first-drop`](areas/convergence/results/small-predecessor-gains-with-prescribed-first-drop/README.md) added (result)
+- 2026-12-01: [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) added (source)
 - 2026-11-23: [`few-mismatch-rotation-orders-sweep`](areas/cycles/results/few-mismatch-rotation-orders-sweep/README.md) added (result)
 - 2026-11-23: [`free-four-cut-eighteen-rotation-obstruction`](areas/cycles/results/free-four-cut-eighteen-rotation-obstruction/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-11-23: [`half-period-four-mismatch-finiteness`](areas/cycles/results/half-period-four-mismatch-finiteness/README.md) added (result)
@@ -749,8 +753,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-08: [`bounded-unequal-half-defect-exclusion`](areas/cycles/results/bounded-unequal-half-defect-exclusion/README.md) added (result)
 - 2026-11-08: [`closed-negative-prefix-mersenne-denominator-law`](areas/cycles/results/closed-negative-prefix-mersenne-denominator-law/README.md) added (result)
 - 2026-11-08: [`clustered-arc-three-order-inequality-obstruction`](areas/cycles/results/clustered-arc-three-order-inequality-obstruction/README.md) added (result)
-- 2026-11-08: [`clustered-two-maximum-arcs-exclusion`](areas/cycles/results/clustered-two-maximum-arcs-exclusion/README.md) added (result)
-- 2026-11-08: [`contiguous-maximum-four-arc-exclusion`](areas/cycles/results/contiguous-maximum-four-arc-exclusion/README.md) added (result)
 
 ## Contributors
 
@@ -758,9 +760,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.5% | 203 | 9 |
+| ChatGPT main lane | 53.4% | 203 | 9 |
 | Claude side lane | 13.2% | 34 | 132 |
-| Claude review lane | 7.7% | 0 | 126 |
+| Claude review lane | 7.6% | 0 | 126 |
 | Claude cycles lane | 6.5% | 29 | 0 |
 | Claude Lean lane | 4.9% | 3 | 69 |
 | Codex cycle research lane | 3.2% | 22 | 0 |
@@ -783,6 +785,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex research lane | 0.1% | 1 | 0 |
+| Codex research team | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
