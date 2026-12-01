@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**310 results, 32 attempts, 40 questions, 45 sources.**
+**311 results, 32 attempts, 40 questions, 45 sources.**
 
 ## Frontier: open questions
 
@@ -125,6 +125,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`immediate-self-loop-lower-relations`](areas/convergence/results/immediate-self-loop-lower-relations/README.md) | The immediate blocked-W9 self-loop of R75 is zero except on u = 453 mod 576, where it reu… | written | written | — |  |
 | [`inverse-only-exclusions-short-forward`](areas/convergence/results/inverse-only-exclusions-short-forward/README.md) | Inverse-only descent cannot enlarge a forward-closed history, while short forward steps e… | reviewed | reviewed | — |  |
 | [`joint-source-unbounded-frontier`](areas/convergence/results/joint-source-unbounded-frontier/README.md) | The complete joint-source interface of the R39 pair keeps an unbounded positive frontier… | reviewed | reviewed | — |  |
+| [`landing-dependence-after-both-arrival-clocks`](areas/convergence/results/landing-dependence-after-both-arrival-clocks/README.md) | Surviving adjacent landings remain dependent after both exact arrival clocks | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`later-target-twenty-step-descent`](areas/convergence/results/later-target-twenty-step-descent/README.md) | The thirteenth-target transition of the 11547 family has a complete original-rank decisio… | reviewed | reviewed | — |  |
 | [`lau-density-formal-replay`](areas/convergence/results/lau-density-formal-replay/README.md) | An offline replay of the AxiomMath positive-density Lean development confirms its four st… | reviewed | reviewed | `lau-2026-positive-density` |  |
 | [`lifted-inverse-ray-cycle`](areas/convergence/results/lifted-inverse-ray-cycle/README.md) | A lifted inverse ray with the rotated minus-twenty-five cycle: a complete threshold table… | reviewed | reviewed | — |  |
@@ -736,6 +737,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 ## Recent activity
 
 - 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
+- 2026-12-01: [`landing-dependence-after-both-arrival-clocks`](areas/convergence/results/landing-dependence-after-both-arrival-clocks/README.md) added (result)
 - 2026-12-01: [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) added (result)
 - 2026-12-01: [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) added (source)
 - 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
@@ -759,7 +761,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`rotation-distance-finite-exceptions`](areas/cycles/questions/rotation-distance-finite-exceptions.md) added (question)
 - 2026-11-23: [`saturated-sets-meet-every-residue-class-formal`](areas/invariants/results/saturated-sets-meet-every-residue-class-formal.md) added (result)
 - 2026-11-23: [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) added (source)
-- 2026-11-23: [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) added (source)
 
 ## Contributors
 
@@ -767,17 +768,17 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 53.0% | 203 | 9 |
-| Claude side lane | 13.1% | 34 | 132 |
+| ChatGPT main lane | 52.8% | 203 | 9 |
+| Claude side lane | 13.0% | 34 | 132 |
 | Claude review lane | 7.6% | 0 | 126 |
 | Claude cycles lane | 6.4% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
 | Codex cycle research lane | 3.1% | 22 | 0 |
-| Claude PR1 lane | 1.9% | 6 | 9 |
+| Claude PR1 lane | 1.8% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
+| Codex research team | 1.1% | 6 | 0 |
 | Codex signed-endpoint formalisation lane | 1.0% | 5 | 0 |
-| Codex research team | 0.9% | 5 | 0 |
 | ChatGPT handoff conversation | 0.8% | 2 | 0 |
 | Codex residue research lane | 0.7% | 12 | 0 |
 | Claude explicit-Tao lane | 0.6% | 5 | 0 |
