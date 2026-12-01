@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**322 results, 32 attempts, 40 questions, 49 sources.**
+**323 results, 32 attempts, 40 questions, 49 sources.**
 
 ## Frontier: open questions
 
@@ -133,6 +133,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`later-target-twenty-step-descent`](areas/convergence/results/later-target-twenty-step-descent/README.md) | The thirteenth-target transition of the 11547 family has a complete original-rank decisio… | reviewed | reviewed | — |  |
 | [`lau-density-formal-replay`](areas/convergence/results/lau-density-formal-replay/README.md) | An offline replay of the AxiomMath positive-density Lean development confirms its four st… | reviewed | reviewed | `lau-2026-positive-density` |  |
 | [`lifted-inverse-ray-cycle`](areas/convergence/results/lifted-inverse-ray-cycle/README.md) | A lifted inverse ray with the rotated minus-twenty-five cycle: a complete threshold table… | reviewed | reviewed | — |  |
+| [`local-law-for-the-grade-and-first-landing`](areas/convergence/results/local-law-for-the-grade-and-first-landing/README.md) | A local law for the odd grade and first physical landing | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`local-packet-calibration-extension`](areas/convergence/results/local-packet-calibration-extension/README.md) | Inner absorption gives an automatic one-sided packet input whose residual is exactly the… | reviewed | reviewed | — |  |
 | [`local-reversal-of-adjacent-meeting-failures`](areas/convergence/results/local-reversal-of-adjacent-meeting-failures.md) | Adjacent pairs that miss can be paired locally with their exact reversals | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`locally-collatz-like-control-barrier`](areas/convergence/results/locally-collatz-like-control-barrier/README.md) | The packet criterion fails on 3x+d maps with cycles, including 3x+61, which looks like Co… | reviewed | reviewed | — |  |
@@ -500,7 +501,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 7 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 6 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 7 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 6 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 11 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
@@ -757,6 +758,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) added (result)
 - 2026-12-01: [`finite-rank-windows-detect-orbit-boundaries`](areas/convergence/results/finite-rank-windows-detect-orbit-boundaries.md) added (result)
 - 2026-12-01: [`independent-grade-and-landing-test-adjacent-meetings`](areas/convergence/results/independent-grade-and-landing-test-adjacent-meetings/README.md) added (result)
+- 2026-12-01: [`local-law-for-the-grade-and-first-landing`](areas/convergence/results/local-law-for-the-grade-and-first-landing/README.md) added (result)
 - 2026-12-01: [`logarithmic-saving-on-adjacent-survivors-forces-convergence`](areas/convergence/results/logarithmic-saving-on-adjacent-survivors-forces-convergence/README.md) added (result)
 - 2026-12-01: [`meeting-onset-in-power-length-windows`](areas/convergence/results/meeting-onset-in-power-length-windows/README.md) added (result)
 - 2026-12-01: [`mesoscopic-pairs-detect-adjacent-orbit-boundaries`](areas/convergence/results/mesoscopic-pairs-detect-adjacent-orbit-boundaries/README.md) added (result)
@@ -775,7 +777,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-30: [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) added (result)
 - 2026-11-30: [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) added (source)
 - 2026-11-30: [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) added (source)
-- 2026-11-30: [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) added (source)
 
 ## Contributors
 
@@ -783,12 +784,12 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 51.6% | 203 | 9 |
+| ChatGPT main lane | 51.4% | 203 | 9 |
 | Claude side lane | 12.7% | 34 | 132 |
 | Claude review lane | 7.4% | 0 | 126 |
 | Claude cycles lane | 6.2% | 29 | 0 |
 | Claude Lean lane | 4.7% | 3 | 69 |
-| Codex research team | 3.6% | 17 | 0 |
+| Codex research team | 3.8% | 18 | 0 |
 | Codex cycle research lane | 3.0% | 22 | 0 |
 | Claude PR1 lane | 1.8% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
@@ -812,6 +813,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex residue lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
+| Codex global lane | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.1% | 1 | 0 |
 
