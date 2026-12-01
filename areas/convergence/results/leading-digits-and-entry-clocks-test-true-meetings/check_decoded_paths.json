@@ -1,0 +1,613 @@
+{
+  "scope": "Inclusive individual clocks; descriptive finite tests. Rank 12 is exhaustive. The half-rank width is an additional diagnostic outside the theorem range.",
+  "strata": [
+    {
+      "k": 12,
+      "m": 3,
+      "d": 1,
+      "counts": {
+        "seeds": 4096,
+        "survivors": 2620,
+        "decoded": 2608,
+        "true_12k_misses": 5,
+        "incorrect_decisions": 7,
+        "false_meetings": 0,
+        "false_misses": 7,
+        "both_tips_synchronized": 0,
+        "missing_clock": 12
+      },
+      "maximum_absolute_defined_carry": 2
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 5,
+      "counts": {
+        "seeds": 4096,
+        "survivors": 4096,
+        "decoded": 1428,
+        "true_12k_misses": 3122,
+        "incorrect_decisions": 1086,
+        "false_meetings": 300,
+        "false_misses": 786,
+        "both_tips_synchronized": 0,
+        "missing_clock": 2668
+      },
+      "maximum_absolute_defined_carry": 2
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 7,
+      "counts": {
+        "seeds": 4096,
+        "survivors": 4096,
+        "decoded": 3842,
+        "true_12k_misses": 1177,
+        "incorrect_decisions": 1457,
+        "false_meetings": 1069,
+        "false_misses": 388,
+        "both_tips_synchronized": 0,
+        "undefined_grade": 240,
+        "missing_clock": 14
+      },
+      "maximum_absolute_defined_carry": 5
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 13,
+      "counts": {
+        "seeds": 4096,
+        "survivors": 4094,
+        "decoded": 635,
+        "true_12k_misses": 2995,
+        "incorrect_decisions": 464,
+        "false_meetings": 0,
+        "false_misses": 464,
+        "both_tips_synchronized": 0,
+        "missing_clock": 3217,
+        "undefined_grade": 242
+      },
+      "maximum_absolute_defined_carry": 5
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 61,
+      "counts": {
+        "seeds": 4096,
+        "survivors": 4078,
+        "decoded": 2535,
+        "true_12k_misses": 534,
+        "incorrect_decisions": 1058,
+        "false_meetings": 0,
+        "false_misses": 1058,
+        "both_tips_synchronized": 15,
+        "undefined_grade": 979,
+        "missing_clock": 564
+      },
+      "maximum_absolute_defined_carry": 5
+    },
+    {
+      "k": 64,
+      "m": 8,
+      "d": 1,
+      "counts": {
+        "seeds": 128,
+        "survivors": 57,
+        "decoded": 57,
+        "true_12k_misses": 0,
+        "incorrect_decisions": 0,
+        "false_meetings": 0,
+        "false_misses": 0,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 3
+    },
+    {
+      "k": 64,
+      "m": 8,
+      "d": 5,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 122,
+        "true_12k_misses": 100,
+        "incorrect_decisions": 47,
+        "false_meetings": 28,
+        "false_misses": 19,
+        "both_tips_synchronized": 0,
+        "missing_clock": 6
+      },
+      "maximum_absolute_defined_carry": 13
+    },
+    {
+      "k": 64,
+      "m": 8,
+      "d": 7,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 39,
+        "incorrect_decisions": 55,
+        "false_meetings": 29,
+        "false_misses": 26,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 14
+    },
+    {
+      "k": 64,
+      "m": 8,
+      "d": 13,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "missing_clock": 18,
+        "true_12k_misses": 91,
+        "incorrect_decisions": 52,
+        "false_meetings": 27,
+        "false_misses": 25,
+        "decoded": 110,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 18
+    },
+    {
+      "k": 64,
+      "m": 8,
+      "d": 61,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 124,
+        "true_12k_misses": 16,
+        "incorrect_decisions": 23,
+        "false_meetings": 15,
+        "false_misses": 8,
+        "both_tips_synchronized": 0,
+        "undefined_grade": 4
+      },
+      "maximum_absolute_defined_carry": 117
+    },
+    {
+      "k": 128,
+      "m": 16,
+      "d": 1,
+      "counts": {
+        "seeds": 128,
+        "survivors": 68,
+        "decoded": 68,
+        "true_12k_misses": 0,
+        "incorrect_decisions": 0,
+        "false_meetings": 0,
+        "false_misses": 0,
+        "both_tips_synchronized": 8
+      },
+      "maximum_absolute_defined_carry": 3
+    },
+    {
+      "k": 128,
+      "m": 16,
+      "d": 5,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 93,
+        "incorrect_decisions": 57,
+        "false_meetings": 32,
+        "false_misses": 25,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 14
+    },
+    {
+      "k": 128,
+      "m": 16,
+      "d": 7,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 47,
+        "incorrect_decisions": 54,
+        "false_meetings": 39,
+        "false_misses": 15,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 16
+    },
+    {
+      "k": 128,
+      "m": 16,
+      "d": 13,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 84,
+        "incorrect_decisions": 49,
+        "false_meetings": 24,
+        "false_misses": 25,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 45
+    },
+    {
+      "k": 128,
+      "m": 16,
+      "d": 61,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 9,
+        "incorrect_decisions": 21,
+        "false_meetings": 8,
+        "false_misses": 13,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 134
+    },
+    {
+      "k": 512,
+      "m": 64,
+      "d": 1,
+      "counts": {
+        "seeds": 128,
+        "survivors": 40,
+        "decoded": 40,
+        "true_12k_misses": 0,
+        "incorrect_decisions": 0,
+        "false_meetings": 0,
+        "false_misses": 0,
+        "both_tips_synchronized": 11
+      },
+      "maximum_absolute_defined_carry": 4
+    },
+    {
+      "k": 512,
+      "m": 64,
+      "d": 5,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 94,
+        "incorrect_decisions": 48,
+        "false_meetings": 31,
+        "false_misses": 17,
+        "both_tips_synchronized": 1
+      },
+      "maximum_absolute_defined_carry": 16
+    },
+    {
+      "k": 512,
+      "m": 64,
+      "d": 7,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 36,
+        "incorrect_decisions": 51,
+        "false_meetings": 27,
+        "false_misses": 24,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 21
+    },
+    {
+      "k": 512,
+      "m": 64,
+      "d": 13,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 88,
+        "incorrect_decisions": 62,
+        "false_meetings": 31,
+        "false_misses": 31,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 39
+    },
+    {
+      "k": 512,
+      "m": 64,
+      "d": 61,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 15,
+        "incorrect_decisions": 30,
+        "false_meetings": 13,
+        "false_misses": 17,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 261
+    },
+    {
+      "k": 1024,
+      "m": 128,
+      "d": 1,
+      "counts": {
+        "seeds": 128,
+        "survivors": 34,
+        "decoded": 34,
+        "true_12k_misses": 0,
+        "incorrect_decisions": 0,
+        "false_meetings": 0,
+        "false_misses": 0,
+        "both_tips_synchronized": 8
+      },
+      "maximum_absolute_defined_carry": 4
+    },
+    {
+      "k": 1024,
+      "m": 128,
+      "d": 5,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 94,
+        "incorrect_decisions": 58,
+        "false_meetings": 34,
+        "false_misses": 24,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 17
+    },
+    {
+      "k": 1024,
+      "m": 128,
+      "d": 7,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 45,
+        "incorrect_decisions": 56,
+        "false_meetings": 32,
+        "false_misses": 24,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 19
+    },
+    {
+      "k": 1024,
+      "m": 128,
+      "d": 13,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 87,
+        "incorrect_decisions": 58,
+        "false_meetings": 26,
+        "false_misses": 32,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 35
+    },
+    {
+      "k": 1024,
+      "m": 128,
+      "d": 61,
+      "counts": {
+        "seeds": 128,
+        "survivors": 128,
+        "decoded": 128,
+        "true_12k_misses": 17,
+        "incorrect_decisions": 38,
+        "false_meetings": 14,
+        "false_misses": 24,
+        "both_tips_synchronized": 0
+      },
+      "maximum_absolute_defined_carry": 183
+    }
+  ],
+  "selected_genuine_misses": [
+    {
+      "k": 80,
+      "m": 10,
+      "n": 1324724683433224858355483,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        953,
+        281
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        1
+      ]
+    },
+    {
+      "k": 80,
+      "m": 40,
+      "n": 1324724683433224858355483,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        578,
+        134
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        2,
+        2
+      ]
+    },
+    {
+      "k": 80,
+      "m": 10,
+      "n": 1664738096058304168984575,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        null,
+        291
+      ],
+      "reason": "missing_clock",
+      "synchronized": null,
+      "carry": null
+    },
+    {
+      "k": 80,
+      "m": 40,
+      "n": 1664738096058304168984575,
+      "actual_miss": true,
+      "decision_miss": false,
+      "clock_pair": [
+        762,
+        85
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        2,
+        2
+      ]
+    },
+    {
+      "k": 88,
+      "m": 11,
+      "n": 396820894391699599730262014,
+      "actual_miss": true,
+      "decision_miss": false,
+      "clock_pair": [
+        235,
+        1018
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        1
+      ]
+    },
+    {
+      "k": 88,
+      "m": 44,
+      "n": 396820894391699599730262014,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        135,
+        709
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        2
+      ]
+    },
+    {
+      "k": 88,
+      "m": 11,
+      "n": 359613839679449136992486247,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        null,
+        474
+      ],
+      "reason": "missing_clock",
+      "synchronized": null,
+      "carry": null
+    },
+    {
+      "k": 88,
+      "m": 44,
+      "n": 359613839679449136992486247,
+      "actual_miss": true,
+      "decision_miss": false,
+      "clock_pair": [
+        633,
+        298
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        2
+      ]
+    },
+    {
+      "k": 96,
+      "m": 12,
+      "n": 140813163090892884329757019703,
+      "actual_miss": true,
+      "decision_miss": false,
+      "clock_pair": [
+        1060,
+        456
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        2
+      ]
+    },
+    {
+      "k": 96,
+      "m": 48,
+      "n": 140813163090892884329757019703,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        815,
+        265
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        1
+      ]
+    },
+    {
+      "k": 96,
+      "m": 12,
+      "n": 90919001926183897632407027710,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        742,
+        null
+      ],
+      "reason": "missing_clock",
+      "synchronized": null,
+      "carry": null
+    },
+    {
+      "k": 96,
+      "m": 48,
+      "n": 90919001926183897632407027710,
+      "actual_miss": true,
+      "decision_miss": true,
+      "clock_pair": [
+        619,
+        951
+      ],
+      "reason": "decoded",
+      "synchronized": false,
+      "carry": [
+        1,
+        1
+      ]
+    }
+  ]
+}

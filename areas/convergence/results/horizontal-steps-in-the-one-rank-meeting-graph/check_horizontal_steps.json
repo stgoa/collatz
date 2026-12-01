@@ -1,0 +1,145 @@
+{
+  "positive_survivors": [
+    {
+      "k": 256,
+      "m": 24,
+      "n": "224621367364710328396073212685015402748258359579514224749074978347810211897535",
+      "trial": 4,
+      "entrances": [
+        [
+          1370,
+          10871680
+        ],
+        [
+          1272,
+          9030638
+        ]
+      ],
+      "first_one": [
+        1503,
+        1381
+      ],
+      "rows": 99,
+      "half_width": 4,
+      "all_vertical_edges": 347,
+      "potential_lower_bound": 15,
+      "minimum_leftward": 30,
+      "spine_leftward": 44,
+      "spine_horizontal": 61,
+      "spine_unequal_after_advance": 35
+    },
+    {
+      "k": 512,
+      "m": 48,
+      "n": "13950281411106325012454844750967256229355833268600200696023450757332950115185900614516409475295497678837915457394130749934272215195477512013888401525637882",
+      "trial": 7,
+      "entrances": [
+        [
+          2444,
+          224760873145340
+        ],
+        [
+          2138,
+          241266610442551
+        ]
+      ],
+      "first_one": [
+        2736,
+        2311
+      ],
+      "rows": 307,
+      "half_width": 4,
+      "all_vertical_edges": 1084,
+      "potential_lower_bound": 47,
+      "minimum_leftward": 90,
+      "spine_leftward": 164,
+      "spine_horizontal": 227,
+      "spine_unequal_after_advance": 120
+    },
+    {
+      "k": 1024,
+      "m": 64,
+      "n": "253408149715623503260252599823989521090508267217892509102632566035618140417299605291234780058428633246623005990509018011364977367646947605747749314766625142862402144788778656603087881974903881831017972681239276776299296981650544038313147152018680562364373154508295431367739573311322637187954316308867481047664",
+      "trial": 1,
+      "entrances": [
+        [
+          4340,
+          14326973530283909840
+        ],
+        [
+          4591,
+          9611336722888381085
+        ]
+      ],
+      "first_one": [
+        4724,
+        5041
+      ],
+      "rows": 252,
+      "half_width": 4,
+      "all_vertical_edges": 889,
+      "potential_lower_bound": 39,
+      "minimum_leftward": 75,
+      "spine_leftward": 127,
+      "spine_horizontal": 177,
+      "spine_unequal_after_advance": 71
+    }
+  ],
+  "deterministic_center_rows": [
+    {
+      "d": 1,
+      "rows": 91,
+      "half_width": 5,
+      "all_vertical_edges": 387,
+      "potential_lower_bound": 14,
+      "minimum_leftward": 26,
+      "spine_leftward": 49,
+      "spine_horizontal": 68,
+      "spine_unequal_after_advance": 22
+    },
+    {
+      "d": 5,
+      "rows": 91,
+      "half_width": 7,
+      "all_vertical_edges": 530,
+      "potential_lower_bound": 68,
+      "minimum_leftward": 84,
+      "spine_leftward": 154,
+      "spine_horizontal": 164,
+      "spine_unequal_after_advance": 164
+    },
+    {
+      "d": 7,
+      "rows": 91,
+      "half_width": 8,
+      "all_vertical_edges": 605,
+      "potential_lower_bound": 96,
+      "minimum_leftward": 114,
+      "spine_leftward": 211,
+      "spine_horizontal": 221,
+      "spine_unequal_after_advance": 220
+    },
+    {
+      "d": 13,
+      "rows": 91,
+      "half_width": 11,
+      "all_vertical_edges": 803,
+      "potential_lower_bound": 177,
+      "minimum_leftward": 205,
+      "spine_leftward": 382,
+      "spine_horizontal": 392,
+      "spine_unequal_after_advance": 392
+    },
+    {
+      "d": 61,
+      "rows": 91,
+      "half_width": 35,
+      "all_vertical_edges": 2279,
+      "potential_lower_bound": 828,
+      "minimum_leftward": 959,
+      "spine_leftward": 1750,
+      "spine_horizontal": 1760,
+      "spine_unequal_after_advance": 1758
+    }
+  ]
+}
