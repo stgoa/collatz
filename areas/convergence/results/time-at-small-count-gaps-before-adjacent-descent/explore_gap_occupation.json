@@ -1,0 +1,314 @@
+[
+  {
+    "rank": 12,
+    "control": 1,
+    "sample": 4096,
+    "w": 7,
+    "first_clock": 43,
+    "last_clock": 49,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 2620,
+    "genuine_12k_misses": 5,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      5,
+      0,
+      0
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      833,
+      2831,
+      4727,
+      7628
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 12,
+    "control": 5,
+    "sample": 4096,
+    "w": 7,
+    "first_clock": 43,
+    "last_clock": 49,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 4096,
+    "genuine_12k_misses": 3122,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      941,
+      92,
+      32
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      3696,
+      8206,
+      11434,
+      19037
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      1753,
+      3961,
+      6196,
+      12810
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      321,
+      590,
+      1348
+    ]
+  },
+  {
+    "rank": 12,
+    "control": 7,
+    "sample": 4096,
+    "w": 7,
+    "first_clock": 43,
+    "last_clock": 49,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 4096,
+    "genuine_12k_misses": 1177,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      169,
+      11,
+      2
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      3084,
+      8778,
+      13130,
+      19478
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      703,
+      1901,
+      2915,
+      4593
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      1,
+      174,
+      345,
+      555
+    ]
+  },
+  {
+    "rank": 12,
+    "control": 13,
+    "sample": 4096,
+    "w": 7,
+    "first_clock": 43,
+    "last_clock": 49,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 4094,
+    "genuine_12k_misses": 2995,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      1796,
+      45,
+      16
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      2109,
+      6005,
+      8450,
+      12383
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      1370,
+      3767,
+      5087,
+      7487
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      281,
+      564,
+      887
+    ]
+  },
+  {
+    "rank": 12,
+    "control": 61,
+    "sample": 4096,
+    "w": 7,
+    "first_clock": 43,
+    "last_clock": 49,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 4078,
+    "genuine_12k_misses": 534,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      128,
+      7,
+      0
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      1688,
+      5114,
+      8090,
+      13677
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      115,
+      341,
+      612,
+      1340
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      20,
+      55,
+      137
+    ]
+  },
+  {
+    "rank": 16,
+    "control": 1,
+    "sample": 65536,
+    "w": 9,
+    "first_clock": 59,
+    "last_clock": 67,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 40295,
+    "genuine_12k_misses": 72,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      67,
+      6,
+      3
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      15191,
+      51134,
+      88324,
+      147567
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      0,
+      0,
+      0,
+      20
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 128,
+    "control": 1,
+    "sample": 512,
+    "w": 32,
+    "first_clock": 552,
+    "last_clock": 583,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 236,
+    "genuine_12k_misses": 0,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      0,
+      0,
+      0
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      48,
+      216,
+      367,
+      881
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rank": 512,
+    "control": 1,
+    "sample": 512,
+    "w": 72,
+    "first_clock": 2323,
+    "last_clock": 2394,
+    "gap_cutoffs": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "survivors": 182,
+    "genuine_12k_misses": 0,
+    "misses_with_shifted_parent_and_at_least_0_1_2_leading_twos": [
+      0,
+      0,
+      0
+    ],
+    "live_low_gap_clocks_among_survivors": [
+      11,
+      132,
+      231,
+      397
+    ],
+    "low_gap_clocks_among_12k_misses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "misses_with_entire_window_at_small_gap": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]
