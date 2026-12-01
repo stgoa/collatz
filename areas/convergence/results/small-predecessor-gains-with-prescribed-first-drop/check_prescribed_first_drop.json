@@ -1,0 +1,66 @@
+{
+  "map": "positive 3x+1 shortcut",
+  "source_interval_inclusive": [
+    1,
+    1024
+  ],
+  "number_of_distinct_states_on_interval_orbits": 1659,
+  "maximum_state_on_interval_orbits": 125252,
+  "seed_reconstruction": "b=(2^p-1)/3, y=(2^q*b-1)/3, m=2^s*(y+1)/3^s-1",
+  "witnesses": [
+    {
+      "initial_ones": 1,
+      "next_odd_exponent": 3,
+      "last_odd_exponent_to_one": 52,
+      "start_bit_length": 52,
+      "climb_endpoint_bit_length": 52,
+      "first_strict_drop_clock": 4,
+      "first_one_clock": 56
+    },
+    {
+      "initial_ones": 2,
+      "next_odd_exponent": 3,
+      "last_odd_exponent_to_one": 160,
+      "start_bit_length": 159,
+      "climb_endpoint_bit_length": 160,
+      "first_strict_drop_clock": 5,
+      "first_one_clock": 165
+    },
+    {
+      "initial_ones": 3,
+      "next_odd_exponent": 4,
+      "last_odd_exponent_to_one": 20,
+      "start_bit_length": 20,
+      "climb_endpoint_bit_length": 21,
+      "first_strict_drop_clock": 7,
+      "first_one_clock": 27
+    },
+    {
+      "initial_ones": 4,
+      "next_odd_exponent": 4,
+      "last_odd_exponent_to_one": 992,
+      "start_bit_length": 991,
+      "climb_endpoint_bit_length": 993,
+      "first_strict_drop_clock": 8,
+      "first_one_clock": 1000
+    },
+    {
+      "initial_ones": 5,
+      "next_odd_exponent": 5,
+      "last_odd_exponent_to_one": 2758,
+      "start_bit_length": 2757,
+      "climb_endpoint_bit_length": 2760,
+      "first_strict_drop_clock": 10,
+      "first_one_clock": 2768
+    },
+    {
+      "initial_ones": 6,
+      "next_odd_exponent": 6,
+      "last_odd_exponent_to_one": 5540,
+      "start_bit_length": 5540,
+      "climb_endpoint_bit_length": 5543,
+      "first_strict_drop_clock": 12,
+      "first_one_clock": 5552
+    }
+  ]
+}
