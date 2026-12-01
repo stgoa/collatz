@@ -17,7 +17,7 @@ authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 depends_on: [common-clock-restart-before-adjacent-descent, time-at-small-count-gaps-before-adjacent-descent]
 created: 2026-12-01
-evidence: [explore_unary_test.py, explore_unary_test.json]
+evidence: [explore_unary_test.py, explore_unary_test.json, explore_ordinary_decoder.py, explore_ordinary_decoder.cpp, explore_ordinary_decoder.json]
 tags: [convergence, shortcut, coalescence, adjacent-orbits, ternary]
 ---
 
@@ -210,6 +210,27 @@ complete rank-16 shell. It decoded one of two deliberately selected late
 pairs at rank 96, at clock 192 with five ternary digits removed. These
 comparisons demonstrate the exact arithmetic and the limits of this
 finite window. They do not calibrate the asymptotic exceptions. [Generated receipt](explore_unary_test.json)
+
+A second enumeration covers all 8,589,742,080 ordinary inputs in ranks 12,
+16 and 18–32. At rank 32, exactly 603,648 of 4,294,967,296 pairs missed by
+clock 384. Among these misses, 171,599 had both first arrivals at values
+≤32 by clock 384, 332,068 had only the larger input arrive late, 99,963 had
+only its companion arrive late, and 18 had both arrive late. The median
+additional time to a meeting was 18 clocks and the maximum was 316.
+At rank 80 a separately selected pair first reached 70 and 61 at clocks
+960 and 312, respectively. Its first common value was 35 at clocks 961 and
+316. Both low entrances were on time and the larger arm needed one more
+step. The receipt distinguishes complete shells, one deterministic input
+per stratum at eight ranks up to 96, and three selected examples.
+[Exact counts and joint entrance clocks](explore_ordinary_decoder.json)
+
+Run `python3 -O` on the [driver](explore_ordinary_decoder.py) to reproduce the
+receipt. The driver builds the [enumeration kernel](explore_ordinary_decoder.cpp)
+in temporary storage with a C++17 compiler supporting unsigned 128-bit integers.
+It checks literal Python trajectories for 5,376 inputs and replays every
+displayed witness. Once each arm reaches 2, its depth to 2 aligns the two
+paths and gives their earliest shared state. All nonidentical tested pairs
+reached 2 within the computation's guard.
 
 For each control addend d=5,7,13,61, divisibility by d is invariant under
 the positive shortcut 3x+d map. In the unconditioned test, the fraction with

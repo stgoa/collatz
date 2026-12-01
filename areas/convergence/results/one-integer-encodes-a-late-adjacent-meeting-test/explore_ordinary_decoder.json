@@ -1,0 +1,3216 @@
+{
+  "definition": "Positive shortcut. M is minimum max(i,l) among all coincidences, including clock zero. Miss means M>deadline.",
+  "design": "Whole indicated shells; sampled rows use one deterministic SplitMix-based integer in each equal stratum. Sample rows are not complete-shell rates.",
+  "low_threshold": "The first site <= rank, including clock zero. Mask 0 both on time, 1 only upper late, 2 only companion late, 3 both late.",
+  "root_depth": "Number of shortcut steps to first 2. any_depth_over_deadline counts distinct pairs with at least one depth beyond the deadline. All misses reach 2.",
+  "hit5": "The orbit visits 5 before first reaching 2. XOR means exactly one visit-bearing arm. This is distinct from failure to meet.",
+  "quantiles": "Nearest-rank order statistics restricted to misses. Excess is M minus the tested deadline.",
+  "validation": {
+    "literal_cases": [
+      {
+        "rank": 12,
+        "starts": 4096
+      },
+      {
+        "rank": 18,
+        "starts": 256
+      },
+      {
+        "rank": 26,
+        "starts": 256
+      },
+      {
+        "rank": 40,
+        "starts": 256
+      },
+      {
+        "rank": 72,
+        "starts": 256
+      },
+      {
+        "rank": 96,
+        "starts": 256
+      }
+    ],
+    "example_checks": 63
+  },
+  "complete": [
+    {
+      "rank": 12,
+      "starts": 4096,
+      "modulus": 4,
+      "deadline": 144,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "6171",
+          "companion": "229",
+          "gap": 3,
+          "upper_low": 10,
+          "upper_low_time": 160,
+          "companion_low": 7,
+          "companion_low_time": 13,
+          "common": "20",
+          "upper_common_time": 159,
+          "companion_common_time": 18,
+          "upper_depth_to_2": 164,
+          "companion_depth_to_2": 23,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 2,
+      "hit5_xor_all": 332,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 1024,
+      "any_depth_over_deadline": 7,
+      "tested_gap": {
+        "0": 1024,
+        "1": 1024,
+        "2": 1024,
+        "3": 1024
+      },
+      "miss_gap": {
+        "3": 2
+      },
+      "miss_gap_xor": {},
+      "low_by_deadline": {
+        "1": 2
+      },
+      "root_by_deadline": {
+        "1": 2
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 10,
+          "companion": 7,
+          "count": 1
+        },
+        {
+          "upper": 10,
+          "companion": 11,
+          "count": 1
+        }
+      ],
+      "distinct_low_pairs_among_misses": 2,
+      "low_clock_upper_among_misses": {
+        "min": 154,
+        "p50": 154,
+        "p90": 160,
+        "p99": 160,
+        "max": 160
+      },
+      "low_clock_lower_among_misses": {
+        "min": 13,
+        "p50": 13,
+        "p90": 27,
+        "p99": 27,
+        "max": 27
+      },
+      "excess_among_misses": {
+        "min": 9,
+        "p50": 9,
+        "p90": 15,
+        "p99": 15,
+        "max": 15
+      }
+    },
+    {
+      "rank": 16,
+      "starts": 65536,
+      "modulus": 4,
+      "deadline": 192,
+      "examples": [
+        {
+          "late_low_mask": 0,
+          "upper": "68478",
+          "companion": "7609",
+          "gap": 2,
+          "upper_low": 10,
+          "upper_low_time": 192,
+          "companion_low": 16,
+          "companion_low_time": 20,
+          "common": "8",
+          "upper_common_time": 194,
+          "companion_common_time": 21,
+          "upper_depth_to_2": 196,
+          "companion_depth_to_2": 23,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        },
+        {
+          "late_low_mask": 1,
+          "upper": "71310",
+          "companion": "7924",
+          "gap": 2,
+          "upper_low": 11,
+          "upper_low_time": 195,
+          "companion_low": 10,
+          "companion_low_time": 62,
+          "common": "20",
+          "upper_common_time": 199,
+          "companion_common_time": 61,
+          "upper_depth_to_2": 204,
+          "companion_depth_to_2": 66,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "106965",
+          "companion": "35655",
+          "gap": 1,
+          "upper_low": 14,
+          "upper_low_time": 24,
+          "companion_low": 11,
+          "companion_low_time": 194,
+          "common": "11",
+          "upper_common_time": 26,
+          "companion_common_time": 194,
+          "upper_depth_to_2": 35,
+          "companion_depth_to_2": 203,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 46,
+      "hit5_xor_all": 5107,
+      "hit5_xor_among_misses": 11,
+      "equal_first_low_among_misses": 2,
+      "identical": 16384,
+      "any_depth_over_deadline": 90,
+      "tested_gap": {
+        "0": 16384,
+        "1": 16384,
+        "2": 16384,
+        "3": 16384
+      },
+      "miss_gap": {
+        "1": 9,
+        "2": 10,
+        "3": 27
+      },
+      "miss_gap_xor": {
+        "1": 2,
+        "2": 2,
+        "3": 7
+      },
+      "low_by_deadline": {
+        "0": 9,
+        "1": 36,
+        "2": 1
+      },
+      "root_by_deadline": {
+        "1": 45,
+        "2": 1
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 10,
+          "companion": 11,
+          "count": 19
+        },
+        {
+          "upper": 11,
+          "companion": 10,
+          "count": 9
+        },
+        {
+          "upper": 10,
+          "companion": 16,
+          "count": 8
+        },
+        {
+          "upper": 14,
+          "companion": 16,
+          "count": 3
+        },
+        {
+          "upper": 14,
+          "companion": 10,
+          "count": 2
+        }
+      ],
+      "distinct_low_pairs_among_misses": 10,
+      "low_clock_upper_among_misses": {
+        "min": 24,
+        "p50": 197,
+        "p90": 208,
+        "p99": 210,
+        "max": 210
+      },
+      "low_clock_lower_among_misses": {
+        "min": 12,
+        "p50": 31,
+        "p90": 83,
+        "p99": 194,
+        "max": 194
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 6,
+        "p90": 17,
+        "p99": 26,
+        "max": 26
+      }
+    },
+    {
+      "rank": 18,
+      "starts": 262144,
+      "modulus": 4,
+      "deadline": 216,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "277615",
+          "companion": "10283",
+          "gap": 3,
+          "upper_low": 11,
+          "upper_low_time": 235,
+          "companion_low": 14,
+          "companion_low_time": 46,
+          "common": "11",
+          "upper_common_time": 235,
+          "companion_common_time": 48,
+          "upper_depth_to_2": 244,
+          "companion_depth_to_2": 57,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "281401",
+          "companion": "93801",
+          "gap": 1,
+          "upper_low": 11,
+          "upper_low_time": 216,
+          "companion_low": 10,
+          "companion_low_time": 56,
+          "common": "20",
+          "upper_common_time": 220,
+          "companion_common_time": 55,
+          "upper_depth_to_2": 225,
+          "companion_depth_to_2": 60,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "318717",
+          "companion": "106239",
+          "gap": 1,
+          "upper_low": 11,
+          "upper_low_time": 45,
+          "companion_low": 10,
+          "companion_low_time": 218,
+          "common": "20",
+          "upper_common_time": 49,
+          "companion_common_time": 217,
+          "upper_depth_to_2": 54,
+          "companion_depth_to_2": 222,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 105,
+      "hit5_xor_all": 19825,
+      "hit5_xor_among_misses": 13,
+      "equal_first_low_among_misses": 8,
+      "identical": 65536,
+      "any_depth_over_deadline": 245,
+      "tested_gap": {
+        "0": 65536,
+        "1": 65536,
+        "2": 65536,
+        "3": 65536
+      },
+      "miss_gap": {
+        "1": 25,
+        "2": 20,
+        "3": 60
+      },
+      "miss_gap_xor": {
+        "1": 5,
+        "2": 2,
+        "3": 6
+      },
+      "low_by_deadline": {
+        "0": 9,
+        "1": 92,
+        "2": 4
+      },
+      "root_by_deadline": {
+        "1": 101,
+        "2": 4
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 10,
+          "companion": 11,
+          "count": 30
+        },
+        {
+          "upper": 10,
+          "companion": 14,
+          "count": 24
+        },
+        {
+          "upper": 11,
+          "companion": 10,
+          "count": 12
+        },
+        {
+          "upper": 10,
+          "companion": 16,
+          "count": 11
+        },
+        {
+          "upper": 10,
+          "companion": 17,
+          "count": 6
+        }
+      ],
+      "distinct_low_pairs_among_misses": 14,
+      "low_clock_upper_among_misses": {
+        "min": 36,
+        "p50": 228,
+        "p90": 244,
+        "p99": 274,
+        "max": 290
+      },
+      "low_clock_lower_among_misses": {
+        "min": 12,
+        "p50": 48,
+        "p90": 93,
+        "p99": 228,
+        "max": 231
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 11,
+        "p90": 25,
+        "p99": 55,
+        "max": 57
+      }
+    },
+    {
+      "rank": 19,
+      "starts": 524288,
+      "modulus": 4,
+      "deadline": 228,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "526206",
+          "companion": "58468",
+          "gap": 2,
+          "upper_low": 10,
+          "upper_low_time": 252,
+          "companion_low": 10,
+          "companion_low_time": 30,
+          "common": "488",
+          "upper_common_time": 240,
+          "companion_common_time": 18,
+          "upper_depth_to_2": 256,
+          "companion_depth_to_2": 34,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "528895",
+          "companion": "19589",
+          "gap": 3,
+          "upper_low": 19,
+          "upper_low_time": 224,
+          "companion_low": 10,
+          "companion_low_time": 103,
+          "common": "20",
+          "upper_common_time": 232,
+          "companion_common_time": 102,
+          "upper_depth_to_2": 237,
+          "companion_depth_to_2": 107,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "620541",
+          "companion": "206847",
+          "gap": 1,
+          "upper_low": 19,
+          "upper_low_time": 80,
+          "companion_low": 10,
+          "companion_low_time": 230,
+          "common": "20",
+          "upper_common_time": 88,
+          "companion_common_time": 229,
+          "upper_depth_to_2": 93,
+          "companion_depth_to_2": 234,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 225,
+      "hit5_xor_all": 38959,
+      "hit5_xor_among_misses": 36,
+      "equal_first_low_among_misses": 22,
+      "identical": 131072,
+      "any_depth_over_deadline": 454,
+      "tested_gap": {
+        "0": 131072,
+        "1": 131072,
+        "2": 131072,
+        "3": 131072
+      },
+      "miss_gap": {
+        "1": 49,
+        "2": 51,
+        "3": 125
+      },
+      "miss_gap_xor": {
+        "1": 12,
+        "2": 6,
+        "3": 18
+      },
+      "low_by_deadline": {
+        "0": 25,
+        "1": 188,
+        "2": 12
+      },
+      "root_by_deadline": {
+        "1": 213,
+        "2": 12
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 10,
+          "companion": 14,
+          "count": 53
+        },
+        {
+          "upper": 19,
+          "companion": 10,
+          "count": 33
+        },
+        {
+          "upper": 10,
+          "companion": 16,
+          "count": 27
+        },
+        {
+          "upper": 10,
+          "companion": 19,
+          "count": 24
+        },
+        {
+          "upper": 10,
+          "companion": 10,
+          "count": 20
+        }
+      ],
+      "distinct_low_pairs_among_misses": 17,
+      "low_clock_upper_among_misses": {
+        "min": 30,
+        "p50": 237,
+        "p90": 272,
+        "p99": 313,
+        "max": 324
+      },
+      "low_clock_lower_among_misses": {
+        "min": 14,
+        "p50": 54,
+        "p90": 107,
+        "p99": 251,
+        "max": 273
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 11,
+        "p90": 43,
+        "p99": 73,
+        "max": 95
+      }
+    },
+    {
+      "rank": 20,
+      "starts": 1048576,
+      "modulus": 4,
+      "deadline": 240,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "1051086",
+          "companion": "116788",
+          "gap": 2,
+          "upper_low": 20,
+          "upper_low_time": 252,
+          "companion_low": 20,
+          "companion_low_time": 30,
+          "common": "92",
+          "upper_common_time": 245,
+          "companion_common_time": 23,
+          "upper_depth_to_2": 257,
+          "companion_depth_to_2": 35,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "1081081",
+          "companion": "360361",
+          "gap": 1,
+          "upper_low": 16,
+          "upper_low_time": 43,
+          "companion_low": 20,
+          "companion_low_time": 252,
+          "common": "8",
+          "upper_common_time": 44,
+          "companion_common_time": 255,
+          "upper_depth_to_2": 46,
+          "companion_depth_to_2": 257,
+          "upper_saw_5": 0,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "1093791",
+          "companion": "40511",
+          "gap": 3,
+          "upper_low": 14,
+          "upper_low_time": 235,
+          "companion_low": 16,
+          "companion_low_time": 108,
+          "common": "8",
+          "upper_common_time": 244,
+          "companion_common_time": 109,
+          "upper_depth_to_2": 246,
+          "companion_depth_to_2": 111,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 396,
+      "hit5_xor_all": 76944,
+      "hit5_xor_among_misses": 59,
+      "equal_first_low_among_misses": 62,
+      "identical": 262144,
+      "any_depth_over_deadline": 877,
+      "tested_gap": {
+        "0": 262144,
+        "1": 262144,
+        "2": 262144,
+        "3": 262144
+      },
+      "miss_gap": {
+        "1": 108,
+        "2": 66,
+        "3": 222
+      },
+      "miss_gap_xor": {
+        "1": 27,
+        "2": 6,
+        "3": 26
+      },
+      "low_by_deadline": {
+        "0": 52,
+        "1": 326,
+        "2": 18
+      },
+      "root_by_deadline": {
+        "1": 377,
+        "2": 19
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 20,
+          "companion": 14,
+          "count": 117
+        },
+        {
+          "upper": 20,
+          "companion": 20,
+          "count": 57
+        },
+        {
+          "upper": 20,
+          "companion": 19,
+          "count": 45
+        },
+        {
+          "upper": 20,
+          "companion": 16,
+          "count": 37
+        },
+        {
+          "upper": 19,
+          "companion": 20,
+          "count": 36
+        }
+      ],
+      "distinct_low_pairs_among_misses": 19,
+      "low_clock_upper_among_misses": {
+        "min": 37,
+        "p50": 254,
+        "p90": 291,
+        "p99": 327,
+        "max": 343
+      },
+      "low_clock_lower_among_misses": {
+        "min": 17,
+        "p50": 56,
+        "p90": 108,
+        "p99": 268,
+        "max": 313
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 13,
+        "p90": 41,
+        "p99": 87,
+        "max": 103
+      }
+    },
+    {
+      "rank": 21,
+      "starts": 2097152,
+      "modulus": 4,
+      "deadline": 252,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "2101993",
+          "companion": "700665",
+          "gap": 1,
+          "upper_low": 20,
+          "upper_low_time": 253,
+          "companion_low": 16,
+          "companion_low_time": 82,
+          "common": "8",
+          "upper_common_time": 256,
+          "companion_common_time": 83,
+          "upper_depth_to_2": 258,
+          "companion_depth_to_2": 85,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "2104821",
+          "companion": "701607",
+          "gap": 1,
+          "upper_low": 16,
+          "upper_low_time": 82,
+          "companion_low": 20,
+          "companion_low_time": 253,
+          "common": "8",
+          "upper_common_time": 83,
+          "companion_common_time": 256,
+          "upper_depth_to_2": 85,
+          "companion_depth_to_2": 258,
+          "upper_saw_5": 0,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "2253929",
+          "companion": "751310",
+          "gap": 1,
+          "upper_low": 14,
+          "upper_low_time": 244,
+          "companion_low": 16,
+          "companion_low_time": 71,
+          "common": "8",
+          "upper_common_time": 253,
+          "companion_common_time": 72,
+          "upper_depth_to_2": 255,
+          "companion_depth_to_2": 74,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 836,
+      "hit5_xor_all": 151642,
+      "hit5_xor_among_misses": 79,
+      "equal_first_low_among_misses": 109,
+      "identical": 524288,
+      "any_depth_over_deadline": 1634,
+      "tested_gap": {
+        "0": 524288,
+        "1": 524288,
+        "2": 524288,
+        "3": 524288
+      },
+      "miss_gap": {
+        "1": 252,
+        "2": 174,
+        "3": 410
+      },
+      "miss_gap_xor": {
+        "1": 34,
+        "2": 16,
+        "3": 29
+      },
+      "low_by_deadline": {
+        "0": 70,
+        "1": 689,
+        "2": 77
+      },
+      "root_by_deadline": {
+        "1": 746,
+        "2": 90
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 20,
+          "companion": 14,
+          "count": 238
+        },
+        {
+          "upper": 20,
+          "companion": 19,
+          "count": 116
+        },
+        {
+          "upper": 20,
+          "companion": 20,
+          "count": 103
+        },
+        {
+          "upper": 14,
+          "companion": 20,
+          "count": 61
+        },
+        {
+          "upper": 20,
+          "companion": 11,
+          "count": 57
+        }
+      ],
+      "distinct_low_pairs_among_misses": 26,
+      "low_clock_upper_among_misses": {
+        "min": 32,
+        "p50": 265,
+        "p90": 311,
+        "p99": 344,
+        "max": 362
+      },
+      "low_clock_lower_among_misses": {
+        "min": 16,
+        "p50": 62,
+        "p90": 252,
+        "p99": 309,
+        "max": 325
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 14,
+        "p90": 51,
+        "p99": 92,
+        "max": 116
+      }
+    },
+    {
+      "rank": 22,
+      "starts": 4194304,
+      "modulus": 4,
+      "deadline": 264,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "4204814",
+          "companion": "467202",
+          "gap": 2,
+          "upper_low": 14,
+          "upper_low_time": 275,
+          "companion_low": 19,
+          "companion_low_time": 59,
+          "common": "11",
+          "upper_common_time": 277,
+          "companion_common_time": 63,
+          "upper_depth_to_2": 286,
+          "companion_depth_to_2": 72,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "4227737",
+          "companion": "1409246",
+          "gap": 1,
+          "upper_low": 20,
+          "upper_low_time": 97,
+          "companion_low": 20,
+          "companion_low_time": 311,
+          "common": "911",
+          "upper_common_time": 74,
+          "companion_common_time": 288,
+          "upper_depth_to_2": 102,
+          "companion_depth_to_2": 316,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "4413629",
+          "companion": "1471210",
+          "gap": 1,
+          "upper_low": 20,
+          "upper_low_time": 262,
+          "companion_low": 16,
+          "companion_low_time": 26,
+          "common": "8",
+          "upper_common_time": 265,
+          "companion_common_time": 27,
+          "upper_depth_to_2": 267,
+          "companion_depth_to_2": 29,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 1631,
+      "hit5_xor_all": 299358,
+      "hit5_xor_among_misses": 139,
+      "equal_first_low_among_misses": 190,
+      "identical": 1048576,
+      "any_depth_over_deadline": 3075,
+      "tested_gap": {
+        "0": 1048576,
+        "1": 1048576,
+        "2": 1048576,
+        "3": 1048576
+      },
+      "miss_gap": {
+        "1": 495,
+        "2": 374,
+        "3": 762
+      },
+      "miss_gap_xor": {
+        "1": 42,
+        "2": 25,
+        "3": 72
+      },
+      "low_by_deadline": {
+        "0": 119,
+        "1": 1323,
+        "2": 189
+      },
+      "root_by_deadline": {
+        "1": 1428,
+        "2": 203
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 20,
+          "companion": 14,
+          "count": 474
+        },
+        {
+          "upper": 20,
+          "companion": 19,
+          "count": 224
+        },
+        {
+          "upper": 14,
+          "companion": 20,
+          "count": 174
+        },
+        {
+          "upper": 20,
+          "companion": 20,
+          "count": 158
+        },
+        {
+          "upper": 20,
+          "companion": 22,
+          "count": 106
+        }
+      ],
+      "distinct_low_pairs_among_misses": 30,
+      "low_clock_upper_among_misses": {
+        "min": 31,
+        "p50": 277,
+        "p90": 323,
+        "p99": 355,
+        "max": 402
+      },
+      "low_clock_lower_among_misses": {
+        "min": 18,
+        "p50": 68,
+        "p90": 269,
+        "p99": 323,
+        "max": 345
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 15,
+        "p90": 57,
+        "p99": 91,
+        "max": 146
+      }
+    },
+    {
+      "rank": 23,
+      "starts": 8388608,
+      "modulus": 4,
+      "deadline": 276,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "8393215",
+          "companion": "310860",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 345,
+          "companion_low": 22,
+          "companion_low_time": 36,
+          "common": "20",
+          "upper_common_time": 350,
+          "companion_common_time": 41,
+          "upper_depth_to_2": 355,
+          "companion_depth_to_2": 46,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "8409625",
+          "companion": "2803209",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 93,
+          "companion_low": 14,
+          "companion_low_time": 276,
+          "common": "20",
+          "upper_common_time": 98,
+          "companion_common_time": 282,
+          "upper_depth_to_2": 103,
+          "companion_depth_to_2": 287,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "8455470",
+          "companion": "939497",
+          "gap": 2,
+          "upper_low": 19,
+          "upper_low_time": 60,
+          "companion_low": 23,
+          "companion_low_time": 307,
+          "common": "20",
+          "upper_common_time": 68,
+          "companion_common_time": 312,
+          "upper_depth_to_2": 73,
+          "companion_depth_to_2": 317,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 3094,
+      "hit5_xor_all": 591613,
+      "hit5_xor_among_misses": 254,
+      "equal_first_low_among_misses": 289,
+      "identical": 2097152,
+      "any_depth_over_deadline": 5683,
+      "tested_gap": {
+        "0": 2097152,
+        "1": 2097152,
+        "2": 2097152,
+        "3": 2097152
+      },
+      "miss_gap": {
+        "1": 936,
+        "2": 776,
+        "3": 1382
+      },
+      "miss_gap_xor": {
+        "1": 82,
+        "2": 51,
+        "3": 121
+      },
+      "low_by_deadline": {
+        "0": 574,
+        "1": 2217,
+        "2": 303
+      },
+      "root_by_deadline": {
+        "1": 2712,
+        "2": 382
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 14,
+          "count": 756
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 535
+        },
+        {
+          "upper": 14,
+          "companion": 23,
+          "count": 331
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 235
+        },
+        {
+          "upper": 23,
+          "companion": 22,
+          "count": 201
+        }
+      ],
+      "distinct_low_pairs_among_misses": 42,
+      "low_clock_upper_among_misses": {
+        "min": 31,
+        "p50": 285,
+        "p90": 331,
+        "p99": 374,
+        "max": 430
+      },
+      "low_clock_lower_among_misses": {
+        "min": 19,
+        "p50": 74,
+        "p90": 276,
+        "p99": 329,
+        "max": 362
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 16,
+        "p90": 57,
+        "p99": 95,
+        "max": 159
+      }
+    },
+    {
+      "rank": 24,
+      "starts": 16777216,
+      "modulus": 4,
+      "deadline": 288,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "16777919",
+          "companion": "621405",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 354,
+          "companion_low": 19,
+          "companion_low_time": 61,
+          "common": "20",
+          "upper_common_time": 359,
+          "companion_common_time": 69,
+          "upper_depth_to_2": 364,
+          "companion_depth_to_2": 74,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "16795905",
+          "companion": "5598635",
+          "gap": 1,
+          "upper_low": 19,
+          "upper_low_time": 145,
+          "companion_low": 14,
+          "companion_low_time": 361,
+          "common": "11",
+          "upper_common_time": 149,
+          "companion_common_time": 363,
+          "upper_depth_to_2": 158,
+          "companion_depth_to_2": 372,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "17037821",
+          "companion": "5679274",
+          "gap": 1,
+          "upper_low": 20,
+          "upper_low_time": 286,
+          "companion_low": 16,
+          "companion_low_time": 66,
+          "common": "8",
+          "upper_common_time": 289,
+          "companion_common_time": 67,
+          "upper_depth_to_2": 291,
+          "companion_depth_to_2": 69,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 5676,
+      "hit5_xor_all": 1170141,
+      "hit5_xor_among_misses": 538,
+      "equal_first_low_among_misses": 590,
+      "identical": 4194304,
+      "any_depth_over_deadline": 10067,
+      "tested_gap": {
+        "0": 4194304,
+        "1": 4194304,
+        "2": 4194304,
+        "3": 4194304
+      },
+      "miss_gap": {
+        "1": 1732,
+        "2": 1518,
+        "3": 2426
+      },
+      "miss_gap_xor": {
+        "1": 179,
+        "2": 123,
+        "3": 236
+      },
+      "low_by_deadline": {
+        "0": 940,
+        "1": 4002,
+        "2": 734
+      },
+      "root_by_deadline": {
+        "1": 4801,
+        "2": 875
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 14,
+          "count": 1278
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 920
+        },
+        {
+          "upper": 14,
+          "companion": 23,
+          "count": 586
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 496
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 364
+        }
+      ],
+      "distinct_low_pairs_among_misses": 48,
+      "low_clock_upper_among_misses": {
+        "min": 27,
+        "p50": 298,
+        "p90": 342,
+        "p99": 385,
+        "max": 431
+      },
+      "low_clock_lower_among_misses": {
+        "min": 16,
+        "p50": 81,
+        "p90": 296,
+        "p99": 347,
+        "max": 418
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 18,
+        "p90": 56,
+        "p99": 98,
+        "max": 148
+      }
+    },
+    {
+      "rank": 25,
+      "starts": 33554432,
+      "modulus": 4,
+      "deadline": 300,
+      "examples": [
+        {
+          "late_low_mask": 2,
+          "upper": "33555837",
+          "companion": "11185279",
+          "gap": 1,
+          "upper_low": 22,
+          "upper_low_time": 141,
+          "companion_low": 23,
+          "companion_low_time": 355,
+          "common": "20",
+          "upper_common_time": 146,
+          "companion_common_time": 360,
+          "upper_depth_to_2": 151,
+          "companion_depth_to_2": 365,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 1,
+          "upper": "33555838",
+          "companion": "3728427",
+          "gap": 2,
+          "upper_low": 23,
+          "upper_low_time": 355,
+          "companion_low": 19,
+          "companion_low_time": 62,
+          "common": "20",
+          "upper_common_time": 360,
+          "companion_common_time": 70,
+          "upper_depth_to_2": 365,
+          "companion_depth_to_2": 75,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "33690487",
+          "companion": "1247796",
+          "gap": 3,
+          "upper_low": 14,
+          "upper_low_time": 297,
+          "companion_low": 23,
+          "companion_low_time": 76,
+          "common": "20",
+          "upper_common_time": 303,
+          "companion_common_time": 81,
+          "upper_depth_to_2": 308,
+          "companion_depth_to_2": 86,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 10193,
+      "hit5_xor_all": 2317433,
+      "hit5_xor_among_misses": 939,
+      "equal_first_low_among_misses": 1031,
+      "identical": 8388608,
+      "any_depth_over_deadline": 19102,
+      "tested_gap": {
+        "0": 8388608,
+        "1": 8388608,
+        "2": 8388608,
+        "3": 8388608
+      },
+      "miss_gap": {
+        "1": 3038,
+        "2": 2737,
+        "3": 4418
+      },
+      "miss_gap_xor": {
+        "1": 282,
+        "2": 251,
+        "3": 406
+      },
+      "low_by_deadline": {
+        "0": 1429,
+        "1": 7235,
+        "2": 1529
+      },
+      "root_by_deadline": {
+        "1": 8453,
+        "2": 1740
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 14,
+          "count": 2041
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 1480
+        },
+        {
+          "upper": 14,
+          "companion": 23,
+          "count": 1009
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 894
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 695
+        }
+      ],
+      "distinct_low_pairs_among_misses": 61,
+      "low_clock_upper_among_misses": {
+        "min": 28,
+        "p50": 311,
+        "p90": 355,
+        "p99": 406,
+        "max": 581
+      },
+      "low_clock_lower_among_misses": {
+        "min": 18,
+        "p50": 87,
+        "p90": 313,
+        "p99": 359,
+        "max": 430
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 19,
+        "p90": 54,
+        "p99": 111,
+        "max": 286
+      }
+    },
+    {
+      "rank": 26,
+      "starts": 67108864,
+      "modulus": 4,
+      "deadline": 312,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "67110777",
+          "companion": "22370259",
+          "gap": 1,
+          "upper_low": 19,
+          "upper_low_time": 315,
+          "companion_low": 22,
+          "companion_low_time": 104,
+          "common": "29",
+          "upper_common_time": 316,
+          "companion_common_time": 102,
+          "upper_depth_to_2": 328,
+          "companion_depth_to_2": 114,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "67111673",
+          "companion": "22370558",
+          "gap": 1,
+          "upper_low": 22,
+          "upper_low_time": 142,
+          "companion_low": 23,
+          "companion_low_time": 356,
+          "common": "20",
+          "upper_common_time": 147,
+          "companion_common_time": 361,
+          "upper_depth_to_2": 152,
+          "companion_depth_to_2": 366,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "67161874",
+          "companion": "7462431",
+          "gap": 2,
+          "upper_low": 17,
+          "upper_low_time": 182,
+          "companion_low": 23,
+          "companion_low_time": 310,
+          "common": "20",
+          "upper_common_time": 185,
+          "companion_common_time": 315,
+          "upper_depth_to_2": 190,
+          "companion_depth_to_2": 320,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 19451,
+      "hit5_xor_all": 4588932,
+      "hit5_xor_among_misses": 1812,
+      "equal_first_low_among_misses": 1992,
+      "identical": 16777216,
+      "any_depth_over_deadline": 35717,
+      "tested_gap": {
+        "0": 16777216,
+        "1": 16777216,
+        "2": 16777216,
+        "3": 16777216
+      },
+      "miss_gap": {
+        "1": 5844,
+        "2": 5354,
+        "3": 8253
+      },
+      "miss_gap_xor": {
+        "1": 585,
+        "2": 485,
+        "3": 742
+      },
+      "low_by_deadline": {
+        "0": 2891,
+        "1": 13338,
+        "2": 3222
+      },
+      "root_by_deadline": {
+        "1": 15744,
+        "2": 3707
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 14,
+          "count": 3575
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 2790
+        },
+        {
+          "upper": 14,
+          "companion": 23,
+          "count": 1831
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 1725
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 1448
+        }
+      ],
+      "distinct_low_pairs_among_misses": 67,
+      "low_clock_upper_among_misses": {
+        "min": 27,
+        "p50": 322,
+        "p90": 368,
+        "p99": 419,
+        "max": 582
+      },
+      "low_clock_lower_among_misses": {
+        "min": 19,
+        "p50": 96,
+        "p90": 325,
+        "p99": 375,
+        "max": 455
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 19,
+        "p90": 55,
+        "p99": 108,
+        "max": 273
+      }
+    },
+    {
+      "rank": 27,
+      "starts": 134217728,
+      "modulus": 4,
+      "deadline": 324,
+      "examples": [
+        {
+          "late_low_mask": 2,
+          "upper": "134223338",
+          "companion": "14913705",
+          "gap": 2,
+          "upper_low": 22,
+          "upper_low_time": 143,
+          "companion_low": 23,
+          "companion_low_time": 357,
+          "common": "20",
+          "upper_common_time": 148,
+          "companion_common_time": 362,
+          "upper_depth_to_2": 153,
+          "companion_depth_to_2": 367,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 1,
+          "upper": "134223354",
+          "companion": "14913706",
+          "gap": 2,
+          "upper_low": 23,
+          "upper_low_time": 357,
+          "companion_low": 19,
+          "companion_low_time": 64,
+          "common": "20",
+          "upper_common_time": 362,
+          "companion_common_time": 72,
+          "upper_depth_to_2": 367,
+          "companion_depth_to_2": 77,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "134638850",
+          "companion": "14959873",
+          "gap": 2,
+          "upper_low": 19,
+          "upper_low_time": 316,
+          "companion_low": 16,
+          "companion_low_time": 88,
+          "common": "8",
+          "upper_common_time": 327,
+          "companion_common_time": 89,
+          "upper_depth_to_2": 329,
+          "companion_depth_to_2": 91,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 36175,
+      "hit5_xor_all": 9088741,
+      "hit5_xor_among_misses": 3026,
+      "equal_first_low_among_misses": 3688,
+      "identical": 33554432,
+      "any_depth_over_deadline": 64319,
+      "tested_gap": {
+        "0": 33554432,
+        "1": 33554432,
+        "2": 33554432,
+        "3": 33554432
+      },
+      "miss_gap": {
+        "1": 10825,
+        "2": 10255,
+        "3": 15095
+      },
+      "miss_gap_xor": {
+        "1": 910,
+        "2": 813,
+        "3": 1303
+      },
+      "low_by_deadline": {
+        "0": 5750,
+        "1": 24322,
+        "2": 6103
+      },
+      "root_by_deadline": {
+        "1": 28850,
+        "2": 7325
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 14,
+          "count": 6305
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 5039
+        },
+        {
+          "upper": 14,
+          "companion": 23,
+          "count": 3542
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 3110
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 2885
+        }
+      ],
+      "distinct_low_pairs_among_misses": 66,
+      "low_clock_upper_among_misses": {
+        "min": 30,
+        "p50": 334,
+        "p90": 377,
+        "p99": 430,
+        "max": 586
+      },
+      "low_clock_lower_among_misses": {
+        "min": 22,
+        "p50": 102,
+        "p90": 338,
+        "p99": 389,
+        "max": 581
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 18,
+        "p90": 54,
+        "p99": 107,
+        "max": 262
+      }
+    },
+    {
+      "rank": 28,
+      "starts": 268435456,
+      "modulus": 4,
+      "deadline": 336,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "268444638",
+          "companion": "29827182",
+          "gap": 2,
+          "upper_low": 23,
+          "upper_low_time": 358,
+          "companion_low": 19,
+          "companion_low_time": 84,
+          "common": "20",
+          "upper_common_time": 363,
+          "companion_common_time": 92,
+          "upper_depth_to_2": 368,
+          "companion_depth_to_2": 97,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "268446690",
+          "companion": "29827410",
+          "gap": 2,
+          "upper_low": 22,
+          "upper_low_time": 144,
+          "companion_low": 23,
+          "companion_low_time": 358,
+          "common": "20",
+          "upper_common_time": 149,
+          "companion_common_time": 363,
+          "upper_depth_to_2": 154,
+          "companion_depth_to_2": 368,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "268871679",
+          "companion": "9958211",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 331,
+          "companion_low": 16,
+          "companion_low_time": 89,
+          "common": "8",
+          "upper_common_time": 339,
+          "companion_common_time": 90,
+          "upper_depth_to_2": 341,
+          "companion_depth_to_2": 92,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 66743,
+      "hit5_xor_all": 18015535,
+      "hit5_xor_among_misses": 5402,
+      "equal_first_low_among_misses": 6825,
+      "identical": 67108864,
+      "any_depth_over_deadline": 116102,
+      "tested_gap": {
+        "0": 67108864,
+        "1": 67108864,
+        "2": 67108864,
+        "3": 67108864
+      },
+      "miss_gap": {
+        "1": 20135,
+        "2": 19070,
+        "3": 27538
+      },
+      "miss_gap_xor": {
+        "1": 1663,
+        "2": 1424,
+        "3": 2315
+      },
+      "low_by_deadline": {
+        "0": 13463,
+        "1": 42169,
+        "2": 11111
+      },
+      "root_by_deadline": {
+        "1": 52563,
+        "2": 14178,
+        "3": 2
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 11484
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 9190
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 6484
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 5652
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 5462
+        }
+      ],
+      "distinct_low_pairs_among_misses": 70,
+      "low_clock_upper_among_misses": {
+        "min": 28,
+        "p50": 344,
+        "p90": 389,
+        "p99": 443,
+        "max": 591
+      },
+      "low_clock_lower_among_misses": {
+        "min": 22,
+        "p50": 109,
+        "p90": 351,
+        "p99": 408,
+        "max": 584
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 17,
+        "p90": 54,
+        "p99": 107,
+        "max": 254
+      }
+    },
+    {
+      "rank": 29,
+      "starts": 536870912,
+      "modulus": 4,
+      "deadline": 348,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "536881151",
+          "companion": "19884488",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 359,
+          "companion_low": 25,
+          "companion_low_time": 83,
+          "common": "20",
+          "upper_common_time": 364,
+          "companion_common_time": 93,
+          "upper_depth_to_2": 369,
+          "companion_depth_to_2": 98,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "536893378",
+          "companion": "59654820",
+          "gap": 2,
+          "upper_low": 23,
+          "upper_low_time": 118,
+          "companion_low": 23,
+          "companion_low_time": 359,
+          "common": "866",
+          "upper_common_time": 108,
+          "companion_common_time": 349,
+          "upper_depth_to_2": 128,
+          "companion_depth_to_2": 369,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "537828461",
+          "companion": "179276154",
+          "gap": 1,
+          "upper_low": 28,
+          "upper_low_time": 346,
+          "companion_low": 16,
+          "companion_low_time": 90,
+          "common": "8",
+          "upper_common_time": 356,
+          "companion_common_time": 91,
+          "upper_depth_to_2": 358,
+          "companion_depth_to_2": 93,
+          "upper_saw_5": 1,
+          "companion_saw_5": 0
+        }
+      ],
+      "misses": 116235,
+      "hit5_xor_all": 35713336,
+      "hit5_xor_among_misses": 9634,
+      "equal_first_low_among_misses": 12471,
+      "identical": 134217728,
+      "any_depth_over_deadline": 202308,
+      "tested_gap": {
+        "0": 134217728,
+        "1": 134217728,
+        "2": 134217728,
+        "3": 134217728
+      },
+      "miss_gap": {
+        "1": 35210,
+        "2": 33321,
+        "3": 47704
+      },
+      "miss_gap_xor": {
+        "1": 2945,
+        "2": 2651,
+        "3": 4038
+      },
+      "low_by_deadline": {
+        "0": 21956,
+        "1": 73706,
+        "2": 20573
+      },
+      "root_by_deadline": {
+        "1": 90690,
+        "2": 25543,
+        "3": 2
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 20630
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 15213
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 11328
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 10162
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 9238
+        }
+      ],
+      "distinct_low_pairs_among_misses": 86,
+      "low_clock_upper_among_misses": {
+        "min": 33,
+        "p50": 355,
+        "p90": 401,
+        "p99": 456,
+        "max": 603
+      },
+      "low_clock_lower_among_misses": {
+        "min": 23,
+        "p50": 115,
+        "p90": 363,
+        "p99": 420,
+        "max": 586
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 17,
+        "p90": 56,
+        "p99": 108,
+        "max": 262
+      }
+    },
+    {
+      "rank": 30,
+      "starts": 1073741824,
+      "modulus": 8,
+      "deadline": 360,
+      "examples": [
+        {
+          "late_low_mask": 0,
+          "upper": "1073741915",
+          "companion": "39768220",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 360,
+          "companion_low": 29,
+          "companion_low_time": 106,
+          "common": "20",
+          "upper_common_time": 365,
+          "companion_common_time": 113,
+          "upper_depth_to_2": 370,
+          "companion_depth_to_2": 118,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 1,
+          "upper": "1073862511",
+          "companion": "491021",
+          "gap": 7,
+          "upper_low": 28,
+          "upper_low_time": 385,
+          "companion_low": 23,
+          "companion_low_time": 81,
+          "common": "20",
+          "upper_common_time": 392,
+          "companion_common_time": 86,
+          "upper_depth_to_2": 397,
+          "companion_depth_to_2": 91,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "1074052889",
+          "companion": "358017630",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 192,
+          "companion_low": 23,
+          "companion_low_time": 528,
+          "common": "47",
+          "upper_common_time": 137,
+          "companion_common_time": 473,
+          "upper_depth_to_2": 202,
+          "companion_depth_to_2": 538,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 3,
+          "upper": "1372860841",
+          "companion": "457620281",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 373,
+          "companion_low": 23,
+          "companion_low_time": 411,
+          "common": "911",
+          "upper_common_time": 355,
+          "companion_common_time": 393,
+          "upper_depth_to_2": 383,
+          "companion_depth_to_2": 421,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 203917,
+      "hit5_xor_all": 94544645,
+      "hit5_xor_among_misses": 18492,
+      "equal_first_low_among_misses": 22715,
+      "identical": 134217728,
+      "any_depth_over_deadline": 353172,
+      "tested_gap": {
+        "0": 134217728,
+        "1": 134217728,
+        "2": 134217728,
+        "3": 134217728,
+        "4": 134217728,
+        "5": 134217728,
+        "6": 134217728,
+        "7": 134217728
+      },
+      "miss_gap": {
+        "1": 39244,
+        "2": 22796,
+        "3": 32074,
+        "4": 18176,
+        "5": 16970,
+        "6": 28183,
+        "7": 46474
+      },
+      "miss_gap_xor": {
+        "1": 3573,
+        "2": 1926,
+        "3": 2759,
+        "4": 1562,
+        "5": 1525,
+        "6": 2740,
+        "7": 4407
+      },
+      "low_by_deadline": {
+        "0": 36051,
+        "1": 146391,
+        "2": 21471,
+        "3": 4
+      },
+      "root_by_deadline": {
+        "1": 177257,
+        "2": 26653,
+        "3": 7
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 41908
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 26535
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 18372
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 16990
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 14396
+        }
+      ],
+      "distinct_low_pairs_among_misses": 89,
+      "low_clock_upper_among_misses": {
+        "min": 36,
+        "p50": 372,
+        "p90": 418,
+        "p99": 473,
+        "max": 617
+      },
+      "low_clock_lower_among_misses": {
+        "min": 15,
+        "p50": 94,
+        "p90": 362,
+        "p99": 421,
+        "max": 590
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 17,
+        "p90": 58,
+        "p99": 109,
+        "max": 264
+      }
+    },
+    {
+      "rank": 31,
+      "starts": 2147483648,
+      "modulus": 8,
+      "deadline": 372,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "2147491809",
+          "companion": "715830603",
+          "gap": 1,
+          "upper_low": 20,
+          "upper_low_time": 396,
+          "companion_low": 29,
+          "companion_low_time": 107,
+          "common": "20",
+          "upper_common_time": 396,
+          "companion_common_time": 114,
+          "upper_depth_to_2": 401,
+          "companion_depth_to_2": 119,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "2147655649",
+          "companion": "715885217",
+          "gap": 1,
+          "upper_low": 28,
+          "upper_low_time": 367,
+          "companion_low": 23,
+          "companion_low_time": 128,
+          "common": "20",
+          "upper_common_time": 374,
+          "companion_common_time": 133,
+          "upper_depth_to_2": 379,
+          "companion_depth_to_2": 138,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "2148105785",
+          "companion": "716035262",
+          "gap": 1,
+          "upper_low": 31,
+          "upper_low_time": 137,
+          "companion_low": 23,
+          "companion_low_time": 529,
+          "common": "47",
+          "upper_common_time": 138,
+          "companion_common_time": 474,
+          "upper_depth_to_2": 203,
+          "companion_depth_to_2": 539,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 3,
+          "upper": "2169459105",
+          "companion": "723153035",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 380,
+          "companion_low": 23,
+          "companion_low_time": 418,
+          "common": "911",
+          "upper_common_time": 362,
+          "companion_common_time": 400,
+          "upper_depth_to_2": 390,
+          "companion_depth_to_2": 428,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 352331,
+      "hit5_xor_all": 187678329,
+      "hit5_xor_among_misses": 31799,
+      "equal_first_low_among_misses": 31258,
+      "identical": 268435456,
+      "any_depth_over_deadline": 601671,
+      "tested_gap": {
+        "0": 268435456,
+        "1": 268435456,
+        "2": 268435456,
+        "3": 268435456,
+        "4": 268435456,
+        "5": 268435456,
+        "6": 268435456,
+        "7": 268435456
+      },
+      "miss_gap": {
+        "1": 67248,
+        "2": 38902,
+        "3": 55482,
+        "4": 31774,
+        "5": 29841,
+        "6": 48874,
+        "7": 80210
+      },
+      "miss_gap_xor": {
+        "1": 6124,
+        "2": 3328,
+        "3": 5029,
+        "4": 2818,
+        "5": 2511,
+        "6": 4338,
+        "7": 7651
+      },
+      "low_by_deadline": {
+        "0": 98514,
+        "1": 220005,
+        "2": 33803,
+        "3": 9
+      },
+      "root_by_deadline": {
+        "1": 305878,
+        "2": 46437,
+        "3": 16
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 47378
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 37119
+        },
+        {
+          "upper": 31,
+          "companion": 28,
+          "count": 24475
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 22983
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 21483
+        }
+      ],
+      "distinct_low_pairs_among_misses": 114,
+      "low_clock_upper_among_misses": {
+        "min": 38,
+        "p50": 379,
+        "p90": 426,
+        "p99": 483,
+        "max": 643
+      },
+      "low_clock_lower_among_misses": {
+        "min": 16,
+        "p50": 95,
+        "p90": 371,
+        "p99": 431,
+        "max": 604
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 17,
+        "p90": 58,
+        "p99": 112,
+        "max": 278
+      }
+    },
+    {
+      "rank": 32,
+      "starts": 4294967296,
+      "modulus": 4,
+      "deadline": 384,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "4294983618",
+          "companion": "477220402",
+          "gap": 2,
+          "upper_low": 20,
+          "upper_low_time": 397,
+          "companion_low": 29,
+          "companion_low_time": 108,
+          "common": "20",
+          "upper_common_time": 397,
+          "companion_common_time": 115,
+          "upper_depth_to_2": 402,
+          "companion_depth_to_2": 120,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "4295450041",
+          "companion": "1431816681",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 148,
+          "companion_low": 28,
+          "companion_low_time": 387,
+          "common": "20",
+          "upper_common_time": 153,
+          "companion_common_time": 394,
+          "upper_depth_to_2": 158,
+          "companion_depth_to_2": 399,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "4295710827",
+          "companion": "159100401",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 381,
+          "companion_low": 19,
+          "companion_low_time": 69,
+          "common": "20",
+          "upper_common_time": 386,
+          "companion_common_time": 77,
+          "upper_depth_to_2": 391,
+          "companion_depth_to_2": 82,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 3,
+          "upper": "4815582702",
+          "companion": "535064745",
+          "gap": 2,
+          "upper_low": 23,
+          "upper_low_time": 435,
+          "companion_low": 23,
+          "companion_low_time": 397,
+          "common": "911",
+          "upper_common_time": 417,
+          "companion_common_time": 379,
+          "upper_depth_to_2": 445,
+          "companion_depth_to_2": 407,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 603648,
+      "hit5_xor_all": 278653903,
+      "hit5_xor_among_misses": 54810,
+      "equal_first_low_among_misses": 52931,
+      "identical": 1073741824,
+      "any_depth_over_deadline": 1045679,
+      "tested_gap": {
+        "0": 1073741824,
+        "1": 1073741824,
+        "2": 1073741824,
+        "3": 1073741824
+      },
+      "miss_gap": {
+        "1": 180371,
+        "2": 174117,
+        "3": 249160
+      },
+      "miss_gap_xor": {
+        "1": 16307,
+        "2": 15718,
+        "3": 22785
+      },
+      "low_by_deadline": {
+        "0": 171599,
+        "1": 332068,
+        "2": 99963,
+        "3": 18
+      },
+      "root_by_deadline": {
+        "1": 464948,
+        "2": 138668,
+        "3": 32
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 73794
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 59348
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 44301
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 39440
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 38869
+        }
+      ],
+      "distinct_low_pairs_among_misses": 116,
+      "low_clock_upper_among_misses": {
+        "min": 37,
+        "p50": 388,
+        "p90": 435,
+        "p99": 494,
+        "max": 695
+      },
+      "low_clock_lower_among_misses": {
+        "min": 23,
+        "p50": 126,
+        "p90": 399,
+        "p99": 459,
+        "max": 643
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 18,
+        "p90": 59,
+        "p99": 113,
+        "max": 316
+      }
+    }
+  ],
+  "stratified": [
+    {
+      "rank": 32,
+      "starts": 1048576,
+      "modulus": 4,
+      "deadline": 384,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "4300090651",
+          "companion": "159262617",
+          "gap": 3,
+          "upper_low": 19,
+          "upper_low_time": 405,
+          "companion_low": 23,
+          "companion_low_time": 129,
+          "common": "20",
+          "upper_common_time": 413,
+          "companion_common_time": 134,
+          "upper_depth_to_2": 418,
+          "companion_depth_to_2": 139,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "4389881317",
+          "companion": "1463293773",
+          "gap": 1,
+          "upper_low": 31,
+          "upper_low_time": 333,
+          "companion_low": 19,
+          "companion_low_time": 134,
+          "common": "20",
+          "upper_common_time": 394,
+          "companion_common_time": 142,
+          "upper_depth_to_2": 399,
+          "companion_depth_to_2": 147,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "4421533201",
+          "companion": "1473844401",
+          "gap": 1,
+          "upper_low": 29,
+          "upper_low_time": 70,
+          "companion_low": 28,
+          "companion_low_time": 395,
+          "common": "11",
+          "upper_common_time": 73,
+          "companion_common_time": 398,
+          "upper_depth_to_2": 82,
+          "companion_depth_to_2": 407,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 149,
+      "hit5_xor_all": 67875,
+      "hit5_xor_among_misses": 8,
+      "equal_first_low_among_misses": 12,
+      "identical": 263063,
+      "any_depth_over_deadline": 264,
+      "tested_gap": {
+        "0": 263063,
+        "1": 262118,
+        "2": 261816,
+        "3": 261579
+      },
+      "miss_gap": {
+        "1": 57,
+        "2": 45,
+        "3": 47
+      },
+      "miss_gap_xor": {
+        "1": 4,
+        "2": 2,
+        "3": 2
+      },
+      "low_by_deadline": {
+        "0": 44,
+        "1": 80,
+        "2": 25
+      },
+      "root_by_deadline": {
+        "1": 112,
+        "2": 37
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 27
+        },
+        {
+          "upper": 23,
+          "companion": 19,
+          "count": 19
+        },
+        {
+          "upper": 19,
+          "companion": 23,
+          "count": 17
+        },
+        {
+          "upper": 23,
+          "companion": 23,
+          "count": 9
+        },
+        {
+          "upper": 28,
+          "companion": 23,
+          "count": 9
+        }
+      ],
+      "distinct_low_pairs_among_misses": 36,
+      "low_clock_upper_among_misses": {
+        "min": 70,
+        "p50": 386,
+        "p90": 442,
+        "p99": 483,
+        "max": 485
+      },
+      "low_clock_lower_among_misses": {
+        "min": 54,
+        "p50": 126,
+        "p90": 405,
+        "p99": 451,
+        "max": 500
+      },
+      "excess_among_misses": {
+        "min": 1,
+        "p50": 20,
+        "p90": 63,
+        "p99": 104,
+        "max": 123
+      }
+    },
+    {
+      "rank": 40,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 480,
+      "examples": [
+        {
+          "late_low_mask": 0,
+          "upper": "1255221599283",
+          "companion": "46489688863",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 191,
+          "companion_low": 38,
+          "companion_low_time": 474,
+          "common": "20",
+          "upper_common_time": 196,
+          "companion_common_time": 483,
+          "upper_depth_to_2": 201,
+          "companion_depth_to_2": 488,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 2,
+          "upper": "1262815033123",
+          "companion": "46770927153",
+          "gap": 3,
+          "upper_low": 23,
+          "upper_low_time": 134,
+          "companion_low": 23,
+          "companion_low_time": 562,
+          "common": "242",
+          "upper_common_time": 83,
+          "companion_common_time": 511,
+          "upper_depth_to_2": 144,
+          "companion_depth_to_2": 572,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 1,
+          "upper": "1273003930817",
+          "companion": "424334643606",
+          "gap": 1,
+          "upper_low": 23,
+          "upper_low_time": 516,
+          "companion_low": 28,
+          "companion_low_time": 205,
+          "common": "20",
+          "upper_common_time": 521,
+          "companion_common_time": 212,
+          "upper_depth_to_2": 526,
+          "companion_depth_to_2": 217,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 31,
+      "hit5_xor_all": 86271,
+      "hit5_xor_among_misses": 3,
+      "equal_first_low_among_misses": 1,
+      "identical": 131161,
+      "any_depth_over_deadline": 66,
+      "tested_gap": {
+        "0": 131161,
+        "1": 131503,
+        "2": 131204,
+        "3": 131161,
+        "4": 130518,
+        "5": 131412,
+        "6": 130403,
+        "7": 131214
+      },
+      "miss_gap": {
+        "1": 5,
+        "2": 2,
+        "3": 8,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 4
+      },
+      "miss_gap_xor": {
+        "1": 1,
+        "3": 1,
+        "7": 1
+      },
+      "low_by_deadline": {
+        "0": 9,
+        "1": 21,
+        "2": 1
+      },
+      "root_by_deadline": {
+        "1": 27,
+        "2": 4
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 23,
+          "companion": 38,
+          "count": 4
+        },
+        {
+          "upper": 23,
+          "companion": 28,
+          "count": 3
+        },
+        {
+          "upper": 23,
+          "companion": 37,
+          "count": 3
+        },
+        {
+          "upper": 37,
+          "companion": 23,
+          "count": 3
+        },
+        {
+          "upper": 23,
+          "companion": 22,
+          "count": 2
+        }
+      ],
+      "distinct_low_pairs_among_misses": 19,
+      "low_clock_upper_among_misses": {
+        "min": 126,
+        "p50": 486,
+        "p90": 531,
+        "p99": 573,
+        "max": 573
+      },
+      "low_clock_lower_among_misses": {
+        "min": 71,
+        "p50": 155,
+        "p90": 429,
+        "p99": 562,
+        "max": 562
+      },
+      "excess_among_misses": {
+        "min": 2,
+        "p50": 18,
+        "p90": 59,
+        "p99": 98,
+        "max": 98
+      }
+    },
+    {
+      "rank": 48,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 576,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "295984180416283",
+          "companion": "10962377052455",
+          "gap": 3,
+          "upper_low": 47,
+          "upper_low_time": 583,
+          "companion_low": 29,
+          "companion_low_time": 151,
+          "common": "20",
+          "upper_common_time": 643,
+          "companion_common_time": 158,
+          "upper_depth_to_2": 648,
+          "companion_depth_to_2": 163,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        },
+        {
+          "late_low_mask": 0,
+          "upper": "334772036982515",
+          "companion": "12398964332686",
+          "gap": 3,
+          "upper_low": 41,
+          "upper_low_time": 539,
+          "companion_low": 28,
+          "companion_low_time": 175,
+          "common": "20",
+          "upper_common_time": 602,
+          "companion_common_time": 182,
+          "upper_depth_to_2": 607,
+          "companion_depth_to_2": 187,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 15,
+      "hit5_xor_all": 82770,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 1,
+      "identical": 131751,
+      "any_depth_over_deadline": 20,
+      "tested_gap": {
+        "0": 131751,
+        "1": 131094,
+        "2": 130253,
+        "3": 131118,
+        "4": 131330,
+        "5": 131089,
+        "6": 130830,
+        "7": 131111
+      },
+      "miss_gap": {
+        "1": 2,
+        "2": 1,
+        "3": 4,
+        "4": 1,
+        "6": 2,
+        "7": 5
+      },
+      "miss_gap_xor": {},
+      "low_by_deadline": {
+        "0": 4,
+        "1": 11
+      },
+      "root_by_deadline": {
+        "1": 15
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 38,
+          "companion": 46,
+          "count": 2
+        },
+        {
+          "upper": 46,
+          "companion": 29,
+          "count": 2
+        },
+        {
+          "upper": 29,
+          "companion": 46,
+          "count": 1
+        },
+        {
+          "upper": 31,
+          "companion": 35,
+          "count": 1
+        },
+        {
+          "upper": 35,
+          "companion": 37,
+          "count": 1
+        }
+      ],
+      "distinct_low_pairs_among_misses": 13,
+      "low_clock_upper_among_misses": {
+        "min": 538,
+        "p50": 583,
+        "p90": 627,
+        "p99": 644,
+        "max": 644
+      },
+      "low_clock_lower_among_misses": {
+        "min": 118,
+        "p50": 155,
+        "p90": 241,
+        "p99": 260,
+        "max": 260
+      },
+      "excess_among_misses": {
+        "min": 7,
+        "p50": 26,
+        "p90": 67,
+        "p99": 74,
+        "max": 74
+      }
+    },
+    {
+      "rank": 56,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 672,
+      "examples": [
+        {
+          "late_low_mask": 0,
+          "upper": "89705123091836033",
+          "companion": "29901707697278678",
+          "gap": 1,
+          "upper_low": 43,
+          "upper_low_time": 398,
+          "companion_low": 46,
+          "companion_low_time": 669,
+          "common": "20",
+          "upper_common_time": 412,
+          "companion_common_time": 675,
+          "upper_depth_to_2": 417,
+          "companion_depth_to_2": 680,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 2,
+      "hit5_xor_all": 79854,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 131243,
+      "any_depth_over_deadline": 5,
+      "tested_gap": {
+        "0": 131243,
+        "1": 131254,
+        "2": 130900,
+        "3": 131068,
+        "4": 130858,
+        "5": 130661,
+        "6": 131373,
+        "7": 131219
+      },
+      "miss_gap": {
+        "1": 2
+      },
+      "miss_gap_xor": {},
+      "low_by_deadline": {
+        "0": 2
+      },
+      "root_by_deadline": {
+        "1": 1,
+        "2": 1
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 31,
+          "companion": 43,
+          "count": 1
+        },
+        {
+          "upper": 43,
+          "companion": 46,
+          "count": 1
+        }
+      ],
+      "distinct_low_pairs_among_misses": 2,
+      "low_clock_upper_among_misses": {
+        "min": 398,
+        "p50": 398,
+        "p90": 641,
+        "p99": 641,
+        "max": 641
+      },
+      "low_clock_lower_among_misses": {
+        "min": 127,
+        "p50": 127,
+        "p90": 669,
+        "p99": 669,
+        "max": 669
+      },
+      "excess_among_misses": {
+        "min": 3,
+        "p50": 3,
+        "p90": 30,
+        "p99": 30,
+        "max": 30
+      }
+    },
+    {
+      "rank": 64,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 768,
+      "examples": [
+        {
+          "late_low_mask": 0,
+          "upper": "34547735253799238335",
+          "companion": "15796861112848303",
+          "gap": 7,
+          "upper_low": 41,
+          "upper_low_time": 730,
+          "companion_low": 43,
+          "companion_low_time": 153,
+          "common": "20",
+          "upper_common_time": 793,
+          "companion_common_time": 167,
+          "upper_depth_to_2": 798,
+          "companion_depth_to_2": 172,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 1,
+      "hit5_xor_all": 77083,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 130165,
+      "any_depth_over_deadline": 1,
+      "tested_gap": {
+        "0": 130165,
+        "1": 131145,
+        "2": 131215,
+        "3": 131388,
+        "4": 131833,
+        "5": 131125,
+        "6": 130585,
+        "7": 131120
+      },
+      "miss_gap": {
+        "7": 1
+      },
+      "miss_gap_xor": {},
+      "low_by_deadline": {
+        "0": 1
+      },
+      "root_by_deadline": {
+        "1": 1
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 41,
+          "companion": 43,
+          "count": 1
+        }
+      ],
+      "distinct_low_pairs_among_misses": 1,
+      "low_clock_upper_among_misses": {
+        "min": 730,
+        "p50": 730,
+        "p90": 730,
+        "p99": 730,
+        "max": 730
+      },
+      "low_clock_lower_among_misses": {
+        "min": 153,
+        "p50": 153,
+        "p90": 153,
+        "p99": 153,
+        "max": 153
+      },
+      "excess_among_misses": {
+        "min": 25,
+        "p50": 25,
+        "p90": 25,
+        "p99": 25,
+        "max": 25
+      }
+    },
+    {
+      "rank": 72,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 864,
+      "examples": [
+        {
+          "late_low_mask": 1,
+          "upper": "5038231450758270361110",
+          "companion": "6911154253440700084",
+          "gap": 6,
+          "upper_low": 61,
+          "upper_low_time": 865,
+          "companion_low": 59,
+          "companion_low_time": 258,
+          "common": "20",
+          "upper_common_time": 873,
+          "companion_common_time": 274,
+          "upper_depth_to_2": 878,
+          "companion_depth_to_2": 279,
+          "upper_saw_5": 1,
+          "companion_saw_5": 1
+        }
+      ],
+      "misses": 2,
+      "hit5_xor_all": 75211,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 130912,
+      "any_depth_over_deadline": 2,
+      "tested_gap": {
+        "0": 130912,
+        "1": 130963,
+        "2": 131141,
+        "3": 131155,
+        "4": 131327,
+        "5": 130184,
+        "6": 131740,
+        "7": 131154
+      },
+      "miss_gap": {
+        "6": 2
+      },
+      "miss_gap_xor": {},
+      "low_by_deadline": {
+        "1": 2
+      },
+      "root_by_deadline": {
+        "1": 2
+      },
+      "most_frequent_low_pairs_among_misses": [
+        {
+          "upper": 61,
+          "companion": 59,
+          "count": 2
+        }
+      ],
+      "distinct_low_pairs_among_misses": 1,
+      "low_clock_upper_among_misses": {
+        "min": 865,
+        "p50": 865,
+        "p90": 907,
+        "p99": 907,
+        "max": 907
+      },
+      "low_clock_lower_among_misses": {
+        "min": 254,
+        "p50": 254,
+        "p90": 258,
+        "p99": 258,
+        "max": 258
+      },
+      "excess_among_misses": {
+        "min": 9,
+        "p50": 9,
+        "p90": 51,
+        "p99": 51,
+        "max": 51
+      }
+    },
+    {
+      "rank": 80,
+      "starts": 1048576,
+      "modulus": 8,
+      "deadline": 960,
+      "examples": [],
+      "misses": 0,
+      "hit5_xor_all": 72785,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 130778,
+      "any_depth_over_deadline": 1,
+      "tested_gap": {
+        "0": 130778,
+        "1": 131779,
+        "2": 131010,
+        "3": 130805,
+        "4": 131044,
+        "5": 130910,
+        "6": 131370,
+        "7": 130880
+      },
+      "miss_gap": {},
+      "miss_gap_xor": {},
+      "low_by_deadline": {},
+      "root_by_deadline": {},
+      "most_frequent_low_pairs_among_misses": [],
+      "distinct_low_pairs_among_misses": 0,
+      "low_clock_upper_among_misses": null,
+      "low_clock_lower_among_misses": null,
+      "excess_among_misses": null
+    },
+    {
+      "rank": 96,
+      "starts": 1048576,
+      "modulus": 16,
+      "deadline": 1152,
+      "examples": [],
+      "misses": 0,
+      "hit5_xor_all": 87519,
+      "hit5_xor_among_misses": 0,
+      "equal_first_low_among_misses": 0,
+      "identical": 65616,
+      "any_depth_over_deadline": 0,
+      "tested_gap": {
+        "0": 65616,
+        "1": 65326,
+        "2": 65589,
+        "3": 65247,
+        "4": 65828,
+        "5": 65051,
+        "6": 65165,
+        "7": 65399,
+        "8": 66044,
+        "9": 65778,
+        "10": 65826,
+        "11": 65442,
+        "12": 65599,
+        "13": 65461,
+        "14": 65458,
+        "15": 65747
+      },
+      "miss_gap": {},
+      "miss_gap_xor": {},
+      "low_by_deadline": {},
+      "root_by_deadline": {},
+      "most_frequent_low_pairs_among_misses": [],
+      "distinct_low_pairs_among_misses": 0,
+      "low_clock_upper_among_misses": null,
+      "low_clock_lower_among_misses": null,
+      "excess_among_misses": null
+    }
+  ],
+  "targeted_design": "Three selected endpoints of previously known late adjacent pairs; excluded from every prevalence denominator.",
+  "targeted_misses": [
+    {
+      "rank": 80,
+      "deadline": 960,
+      "late_low_mask": 0,
+      "upper": "1324724683433224858355483",
+      "companion": "49063877164193513272426",
+      "gap": 3,
+      "upper_low": 70,
+      "upper_low_time": 960,
+      "companion_low": 61,
+      "companion_low_time": 312,
+      "common": "35",
+      "upper_common_time": 961,
+      "companion_common_time": 316,
+      "upper_depth_to_2": 970,
+      "companion_depth_to_2": 325,
+      "upper_saw_5": 1,
+      "companion_saw_5": 1
+    },
+    {
+      "rank": 88,
+      "deadline": 1056,
+      "late_low_mask": 0,
+      "upper": "396820894391699599730262015",
+      "companion": "27655130414581375413",
+      "gap": 15,
+      "upper_low": 65,
+      "upper_low_time": 1046,
+      "companion_low": 64,
+      "companion_low_time": 374,
+      "common": "8",
+      "upper_common_time": 1062,
+      "companion_common_time": 377,
+      "upper_depth_to_2": 1064,
+      "companion_depth_to_2": 379,
+      "upper_saw_5": 1,
+      "companion_saw_5": 0
+    },
+    {
+      "rank": 96,
+      "deadline": 1152,
+      "late_low_mask": 1,
+      "upper": "90919001926183897632407027711",
+      "companion": "6336301568208916374774",
+      "gap": 15,
+      "upper_low": 50,
+      "upper_low_time": 1330,
+      "companion_low": 89,
+      "companion_low_time": 356,
+      "common": "38",
+      "upper_common_time": 1332,
+      "companion_common_time": 362,
+      "upper_depth_to_2": 1346,
+      "companion_depth_to_2": 376,
+      "upper_saw_5": 1,
+      "companion_saw_5": 1
+    }
+  ]
+}
