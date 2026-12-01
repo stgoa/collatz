@@ -34,9 +34,11 @@ $$
 $$
 The only lower-rank miss probability used in (1) is at the single specified rank $m+1$. Suppose some fixed $\delta>0$ has the following property: each sufficiently large dyadic block $[J,2J)$ contains **one** $j$ with $r_j\le Cj^{-\delta}$. For every fixed
 $$
- \max(3/4,(1+\delta)/(1+2\delta))<\omega<1
+ (1+\delta)/(1+2\delta)<\omega<1
 $$
 there is $c>0$ such that $\Pr(M(n,n+1)>\gamma k+k^\omega\mid A_k)=O(k^{-c})$ at **all** large ranks. In particular the premise implies global convergence by the [finite-rank criterion](../finite-rank-windows-detect-orbit-boundaries.md). The premise has not been proved. The [previous release-graph comparison](../adjacent-rescue-forces-a-common-site-after-descent/README.md) assumes a small mean on the dyadic block. Here the other ranks in each test block may all be uncontrolled.
+
+Larger gaps between tests are allowed. It suffices even to have $r_{j_i}\le Cj_i^{-\delta}$ along an unbounded increasing sequence with $j_{i+1}\le C j_i^\lambda$ for fixed $1\le\lambda<1+2\delta$. The same conclusion holds for every $\omega<1$ satisfying $2\omega-1>\lambda/(1+2\delta)$.
 
 There is also an absolute $\varepsilon>0$ such that for every nonconstant binary coloring $h$ constant on eventual-meeting components,
 $$
@@ -77,7 +79,7 @@ $$
 $$
 All pricing uses the unselected leading-cell cap. No independence between a clock and its cell, or between distinct edges, is assumed. In the good graph, after equal endpoints are identified there are at most $N$ edges of cost $O(m)$ left. Its diameter in $M$ is $O(mN)$. Both original orbits are now at their own vertices at the same absolute clock $t_*$. For large $k$, $t_*<6k$. Markov's inequality using (4) for the remaining $6k$ gives (1).
 
-For the sparse-rank premise choose $\max(1/2,1/(1+2\delta))<\theta<2\omega-1$ and a dyadic block at order $k^\theta$. Select the one good rank $m+1$ there. The union cost saves a power. Now $m\gg\sqrt{k\log k}$, so $t_*\le\gamma k$ for large $k$. The Markov cost at excess $k^\omega$ is $O_D((\log k)^{3/2}\sqrt{km}/k^\omega)$, also power-small. This proves the earlier deadline claim.
+At the earlier deadline $\gamma k+H$, take $H\ge C'_D\sqrt{k\log k}$ with a sufficiently large constant. For every $m$ in the stated range, $t_*\le\gamma k-(\gamma-1/4)m+C_D\sqrt{k\log k}\le\gamma k+H/2$. Thus (1) holds at the earlier deadline with its last term $\sqrt{m/k}$ replaced by $\sqrt{km}/H$. For the dyadic premise choose $1/(1+2\delta)<\theta<2\omega-1$ and select a good $m+1$ in a dyadic block at order $k^\theta$. The union cost and the Markov cost at $H=k^\omega$ each save a power. For the stated larger gaps choose $1/(1+2\delta)<\theta<(2\omega-1)/\lambda$ and the first good $j_i\ge k^\theta$. Then $m=j_i-1$ satisfies $k^\theta-1\le m\le Ck^{\lambda\theta}$; the lower bound pays the union cost and the upper bound pays the Markov cost.
 
 ## Crossing counts in every large shell
 
