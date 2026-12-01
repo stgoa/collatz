@@ -9,12 +9,14 @@ claim: >
   probabilities with the extra upper waiting time, capped at 3 floor(d/7)+1, exceeding L.
   There are absolute C,L₀ such that S_N≤C sqrt(L)(1+T_N(L)) for every N and integer
   L≥L₀. Consequently the total square-root excess on those misses is at least
-  c S_N log(2+S_N)−C S_N. Bounded conditional square-root means suffice for summability.
+  c S_N log(2+S_N)−C S_N. A uniform bound on the actual conditional square-root means
+  implies O(k^(−δ)) for a full 12k miss given disjointness through k, for some δ>0.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-11-30
 depends_on: [summable-defect-intershell-meeting-inequality]
 assumes: [leen-2026-synchronization-rates]
+evidence: [explore_meeting_excess.py, explore_meeting_excess.cpp, explore_meeting_excess.json, explore_control_overshoot.py, explore_control_overshoot.json]
 tags: [adjacent-orbits, coalescence, conditioning, first-passage, shortcut, summability]
 ---
 
@@ -32,6 +34,8 @@ S_N ≤ C sqrt(L) [1+T_N(L)],       M_N ≥ c S_N log(2+S_N)−C S_N.
 
 If the shell misses are nonsummable, every fixed `L≥L₀` thus has `liminf_N T_N(L)/S_N≥c/sqrt(L)`, and `M_N/S_N→∞`. A bounded liminf of the latter ratio suffices for summability whenever its denominator is eventually positive. So does a bounded `limsup_(d→∞,r_d>0) E_d[sqrt(X_d) | F_d]`. If only finitely many `r_d` are positive, summability is immediate. Every full miss of `[0,12d]` belongs to `F_d`.
 
+For the pointwise conclusion, let `R_k=P_k(the traces on [0,12k] are disjoint | the traces on [0,k] are disjoint)`. Summability of `r_d` implies `R_k→0`. Moreover there is a fixed `p>1` such that for `0<γ<p−1`, finiteness of `Σ_d d^γ r_d` implies `R_k=O(k^(−γ(1−1/(2p))))`. A uniform bound on `E_d[sqrt(X_d) | F_d]` for all large `d` with `r_d>0` suffices for all these weighted sums and hence for a pointwise power saving. That uniform bound remains a hypothesis.
+
 Only finite data enter these estimates. For `b_d>L`, the summand in `T_N(L)` is exactly `P_d(F_d(L))`; it vanishes for `b_d≤L`. Telescoping gives
 
 ```
@@ -42,11 +46,11 @@ An individual pair which never meets receives the same cap as any pair still dis
 
 ## Proof
 
-**Geometric trial times.** Use the randomized adjacent representative of the [intershell inequality](summable-defect-intershell-meeting-inequality.md). In its notation `A_k` is disjointness on `[0,k]`; `G_(d,3m)` is disjointness on `[d−3m,12d+3m]`. Fix an exponent `1<p≤5/4` in its proved triple-moment range. Write `q=7/8` and choose `ρ>1` close enough that `q^(1/8)<ρ^(−10)`. Let `u_j=ceil(ρ^j)` and `t_j=floor((u_j+u_(j+1))/2)`. Starting at any fixed `j₀` above a common minimum, use every complete trial ending at `u_(j+1)≤k/2`. Its preparation starts at `u_j` and its test starts at `t_j`. Both durations are comparable to `t_j`, with constants depending on `ρ`. Each trial uses its own independent balanced ternary digits.
+**Geometric trial times.** Use the randomized adjacent representative of the [intershell inequality](../summable-defect-intershell-meeting-inequality.md). In its notation `A_k` is disjointness on `[0,k]`; `G_(d,3m)` is disjointness on `[d−3m,12d+3m]`. Fix an exponent `1<p≤5/4` in its proved triple-moment range. Write `q=7/8` and choose `ρ>1` close enough that `q^(1/8)<ρ^(−10)`. Let `u_j=ceil(ρ^j)` and `t_j=floor((u_j+u_(j+1))/2)`. Starting at any fixed `j₀` above a common minimum, use every complete trial ending at `u_(j+1)≤k/2`. Its preparation starts at `u_j` and its test starts at `t_j`. Both durations are comparable to `t_j`, with constants depending on `ρ`. Each trial uses its own independent balanced ternary digits.
 
 Write `S_i=o_i−i/2` for either arm's centered odd count, and `B_i` for its nonnegative intercept in `T^i(v)=3^(o_i) v/2^i+B_i`. The preparation guard requires `|S_(u_j)|≤C₀ sqrt(u_j)` and `B_(u_j)≤exp(sqrt(u_j))` on each arm. At time `t=t_j`, require `|S_t|≤C₁ sqrt(t)` and `B_t≤R` on each arm. Require the preparation and test guards, oddness of the lower-count state `x` and counted merger between the upper arm and its randomized replacement by `u_(j+1)` for qualification. A counted merger is equality of the states and of the additional odd counts taken since `t`.
 
-Conditional on a guarded preparation, each arm has fresh fair parity bits on the preparation interval. The binomial tail makes the chance of failing the wider test count guard on either arm at most `1/8` for sufficiently large `C₁` relative to `C₀`. The square-root intercept recursion in the intershell proof gives `E[sqrt(B_t) | past]≤r^(t−u_j) exp(sqrt(u_j)/2)+C` with `r=(1+sqrt(3))/(2sqrt(2))<1`, so the two intercept bounds fail with probability at most `1/8` for fixed large `R`. Conditional on the test prefix, `x` is odd with probability `1/2`. If `a` is the lower count, `h` the gap and the upper state is `3^h x+D`, subtracting the two affine representations gives `|D|/3^h≤3^a/2^t+2R≤1+2R` on the test guards for large `t`. The last inequality follows from `a≤t/2+C₁ sqrt(t)` and `sqrt(3)<2`. The random replacement is `3^h x+S` with `|S|≤3^h`, where `S` depends only on the digits. Here `h≤2C₁ sqrt(t)`. Before imposing oddness, the lower-state affine slope is odd on each prefix, so the replacement root is uniform on all available residues. Leen's signed-translate estimate gives counted-merger failure at most `C sqrt((1+log(1+|D−S|))/(u_(j+1)−t))=O(t^(−1/4))≤1/8`. A union bound gives probability at most `q` of failing to qualify on a guarded preparation. These statements use the original shell law before restriction to `A_k`. [Signed-translate estimate and finite cylinders](../../../sources/leen-2026-synchronization-rates.md)
+Conditional on a guarded preparation, each arm has fresh fair parity bits on the preparation interval. The binomial tail makes the chance of failing the wider test count guard on either arm at most `1/8` for sufficiently large `C₁` relative to `C₀`. The square-root intercept recursion in the intershell proof gives `E[sqrt(B_t) | past]≤r^(t−u_j) exp(sqrt(u_j)/2)+C` with `r=(1+sqrt(3))/(2sqrt(2))<1`, so the two intercept bounds fail with probability at most `1/8` for fixed large `R`. Conditional on the test prefix, `x` is odd with probability `1/2`. If `a` is the lower count, `h` the gap and the upper state is `3^h x+D`, subtracting the two affine representations gives `|D|/3^h≤3^a/2^t+2R≤1+2R` on the test guards for large `t`. The last inequality follows from `a≤t/2+C₁ sqrt(t)` and `sqrt(3)<2`. The random replacement is `3^h x+S` with `|S|≤3^h`, where `S` depends only on the digits. Here `h≤2C₁ sqrt(t)`. Before imposing oddness, the lower-state affine slope is odd on each prefix, so the replacement root is uniform on all available residues. Leen's signed-translate estimate gives counted-merger failure at most `C sqrt((1+log(1+|D−S|))/(u_(j+1)−t))=O(t^(−1/4))≤1/8`. A union bound gives probability at most `q` of failing to qualify on a guarded preparation. These statements use the original shell law before restriction to `A_k`. [Signed-translate estimate and finite cylinders](../../../../sources/leen-2026-synchronization-rates.md)
 
 **Reaching a trial conditional on initial survival.** Write `W_v` for counted nonmerger of the original pair through time `v`, and `U=u_(j₀)` for the adjustable first preparation time. On complete binary periods Leen's adjacent-pair estimate gives `P(W_v)` bounded above and below by positive constants times `1/sqrt(1+v)`. We need the one-arm count estimate `P(|S_U|>z sqrt(U) | W_U)≤C exp(−c z²)` for `z≥1`. Split `[0,U)` into the backward dyadic blocks with endpoints `floor(U/2^i)`, through the first zero. Fix `1/sqrt(2)<a<1`. Some block must have deviation exceeding `z sqrt(U)(1−a)a^i`. On `W_U` the pair survived through that block's left endpoint, at probability at most `C 2^(i/2)/sqrt(U)`, also on the last block starting at zero. Given that prefix, the marginal future parity bits are fair and the block length is at most `2U/2^i`. Its conditional tail is at most `2 exp(−c z²(2a²)^i)`. Sum over `i` and divide by `P(W_U)` to obtain the claim. The same parity-cylinder argument includes `n+1` at the upper shell endpoint.
 
@@ -96,8 +100,34 @@ S_N ≤ C sqrt(U) + Σ_(d≤N) Σ_(m≤d/7) K_m^(U) P_d(G_(d,3m))
     ≤ C sqrt(L) [1+T_N(L)].
 ```
 
-In particular `T_N(L)≥S_N/(2C sqrt(L))` when `L₀≤L≤(S_N/(2C))²`. In the tail sum for `M_N` multiply these bounds by `sqrt(L+1)−sqrt(L)≥c/sqrt(L)` and sum. The lower harmonic sum up to a constant times `S_N²` gives `M_N≥c S_N log(2+S_N)−C S_N`, with small `S_N` covered by increasing `C`. This establishes all the stated implications.
+In particular `T_N(L)≥S_N/(2C sqrt(L))` when `L₀≤L≤(S_N/(2C))²`. In the tail sum for `M_N` multiply these bounds by `sqrt(L+1)−sqrt(L)≥c/sqrt(L)` and sum. The lower harmonic sum up to a constant times `S_N²` gives `M_N≥c S_N log(2+S_N)−C S_N`, with small `S_N` covered by increasing `C`. This proves the finite inequalities and their unweighted cumulative consequences.
+
+**Pointwise conditional misses.** First weight the same finite-sum proof by `k^γ` for any fixed `0<γ<p−1`. The total weighted defect, including all `k≤C₁′ U`, is `O_γ(U^(γ+1/2))` since `Σ_(k>C₁′ U) k^(γ−p)=O_γ(U^(1+γ−p))`. The exhaustion term obeys the same bound. On each return `k/d≤8/7`, so weighting the represented term costs at most `(8/7)^γ d^γ`. If `Σ d^γ r_d` diverges, division by its partial sums and then letting `N` grow at any fixed `L≥L₀` forces the `d^γ`-weighted excess tail ratio to have liminf at least `c_γ/sqrt(L)`. Telescoping the square root over arbitrarily many fixed `L` as above makes the weighted mean of `sqrt(X_d)` on these misses unbounded. A uniform bound on its conditional mean thus gives `Σ d^γ r_d<∞`.
+
+For a pointwise estimate choose a real `v` uniformly on `[V,ρV]`, independently of the binary input and the trial digits. Set `u_j=ceil(vρ^j)` for `j≥0`, starting at `u_0`. The geometric bounds above use only the fixed ratio, rounding by a bounded amount and a sufficiently large first preparation time. They hold uniformly in `v` with `U=u_0` comparable to `V`. For any prospective shift `m`, a band can contribute only if `|m−g t_j(v)|≤C sqrt(m)`, where `t_j(v)=(1+ρ)vρ^j/2+O(1)`. As `v` ranges over its interval, this allows `O_ρ(1)` indices `j`; for each the admissible `v` have length `O(sqrt(m)/ρ^j)` and `ρ^j V` is comparable to `m`. The total phase probability is `O(m^(−1/2))`. Since each individual kernel coefficient is bounded and its support requires `m≥cV`, the averaged coefficient at any single `m` is `O(V^(−1/2))`. For `k≥C₁′ ρV` the shellwise defect before summation is `O(k^(−p)V^(p−1/2))`, which also absorbs exhaustion. Using `G_(d,3m)⊆F_d` gives
+
+```
+r_k ≤ C k^(−p) V^(p−1/2) + C V^(−1/2) Σ_(7k/8≤d<k) r_d.
+```
+
+The intershell result gives `P_k(A_k)∼κ/sqrt(k)` with `κ>0`. The full miss on `[0,12k]` belongs to `F_k` and to `A_k`, so `R_k≤r_k/P_k(A_k)`. If `Σ r_d<∞`, take `V=ak` for any sufficiently small fixed `a>0`. The sum over the moving interval tends to zero, giving `limsup R_k≤C a^(p−1/2)` and then `R_k→0`. If `Σ d^γ r_d<∞`, the interval sum is `O(k^(−γ))`. Take `V=k^(1−γ/p)` to obtain the stated power.
 
 ## Remarks
 
-The cutoff and the denominator are computed on the same adjacent-shell sample. The finite inequality imposes a necessary lower tail when the shell masses diverge; estimating that tail for the actual map remains open. The four `3x+d` controls with `d=5,7,13,61` are outside the `d=1` representative and merger inputs. Novelty undetermined.
+The cutoff and the denominator are computed on the same adjacent-shell sample. The finite inequality imposes a necessary lower tail when the shell masses diverge. Estimating that tail for the actual map remains open. Novelty undetermined.
+
+**Complete positive shells.** The exploration verifies the depth of every sampled seed to 2. Before the deeper arm reaches 2, any common state must be reached with the fixed clock difference between the two depths. An admissible aligned contact persists to the latest admissible aligned clocks, which gives the finite test at each deadline. After both arms reach 2, every tested window extending past both depths contains 2 in both traces, since its length is at least one and the cycle is `2,1`. The program searches the first successful upper extension and records its entire integer histogram. It aborts on an unresolved depth or arithmetic overflow. The standard-library Python driver compiles the C++17 accelerator, replays literal traces throughout shells through 14, and regenerates the receipt. [Driver and direct replay](explore_meeting_excess.py) · [C++17 accelerator](explore_meeting_excess.cpp) · [Complete histograms](explore_meeting_excess.json)
+
+The receipt covers every adjacent pair in shells 8 through 34. The conditional fraction `R_d` divides full misses on `[0,12d]` by pairs disjoint through `d`. The waits and their percentiles use the late misses on `[d,12d]`, with percentiles calculated before capping. The two miss counts differ in five of the sampled shells.
+
+| Shell `d` | Disjoint through `d` | Full misses | Late misses | `R_d` | Median / 90th / 99th extra steps | Mean `sqrt(X_d)` given `F_d` |
+|---:|---:|---:|---:|---:|---:|---:|
+| 20 | 626,933 | 659 | 660 | 0.00105115 | 14 / 43 / 87 | 2.4195 |
+| 24 | 9,810,721 | 7,438 | 7,438 | 0.00075815 | 18 / 56 / 98 | 2.8414 |
+| 28 | 154,035,021 | 81,899 | 81,899 | 0.000531691 | 18 / 56 / 110 | 3.0762 |
+| 32 | 2,423,829,673 | 729,586 | 729,586 | 0.000301005 | 18 / 60 / 115 | 3.1047 |
+| 34 | 9,621,061,933 | 2,140,249 | 2,140,249 | 0.000222455 | 19 / 61 / 120 | 3.1503 |
+
+At shell 34 the largest observed extra wait is 347 shortcut steps, while the cap for the moment is 13. These observations leave the uniform upper bound across shells open.
+
+**Controls.** For addends `D=5,7,13,61`, divisibility by `D` is preserved in both directions at each shortcut step, since `D` is coprime to 2 and 3. Initial residues `0,−1 mod D` each give a pair whose trajectories are permanently disjoint. Their shell fraction is `2/D+O(2^(−d))`, so their contribution alone gives `E_d[sqrt(X_d) | F_d]≥sqrt(b_d)(2/D−O(2^(−d)))`. An independent enumeration follows each seed in shells 16, 18, 20 and 22 to a repeated state or an already verified component. For example, with `D=7` at shell 22, it finds 1,198,372 permanently disjoint pairs among 1,203,160 misses. Other entries in the final capped bin can still meet later. The representative and merger inputs above concern `3x+1`. Run `python3` on the control script to regenerate the receipt. [Control exploration](explore_control_overshoot.py) · [Complete control histograms](explore_control_overshoot.json)

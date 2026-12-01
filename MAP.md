@@ -173,7 +173,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`same-seed-factor-complexity-bound`](areas/convergence/results/same-seed-factor-complexity-bound/README.md) | A fixed positive survivor of the exit-18 return system has factor complexity above 18.28… | written | written | — |  |
 | [`selected-critical-five-forward-tables`](areas/convergence/results/selected-critical-five-forward-tables/README.md) | Complete forward tables for selected critical-five inputs, with infinite decreasing domai… | reviewed | reviewed | — |  |
 | [`seventeen-family-rho-dispatcher`](areas/convergence/results/seventeen-family-rho-dispatcher/README.md) | Seventeen conditional strict-rank families with fixed inner resolvers | reviewed | reviewed | — |  |
-| [`shell-misses-force-a-square-root-excess-time-tail`](areas/convergence/results/shell-misses-force-a-square-root-excess-time-tail.md) | Shell misses force a square-root lower tail for the excess meeting time | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
+| [`shell-misses-force-a-square-root-excess-time-tail`](areas/convergence/results/shell-misses-force-a-square-root-excess-time-tail/README.md) | Shell misses force a square-root lower tail for the excess meeting time | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`short-delay-all-phase-obstruction`](areas/convergence/results/short-delay-all-phase-obstruction/README.md) | The three-source chain stays isolated in 17/18 and 53/54 of the ternary phases, refuting… | reviewed | reviewed | — |  |
 | [`shrinking-paired-return-recursion`](areas/convergence/results/shrinking-paired-return-recursion/README.md) | A decreasing paired recursion merges 3w with w on complete cylinders of every recursive d… | reviewed | reviewed | — |  |
 | [`sigma-rank-removes-absorption-overhead`](areas/convergence/results/sigma-rank-removes-absorption-overhead/README.md) | A separate rank sigma removes the absorption-bound overhead and certifies a further forwa… | reviewed | reviewed | — |  |
@@ -737,7 +737,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
 - 2026-11-30: [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) added (result)
 - 2026-11-30: [`randomized-smaller-representative-shell-mass`](areas/convergence/results/randomized-smaller-representative-shell-mass.md) added (result)
-- 2026-11-30: [`shell-misses-force-a-square-root-excess-time-tail`](areas/convergence/results/shell-misses-force-a-square-root-excess-time-tail.md) added (result)
+- 2026-11-30: [`shell-misses-force-a-square-root-excess-time-tail`](areas/convergence/results/shell-misses-force-a-square-root-excess-time-tail/README.md) added (result)
 - 2026-11-30: [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) added (result)
 - 2026-11-30: [`summable-defect-intershell-meeting-inequality`](areas/convergence/results/summable-defect-intershell-meeting-inequality.md) added (result)
 - 2026-11-30: [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) added (source)
