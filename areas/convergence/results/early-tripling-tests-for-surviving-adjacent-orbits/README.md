@@ -50,6 +50,13 @@ numbers, in some order, are exactly 7k, t, t for some
 t∈[7k,∞], including t=∞. Thus two siblings can acquire the same late
 meeting clock, or one can inherit the lower pair's clock plus one.
 
+The clipping can begin at an actual observed time. Take a sufficiently
+large fixed A and let Λ be the **last of the three first visits to
+[1,k^A]** by the starts 2v,2v+1,2v+2. On the good set Λ≤6k.
+The same multiset assertion holds with Λ replacing 7k on both sides.
+Thus it takes effect once all three arms have entered that low region,
+even if the remaining time at entry is different on every arm.
+
 Let d_k(h)=P_(n uniform in I_k)(M(n,n+1)>h), and abbreviate d_k=d_k(12k).
 Let b_k=P(R=1), the ordinary miss fraction restricted to odd starts in
 I_k, and B_k=P(L=R=1), the probability the middle trajectory misses both
@@ -170,6 +177,12 @@ all three tests now use the SAME suffix interval [s,12k−1] on x,y,z.
 Under the all-future avoidance, the same proof applies simultaneously
 with upper suffix endpoint h−1 for every integer h≥7k, even for a
 witness whose other clock was arbitrarily large.
+For the observed lower bound Λ, advance each such common witness to
+the first value ≤Q on its common future. Both arms were pre-Q, so this
+gives their own first Q-arrivals. They occur after s+1 by deterministic
+halving. Both global clocks are ≤Λ; for x and z in the lower-rank test
+their local clocks are one smaller because 2v and 2v+2 first halve.
+This gives the same three suffix comparisons for every h≥Λ.
 The same reasoning, keeping only the first shortcut step of the odd
 pair, gives (5).
 
