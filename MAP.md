@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**315 results, 32 attempts, 40 questions, 46 sources.**
+**316 results, 32 attempts, 40 questions, 46 sources.**
 
 ## Frontier: open questions
 
@@ -185,6 +185,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`sigma-rank-removes-absorption-overhead`](areas/convergence/results/sigma-rank-removes-absorption-overhead/README.md) | A separate rank sigma removes the absorption-bound overhead and certifies a further forwa… | reviewed | reviewed | — |  |
 | [`signed-pair-frontier-normalisation`](areas/convergence/results/signed-pair-frontier-normalisation/README.md) | Exact normalisation and cancellation of signed pair frontiers by two pair identities | reviewed | reviewed | — |  |
 | [`signed-path-collapse-capacity`](areas/convergence/results/signed-path-collapse-capacity/README.md) | The restricted graph E0 is a union of paths; signed collapse and intermediate capacity be… | written | written | — |  |
+| [`site-majorities-detect-local-orbit-meetings`](areas/convergence/results/site-majorities-detect-local-orbit-meetings/README.md) | A majority of marked sites tests true local Collatz meetings on one path | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`sparse-paired-exact-current-criterion`](areas/convergence/results/sparse-paired-exact-current-criterion/README.md) | Exact currents at arbitrarily sparse pairs of cutoffs N_j, N_j − 1 imply Collatz converge… | reviewed | reviewed | — |  |
 | [`supplied-path-saturation-core`](areas/convergence/results/supplied-path-saturation-core/README.md) | Supplied absorption paths through N saturate to an infinite target set whose first Syracu… | reviewed | reviewed | — |  |
 | [`tao-printed-window-vacuity`](areas/convergence/results/tao-printed-window-vacuity/README.md) | With its printed parameters, Tao's first-passage window is empty below log x ≈ 6.27·10^13… | reviewed | reviewed | `tao-2019-almost-all` |  |
@@ -748,6 +749,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) added (result)
 - 2026-12-01: [`ordinary-power-width-pairs-test-adjacent-survival`](areas/convergence/results/ordinary-power-width-pairs-test-adjacent-survival/README.md) added (result)
 - 2026-12-01: [`rank-averaged-rescues-imply-convergence`](areas/convergence/results/rank-averaged-rescues-imply-convergence/README.md) added (result)
+- 2026-12-01: [`site-majorities-detect-local-orbit-meetings`](areas/convergence/results/site-majorities-detect-local-orbit-meetings/README.md) added (result)
 - 2026-12-01: [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) added (source)
 - 2026-12-01: [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) added (source)
 - 2026-11-30: [`finite-mean-first-triple-merger`](areas/convergence/results/finite-mean-first-triple-merger/README.md) added (result)
@@ -765,7 +767,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-11-23: [`half-period-six-mismatch-finiteness`](areas/cycles/results/half-period-six-mismatch-finiteness.md) added (result)
 - 2026-11-23: [`half-period-six-mismatch-local-law`](areas/cycles/results/half-period-six-mismatch-local-law/README.md) added (result)
 - 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) added (result)
-- 2026-11-23: [`mismatch-chain-ridout-criterion`](areas/cycles/results/mismatch-chain-ridout-criterion/README.md) reviewed by Claude review lane (Fable 5.2; fresh-context subagent with an adversarial brief; directed by Santiago Armstrong)
 
 ## Contributors
 
@@ -773,13 +774,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 52.4% | 203 | 9 |
+| ChatGPT main lane | 52.3% | 203 | 9 |
 | Claude side lane | 12.9% | 34 | 132 |
 | Claude review lane | 7.5% | 0 | 126 |
 | Claude cycles lane | 6.3% | 29 | 0 |
 | Claude Lean lane | 4.8% | 3 | 69 |
 | Codex cycle research lane | 3.1% | 22 | 0 |
-| Codex research team | 2.0% | 10 | 0 |
+| Codex research team | 2.2% | 11 | 0 |
 | Claude PR1 lane | 1.8% | 6 | 9 |
 | Codex four-arc research lane | 1.4% | 16 | 0 |
 | Codex root research lane | 1.3% | 18 | 0 |
@@ -802,8 +803,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex residue lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
-| Codex formalisation research lane | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
+| Codex formalisation research lane | 0.1% | 1 | 0 |
 
 **By accountable person** (agents are credited to the person who directed them; [`conventions/CREDIT.md`](conventions/CREDIT.md) §4):
 
