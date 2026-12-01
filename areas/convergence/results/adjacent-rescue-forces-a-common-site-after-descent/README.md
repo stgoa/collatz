@@ -42,6 +42,10 @@ Markov's inequality also gives one site reached by at least a 1−O(k^(−ε/2))
 
 In particular the existence of a positive power for the rank averages of r_j, for the pointwise r_k, for b_k(12k), and for a_k(12k) are all equivalent, with possible exponent loss. Indeed (1) gives the stronger earlier horizon; b_k(t)≤2a_k(t); the [ordinary comparison](../ordinary-power-width-pairs-test-adjacent-survival/README.md) gives r_k≤C(b_k(12k)+1/k)^d for some d>0; a pointwise rate gives the rank-average rate. Together with (1) these implications close the finite-power reverse direction left open there. The [meeting onset result](../meeting-onset-in-power-length-windows/README.md) gives a positive lower limiting ordinary miss probability through γk+H√k for every fixed H. Neither the adjacent power premise nor the decay conclusion of (1) has been established unconditionally.
 
+The same equivalence allows dyadic rank averages of b_k(12k) or a_k(12k) as the starting test. Reduce d to at most one and average the ordinary comparison using concavity. The resulting rank-average bound for r is the premise of (1).
+
+This also gives a necessary condition for the original summability test. The genuine early survivor mass is comparable to k^(−1/2), as in the ordinary comparison's mesoscopic input. If the ordinary adjacent 12k miss fractions are summable, then Σ r_k/sqrt(k)<∞. Its tail on J≤k<2J gives dyadic means o(J^(−1/2)). Apply (1) with δ=1/2: for **every** fixed ω>3/4 below one, the mean best-site deficit at γk+k^ω must save a positive power. In the other direction, a dyadic mean O(J^(−δ)) for r with δ>1/2 makes the original series summable by grouping its terms dyadically. The estimates here do not supply that premise.
+
 ## Proof
 
 Choose 1/2<θ<1 and K=floor(k^θ). Draw an independent integer S uniformly on [γ(k−2K),γ(k−K)]. This leaves an ordinary physical rank of order K when the starts have taken S steps. Let R=ceil(k^η), for a small fixed 0<η<θ/8. Write
