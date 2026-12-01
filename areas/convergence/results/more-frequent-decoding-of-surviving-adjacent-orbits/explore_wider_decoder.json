@@ -1,0 +1,635 @@
+{
+  "clock": "Positive shortcut with independent arrivals and inclusive deadline 12j.",
+  "paired_outcomes": "Four counts in order: both met, only original missed, only linear missed, both missed.",
+  "low_arrivals": "Among linear misses: both reached a value <=j within 12j, only upper late, only companion late, both late.",
+  "ordinary": [
+    {
+      "rank": 16,
+      "addend": 1,
+      "starts": 65536,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        65480,
+        8,
+        10,
+        38
+      ],
+      "linear_miss_low_arrivals": [
+        8,
+        40,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": {
+        "start": "68479",
+        "companion": "32",
+        "first_low": [
+          [
+            10,
+            192
+          ],
+          [
+            16,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "addend": 1,
+      "starts": 131072,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        130996,
+        25,
+        15,
+        36
+      ],
+      "linear_miss_low_arrivals": [
+        10,
+        41,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": {
+        "start": "137195",
+        "companion": "5082",
+        "first_low": [
+          [
+            10,
+            204
+          ],
+          [
+            16,
+            21
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "addend": 1,
+      "starts": 262144,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        262011,
+        20,
+        28,
+        85
+      ],
+      "linear_miss_low_arrivals": [
+        13,
+        99,
+        1,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": {
+        "start": "277615",
+        "companion": "127",
+        "first_low": [
+          null,
+          [
+            11,
+            21
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 32,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 4,
+      "linear_q": 16,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2047,
+        0,
+        0,
+        1
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": {
+        "start": "8537114866",
+        "companion": "948568319",
+        "first_low": [
+          null,
+          [
+            28,
+            136
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 40,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 8,
+      "linear_q": 16,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 64,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 80,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 96,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 16,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 128,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 16,
+      "linear_q": 64,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 256,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 16,
+      "linear_q": 128,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 512,
+      "addend": 1,
+      "starts": 2048,
+      "original_q": 32,
+      "linear_q": 128,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        2048,
+        0,
+        0,
+        0
+      ],
+      "linear_miss_low_arrivals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 0,
+      "first_linear_miss": null
+    },
+    {
+      "rank": 16,
+      "addend": 5,
+      "starts": 65536,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        23071,
+        4429,
+        10532,
+        27504
+      ],
+      "linear_miss_low_arrivals": [
+        20240,
+        8050,
+        8055,
+        1691
+      ],
+      "linear_opposite_divisibility": 17718,
+      "first_linear_miss": {
+        "start": "65541",
+        "companion": "270",
+        "first_low": [
+          null,
+          [
+            10,
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 64,
+      "addend": 5,
+      "starts": 512,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        112,
+        56,
+        120,
+        224
+      ],
+      "linear_miss_low_arrivals": [
+        278,
+        29,
+        35,
+        2
+      ],
+      "linear_opposite_divisibility": 166,
+      "first_linear_miss": {
+        "start": "18487639460440004895",
+        "companion": "29932",
+        "first_low": [
+          [
+            50,
+            255
+          ],
+          [
+            52,
+            33
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "addend": 7,
+      "starts": 65536,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        49453,
+        2678,
+        5278,
+        8127
+      ],
+      "linear_miss_low_arrivals": [
+        13344,
+        59,
+        2,
+        0
+      ],
+      "linear_opposite_divisibility": 13348,
+      "first_linear_miss": {
+        "start": "65541",
+        "companion": "270",
+        "first_low": [
+          [
+            14,
+            33
+          ],
+          [
+            11,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 64,
+      "addend": 7,
+      "starts": 512,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        371,
+        35,
+        54,
+        52
+      ],
+      "linear_miss_low_arrivals": [
+        106,
+        0,
+        0,
+        0
+      ],
+      "linear_opposite_divisibility": 106,
+      "first_linear_miss": {
+        "start": "18470505917599143205",
+        "companion": "76010312418103470",
+        "first_low": [
+          [
+            35,
+            292
+          ],
+          [
+            64,
+            253
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "addend": 13,
+      "starts": 65536,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        23392,
+        4740,
+        10183,
+        27221
+      ],
+      "linear_miss_low_arrivals": [
+        4186,
+        14941,
+        12122,
+        6155
+      ],
+      "linear_opposite_divisibility": 7660,
+      "first_linear_miss": {
+        "start": "65537",
+        "companion": "21846",
+        "first_low": [
+          [
+            16,
+            22
+          ],
+          null
+        ]
+      }
+    },
+    {
+      "rank": 64,
+      "addend": 13,
+      "starts": 512,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        136,
+        55,
+        97,
+        224
+      ],
+      "linear_miss_low_arrivals": [
+        124,
+        89,
+        76,
+        32
+      ],
+      "linear_opposite_divisibility": 61,
+      "first_linear_miss": {
+        "start": "18470505917599143205",
+        "companion": "76010312418103470",
+        "first_low": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "addend": 61,
+      "starts": 65536,
+      "original_q": 4,
+      "linear_q": 8,
+      "design": "complete shell",
+      "paired_deadline_outcomes": [
+        57804,
+        1454,
+        1810,
+        4468
+      ],
+      "linear_miss_low_arrivals": [
+        18,
+        3658,
+        2519,
+        83
+      ],
+      "linear_opposite_divisibility": 1546,
+      "first_linear_miss": {
+        "start": "65558",
+        "companion": "90",
+        "first_low": [
+          null,
+          [
+            13,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 64,
+      "addend": 61,
+      "starts": 512,
+      "original_q": 8,
+      "linear_q": 32,
+      "design": "one per equal stratum",
+      "paired_deadline_outcomes": [
+        431,
+        16,
+        28,
+        37
+      ],
+      "linear_miss_low_arrivals": [
+        16,
+        27,
+        22,
+        0
+      ],
+      "linear_opposite_divisibility": 16,
+      "first_linear_miss": {
+        "start": "18470505917599143205",
+        "companion": "76010312418103470",
+        "first_low": [
+          null,
+          [
+            46,
+            160
+          ]
+        ]
+      }
+    }
+  ],
+  "bridge_design": "Six previously selected adjacent misses. Clocks 2k through 4k, lower site >k, catch by floor(k/4). Each reported surrogate missed the upper site through 12k-t-s.",
+  "bridges": [
+    {
+      "rank": 80,
+      "start": "1324724683433224858355483",
+      "exact_clocks": 1,
+      "proper_surrogate_clocks": 0,
+      "first_proper_surrogate": null
+    },
+    {
+      "rank": 80,
+      "start": "1664738096058304168984575",
+      "exact_clocks": 0,
+      "proper_surrogate_clocks": 1,
+      "first_proper_surrogate": {
+        "start": "1664738096058304168984575",
+        "clock": 289,
+        "upper": "5488366391836011711037709064443",
+        "lower": "3496",
+        "gap": 57,
+        "code": 59,
+        "companion": "389",
+        "catch_clock": 11,
+        "catch_value": "47",
+        "tested_budget": 660
+      }
+    },
+    {
+      "rank": 88,
+      "start": "396820894391699599730262014",
+      "exact_clocks": 0,
+      "proper_surrogate_clocks": 0,
+      "first_proper_surrogate": null
+    },
+    {
+      "rank": 88,
+      "start": "359613839679449136992486247",
+      "exact_clocks": 2,
+      "proper_surrogate_clocks": 0,
+      "first_proper_surrogate": null
+    },
+    {
+      "rank": 96,
+      "start": "140813163090892884329757019703",
+      "exact_clocks": 1,
+      "proper_surrogate_clocks": 1,
+      "first_proper_surrogate": {
+        "start": "140813163090892884329757019703",
+        "clock": 205,
+        "upper": "211828692189195256756146271861787",
+        "lower": "83335906178985676826",
+        "gap": 26,
+        "code": 27,
+        "companion": "27778635392995225609",
+        "catch_clock": 23,
+        "catch_value": "586617222304692893",
+        "tested_budget": 924
+      }
+    },
+    {
+      "rank": 96,
+      "start": "90919001926183897632407027710",
+      "exact_clocks": 2,
+      "proper_surrogate_clocks": 1,
+      "first_proper_surrogate": {
+        "start": "90919001926183897632407027710",
+        "clock": 317,
+        "upper": "3349910575313301427881296075",
+        "lower": "56731029743319978795260",
+        "gap": 10,
+        "code": 11,
+        "companion": "18910343247773326265087",
+        "catch_clock": 16,
+        "catch_value": "17038526282314562112842",
+        "tested_budget": 819
+      }
+    }
+  ]
+}
