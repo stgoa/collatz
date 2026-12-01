@@ -6,9 +6,10 @@ status: written
 claim: >
   On positive shortcut 3x+1 adjacent dyadic-shell survivors, consider finite earliest
   asynchronous meeting deadlines attained by a witness with unequal times or odd counts.
-  Up to logarithmically many steps their deadlines track the later of the two first
-  entrances below a fixed polynomial height, outside conditional probability tending to
-  zero. These deadlines have positive mass on either side of the drift clock on the
+  At each coordinatewise minimal such meeting the two arrival clocks track their own
+  first entrances below a fixed polynomial height to within logarithmically many steps,
+  outside conditional probability tending to zero. The first meeting deadlines have
+  positive mass on either side of the drift clock on the
   square-root scale, diffuse subsequential distributions, and a power-small probability
   in every shorter power-scale window, uniformly in its center. At every fixed linear
   deadline above drift, finite misses have conditional probability tending to zero.
@@ -29,7 +30,7 @@ Use the positive shortcut map `T(2x)=x`, `T(2x+1)=3x+2`. Choose n uniformly on `
 
 Put `γ=2 ln(2)/ln(4/3)` and `X=(M−γk)/√k`. The following statements concern true integer first meeting deadlines.
 
-1. Fix a sufficiently large absolute b and let t_i be the first clock with `T^(t_i)(v_i)≤floor(k^b)`, assigning infinity to a failed crossing. For a fixed constant C, the `P_A`-mass of E with either clock infinite or `|M−max(t₀,t₁)|>C log k` tends to zero.
+1. Fix a sufficiently large absolute b and let t_i be the first clock with `T^(t_i)(v_i)≤floor(k^b)`, assigning infinity to a failed crossing. Call a contact `(i,j)` coordinatewise minimal if there is no different contact `(i′,j′)` with `i′≤i` and `j′≤j`. On E there exists a coordinatewise minimal uncounted contact attaining M. For a fixed C, outside `P_A`-mass tending to zero on E, the two entrance clocks are finite and **every** such contact satisfies `|i−t₀|+|j−t₁|≤C log k`. In particular, `|M−max(t₀,t₁)|≤C log k` there.
 2. For every fixed `H>0` there exist `B>H` and `p>0` such that for all sufficiently large k, each of `E∩{−B≤X≤−H}` and `E∩{H≤X≤B}` has `P_A`-mass at least p. In particular, at any deadline `floor(γk+x√k)` with fixed real x both a genuine meeting and a genuine miss have conditional probabilities bounded away from zero.
 3. For `0≤β<1/2` and fixed `L>0`, there is `δ>0` such that uniformly over all finite real centers t,
 
@@ -69,7 +70,11 @@ Conversely, for fixed R let D_R be the largest **finite** M(x,y) among x,y≤R, 
 
     M ≤ M_R ≤ max(λ₀,λ₁)+D_R ≤ max(t₀,t₁)+C₀ log k+D_R                  (2)
 
-for **every** pair with `M<∞`. For fixed R the right side is below 12k eventually and `D_R≤log k` eventually. Thus (1) applies wherever E holds on this good event. Combining the two bounds, first letting k grow and then R grow, proves statement 1 with a fixed C.
+for **every** pair with `M<∞`. For fixed R the right side is below 12k eventually and `D_R≤log k` eventually. Thus (1) applies wherever E holds on this good event.
+
+For the two individual arrival clocks, reduce an uncounted minimizing contact coordinatewise until it is minimal. Its deadline still equals M. A counted contact at that deadline would have coordinates `(M,M)`, so it cannot strictly dominate the original contact. The resulting contact is uncounted. Fix any such minimal contact and denote its coordinates by `s₀,s₁`. The proof of (1) advanced it at most `C₀ log k` steps until both paths were past their own R-entrances. Hence `s_i≥λ_i−C₀ log k` separately. Whenever `s_i≤λ_i` the matching upper bound is immediate.
+
+If both arrivals follow their R-entrances, the local pair `(s₀−λ₀,s₁−λ₁)` is coordinatewise minimal for the two low sites. For two fixed sites there are finitely many such pairs: ordering them by their distinct first coordinates forces their second coordinates to decrease strictly. Their two coordinates thus have a finite common upper bound over all pairs of sites at most R. In the remaining case, let one arm have already visited a low site y by its arrival at the common state w. The other arm still has a visit to a site z at most R ahead of it. Consequently w lies on a trajectory segment from y to z with both endpoints at most R. For fixed R the set of all such states is finite. Each of the finitely many starting sites y either has a last return to `[1,R]`, or repeats a low site and has a finite orbit. Minimality makes the first arm's arrival its first visit to w, so the elapsed time from y to w is bounded by a constant depending only on R. Together these cases give `s_i≤λ_i+O_R(1)` for each arm, uniformly over all the indicated minimal contacts. Since `λ_i−t_i≤C₀ log k`, first letting k grow and then R grow proves statement 1 with a fixed C. It also gives `|(s₀−s₁)−(t₀−t₁)|≤C log k` on the same event.
 
 ### Gaussian domination and budgets above drift
 
@@ -80,6 +85,8 @@ If M lies in an interval on E, inequalities (1)–(2) put `max(λ₀,λ₁)` in 
 ### Positive first-meeting mass on both sides
 
 Apply the prescribed-target result to z=1 and equal phase modulo two with separation and margin H+1. In its proof the two resulting subsets, one on each side of γk, have positive conditional mass bounded below, both arms reach 1 in the prescribed windows, and no pair ever has a counted merger. Thus both subsets lie in E. For fixed R take enough of this mass on the preceding good event by choosing `e(R)` small. From an R-landing that eventually reaches 1, the additional clock to the first 1 is at most a finite constant depending on R, by maximizing over just those sites ≤R that reach 1. The first clock to 1 is therefore between λ_i and λ_i plus this constant on each selected arm. Equations (1)–(2) put M within `O_R(log k)` of the larger of the two first visits to 1. This is `o(√k)` and absorbs the spare unit in the prescribed margins, proving statement 2. [Positive joint first visits and permanent counted nonmerger](../surviving-adjacent-orbits-visit-one-prescribed-target/README.md)
+
+On these subsets the two arrival clocks of every coordinatewise minimal minimizing contact differ by at least `H√k`. In fact write u₀,u₁ for the two first visits to 1. Minimality makes s₀,s₁ first visits to the common point w. Every w they can visit lies on both first-1 prefixes: after reaching 1 each path stays on `{1,2}`, and every starting value greater than two reaches 2 immediately before its first 1. Determinism then gives `u₀−s₀=u₁−s₁`, the first hitting time of 1 from w. Thus `s₀−s₁=u₀−u₁` exactly, despite permanent equality at equal clocks from the later visit to 1 onward.
 
 ### A power bound for shorter windows
 
