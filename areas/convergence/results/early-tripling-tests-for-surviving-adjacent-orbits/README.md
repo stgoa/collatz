@@ -74,6 +74,20 @@ r_k(12)=O(k^(−min(δ,p−1/2))). The result leaves open whether either
 ordinary probability has such a rate.
 [Conditioning mass](../pure-tripling-replacement-for-adjacent-survivors.md)
 
+There is also a test using the **joint low landing values and remaining
+clocks**. For each arm starting from 2v, 2v+1, 2v+2 record its first
+site at or below H and its first entry clock. Take H dyadic and comparable
+to k^B for B sufficiently large as in the proof. Count a v if
+
+* both even outer arms have exactly the same first recorded site and clock, and
+* the middle and one outer arm have no shared value starting at their
+  recorded sites, using the two separate remaining budgets 12k minus
+  their respective entry clocks.
+
+Missing records can be discarded. The probability that this test and
+the actual event L=R=1 differ is O(k^(−p)). Its ordinary probabilities
+can therefore replace B_k in the summability equivalence (4).
+
 The odd test has a fixed one-integer formulation. Put u=3v+2.
 Deleting the last ternary digit of u−1 and adding one gives ceil(u/3)=v+1.
 For each fixed D>0,
@@ -168,6 +182,22 @@ arms. Which two coincide is fixed at s, independently of h. Their
 mutual clock is below 7k and the two other clipped clocks are
 identical, proving (1) and the statement for all late times.
 
+For the low-record test, when L=R=1 the middle cannot already coincide
+with either outer by clock s+1. Except on the triple exception the
+outer two coincide at that clock. Every site on those prefixes exceeds
+2^(k/2) by deterministic halving, so their first landing values and
+clocks agree for every threshold below 2^(k/2), whenever finite. At the
+chosen H all three entries occur by 6k off the stated passage error.
+If a genuine full-rectangle witness uses a clock before that arm's
+H-entry, its common value is outside the all-future Z: its subsequent
+first H-landing avoided Z. Both arms must therefore still be before
+their first Q-entries. Following their common path gives identical
+first Q-landing values at their respective entry clocks, each by 6k
+and after or at that arm's H-entry. This provides a witness in the two
+residual budgets. All other witnesses already lie in those budgets.
+Consequently equal outer records and the middle-versus-outer residual
+miss recover the true double miss, with the asserted error.
+
 A uniform rank-k start is equally likely to be 2v or 2v+1. Thus
 2d_k=E(L+R). For zero-one flags, L+R=(L xor R)+2LR, giving (2).
 Also L≤R+C outside the exception, and the event C=1 requires a miss
@@ -200,30 +230,23 @@ pairs exchanged time-k endpoint labels using translated blocks.
 
 ## Remarks
 
-The two misses can be strongly dependent on the positive map. At the
-earlier deadline k, their simultaneous genuine probability is of order
-1/√k. To see the lower bound take v=8a+4. After their first step and
-three further steps the two outer trajectories both equal 3a+2 and
-have the same total odd count. The middle is 27a+17 and has two more
-odd departures. Indeed the next three departure words on v,3v+2,v+1
-are respectively 001, 011 and 100, with 1 denoting an odd departure.
-The two count-ordered paths are then functions of a with odd slopes.
-Until the gap hits zero it either holds or moves by one. Before each
-step the past decides whether the two parities agree or differ; in
-the latter case the fresh binary bit chooses a fair sign. Supply these
-direction choices from a separate sequence of independent fair signs,
-using independent fair bits at holding steps. Through k−4 further steps
-this exactly realizes the original integer law because a ranges over
-a complete binary period. A simple symmetric walk started at two stays
-positive through k−4 moves with probability at least c/√k by reflection
-and the central binomial coefficient. There are at most k−4 direction
-steps. On this event both original adjacent pairs avoid counted merger
-through k. Each misses genuinely through k outside exponentially small
-ordinary mass, by the independent-clock comparison in the conditioning
-proof; restricting to v=8a+4 costs only a constant factor. The same
-counted estimate gives the O(1/√k) upper bound on either marginal.
-Thus multiplying the marginal probabilities gives the wrong order at
-the early deadline. The size of B_k at 12k remains open.
+At the earlier deadlines k on the two siblings and k−1 on the lower
+pair, the probability that both siblings truly miss is asymptotic to
+κ/(2√k), where d_k(k)∼κ/√k. Indeed take the three effective labels
+at exactly k−1 steps on the octave I_(k−1), still a complete binary
+period. The affine triple estimate has error O(k^(−p)). The two
+sibling labels now match their total counts at k and the lower pair's
+labels are its counts at k−1. The probability that genuine and counted
+merger disagree at those native deadlines is exponentially small for
+each marginal, by the conditioning-mass proof (odd or even restriction
+costs at most a factor two). Thus if B_k^early denotes the simultaneous
+early misses, its probability is d_k(k)−d_(k−1)(k−1)/2+O(k^(−p)),
+as claimed. Asymptotically half of the missed edges at the initial
+deadline belong to a pair of sibling misses. The product of the two
+ordinary marginal miss probabilities is only O(1/k). In particular
+B_k is the probability of B_k^early times the true further-survival
+probability of this doubly surviving population. The latter probability
+still needs to be bounded.
 [Early genuine and counted clocks](../pure-tripling-replacement-for-adjacent-survivors.md)
 
 The complete k=20 comparison has 524,288 triples. Exactly 277 left
