@@ -16,6 +16,7 @@ authors:
 depends_on: [both-surviving-arms-reach-small-values, one-surviving-arm-reaches-small-values]
 assumes: [leen-2026-brownian-collatz-orbits, weaver-2026-first-landing-power-bounds]
 created: 2026-12-01
+certificates: [check_large_shell_meetings.py]
 evidence: [explore_late_shell_samples.py, explore_late_shell_samples.cpp, explore_late_shell_samples.json]
 tags: [adjacent-orbits, first-passage, coalescence, conditioning, shortcut]
 ---
@@ -87,3 +88,5 @@ The result bounds finite meetings inside a band shorter than the square-root sca
 | 72 | 6,349,043 | 1 | 5 | 9 |
 
 Both windows missed on the same draws at each sampled rank. No draw missed either window at ranks 80, 88 or 96. All sampled trajectories were traced into a verified table of distances to 2. The receipt describes these sampled starts and supplies no asymptotic estimate of the excess distribution.
+
+**Exact witnesses in the three largest shells.** A separate targeted search found two full-window misses in each of ranks 80, 88 and 96. A certificate checks the six pairs by literal iteration, comparing the two sets of states at every clock up to one step before their least common deadline. For example, at `k=96`, take `n=140813163090892884329757019703`. The arms from `n,n+1` first reach `[1,96]` at 73 and 56 at clocks 1086 and 473, with 66 and 679 steps left before `12k=1152`. Their first common state is 20, at clocks 1153 and 481. Both arms therefore reached the cutoff in time, and the left arm needed one additional step to meet. The other certified rank-96 pair has excess 185. These six individually selected witnesses establish existence in the three shells and contribute no draws to the frequency table. [Literal certificate](check_large_shell_meetings.py) · [Exact clocks and first landings](check_large_shell_meetings.json)
