@@ -11,9 +11,9 @@ claim: >
   coprime to three on all three arms before the descent clock minus H√k.
   Another fixed share still misses on both edges after the descent clock
   plus H√k and subsequently meets on both by 12k. Here H is any fixed
-  positive constant. The timed rescues have positive conditional
-  probability on every fixed binary history where the two outer
-  counted paths have merged and the middle one is still distinct.
+  positive constant. Among genuine double survivors the limiting
+  lower target fraction is uniform over all fixed binary histories
+  where the outer counted paths have merged and the middle is distinct.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-01
@@ -61,12 +61,11 @@ ratio tends to zero remains open.
 
 The same two timed populations occur on **every fixed binary history**
 of v on which the two outer counted labels have merged and the middle
-one remains different. On any such history the lower limit of √k times
-the fraction of starts exhibiting each population is bounded below by
-one positive constant depending only on z,H,ℓ. Relative to the genuine
-double survivors on the history, the lower bound is c/Φ, where Φ is the
-harmonic capacity of its remaining pair, defined below. The rank from
-which these bounds apply can depend on the history.
+one remains different. Conditional on that history and on genuine
+double survival through k, the lower limit of the fraction exhibiting
+each population is at least one positive constant depending only on
+z,H,ℓ. The infimum over fixed histories is taken *after* the lower
+limit over k. The onset can depend on the history.
 
 ## Proof
 
@@ -250,9 +249,9 @@ six-row counted-pair process started at w. Its survival probability is
 asymptotic to 2Φ(w)/√(πk), where Φ(w)=h+E_w N and N counts the
 departures from grade zero with odd offset before absorption. For both
 original edges together the error in replacing genuine by counted
-survival, given the fixed history, is O(2^(r+1)exp(−c k)). This proves
-the claimed lower bound after conditioning. The dependence on capacity
-is relevant: in the limiting law of fixed histories conditioned on
+survival, given the fixed history, is O(2^(r+1)exp(−c k)). This
+four-step construction gives a lower conditional fraction c/Φ(w).
+Indeed in the limiting law of fixed histories conditioned on
 counted survival, the probability of ever reaching s is exactly
 Φ(s)/Φ(w). Each finite first-hit word has its original probability
 multiplied by this ratio under the harmonic change of measure, and
@@ -261,6 +260,85 @@ return cannot give a fixed conditional lower bound as Φ(w) grows.
 This calculation concerns the limiting history law; the positive
 integer inequalities above used only a finite collection of words.
 [Leen, harmonic capacity and conditioned histories](../../../../sources/leen-2026-synchronization-rates.md)
+
+**A lower fraction independent of the fixed history.** Keep the
+positive-grade excursion which lasts through k, either the current
+one or one started by a later departure from zero. Consider first a
+fixed prefix at absolute clock m with gap h>0. Write u=floor(c₀(k−m)).
+In the count filter above impose positive gap at every step through u.
+Its mass has lower limit at least c₁h after multiplication by √u, with
+the same c₁ for all fixed prefixes. Here are the clock details.
+
+Until the first tie, feed the opposed parities from one stack of
+independent fair signs and the equal parities from another. The former
+give a simple symmetric walk S from h killed at zero; the latter give
+the walk for the sum of the two counts minus elapsed time. The past
+decides which stack to use. At direction index floor((1/2−δ)u) the
+killed-walk mass in any fixed positive-width bin about the desired
+positive gap, measured in units of √u, is asymptotic to a positive
+constant times h/√u. This follows from reflection: its binomial
+mass at a reachable b is the difference of the atoms at b−h and b+h.
+For b/√u in a compact positive interval, their ratio differs from one
+by a constant times hb/u for every fixed h and all sufficiently large
+u, by the product formula. The independent second stack occupies
+the required sum bin with fixed positive probability. As in the
+two-count proof above, narrow the bins and take δ small: with fixed
+positive probability both stacks stay in them across the next 3δu
+indices, and S survives to direction index u.
+
+The physical clock of the j-th direction is 2j+o(u) on this construction
+up to discarded unconditioned probability o(u^(−1/2)), where the
+meaning of o(u) is an error smaller than any fixed δu. To apply the
+maximal prefix clock proposition, start it at the preceding odd-offset
+departure of the actual adjacent edge whose remaining labels these
+are. That departure, the elapsed time, and all directions seen before
+the present fixed prefix are known. Survival for u further directions
+implies survival past the original direction index u. Use the
+proposition through 2u indices and condition its exceptional event
+on the fixed prefix, at a fixed probability cost. Subtracting the
+elapsed clock and indices shifts the estimate only by fixed terms,
+including any part of an unfinished hold. This proves the count-filter
+bound at physical time u. Fixed initial grades simply shift the two
+counts by constants. Although the proof uses full auxiliary stacks,
+the positive-gap and count filter at physical u itself is read from
+the first u fresh binary digits.
+[Two-stack count filter](../surviving-adjacent-orbits-visit-one-prescribed-target/README.md) · [Leen, maximal prefix clock](../../../../sources/leen-2026-late-synchronization.md)
+
+Use the probes with formal exponents matching the two *effective*
+counts (initial grade plus new count). Their centers change by at
+most fixed constants, and each real intercept has logarithmic size
+O(u)+O_prefix(1). Apply maximal binomial bounds to the centered
+increments of each true count from u through k before imposing target
+visits. They give the same loss at most 4 exp(−c₂A²), now excluding
+a tie at any remaining clock, since the two selected effective counts
+start this part separated by at least (A−2ε)√k−O(1).
+Thus this one positive excursion supplies lower limit at least c h
+for √k times the probability of the stated target event with no
+further tie through k. The slab, target-copying and error constants
+are common to every fixed prefix; the required rank can vary.
+
+Apply this construction to the initial positive excursion when h>0
+and also to each possible finite history ending just after a subsequent
+zero-level departure, where the new gap is one. In any finite list of
+these histories their selected populations are disjoint once k exceeds
+all their lengths: each designated excursion persists through k, so
+a later departure on the same path is impossible. The sum of the
+unconditioned weights of all the departure histories is E_w N.
+Take the lower limit on each finite list, then increase the lists.
+The resulting lower bound for √k times the probability given the
+original history is c(h+E_w N)=cΦ(w). Division by its genuine double
+survival asymptotic proves the history-independent conditional bound.
+
+For example, within any fixed live outer-merger history take any
+subsequential joint law of the binary prefix and the mark “all three
+visit 5,” conditional on genuine double survival. On every fixed
+positive-mass subcylinder the mark has probability at least c₅; its
+complement has probability at least c₈₅ since 85 and 5 flow to 8
+on different branches and neither orbit visits the other. Conditional
+expectation convergence on the increasing finite-prefix sigma fields
+preserves both bounds given the entire limiting prefix. In particular
+every fixed-prefix binary predictor has a limiting error of at least
+min(c₅,c₈₅) along that subsequence.
 
 ## Finite checks and scope
 
