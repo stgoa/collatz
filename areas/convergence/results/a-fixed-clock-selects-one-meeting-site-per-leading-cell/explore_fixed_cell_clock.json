@@ -1,0 +1,620 @@
+{
+  "runs": [
+    {
+      "k": 32,
+      "addition": 1,
+      "draws": 256,
+      "early_survivors": 137,
+      "opposite_divisibility": 0,
+      "rules": [
+        {
+          "rank": 5,
+          "adjusted": false,
+          "clock": 130,
+          "iterate": 7,
+          "deadline": 168,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 96,
+          "ordinary_left_misses": 124,
+          "surviving_pairs_both_visit": 44
+        },
+        {
+          "rank": 5,
+          "adjusted": true,
+          "clock": 130,
+          "iterate": 7,
+          "deadline": 168,
+          "clock_shifts": [
+            48,
+            104,
+            104
+          ],
+          "site_on_1_2": 96,
+          "ordinary_left_misses": 117,
+          "surviving_pairs_both_visit": 44
+        },
+        {
+          "rank": 13,
+          "adjusted": false,
+          "clock": 91,
+          "iterate": 7,
+          "deadline": 168,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 245,
+          "surviving_pairs_both_visit": 1
+        },
+        {
+          "rank": 13,
+          "adjusted": true,
+          "clock": 91,
+          "iterate": 7,
+          "deadline": 168,
+          "clock_shifts": [
+            82,
+            153,
+            21
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 249,
+          "surviving_pairs_both_visit": 1
+        }
+      ]
+    },
+    {
+      "k": 128,
+      "addition": 1,
+      "draws": 256,
+      "early_survivors": 111,
+      "opposite_divisibility": 0,
+      "rules": [
+        {
+          "rank": 11,
+          "adjusted": false,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 15,
+          "ordinary_left_misses": 199,
+          "surviving_pairs_both_visit": 14
+        },
+        {
+          "rank": 11,
+          "adjusted": true,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            79,
+            139,
+            38
+          ],
+          "site_on_1_2": 26,
+          "ordinary_left_misses": 188,
+          "surviving_pairs_both_visit": 20
+        },
+        {
+          "rank": 38,
+          "adjusted": false,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 244,
+          "surviving_pairs_both_visit": 1
+        },
+        {
+          "rank": 38,
+          "adjusted": true,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            81,
+            145,
+            30
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 243,
+          "surviving_pairs_both_visit": 2
+        }
+      ]
+    },
+    {
+      "k": 512,
+      "addition": 1,
+      "draws": 256,
+      "early_survivors": 90,
+      "opposite_divisibility": 0,
+      "rules": [
+        {
+          "rank": 22,
+          "adjusted": false,
+          "clock": 2361,
+          "iterate": 57,
+          "deadline": 2581,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 23,
+          "ordinary_left_misses": 217,
+          "surviving_pairs_both_visit": 7
+        },
+        {
+          "rank": 22,
+          "adjusted": true,
+          "clock": 2361,
+          "iterate": 57,
+          "deadline": 2581,
+          "clock_shifts": [
+            83,
+            173,
+            0
+          ],
+          "site_on_1_2": 24,
+          "ordinary_left_misses": 217,
+          "surviving_pairs_both_visit": 8
+        },
+        {
+          "rank": 107,
+          "adjusted": false,
+          "clock": 1951,
+          "iterate": 57,
+          "deadline": 2581,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 251,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 107,
+          "adjusted": true,
+          "clock": 1951,
+          "iterate": 57,
+          "deadline": 2581,
+          "clock_shifts": [
+            80,
+            149,
+            27
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 251,
+          "surviving_pairs_both_visit": 0
+        }
+      ]
+    },
+    {
+      "k": 1024,
+      "addition": 1,
+      "draws": 256,
+      "early_survivors": 70,
+      "opposite_divisibility": 0,
+      "rules": [
+        {
+          "rank": 32,
+          "adjusted": false,
+          "clock": 4780,
+          "iterate": 103,
+          "deadline": 5140,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 45,
+          "ordinary_left_misses": 197,
+          "surviving_pairs_both_visit": 13
+        },
+        {
+          "rank": 32,
+          "adjusted": true,
+          "clock": 4780,
+          "iterate": 103,
+          "deadline": 5140,
+          "clock_shifts": [
+            39,
+            143,
+            74
+          ],
+          "site_on_1_2": 45,
+          "ordinary_left_misses": 195,
+          "surviving_pairs_both_visit": 15
+        },
+        {
+          "rank": 181,
+          "adjusted": false,
+          "clock": 4062,
+          "iterate": 103,
+          "deadline": 5140,
+          "clock_shifts": [
+            0,
+            256,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 245,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 181,
+          "adjusted": true,
+          "clock": 4062,
+          "iterate": 103,
+          "deadline": 5140,
+          "clock_shifts": [
+            39,
+            143,
+            74
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 246,
+          "surviving_pairs_both_visit": 1
+        }
+      ]
+    },
+    {
+      "k": 128,
+      "addition": 5,
+      "draws": 128,
+      "early_survivors": 128,
+      "opposite_divisibility": 47,
+      "rules": [
+        {
+          "rank": 11,
+          "adjusted": false,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 5,
+          "ordinary_left_misses": 109,
+          "surviving_pairs_both_visit": 5
+        },
+        {
+          "rank": 11,
+          "adjusted": true,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            69,
+            19
+          ],
+          "site_on_1_2": 1,
+          "ordinary_left_misses": 110,
+          "surviving_pairs_both_visit": 3
+        },
+        {
+          "rank": 38,
+          "adjusted": false,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 38,
+          "adjusted": true,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            73,
+            15
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 127,
+          "surviving_pairs_both_visit": 0
+        }
+      ]
+    },
+    {
+      "k": 128,
+      "addition": 7,
+      "draws": 128,
+      "early_survivors": 128,
+      "opposite_divisibility": 39,
+      "rules": [
+        {
+          "rank": 11,
+          "adjusted": false,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 4,
+          "ordinary_left_misses": 106,
+          "surviving_pairs_both_visit": 8
+        },
+        {
+          "rank": 11,
+          "adjusted": true,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            69,
+            19
+          ],
+          "site_on_1_2": 5,
+          "ordinary_left_misses": 98,
+          "surviving_pairs_both_visit": 10
+        },
+        {
+          "rank": 38,
+          "adjusted": false,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 38,
+          "adjusted": true,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            73,
+            15
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        }
+      ]
+    },
+    {
+      "k": 128,
+      "addition": 13,
+      "draws": 128,
+      "early_survivors": 128,
+      "opposite_divisibility": 17,
+      "rules": [
+        {
+          "rank": 11,
+          "adjusted": false,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 5,
+          "ordinary_left_misses": 105,
+          "surviving_pairs_both_visit": 7
+        },
+        {
+          "rank": 11,
+          "adjusted": true,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            69,
+            19
+          ],
+          "site_on_1_2": 3,
+          "ordinary_left_misses": 101,
+          "surviving_pairs_both_visit": 7
+        },
+        {
+          "rank": 38,
+          "adjusted": false,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 38,
+          "adjusted": true,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            73,
+            15
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 127,
+          "surviving_pairs_both_visit": 0
+        }
+      ]
+    },
+    {
+      "k": 128,
+      "addition": 61,
+      "draws": 128,
+      "early_survivors": 128,
+      "opposite_divisibility": 5,
+      "rules": [
+        {
+          "rank": 11,
+          "adjusted": false,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 1,
+          "ordinary_left_misses": 105,
+          "surviving_pairs_both_visit": 10
+        },
+        {
+          "rank": 11,
+          "adjusted": true,
+          "clock": 563,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            69,
+            19
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 103,
+          "surviving_pairs_both_visit": 10
+        },
+        {
+          "rank": 38,
+          "adjusted": false,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            0,
+            128,
+            0
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        },
+        {
+          "rank": 38,
+          "adjusted": true,
+          "clock": 433,
+          "iterate": 19,
+          "deadline": 654,
+          "clock_shifts": [
+            40,
+            73,
+            15
+          ],
+          "site_on_1_2": 0,
+          "ordinary_left_misses": 128,
+          "surviving_pairs_both_visit": 0
+        }
+      ]
+    }
+  ],
+  "shared_mantissa_towers": [
+    {
+      "ranks": [
+        6,
+        36,
+        1296
+      ],
+      "common_mantissa_midpoints": 64,
+      "pairs": [
+        {
+          "native_rank": 6,
+          "high_rank": 36,
+          "joint_timely_first_one": 28,
+          "joint_timely_and_captured": 20,
+          "captured": 32
+        },
+        {
+          "native_rank": 6,
+          "high_rank": 1296,
+          "joint_timely_first_one": 22,
+          "joint_timely_and_captured": 22,
+          "captured": 50
+        },
+        {
+          "native_rank": 36,
+          "high_rank": 1296,
+          "joint_timely_first_one": 22,
+          "joint_timely_and_captured": 12,
+          "captured": 19
+        }
+      ]
+    },
+    {
+      "ranks": [
+        8,
+        64,
+        4096
+      ],
+      "common_mantissa_midpoints": 64,
+      "pairs": [
+        {
+          "native_rank": 8,
+          "high_rank": 64,
+          "joint_timely_first_one": 28,
+          "joint_timely_and_captured": 10,
+          "captured": 20
+        },
+        {
+          "native_rank": 8,
+          "high_rank": 4096,
+          "joint_timely_first_one": 20,
+          "joint_timely_and_captured": 20,
+          "captured": 56
+        },
+        {
+          "native_rank": 64,
+          "high_rank": 4096,
+          "joint_timely_first_one": 21,
+          "joint_timely_and_captured": 19,
+          "captured": 48
+        }
+      ]
+    }
+  ]
+}
