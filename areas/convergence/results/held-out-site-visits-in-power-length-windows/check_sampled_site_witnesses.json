@@ -1,0 +1,204 @@
+{
+  "ranks": [
+    {
+      "rank": 64,
+      "replayed": 10,
+      "examples": [
+        {
+          "slow": 18459941245112778633,
+          "fast": 18459941248430477032,
+          "first_common": 20,
+          "clocks": [
+            781,
+            193
+          ],
+          "excess": 13
+        },
+        {
+          "slow": 34708166726240223975,
+          "fast": 34708166723775315868,
+          "first_common": 20,
+          "clocks": [
+            774,
+            346
+          ],
+          "excess": 6
+        },
+        {
+          "slow": 28062173768306288487,
+          "fast": 28062173768319184695,
+          "first_common": 20,
+          "clocks": [
+            772,
+            303
+          ],
+          "excess": 4
+        },
+        {
+          "slow": 26869418576120568831,
+          "fast": 26869418578678803747,
+          "first_common": 137,
+          "clocks": [
+            804,
+            189
+          ],
+          "excess": 36
+        },
+        {
+          "slow": 30516904946030975999,
+          "fast": 30516904944542762438,
+          "first_common": 20,
+          "clocks": [
+            769,
+            227
+          ],
+          "excess": 1
+        },
+        {
+          "slow": 32406310719692092159,
+          "fast": 32406310717219981647,
+          "first_common": 911,
+          "clocks": [
+            792,
+            223
+          ],
+          "excess": 24
+        },
+        {
+          "slow": 35580358266087684575,
+          "fast": 35580358266035525319,
+          "first_common": 20,
+          "clocks": [
+            774,
+            270
+          ],
+          "excess": 6
+        },
+        {
+          "slow": 36710210589933398015,
+          "fast": 36710210591585819040,
+          "first_common": 20,
+          "clocks": [
+            793,
+            175
+          ],
+          "excess": 25
+        },
+        {
+          "slow": 27779838471888677375,
+          "fast": 27779838471701436963,
+          "first_common": 20,
+          "clocks": [
+            818,
+            276
+          ],
+          "excess": 50
+        },
+        {
+          "slow": 18453331843848192871,
+          "fast": 18453331844845903449,
+          "first_common": 8,
+          "clocks": [
+            776,
+            378
+          ],
+          "excess": 8
+        }
+      ],
+      "distinct_slow_starts": 10,
+      "tested_unordered_pairs": 640,
+      "confirmed_missed_unordered_pairs": 484,
+      "ordinary_ordered_miss_numerator_lower": 2734159646266,
+      "ordinary_denominator": 340282366920938463463374607431768211456
+    },
+    {
+      "rank": 128,
+      "replayed": 4,
+      "examples": [
+        {
+          "slow": 589069744197082561281104247527666526889,
+          "fast": 589069744197082561273591401422732249557,
+          "first_common": 8,
+          "clocks": [
+            1543,
+            885
+          ],
+          "excess": 7
+        },
+        {
+          "slow": 474820083009927027844967850181639798783,
+          "fast": 474820083009927027843485483746147473397,
+          "first_common": 8,
+          "clocks": [
+            1568,
+            788
+          ],
+          "excess": 32
+        },
+        {
+          "slow": 528972580802983307028412290515851542527,
+          "fast": 528972580802983307030196976004866387215,
+          "first_common": 20,
+          "clocks": [
+            1589,
+            538
+          ],
+          "excess": 53
+        },
+        {
+          "slow": 415325764662002820198949970471530381311,
+          "fast": 415325764662002820190079971271151973431,
+          "first_common": 20,
+          "clocks": [
+            1568,
+            503
+          ],
+          "excess": 32
+        }
+      ],
+      "distinct_slow_starts": 4,
+      "tested_unordered_pairs": 256,
+      "confirmed_missed_unordered_pairs": 167,
+      "ordinary_ordered_miss_numerator_lower": 4392325274275038839436,
+      "ordinary_denominator": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+    }
+  ],
+  "controls": [
+    {
+      "d": 5,
+      "anchor": 65,
+      "offsets": [
+        0,
+        1
+      ],
+      "deadline": 72
+    },
+    {
+      "d": 7,
+      "anchor": 70,
+      "offsets": [
+        0,
+        1
+      ],
+      "deadline": 72
+    },
+    {
+      "d": 13,
+      "anchor": 65,
+      "offsets": [
+        0,
+        1
+      ],
+      "deadline": 72
+    },
+    {
+      "d": 61,
+      "anchor": 122,
+      "offsets": [
+        0,
+        1
+      ],
+      "deadline": 72
+    }
+  ]
+}
