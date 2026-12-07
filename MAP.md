@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**385 results, 35 attempts, 40 questions, 53 sources.**
+**386 results, 35 attempts, 40 questions, 53 sources.**
 
 ## Frontier: open questions
 
@@ -136,6 +136,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`fixed-ternary-order-unbounded-depth`](areas/convergence/results/fixed-ternary-order-unbounded-depth/README.md) | With the ternary order fixed at h = 2, every exposure depth still has complete positive c… | reviewed | reviewed | — |  |
 | [`fixed-word-history-cells`](areas/convergence/results/fixed-word-history-cells/README.md) | Every merger with two fixed exact valuation words lies in one maximal integer cell, with… | reviewed | reviewed | — |  |
 | [`forward-blocks-low-exponent-tests`](areas/convergence/results/forward-blocks-low-exponent-tests/README.md) | Complete forward blocks on the nonselected critical-five domain, with exact low-exponent… | reviewed | reviewed | — |  |
+| [`forward-closed-landing-meetings`](areas/convergence/results/forward-closed-landing-meetings/README.md) | First entries into a finite forward-closed set give an exact two-clock meeting test | written | written | — |  |
 | [`four-target-history-classification`](areas/convergence/results/four-target-history-classification/README.md) | On a whole remaining cell, only the original source reaches the direct target and its fir… | reviewed | reviewed | — |  |
 | [`fourteen-step-window-original-source`](areas/convergence/results/fourteen-step-window-original-source/README.md) | Fourteen more inverse-history steps admit only the original source at the repeated target | written | written | — |  |
 | [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) | How soon surviving adjacent trajectories can meet after the binary horizon | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
@@ -854,9 +855,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
 | ChatGPT main lane | 45.1% | 203 | 9 |
-| Codex research team | 15.0% | 78 | 0 |
+| Codex research team | 14.9% | 78 | 0 |
 | Claude side lane | 11.1% | 34 | 132 |
-| Claude review lane | 6.5% | 0 | 126 |
+| Claude review lane | 6.4% | 0 | 126 |
 | Claude cycles lane | 5.4% | 29 | 0 |
 | Claude Lean lane | 4.1% | 3 | 69 |
 | Codex cycle research lane | 2.7% | 22 | 0 |
@@ -872,8 +873,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
+| Codex research lane | 0.3% | 3 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
-| Codex research lane | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |

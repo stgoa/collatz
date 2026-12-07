@@ -1,0 +1,63 @@
+{
+  "map": "raw 3x+1 shortcut",
+  "height": 31,
+  "core_size": 95,
+  "core_maximum": 4616,
+  "sample": "adjacent pairs (n,n+1), 2^k <= n < 2^(k+1)",
+  "shells": [
+    {
+      "k": 19,
+      "pairs": 524288,
+      "steps_per_arm": 228,
+      "unmet_at_k": 315448,
+      "unmet_at_full_horizon": 323,
+      "survivors_by_number_entering_core": [
+        0,
+        70,
+        315378
+      ],
+      "full_misses_by_number_entering_core": [
+        0,
+        62,
+        261
+      ],
+      "survivors_needing_unequal_suffix_budgets": 539
+    },
+    {
+      "k": 20,
+      "pairs": 1048576,
+      "steps_per_arm": 240,
+      "unmet_at_k": 626933,
+      "unmet_at_full_horizon": 659,
+      "survivors_by_number_entering_core": [
+        0,
+        142,
+        626791
+      ],
+      "full_misses_by_number_entering_core": [
+        0,
+        140,
+        519
+      ],
+      "survivors_needing_unequal_suffix_budgets": 883
+    },
+    {
+      "k": 22,
+      "pairs": 4194304,
+      "steps_per_arm": 264,
+      "unmet_at_k": 2478758,
+      "unmet_at_full_horizon": 2252,
+      "survivors_by_number_entering_core": [
+        1,
+        780,
+        2477977
+      ],
+      "full_misses_by_number_entering_core": [
+        0,
+        743,
+        1509
+      ],
+      "survivors_needing_unequal_suffix_budgets": 2625
+    }
+  ]
+}
