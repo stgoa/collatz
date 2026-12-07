@@ -1,0 +1,1471 @@
+{
+  "rows": [
+    {
+      "rank": 64,
+      "addition": 1,
+      "sample": 256,
+      "deadline": 384,
+      "cutoff_log2": [
+        32,
+        16,
+        8
+      ],
+      "opposite_divisibility": 0,
+      "cohorts": {
+        "survivors": {
+          "starts": 129,
+          "all_stages_complete": 118,
+          "all_stage_tests_miss": 106,
+          "entire_two_prefixes_miss": 96,
+          "successes_given_earlier_failure": [
+            19,
+            4
+          ],
+          "pairs_at_risk": [
+            129,
+            110
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 110,
+          "all_stages_complete": 109,
+          "all_stage_tests_miss": 87,
+          "entire_two_prefixes_miss": 87,
+          "successes_given_earlier_failure": [
+            19,
+            4
+          ],
+          "pairs_at_risk": [
+            110,
+            91
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 48,
+          "all_stages_complete": 48,
+          "all_stage_tests_miss": 47,
+          "entire_two_prefixes_miss": 47,
+          "successes_given_earlier_failure": [
+            0,
+            1
+          ],
+          "pairs_at_risk": [
+            48,
+            48
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 25,
+          "median_lower": 69,
+          "max": 184
+        },
+        {
+          "min": 8,
+          "median_lower": 32,
+          "max": 145
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": {
+        "min": 9,
+        "median_lower": 22,
+        "max": 81
+      },
+      "first_positive_witness": {
+        "n": "18722064657028801360",
+        "left_entrances": [
+          129,
+          194,
+          212
+        ],
+        "right_entrances": [
+          162,
+          228,
+          256
+        ],
+        "first_one_clocks": [
+          229,
+          267
+        ],
+        "odd_counts_at_later_clock": [
+          123,
+          128
+        ]
+      },
+      "first_8_unresolved": {
+        "records": 12,
+        "meet_by_6k": 11,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 16,
+          "median_lower": 70,
+          "max": 173
+        }
+      }
+    },
+    {
+      "rank": 64,
+      "addition": 5,
+      "sample": 64,
+      "deadline": 384,
+      "cutoff_log2": [
+        32,
+        16,
+        8
+      ],
+      "opposite_divisibility": 30,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 55,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 55,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 10,
+          "all_stages_complete": 9,
+          "all_stage_tests_miss": 10,
+          "entire_two_prefixes_miss": 9,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            10,
+            10
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 26,
+          "median_lower": 69,
+          "max": 222
+        },
+        {
+          "min": 8,
+          "median_lower": 34,
+          "max": 141
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 64,
+      "addition": 7,
+      "sample": 64,
+      "deadline": 384,
+      "cutoff_log2": [
+        32,
+        16,
+        8
+      ],
+      "opposite_divisibility": 14,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 61,
+          "all_stage_tests_miss": 62,
+          "entire_two_prefixes_miss": 59,
+          "successes_given_earlier_failure": [
+            0,
+            2
+          ],
+          "pairs_at_risk": [
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 47,
+          "all_stages_complete": 47,
+          "all_stage_tests_miss": 45,
+          "entire_two_prefixes_miss": 45,
+          "successes_given_earlier_failure": [
+            0,
+            2
+          ],
+          "pairs_at_risk": [
+            47,
+            47
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 24,
+          "median_lower": 71,
+          "max": 214
+        },
+        {
+          "min": 11,
+          "median_lower": 32,
+          "max": 120
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 64,
+      "addition": 13,
+      "sample": 64,
+      "deadline": 384,
+      "cutoff_log2": [
+        32,
+        16,
+        8
+      ],
+      "opposite_divisibility": 9,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 52,
+          "all_stage_tests_miss": 63,
+          "entire_two_prefixes_miss": 51,
+          "successes_given_earlier_failure": [
+            0,
+            1
+          ],
+          "pairs_at_risk": [
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 17,
+          "all_stages_complete": 17,
+          "all_stage_tests_miss": 16,
+          "entire_two_prefixes_miss": 16,
+          "successes_given_earlier_failure": [
+            0,
+            1
+          ],
+          "pairs_at_risk": [
+            17,
+            17
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 25,
+          "median_lower": 67,
+          "max": 177
+        },
+        {
+          "min": 8,
+          "median_lower": 32,
+          "max": 93
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 64,
+      "addition": 61,
+      "sample": 64,
+      "deadline": 384,
+      "cutoff_log2": [
+        32,
+        16,
+        8
+      ],
+      "opposite_divisibility": 2,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 58,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 58,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 47,
+          "all_stages_complete": 47,
+          "all_stage_tests_miss": 47,
+          "entire_two_prefixes_miss": 47,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            47,
+            47
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 19,
+          "median_lower": 65,
+          "max": 159
+        },
+        {
+          "min": 11,
+          "median_lower": 34,
+          "max": 127
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 256,
+      "addition": 1,
+      "sample": 256,
+      "deadline": 1536,
+      "cutoff_log2": [
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 0,
+      "cohorts": {
+        "survivors": {
+          "starts": 110,
+          "all_stages_complete": 110,
+          "all_stage_tests_miss": 75,
+          "entire_two_prefixes_miss": 75,
+          "successes_given_earlier_failure": [
+            30,
+            2,
+            3
+          ],
+          "pairs_at_risk": [
+            110,
+            80,
+            78
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 110,
+          "all_stages_complete": 110,
+          "all_stage_tests_miss": 75,
+          "entire_two_prefixes_miss": 75,
+          "successes_given_earlier_failure": [
+            30,
+            2,
+            3
+          ],
+          "pairs_at_risk": [
+            110,
+            80,
+            78
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 36,
+          "all_stages_complete": 36,
+          "all_stage_tests_miss": 36,
+          "entire_two_prefixes_miss": 36,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            36,
+            36,
+            36
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 162,
+          "median_lower": 303,
+          "max": 530
+        },
+        {
+          "min": 68,
+          "median_lower": 146,
+          "max": 305
+        },
+        {
+          "min": 23,
+          "median_lower": 74,
+          "max": 182
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": {
+        "min": 30,
+        "median_lower": 70,
+        "max": 176
+      },
+      "first_positive_witness": {
+        "n": "116189973489077424522692386036775189930932560276602225798829145381021210452885",
+        "left_entrances": [
+          743,
+          1059,
+          1207,
+          1275
+        ],
+        "right_entrances": [
+          580,
+          996,
+          1237,
+          1337
+        ],
+        "first_one_clocks": [
+          1399,
+          1445
+        ],
+        "odd_counts_at_later_clock": [
+          744,
+          750
+        ]
+      },
+      "first_8_unresolved": {
+        "records": 6,
+        "meet_by_6k": 6,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 54,
+          "median_lower": 138,
+          "max": 200
+        }
+      }
+    },
+    {
+      "rank": 256,
+      "addition": 5,
+      "sample": 64,
+      "deadline": 1536,
+      "cutoff_log2": [
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 20,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 19,
+          "all_stages_complete": 19,
+          "all_stage_tests_miss": 19,
+          "entire_two_prefixes_miss": 19,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            19,
+            19,
+            19
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 167,
+          "median_lower": 291,
+          "max": 475
+        },
+        {
+          "min": 74,
+          "median_lower": 149,
+          "max": 292
+        },
+        {
+          "min": 24,
+          "median_lower": 72,
+          "max": 196
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 256,
+      "addition": 7,
+      "sample": 64,
+      "deadline": 1536,
+      "cutoff_log2": [
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 21,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 42,
+          "all_stages_complete": 42,
+          "all_stage_tests_miss": 42,
+          "entire_two_prefixes_miss": 42,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            42,
+            42,
+            42
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 147,
+          "median_lower": 300,
+          "max": 516
+        },
+        {
+          "min": 78,
+          "median_lower": 143,
+          "max": 403
+        },
+        {
+          "min": 28,
+          "median_lower": 75,
+          "max": 232
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 256,
+      "addition": 13,
+      "sample": 64,
+      "deadline": 1536,
+      "cutoff_log2": [
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 8,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 15,
+          "all_stages_complete": 15,
+          "all_stage_tests_miss": 15,
+          "entire_two_prefixes_miss": 15,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            15,
+            15,
+            15
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 173,
+          "median_lower": 284,
+          "max": 518
+        },
+        {
+          "min": 66,
+          "median_lower": 147,
+          "max": 273
+        },
+        {
+          "min": 27,
+          "median_lower": 71,
+          "max": 206
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 256,
+      "addition": 61,
+      "sample": 64,
+      "deadline": 1536,
+      "cutoff_log2": [
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 0,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 57,
+          "all_stages_complete": 57,
+          "all_stage_tests_miss": 57,
+          "entire_two_prefixes_miss": 57,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            57,
+            57,
+            57
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 181,
+          "median_lower": 319,
+          "max": 518
+        },
+        {
+          "min": 68,
+          "median_lower": 145,
+          "max": 296
+        },
+        {
+          "min": 25,
+          "median_lower": 72,
+          "max": 196
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 1024,
+      "addition": 1,
+      "sample": 256,
+      "deadline": 6144,
+      "cutoff_log2": [
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 0,
+      "cohorts": {
+        "survivors": {
+          "starts": 65,
+          "all_stages_complete": 65,
+          "all_stage_tests_miss": 32,
+          "entire_two_prefixes_miss": 32,
+          "successes_given_earlier_failure": [
+            31,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pairs_at_risk": [
+            65,
+            34,
+            34,
+            33,
+            33
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 65,
+          "all_stages_complete": 65,
+          "all_stage_tests_miss": 32,
+          "entire_two_prefixes_miss": 32,
+          "successes_given_earlier_failure": [
+            31,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pairs_at_risk": [
+            65,
+            34,
+            34,
+            33,
+            33
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 17,
+          "all_stages_complete": 17,
+          "all_stage_tests_miss": 17,
+          "entire_two_prefixes_miss": 17,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            17,
+            17,
+            17,
+            17,
+            17
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 919,
+          "median_lower": 1211,
+          "max": 1519
+        },
+        {
+          "min": 412,
+          "median_lower": 616,
+          "max": 1005
+        },
+        {
+          "min": 194,
+          "median_lower": 303,
+          "max": 609
+        },
+        {
+          "min": 80,
+          "median_lower": 139,
+          "max": 284
+        },
+        {
+          "min": 24,
+          "median_lower": 67,
+          "max": 211
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": {
+        "min": 27,
+        "median_lower": 81,
+        "max": 181
+      },
+      "first_positive_witness": {
+        "n": "186240319989916589384683364537185955282805991234165640608270307406252721075674349516047177435282352375860976881537008234359729032916672822492381375085823585473626180906048784640982098436097053104128172954293212449345695785490681259041829008019807939382340069297363039246376598003413823178972226023606753394512",
+        "left_entrances": [
+          2549,
+          3629,
+          4208,
+          4466,
+          4660,
+          4732
+        ],
+        "right_entrances": [
+          2001,
+          3282,
+          3742,
+          4214,
+          4408,
+          4560
+        ],
+        "first_one_clocks": [
+          4798,
+          4646
+        ],
+        "odd_counts_at_later_clock": [
+          2381,
+          2361
+        ]
+      },
+      "first_8_unresolved": {
+        "records": 5,
+        "meet_by_6k": 5,
+        "both_85_by_6k": 0,
+        "separated_85_with_permanent_count_gap": 0,
+        "example": null,
+        "meeting_wait_for_resolved_records": {
+          "min": 127,
+          "median_lower": 452,
+          "max": 612
+        }
+      }
+    },
+    {
+      "rank": 1024,
+      "addition": 5,
+      "sample": 64,
+      "deadline": 6144,
+      "cutoff_log2": [
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 27,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 15,
+          "all_stages_complete": 15,
+          "all_stage_tests_miss": 15,
+          "entire_two_prefixes_miss": 15,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 868,
+          "median_lower": 1210,
+          "max": 1611
+        },
+        {
+          "min": 416,
+          "median_lower": 608,
+          "max": 821
+        },
+        {
+          "min": 200,
+          "median_lower": 304,
+          "max": 527
+        },
+        {
+          "min": 61,
+          "median_lower": 152,
+          "max": 303
+        },
+        {
+          "min": 25,
+          "median_lower": 72,
+          "max": 225
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 1024,
+      "addition": 7,
+      "sample": 64,
+      "deadline": 6144,
+      "cutoff_log2": [
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 21,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 43,
+          "all_stages_complete": 43,
+          "all_stage_tests_miss": 43,
+          "entire_two_prefixes_miss": 43,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            43,
+            43,
+            43,
+            43,
+            43
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 916,
+          "median_lower": 1209,
+          "max": 1600
+        },
+        {
+          "min": 397,
+          "median_lower": 607,
+          "max": 844
+        },
+        {
+          "min": 172,
+          "median_lower": 300,
+          "max": 579
+        },
+        {
+          "min": 52,
+          "median_lower": 139,
+          "max": 321
+        },
+        {
+          "min": 29,
+          "median_lower": 73,
+          "max": 206
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 1024,
+      "addition": 13,
+      "sample": 64,
+      "deadline": 6144,
+      "cutoff_log2": [
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 7,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 25,
+          "all_stages_complete": 25,
+          "all_stage_tests_miss": 25,
+          "entire_two_prefixes_miss": 25,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            25,
+            25,
+            25,
+            25,
+            25
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 924,
+          "median_lower": 1199,
+          "max": 1640
+        },
+        {
+          "min": 466,
+          "median_lower": 607,
+          "max": 912
+        },
+        {
+          "min": 167,
+          "median_lower": 307,
+          "max": 573
+        },
+        {
+          "min": 81,
+          "median_lower": 152,
+          "max": 329
+        },
+        {
+          "min": 27,
+          "median_lower": 76,
+          "max": 208
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    },
+    {
+      "rank": 1024,
+      "addition": 61,
+      "sample": 64,
+      "deadline": 6144,
+      "cutoff_log2": [
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "opposite_divisibility": 2,
+      "cohorts": {
+        "survivors": {
+          "starts": 64,
+          "all_stages_complete": 64,
+          "all_stage_tests_miss": 64,
+          "entire_two_prefixes_miss": 64,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            64,
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "survivors_meeting_by_6k": {
+          "starts": 57,
+          "all_stages_complete": 57,
+          "all_stage_tests_miss": 57,
+          "entire_two_prefixes_miss": 57,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            57,
+            57,
+            57,
+            57,
+            57
+          ]
+        },
+        "permanent_count_gap_at_one": {
+          "starts": 0,
+          "all_stages_complete": 0,
+          "all_stage_tests_miss": 0,
+          "entire_two_prefixes_miss": 0,
+          "successes_given_earlier_failure": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pairs_at_risk": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stage_length_both_arms_survivors": [
+        {
+          "min": 948,
+          "median_lower": 1223,
+          "max": 1664
+        },
+        {
+          "min": 407,
+          "median_lower": 606,
+          "max": 894
+        },
+        {
+          "min": 175,
+          "median_lower": 294,
+          "max": 463
+        },
+        {
+          "min": 78,
+          "median_lower": 145,
+          "max": 305
+        },
+        {
+          "min": 21,
+          "median_lower": 71,
+          "max": 187
+        }
+      ],
+      "last_entrance_to_one_permanent_count_gap": null,
+      "first_positive_witness": null,
+      "first_8_unresolved": null
+    }
+  ],
+  "focused_first_8": {
+    "rank": 64,
+    "addition": 1,
+    "sample": 4096,
+    "deadline": 384,
+    "survivors": 2100,
+    "first_8_unresolved": {
+      "records": 125,
+      "meet_by_6k": 102,
+      "both_85_by_6k": 0,
+      "separated_85_with_permanent_count_gap": 0,
+      "example": null,
+      "meeting_wait_for_resolved_records": {
+        "min": 5,
+        "median_lower": 70,
+        "max": 200
+      }
+    }
+  },
+  "target_witness": {
+    "rank": 64,
+    "search_index": 191705,
+    "n": "24252407856950679195",
+    "first_small_clocks": [
+      315,
+      231
+    ],
+    "first_85_clocks": [
+      310,
+      226
+    ],
+    "first_one_clocks": [
+      318,
+      234
+    ],
+    "U": 231,
+    "both_values_at_U": [
+      9206699324,
+      8
+    ],
+    "M": 302,
+    "minimizing_sites": [
+      803
+    ],
+    "odd_counts_at_later_first_one": [
+      160,
+      149
+    ]
+  }
+}
