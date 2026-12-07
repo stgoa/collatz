@@ -1,0 +1,24 @@
+{
+  "horizon": 16,
+  "common_denominator": 65536,
+  "rows": [
+    {
+      "lower": 4,
+      "direct_terminal_mass_numerator": 12953,
+      "interior_shells_numerator": 9881,
+      "earlier_shells_numerator": 3072
+    },
+    {
+      "lower": 8,
+      "direct_terminal_mass_numerator": 4249,
+      "interior_shells_numerator": 3609,
+      "earlier_shells_numerator": 640
+    },
+    {
+      "lower": 12,
+      "direct_terminal_mass_numerator": 1625,
+      "interior_shells_numerator": 1355,
+      "earlier_shells_numerator": 270
+    }
+  ]
+}
