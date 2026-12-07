@@ -1,0 +1,276 @@
+{
+  "ordinary_unconditioned": [
+    {
+      "rank": 12,
+      "addend": 1,
+      "modulus": 4,
+      "starts": 4096,
+      "design": "complete shell",
+      "identical": 1024,
+      "opposite_divisibility": 0,
+      "misses": {
+        "12": 2850,
+        "41": 1909,
+        "144": 2
+      },
+      "first_observed_12j_miss": {
+        "upper": 6171,
+        "ternary_digits": 3,
+        "companion": 229
+      }
+    },
+    {
+      "rank": 16,
+      "addend": 1,
+      "modulus": 4,
+      "starts": 65536,
+      "design": "complete shell",
+      "identical": 16384,
+      "opposite_divisibility": 0,
+      "misses": {
+        "16": 44580,
+        "64": 27117,
+        "192": 46
+      },
+      "first_observed_12j_miss": {
+        "upper": 68478,
+        "ternary_digits": 2,
+        "companion": 7609
+      }
+    },
+    {
+      "rank": 18,
+      "addend": 1,
+      "modulus": 4,
+      "starts": 262144,
+      "design": "complete shell",
+      "identical": 65536,
+      "opposite_divisibility": 0,
+      "misses": {
+        "18": 176617,
+        "76": 101618,
+        "216": 105
+      },
+      "first_observed_12j_miss": {
+        "upper": 277615,
+        "ternary_digits": 3,
+        "companion": 10283
+      }
+    },
+    {
+      "rank": 35,
+      "addend": 1,
+      "modulus": 4,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 518,
+      "opposite_divisibility": 0,
+      "misses": {
+        "35": 1296,
+        "207": 264,
+        "420": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 64,
+      "addend": 1,
+      "modulus": 8,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 269,
+      "opposite_divisibility": 0,
+      "misses": {
+        "64": 1588,
+        "512": 8,
+        "768": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 128,
+      "addend": 1,
+      "modulus": 16,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 134,
+      "opposite_divisibility": 0,
+      "misses": {
+        "128": 1696,
+        "1448": 0,
+        "1536": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 256,
+      "addend": 1,
+      "modulus": 16,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 136,
+      "opposite_divisibility": 0,
+      "misses": {
+        "256": 1567,
+        "3072": 0,
+        "4096": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 512,
+      "addend": 1,
+      "modulus": 32,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 46,
+      "opposite_divisibility": 0,
+      "misses": {
+        "512": 1677,
+        "6144": 0,
+        "11585": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 1024,
+      "addend": 1,
+      "modulus": 64,
+      "starts": 2048,
+      "design": "one per equal stratum",
+      "identical": 30,
+      "opposite_divisibility": 0,
+      "misses": {
+        "1024": 1710,
+        "12288": 0,
+        "32768": 0
+      },
+      "first_observed_12j_miss": null
+    },
+    {
+      "rank": 10,
+      "addend": 5,
+      "modulus": 2,
+      "starts": 1024,
+      "design": "complete shell",
+      "identical": 512,
+      "opposite_divisibility": 137,
+      "misses": {
+        "10": 479,
+        "31": 391,
+        "120": 330
+      },
+      "first_observed_12j_miss": {
+        "upper": 1025,
+        "ternary_digits": 1,
+        "companion": 342
+      }
+    },
+    {
+      "rank": 10,
+      "addend": 7,
+      "modulus": 2,
+      "starts": 1024,
+      "design": "complete shell",
+      "identical": 512,
+      "opposite_divisibility": 97,
+      "misses": {
+        "10": 479,
+        "31": 329,
+        "120": 97
+      },
+      "first_observed_12j_miss": {
+        "upper": 1027,
+        "ternary_digits": 1,
+        "companion": 343
+      }
+    },
+    {
+      "rank": 10,
+      "addend": 13,
+      "modulus": 2,
+      "starts": 1024,
+      "design": "complete shell",
+      "identical": 512,
+      "opposite_divisibility": 53,
+      "misses": {
+        "10": 480,
+        "31": 346,
+        "120": 304
+      },
+      "first_observed_12j_miss": {
+        "upper": 1025,
+        "ternary_digits": 1,
+        "companion": 342
+      }
+    },
+    {
+      "rank": 10,
+      "addend": 61,
+      "modulus": 2,
+      "starts": 1024,
+      "design": "complete shell",
+      "identical": 512,
+      "opposite_divisibility": 12,
+      "misses": {
+        "10": 478,
+        "31": 370,
+        "120": 56
+      },
+      "first_observed_12j_miss": {
+        "upper": 1037,
+        "ternary_digits": 1,
+        "companion": 346
+      }
+    }
+  ],
+  "genuine_adjacent_misses": [
+    {
+      "rank": 12,
+      "design": "complete shell",
+      "tested": 4096,
+      "genuine_misses": 5,
+      "with_exact_representation": 0,
+      "first_witness": null
+    },
+    {
+      "rank": 16,
+      "design": "complete shell",
+      "tested": 65536,
+      "genuine_misses": 72,
+      "with_exact_representation": 0,
+      "first_witness": null
+    },
+    {
+      "rank": 80,
+      "design": "selected known misses",
+      "tested": 2,
+      "genuine_misses": 2,
+      "with_exact_representation": 0,
+      "first_witness": null
+    },
+    {
+      "rank": 88,
+      "design": "selected known misses",
+      "tested": 2,
+      "genuine_misses": 2,
+      "with_exact_representation": 0,
+      "first_witness": null
+    },
+    {
+      "rank": 96,
+      "design": "selected known misses",
+      "tested": 2,
+      "genuine_misses": 2,
+      "with_exact_representation": 1,
+      "first_witness": {
+        "n": 90919001926183897632407027710,
+        "t": 192,
+        "upper": 1536945988084578000786959033806709,
+        "companion": 6324880609401555558794070097970,
+        "ternary_digits": 5
+      }
+    }
+  ],
+  "selected_clock_test": "2k <= t <= 4k; both states > k; positive gap exactly decoded"
+}

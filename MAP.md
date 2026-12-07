@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**365 results, 33 attempts, 40 questions, 53 sources.**
+**369 results, 33 attempts, 40 questions, 53 sources.**
 
 ## Frontier: open questions
 
@@ -173,6 +173,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`mixed-meeting-decisions-at-the-same-entrance-clocks`](areas/convergence/results/mixed-meeting-decisions-at-the-same-entrance-clocks/README.md) | Identical entrance observations can give opposite adjacent meeting decisions | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`mixed-rank-growing-blocks`](areas/convergence/results/mixed-rank-growing-blocks/README.md) | Arbitrarily long growing blocks from two valid comparisons of different ranks, with an ex… | reviewed | reviewed | — |  |
 | [`mixed-shrinking-pair-rules`](areas/convergence/results/mixed-shrinking-pair-rules/README.md) | Three recursive branches O, E1, E2 for the tripling pair P(w) = delta_(3w) - delta_w give… | reviewed | reviewed | — |  |
+| [`more-frequent-decoding-of-surviving-adjacent-orbits`](areas/convergence/results/more-frequent-decoding-of-surviving-adjacent-orbits/README.md) | More frequent single-integer tests of surviving adjacent Collatz orbits | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`native-critical-nine-continuation`](areas/convergence/results/native-critical-nine-continuation/README.md) | Native critical-nine continuation at the original rank: complete native and next-A2 decis… | reviewed | reviewed | — |  |
 | [`native-growth-original-rank-exit-obstruction`](areas/convergence/results/native-growth-original-rank-exit-obstruction/README.md) | Guarded native critical-nine growth has exact return counts, and its exit fails the origi… | reviewed | reviewed | — |  |
 | [`native-height-inverse-obstruction`](areas/convergence/results/native-height-inverse-obstruction/README.md) | Adjacent currents: an all-ray inverse barrier at the native height, with a fixed forward… | reviewed | reviewed | — |  |
@@ -182,12 +183,14 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`nonselected-multiples-inverse-interface`](areas/convergence/results/nonselected-multiples-inverse-interface/README.md) | A complete two-block inverse interface for nonselected multiples of three in W5 | reviewed | reviewed | — |  |
 | [`odd-h-pair-interface-compiler`](areas/convergence/results/odd-h-pair-interface-compiler/README.md) | Every odd-h paired run has one exact tripling child, shrinking for h >= 7, and the missin… | reviewed | written | — |  |
 | [`one-fixed-tail-bounds-late-adjacent-survivors`](areas/convergence/results/one-fixed-tail-bounds-late-adjacent-survivors.md) | One fixed within-component distance tail bounds late adjacent survivors | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`one-integer-encodes-a-late-adjacent-meeting-test`](areas/convergence/results/one-integer-encodes-a-late-adjacent-meeting-test/README.md) | A single integer encodes a meeting test for surviving adjacent orbits | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`one-ordinary-entrance-clock-tests-adjacent-survivors`](areas/convergence/results/one-ordinary-entrance-clock-tests-adjacent-survivors/README.md) | One ordinary entrance clock per start tests the adjacent survivor rate | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`one-progression-tests-the-adjacent-meeting-rate`](areas/convergence/results/one-progression-tests-the-adjacent-meeting-rate/README.md) | A single live progression detects decay at the original adjacent meeting deadline | written | written | `lean-assurance-lab-2026-affine-branch-separation`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`one-rank-tests-higher-adjacent-orbit-meetings`](areas/convergence/results/one-rank-tests-higher-adjacent-orbit-meetings/README.md) | One test rank per dyadic block suffices for a power saving on adjacent survivors | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`one-surviving-arm-reaches-small-values`](areas/convergence/results/one-surviving-arm-reaches-small-values/README.md) | At least one arm of a surviving adjacent pair reaches small values on time | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`one-terminal-law-prices-ordinary-finite-meeting-bands`](areas/convergence/results/one-terminal-law-prices-ordinary-finite-meeting-bands.md) | A single terminal law gives harmonic summability of ordinary finite meeting bands | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`orbit-component-current-criterion`](areas/convergence/results/orbit-component-current-criterion/README.md) | A finite current exists exactly when every nonabsorbing orbit component has the right tot… | reviewed | reviewed | — |  |
+| [`ordinary-decoders-share-late-clocks-with-pure-dilations`](areas/convergence/results/ordinary-decoders-share-late-clocks-with-pure-dilations/README.md) | Late decoded meeting times agree with tests on pure powers of three | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`ordinary-power-width-pairs-test-adjacent-survival`](areas/convergence/results/ordinary-power-width-pairs-test-adjacent-survival/README.md) | Ordinary pairs in power-length intervals test the genuine adjacent survivor rate | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`outer-merger-time-of-doubly-surviving-neighbors`](areas/convergence/results/outer-merger-time-of-doubly-surviving-neighbors/README.md) | The outer merger time under double adjacent survival has a limiting law | written | written | `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`outer-profile-closure-obstruction`](areas/convergence/results/outer-profile-closure-obstruction/README.md) | Forward pushforwards of the annulus need ever finer ternary moduli, so no fixed-modulus p… | reviewed | reviewed | — |  |
@@ -238,6 +241,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`terminal-inverse-words-of-surviving-neighbors`](areas/convergence/results/terminal-inverse-words-of-surviving-neighbors/README.md) | The last inverse words of surviving neighboring orbits retain a positive information rate | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`the-other-state-predicts-the-wait-after-a-low-entrance`](areas/convergence/results/the-other-state-predicts-the-wait-after-a-low-entrance/README.md) | The other state predicts the wait for a finite meeting after a low entrance | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-first-passage-translated-intervals` |  |
 | [`three-arm-clock-census-of-simultaneous-adjacent-misses`](areas/convergence/results/three-arm-clock-census-of-simultaneous-adjacent-misses/README.md) | Three-arm clock census of simultaneous adjacent misses | written | written | — |  |
+| [`time-at-small-count-gaps-before-adjacent-descent`](areas/convergence/results/time-at-small-count-gaps-before-adjacent-descent/README.md) | Surviving integer pairs spend little time at small odd-count gaps before descent | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`tripling-doubling-pair-decomposition`](areas/convergence/results/tripling-doubling-pair-decomposition/README.md) | After the run bridge, every complementary root reduces exactly to tripling and doubling p… | reviewed | reviewed | — |  |
 | [`twelve-family-rho-dispatcher`](areas/convergence/results/twelve-family-rho-dispatcher/README.md) | Twelve conditional strict-rank families under one fixed-priority dispatcher | reviewed | reviewed | — |  |
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
@@ -524,7 +528,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 18 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
 | [`borgatta-2026-physical-inverse-cuts`](sources/borgatta-2026-physical-inverse-cuts.md) | A logarithmic clock for Krasikov–Lagarias inverse-tree cuts | cited | 1 |
-| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 9 |
+| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 10 |
 | [`cerda-bennassar-2026-periodic-perturbations`](sources/cerda-bennassar-2026-periodic-perturbations.md) | Cerdá Bennassar (2026): perturbations of the periodic word (1,2) | cited | 0 |
 | [`chim-2025-padic-two-logarithms`](sources/chim-2025-padic-two-logarithms.md) | Chim (2025): explicit bounds for two p-adic logarithms | cited | 1 |
 | [`cobham-recognizability-theorem`](sources/cobham-recognizability-theorem.md) | Cobham's theorem: sets recognizable in two independent bases | cited | 3 |
@@ -548,8 +552,8 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 2 |
 | [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 22 |
-| [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 12 |
-| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 27 |
+| [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 13 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 30 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -831,15 +835,15 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 47.0% | 203 | 9 |
-| Codex research team | 11.8% | 60 | 0 |
-| Claude side lane | 11.6% | 34 | 132 |
+| ChatGPT main lane | 46.6% | 203 | 9 |
+| Codex research team | 12.6% | 64 | 0 |
+| Claude side lane | 11.5% | 34 | 132 |
 | Claude review lane | 6.7% | 0 | 126 |
-| Claude cycles lane | 5.7% | 29 | 0 |
-| Claude Lean lane | 4.3% | 3 | 69 |
+| Claude cycles lane | 5.6% | 29 | 0 |
+| Claude Lean lane | 4.2% | 3 | 69 |
 | Codex cycle research lane | 2.8% | 22 | 0 |
 | Claude PR1 lane | 1.6% | 6 | 9 |
-| Codex four-arc research lane | 1.3% | 16 | 0 |
+| Codex four-arc research lane | 1.2% | 16 | 0 |
 | Codex root research lane | 1.2% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.9% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |

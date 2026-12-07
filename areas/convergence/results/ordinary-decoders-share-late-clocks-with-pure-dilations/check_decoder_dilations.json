@@ -1,0 +1,110 @@
+{
+  "definition": "Positive shortcut, full independent-clock minimax. The low-marginal TV is averaged conditionally over the uniform exponent.",
+  "cases": [
+    {
+      "rank": 8,
+      "modulus": 2,
+      "starts": 256,
+      "counts": {
+        "decoded_12j_misses": 0,
+        "equal_upper_at_half_rank": 170,
+        "opposite_12j_outcomes": 0,
+        "pure_12j_misses_on_actual_fibers": 0,
+        "unequal_clocks_after_7j_cap": 34,
+        "unequal_full_clocks": 69
+      },
+      "lower_mixture_total_variation": "7289/21760",
+      "pure_untagged_12j_probability": "0",
+      "upper_control_divisibility_mismatches": {
+        "5": 34,
+        "7": 25,
+        "13": 13,
+        "61": 3
+      }
+    },
+    {
+      "rank": 10,
+      "modulus": 4,
+      "starts": 1024,
+      "counts": {
+        "decoded_12j_misses": 0,
+        "equal_upper_at_half_rank": 401,
+        "opposite_12j_outcomes": 0,
+        "pure_12j_misses_on_actual_fibers": 0,
+        "unequal_clocks_after_7j_cap": 218,
+        "unequal_full_clocks": 512
+      },
+      "lower_mixture_total_variation": "5662067/19903488",
+      "pure_untagged_12j_probability": "0",
+      "upper_control_divisibility_mismatches": {
+        "5": 230,
+        "7": 163,
+        "13": 95,
+        "61": 22
+      }
+    },
+    {
+      "rank": 12,
+      "modulus": 4,
+      "starts": 4096,
+      "counts": {
+        "decoded_12j_misses": 2,
+        "equal_upper_at_half_rank": 1645,
+        "opposite_12j_outcomes": 3,
+        "pure_12j_misses_on_actual_fibers": 1,
+        "unequal_clocks_after_7j_cap": 530,
+        "unequal_full_clocks": 1967
+      },
+      "lower_mixture_total_variation": "1851089/6639360",
+      "pure_untagged_12j_probability": "1/5460",
+      "upper_control_divisibility_mismatches": {
+        "5": 911,
+        "7": 672,
+        "13": 387,
+        "61": 80
+      }
+    },
+    {
+      "rank": 12,
+      "modulus": 8,
+      "starts": 4096,
+      "counts": {
+        "decoded_12j_misses": 7,
+        "equal_upper_at_half_rank": 821,
+        "opposite_12j_outcomes": 7,
+        "pure_12j_misses_on_actual_fibers": 0,
+        "unequal_clocks_after_7j_cap": 833,
+        "unequal_full_clocks": 2862
+      },
+      "lower_mixture_total_variation": "1685503/5940480",
+      "pure_untagged_12j_probability": "1/10920",
+      "upper_control_divisibility_mismatches": {
+        "5": 1033,
+        "7": 787,
+        "13": 413,
+        "61": 84
+      }
+    },
+    {
+      "rank": 14,
+      "modulus": 4,
+      "starts": 16384,
+      "counts": {
+        "decoded_12j_misses": 3,
+        "equal_upper_at_half_rank": 6768,
+        "opposite_12j_outcomes": 3,
+        "pure_12j_misses_on_actual_fibers": 4,
+        "unequal_clocks_after_7j_cap": 1802,
+        "unequal_full_clocks": 7733
+      },
+      "lower_mixture_total_variation": "3776830577/13577531392",
+      "pure_untagged_12j_probability": "1/5461",
+      "upper_control_divisibility_mismatches": {
+        "5": 3640,
+        "7": 2690,
+        "13": 1541,
+        "61": 339
+      }
+    }
+  ]
+}
