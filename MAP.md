@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**371 results, 33 attempts, 40 questions, 53 sources.**
+**372 results, 33 attempts, 40 questions, 53 sources.**
 
 ## Frontier: open questions
 
@@ -69,6 +69,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`annular-root-collapse-contraction`](areas/convergence/results/annular-root-collapse-contraction/README.md) | Collapsing 4x+1 chains to their roots contracts every annulus to 19/22 of its norm in one… | reviewed | reviewed | — |  |
 | [`ansari-sieve-step-counterexample`](areas/convergence/results/ansari-sieve-step-counterexample/README.md) | A displayed set identity in the proof of Ansari's recursive sieve lemma fails at n = 1 | written | written | — |  |
 | [`arbitrary-target-linear-transport-barrier`](areas/convergence/results/arbitrary-target-linear-transport-barrier/README.md) | No finite constant bounds first-half transport into arbitrary target sets with a uniform… | reviewed | reviewed | — |  |
+| [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) | Most observed late adjacent pairs first meet at 20 with one arm already at 1 | written | written | — |  |
 | [`auxiliary-normalisation-remainder`](areas/convergence/results/auxiliary-normalisation-remainder/README.md) | A terminating, order-independent auxiliary normalization of the annulus leaves at least 2… | reviewed | reviewed | — |  |
 | [`bad-set-transport-bootstrap`](areas/convergence/results/bad-set-transport-bootstrap.md) | What a half-descent transport inequality for the actual nonabsorbing set would give, and… | written | written | — |  |
 | [`base-inverse-phases-increasing-pairs`](areas/convergence/results/base-inverse-phases-increasing-pairs/README.md) | The two base inverse rays on the nonselected critical-five domain decrease rank on two te… | reviewed | reviewed | — |  |
@@ -809,6 +810,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
 - 2026-12-01: [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) added (result)
 - 2026-12-01: [`adjacent-savings-limit-individual-stopping-times`](areas/convergence/results/adjacent-savings-limit-individual-stopping-times/README.md) added (result)
+- 2026-12-01: [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) added (result)
 - 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
 - 2026-12-01: [`certified-descent-in-rank-4096-blocks`](areas/convergence/results/certified-descent-in-rank-4096-blocks/README.md) added (result)
 - 2026-12-01: [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) added (result)
@@ -829,7 +831,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`independent-grade-and-landing-test-adjacent-meetings`](areas/convergence/results/independent-grade-and-landing-test-adjacent-meetings/README.md) added (result)
 - 2026-12-01: [`independent-terminal-sites-in-near-full-windows`](areas/convergence/results/independent-terminal-sites-in-near-full-windows/README.md) added (result)
 - 2026-12-01: [`landing-dependence-after-both-arrival-clocks`](areas/convergence/results/landing-dependence-after-both-arrival-clocks/README.md) added (result)
-- 2026-12-01: [`late-chart-meetings-force-long-first-drops-or-distant-minima`](areas/convergence/results/late-chart-meetings-force-long-first-drops-or-distant-minima/README.md) added (result)
 
 ## Contributors
 
@@ -852,8 +853,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.6% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
+| Codex arithmetic lane | 0.5% | 4 | 0 |
 | Codex main research lane | 0.4% | 6 | 0 |
-| Codex arithmetic lane | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
