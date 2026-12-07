@@ -1,0 +1,210 @@
+{
+  "fraction_encoding": "[numerator, denominator]",
+  "complete_positive_integer_shortcut_shells": [
+    {
+      "rank": 6,
+      "addend": 1,
+      "width": 8,
+      "deadline": 72,
+      "one_arm_denominator": 512,
+      "two_arm_denominator": 4096,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 6,
+      "ordered_pair_misses": 12,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 6,
+      "addend": 5,
+      "width": 8,
+      "deadline": 72,
+      "one_arm_denominator": 512,
+      "two_arm_denominator": 4096,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 228,
+      "ordered_pair_misses": 2412,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 6,
+      "addend": 7,
+      "width": 8,
+      "deadline": 72,
+      "one_arm_denominator": 512,
+      "two_arm_denominator": 4096,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 73,
+      "ordered_pair_misses": 986,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 6,
+      "addend": 13,
+      "width": 8,
+      "deadline": 72,
+      "one_arm_denominator": 512,
+      "two_arm_denominator": 4096,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 189,
+      "ordered_pair_misses": 2052,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 6,
+      "addend": 61,
+      "width": 8,
+      "deadline": 72,
+      "one_arm_denominator": 512,
+      "two_arm_denominator": 4096,
+      "trace_cycle_cost_sum": [
+        8,
+        3
+      ],
+      "best_site_misses": 23,
+      "ordered_pair_misses": 166,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 1,
+      "width": 16,
+      "deadline": 96,
+      "one_arm_denominator": 4096,
+      "two_arm_denominator": 65536,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 0,
+      "ordered_pair_misses": 0,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 5,
+      "width": 16,
+      "deadline": 96,
+      "one_arm_denominator": 4096,
+      "two_arm_denominator": 65536,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 2060,
+      "ordered_pair_misses": 42956,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 7,
+      "width": 16,
+      "deadline": 96,
+      "one_arm_denominator": 4096,
+      "two_arm_denominator": 65536,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 586,
+      "ordered_pair_misses": 15964,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 13,
+      "width": 16,
+      "deadline": 96,
+      "one_arm_denominator": 4096,
+      "two_arm_denominator": 65536,
+      "trace_cycle_cost_sum": [
+        0,
+        1
+      ],
+      "best_site_misses": 2154,
+      "ordered_pair_misses": 44294,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 8,
+      "addend": 61,
+      "width": 16,
+      "deadline": 96,
+      "one_arm_denominator": 4096,
+      "two_arm_denominator": 65536,
+      "trace_cycle_cost_sum": [
+        64,
+        3
+      ],
+      "best_site_misses": 240,
+      "ordered_pair_misses": 7022,
+      "ordered_same_cycle_misses_with_both_cycle_entrances": 0,
+      "ordered_same_cycle_miss_weight_sum_exponent_one": [
+        0,
+        1
+      ]
+    }
+  ],
+  "three_site_control": {
+    "addend": 5,
+    "cycle": [
+      1,
+      4,
+      2
+    ],
+    "deadline": 1,
+    "mean_cost": [
+      1,
+      3
+    ],
+    "ordered_misses": 0,
+    "single_site_deficit": 1
+  }
+}
