@@ -1,0 +1,217 @@
+{
+  "map": "raw shortcut T_d: even x -> x/2, odd x -> (3x+d)/2",
+  "sample": "all n in [2^k, 2^(k+1)), paired with n+1",
+  "horizons": "each arm includes times 0 through steps_per_arm",
+  "no_counted_meeting": "no common state at equal times and equal prior odd-input counts",
+  "no_meeting": "no common state at any pair of allowed times",
+  "no_meeting_before_small": "no common state strictly before each arm first visits [1,31]",
+  "small_shell_cross_checks": [
+    {
+      "d": 1,
+      "k": 6,
+      "pairs": 64,
+      "separated_by_divisibility": 0,
+      "counts": [
+        {
+          "steps_per_arm": 6,
+          "no_counted_meeting": 46,
+          "no_meeting": 46,
+          "no_meeting_before_small": 59
+        },
+        {
+          "steps_per_arm": 36,
+          "no_counted_meeting": 42,
+          "no_meeting": 20,
+          "no_meeting_before_small": 56
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 42,
+          "no_meeting": 0,
+          "no_meeting_before_small": 54
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "k": 6,
+      "pairs": 64,
+      "separated_by_divisibility": 26,
+      "counts": [
+        {
+          "steps_per_arm": 6,
+          "no_counted_meeting": 64,
+          "no_meeting": 64,
+          "no_meeting_before_small": 64
+        },
+        {
+          "steps_per_arm": 36,
+          "no_counted_meeting": 64,
+          "no_meeting": 48,
+          "no_meeting_before_small": 58
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 64,
+          "no_meeting": 47,
+          "no_meeting_before_small": 58
+        }
+      ]
+    },
+    {
+      "d": 7,
+      "k": 6,
+      "pairs": 64,
+      "separated_by_divisibility": 18,
+      "counts": [
+        {
+          "steps_per_arm": 6,
+          "no_counted_meeting": 64,
+          "no_meeting": 62,
+          "no_meeting_before_small": 64
+        },
+        {
+          "steps_per_arm": 36,
+          "no_counted_meeting": 64,
+          "no_meeting": 19,
+          "no_meeting_before_small": 62
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 64,
+          "no_meeting": 18,
+          "no_meeting_before_small": 62
+        }
+      ]
+    },
+    {
+      "d": 13,
+      "k": 6,
+      "pairs": 64,
+      "separated_by_divisibility": 10,
+      "counts": [
+        {
+          "steps_per_arm": 6,
+          "no_counted_meeting": 64,
+          "no_meeting": 58,
+          "no_meeting_before_small": 60
+        },
+        {
+          "steps_per_arm": 36,
+          "no_counted_meeting": 64,
+          "no_meeting": 36,
+          "no_meeting_before_small": 59
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 64,
+          "no_meeting": 36,
+          "no_meeting_before_small": 59
+        }
+      ]
+    },
+    {
+      "d": 61,
+      "k": 6,
+      "pairs": 64,
+      "separated_by_divisibility": 2,
+      "counts": [
+        {
+          "steps_per_arm": 6,
+          "no_counted_meeting": 64,
+          "no_meeting": 58,
+          "no_meeting_before_small": 61
+        },
+        {
+          "steps_per_arm": 36,
+          "no_counted_meeting": 64,
+          "no_meeting": 15,
+          "no_meeting_before_small": 59
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 64,
+          "no_meeting": 2,
+          "no_meeting_before_small": 59
+        }
+      ]
+    }
+  ],
+  "shells": [
+    {
+      "d": 1,
+      "k": 12,
+      "pairs": 4096,
+      "counts": [
+        {
+          "steps_per_arm": 12,
+          "no_counted_meeting": 2620,
+          "no_meeting": 2620,
+          "no_meeting_before_small": 2620
+        },
+        {
+          "steps_per_arm": 72,
+          "no_counted_meeting": 2340,
+          "no_meeting": 1013,
+          "no_meeting_before_small": 2133
+        },
+        {
+          "steps_per_arm": 144,
+          "no_counted_meeting": 2339,
+          "no_meeting": 5,
+          "no_meeting_before_small": 2082
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "k": 16,
+      "pairs": 65536,
+      "counts": [
+        {
+          "steps_per_arm": 16,
+          "no_counted_meeting": 40295,
+          "no_meeting": 40295,
+          "no_meeting_before_small": 40295
+        },
+        {
+          "steps_per_arm": 96,
+          "no_counted_meeting": 35187,
+          "no_meeting": 12271,
+          "no_meeting_before_small": 31735
+        },
+        {
+          "steps_per_arm": 192,
+          "no_counted_meeting": 35143,
+          "no_meeting": 72,
+          "no_meeting_before_small": 30630
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "k": 18,
+      "pairs": 262144,
+      "counts": [
+        {
+          "steps_per_arm": 18,
+          "no_counted_meeting": 158786,
+          "no_meeting": 158786,
+          "no_meeting_before_small": 158786
+        },
+        {
+          "steps_per_arm": 108,
+          "no_counted_meeting": 136839,
+          "no_meeting": 46237,
+          "no_meeting_before_small": 122602
+        },
+        {
+          "steps_per_arm": 216,
+          "no_counted_meeting": 136629,
+          "no_meeting": 207,
+          "no_meeting_before_small": 118192
+        }
+      ]
+    }
+  ]
+}
