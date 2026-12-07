@@ -1,0 +1,122 @@
+{
+  "1": {
+    "block_checks": [
+      {
+        "central_odd_start_unit_residues": 10,
+        "parity_words": 64,
+        "positive_map_upper_residue_checks": 23,
+        "width_bits": 6
+      },
+      {
+        "central_odd_start_unit_residues": 104,
+        "parity_words": 1024,
+        "positive_map_upper_residue_checks": 383,
+        "width_bits": 10
+      },
+      {
+        "central_odd_start_unit_residues": 1011,
+        "parity_words": 16384,
+        "positive_map_upper_residue_checks": 6143,
+        "width_bits": 14
+      },
+      {
+        "central_odd_start_unit_residues": 3157,
+        "parity_words": 65536,
+        "positive_map_upper_residue_checks": 24575,
+        "width_bits": 16
+      }
+    ]
+  },
+  "5": {
+    "block_checks": [
+      {
+        "central_odd_start_unit_residues": 10,
+        "parity_words": 64,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 6
+      },
+      {
+        "central_odd_start_unit_residues": 104,
+        "parity_words": 1024,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 10
+      },
+      {
+        "central_odd_start_unit_residues": 1011,
+        "parity_words": 16384,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 14
+      }
+    ],
+    "rank_14_crossings_of_divisibility": 6554
+  },
+  "7": {
+    "block_checks": [
+      {
+        "central_odd_start_unit_residues": 10,
+        "parity_words": 64,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 6
+      },
+      {
+        "central_odd_start_unit_residues": 104,
+        "parity_words": 1024,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 10
+      },
+      {
+        "central_odd_start_unit_residues": 1011,
+        "parity_words": 16384,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 14
+      }
+    ],
+    "rank_14_crossings_of_divisibility": 4682
+  },
+  "13": {
+    "block_checks": [
+      {
+        "central_odd_start_unit_residues": 10,
+        "parity_words": 64,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 6
+      },
+      {
+        "central_odd_start_unit_residues": 104,
+        "parity_words": 1024,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 10
+      },
+      {
+        "central_odd_start_unit_residues": 1011,
+        "parity_words": 16384,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 14
+      }
+    ],
+    "rank_14_crossings_of_divisibility": 2520
+  },
+  "61": {
+    "block_checks": [
+      {
+        "central_odd_start_unit_residues": 10,
+        "parity_words": 64,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 6
+      },
+      {
+        "central_odd_start_unit_residues": 104,
+        "parity_words": 1024,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 10
+      },
+      {
+        "central_odd_start_unit_residues": 1011,
+        "parity_words": 16384,
+        "positive_map_upper_residue_checks": 0,
+        "width_bits": 14
+      }
+    ],
+    "rank_14_crossings_of_divisibility": 538
+  }
+}

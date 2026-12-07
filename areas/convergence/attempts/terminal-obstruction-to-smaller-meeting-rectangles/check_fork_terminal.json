@@ -1,0 +1,32 @@
+{
+  "parent": 26623,
+  "k": 14,
+  "window": [
+    14,
+    168
+  ],
+  "terminal_states": [
+    3077,
+    1
+  ],
+  "unseen_terminal": 3077,
+  "all_smaller_seeds": 16383,
+  "eligible_children": 21,
+  "eligible_by_shell": {
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 4,
+    "5": 6,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 1,
+    "12": 5,
+    "13": 4
+  },
+  "distinct_states_in_complete_tails": 23
+}

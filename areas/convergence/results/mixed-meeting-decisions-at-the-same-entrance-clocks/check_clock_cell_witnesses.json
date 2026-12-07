@@ -1,0 +1,360 @@
+{
+  "complete_checks": [
+    {
+      "k": 12,
+      "m": 1,
+      "d": 1,
+      "uncensored_optimal_risk": "0"
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 1,
+      "uncensored_optimal_risk": "0"
+    },
+    {
+      "k": 12,
+      "m": 6,
+      "d": 1,
+      "uncensored_optimal_risk": "0"
+    },
+    {
+      "k": 12,
+      "m": 1,
+      "d": 5,
+      "uncensored_optimal_risk": "113/512"
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 5,
+      "uncensored_optimal_risk": "233/2048"
+    },
+    {
+      "k": 12,
+      "m": 6,
+      "d": 5,
+      "uncensored_optimal_risk": "11/2048"
+    },
+    {
+      "k": 12,
+      "m": 1,
+      "d": 7,
+      "uncensored_optimal_risk": "43/2048"
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 7,
+      "uncensored_optimal_risk": "13/4096"
+    },
+    {
+      "k": 12,
+      "m": 6,
+      "d": 7,
+      "uncensored_optimal_risk": "5/2048"
+    },
+    {
+      "k": 12,
+      "m": 1,
+      "d": 13,
+      "uncensored_optimal_risk": "111/2047"
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 13,
+      "uncensored_optimal_risk": "111/2047"
+    },
+    {
+      "k": 12,
+      "m": 6,
+      "d": 13,
+      "uncensored_optimal_risk": "3/178"
+    },
+    {
+      "k": 12,
+      "m": 1,
+      "d": 61,
+      "uncensored_optimal_risk": "3/2039"
+    },
+    {
+      "k": 12,
+      "m": 3,
+      "d": 61,
+      "uncensored_optimal_risk": "3/4078"
+    },
+    {
+      "k": 12,
+      "m": 6,
+      "d": 61,
+      "uncensored_optimal_risk": "3/4078"
+    }
+  ],
+  "literal_witnesses": [
+    {
+      "k": 24,
+      "m": 3,
+      "witnesses": [
+        {
+          "n": 17731215,
+          "bin": 0,
+          "clocks": [
+            286,
+            163
+          ],
+          "sites": [
+            7,
+            5
+          ],
+          "first_contact": [
+            287,
+            287,
+            157,
+            11
+          ],
+          "post_entrance_deadline": 293
+        },
+        {
+          "n": 17943707,
+          "bin": 0,
+          "clocks": [
+            286,
+            163
+          ],
+          "sites": [
+            7,
+            5
+          ],
+          "first_contact": [
+            291,
+            291,
+            161,
+            20
+          ],
+          "post_entrance_deadline": 293
+        }
+      ]
+    },
+    {
+      "k": 22,
+      "m": 11,
+      "witnesses": [
+        {
+          "n": 7637318,
+          "bin": 1681,
+          "clocks": [
+            58,
+            190
+          ],
+          "sites": [
+            1820,
+            1334
+          ],
+          "first_contact": [
+            260,
+            65,
+            260,
+            1154
+          ],
+          "post_entrance_deadline": 260
+        },
+        {
+          "n": 7638865,
+          "bin": 1681,
+          "clocks": [
+            58,
+            190
+          ],
+          "sites": [
+            1819,
+            1334
+          ],
+          "first_contact": [
+            277,
+            155,
+            277,
+            20
+          ],
+          "post_entrance_deadline": 277
+        }
+      ]
+    },
+    {
+      "k": 24,
+      "m": 12,
+      "witnesses": [
+        {
+          "n": 32185050,
+          "bin": 3761,
+          "clocks": [
+            50,
+            181
+          ],
+          "sites": [
+            2692,
+            3946
+          ],
+          "first_contact": [
+            207,
+            85,
+            207,
+            11
+          ],
+          "post_entrance_deadline": 207
+        },
+        {
+          "n": 32183184,
+          "bin": 3761,
+          "clocks": [
+            50,
+            181
+          ],
+          "sites": [
+            2692,
+            3947
+          ],
+          "first_contact": [
+            291,
+            85,
+            291,
+            11
+          ],
+          "post_entrance_deadline": 291
+        }
+      ]
+    },
+    {
+      "k": 24,
+      "m": 12,
+      "witnesses": [
+        {
+          "n": 32185051,
+          "bin": 3761,
+          "clocks": [
+            181,
+            50
+          ],
+          "sites": [
+            3946,
+            2692
+          ],
+          "first_contact": [
+            207,
+            207,
+            85,
+            11
+          ],
+          "post_entrance_deadline": 207
+        },
+        {
+          "n": 32183187,
+          "bin": 3761,
+          "clocks": [
+            181,
+            50
+          ],
+          "sites": [
+            3947,
+            2692
+          ],
+          "first_contact": [
+            291,
+            291,
+            85,
+            11
+          ],
+          "post_entrance_deadline": 291
+        }
+      ]
+    },
+    {
+      "k": 28,
+      "m": 18,
+      "witnesses": [
+        {
+          "n": 270725663,
+          "bin": 2236,
+          "clocks": [
+            121,
+            41
+          ],
+          "sites": [
+            254912,
+            143089
+          ],
+          "first_contact": [
+            153,
+            153,
+            69,
+            11
+          ],
+          "post_entrance_deadline": 153
+        },
+        {
+          "n": 270725279,
+          "bin": 2236,
+          "clocks": [
+            121,
+            41
+          ],
+          "sites": [
+            254911,
+            143089
+          ],
+          "first_contact": [
+            344,
+            344,
+            73,
+            20
+          ],
+          "post_entrance_deadline": 344
+        }
+      ]
+    },
+    {
+      "k": 28,
+      "m": 3,
+      "witnesses": [
+        {
+          "n": 326829437,
+          "bin": 1,
+          "clocks": [
+            156,
+            333
+          ],
+          "sites": [
+            5,
+            7
+          ],
+          "first_contact": [
+            335,
+            151,
+            335,
+            17
+          ],
+          "post_entrance_deadline": 340
+        },
+        {
+          "n": 323250357,
+          "bin": 1,
+          "clocks": [
+            156,
+            333
+          ],
+          "sites": [
+            5,
+            7
+          ],
+          "first_contact": [
+            338,
+            154,
+            338,
+            20
+          ],
+          "post_entrance_deadline": 340
+        }
+      ]
+    }
+  ]
+}

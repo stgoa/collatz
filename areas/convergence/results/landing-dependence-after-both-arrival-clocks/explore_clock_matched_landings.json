@@ -1,0 +1,62 @@
+{
+  "seed": 12716551,
+  "ranks": [
+    {
+      "k": 128,
+      "cutoff": 16384,
+      "raw_candidates": 141944,
+      "accepted": 65536,
+      "twelve_k_misses": 0,
+      "strip": {
+        "n": 65536,
+        "guard": 56,
+        "observed": 63251,
+        "clock_cells": 35723,
+        "singleton_observations": 27066,
+        "unresolved_cut": 2285,
+        "crossed_weight_sum": 798.3899825430312,
+        "null_lower": 0.012182464333237171,
+        "null_upper": 0.42517684909886216,
+        "joint_tv_lower_95_simultaneous": 0.5157822317927822
+      }
+    },
+    {
+      "k": 512,
+      "cutoff": 262144,
+      "raw_candidates": 195743,
+      "accepted": 65536,
+      "twelve_k_misses": 0,
+      "strip": {
+        "n": 65536,
+        "guard": 72,
+        "observed": 65459,
+        "clock_cells": 38216,
+        "singleton_observations": 35542,
+        "unresolved_cut": 77,
+        "crossed_weight_sum": 40.60981053400387,
+        "null_lower": 0.0006196565328064555,
+        "null_upper": 0.5429475373921815,
+        "joint_tv_lower_95_simultaneous": 0.4317029497494629
+      }
+    },
+    {
+      "k": 1024,
+      "cutoff": 1048576,
+      "raw_candidates": 241418,
+      "accepted": 65536,
+      "twelve_k_misses": 0,
+      "strip": {
+        "n": 65536,
+        "guard": 80,
+        "observed": 65534,
+        "clock_cells": 36484,
+        "singleton_observations": 34466,
+        "unresolved_cut": 2,
+        "crossed_weight_sum": 10.893227126607702,
+        "null_lower": 0.0001662174549348099,
+        "null_upper": 0.5260756412830598,
+        "joint_tv_lower_95_simultaneous": 0.44971925503827204
+      }
+    }
+  ]
+}

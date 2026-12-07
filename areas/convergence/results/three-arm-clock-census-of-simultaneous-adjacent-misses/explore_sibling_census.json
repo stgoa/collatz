@@ -1,0 +1,808 @@
+{
+  "clock": "positive 3x+1 shortcut",
+  "complete_shells": [
+    {
+      "both_met_by_18k_24k": [
+        1,
+        1
+      ],
+      "center_lands_after_both_outers": 1,
+      "double_misses": 1,
+      "equal_sibling_deadlines": 0,
+      "first_1_by_6k_arm_bitmask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        0,
+        0,
+        0
+      ],
+      "flags_LRC": [
+        2044,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "outer_met_by_4_8_16_k": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "parents": 2048,
+      "rank": 12
+    },
+    {
+      "both_met_by_18k_24k": [
+        23,
+        23
+      ],
+      "center_lands_after_both_outers": 23,
+      "double_misses": 23,
+      "equal_sibling_deadlines": 18,
+      "first_1_by_6k_arm_bitmask": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        19,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        0,
+        3,
+        0
+      ],
+      "flags_LRC": [
+        32718,
+        1,
+        2,
+        20,
+        4,
+        0,
+        23,
+        0
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        3,
+        6,
+        9,
+        14,
+        15,
+        17,
+        17
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        6,
+        14,
+        56,
+        90,
+        106,
+        106
+      ],
+      "outer_met_by_4_8_16_k": [
+        5,
+        9,
+        13,
+        13
+      ],
+      "parents": 32768,
+      "rank": 16
+    },
+    {
+      "both_met_by_18k_24k": [
+        68376,
+        68460
+      ],
+      "center_lands_after_both_outers": 58800,
+      "double_misses": 68460,
+      "equal_sibling_deadlines": 56690,
+      "first_1_by_6k_arm_bitmask": [
+        6603,
+        2688,
+        7588,
+        0,
+        3379,
+        48202,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        1833,
+        14304,
+        1831
+      ],
+      "flags_LRC": [
+        536689585,
+        4939,
+        10325,
+        73491,
+        9587,
+        14525,
+        68452,
+        8
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        20,
+        39,
+        64,
+        117,
+        259
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        12,
+        119,
+        164,
+        232,
+        435
+      ],
+      "outer_met_by_4_8_16_k": [
+        22211,
+        29535,
+        36816,
+        40004
+      ],
+      "parents": 536870912,
+      "rank": 30
+    },
+    {
+      "both_met_by_18k_24k": [
+        117822,
+        117964
+      ],
+      "center_lands_after_both_outers": 100983,
+      "double_misses": 117964,
+      "equal_sibling_deadlines": 97707,
+      "first_1_by_6k_arm_bitmask": [
+        11436,
+        4597,
+        13320,
+        0,
+        5752,
+        82859,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        3322,
+        24343,
+        3320
+      ],
+      "flags_LRC": [
+        1073432126,
+        8130,
+        17352,
+        124400,
+        16820,
+        25032,
+        117952,
+        12
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        20,
+        39,
+        64,
+        120,
+        278
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        122,
+        170,
+        241,
+        435
+      ],
+      "outer_met_by_4_8_16_k": [
+        38220,
+        50976,
+        63439,
+        69188
+      ],
+      "parents": 1073741824,
+      "rank": 31
+    },
+    {
+      "both_met_by_18k_24k": [
+        205396,
+        205606
+      ],
+      "center_lands_after_both_outers": 176018,
+      "double_misses": 205606,
+      "equal_sibling_deadlines": 170942,
+      "first_1_by_6k_arm_bitmask": [
+        19379,
+        7927,
+        23385,
+        0,
+        9953,
+        144962,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        5746,
+        43270,
+        5744
+      ],
+      "flags_LRC": [
+        2146945356,
+        14312,
+        30174,
+        216484,
+        28673,
+        43043,
+        205586,
+        20
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        20,
+        41,
+        65,
+        123,
+        316
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        127,
+        174,
+        244,
+        444
+      ],
+      "outer_met_by_4_8_16_k": [
+        66418,
+        88098,
+        110113,
+        120744
+      ],
+      "parents": 2147483648,
+      "rank": 32
+    },
+    {
+      "both_met_by_18k_24k": [
+        351988,
+        352342
+      ],
+      "center_lands_after_both_outers": 302052,
+      "double_misses": 352342,
+      "equal_sibling_deadlines": 293004,
+      "first_1_by_6k_arm_bitmask": [
+        32990,
+        13580,
+        39846,
+        0,
+        16873,
+        249053,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        10073,
+        73432,
+        10074
+      ],
+      "flags_LRC": [
+        4294040697,
+        24951,
+        50843,
+        375317,
+        48183,
+        74963,
+        352321,
+        21
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        21,
+        41,
+        66,
+        125,
+        353
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        131,
+        180,
+        253,
+        540
+      ],
+      "outer_met_by_4_8_16_k": [
+        113638,
+        150887,
+        188522,
+        207825
+      ],
+      "parents": 4294967296,
+      "rank": 33
+    },
+    {
+      "both_met_by_18k_24k": [
+        601554,
+        601995
+      ],
+      "center_lands_after_both_outers": 515688,
+      "double_misses": 601995,
+      "equal_sibling_deadlines": 501594,
+      "first_1_by_6k_arm_bitmask": [
+        52757,
+        22257,
+        69948,
+        0,
+        27273,
+        429760,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        17516,
+        124255,
+        17517
+      ],
+      "flags_LRC": [
+        8588354423,
+        41915,
+        84156,
+        642167,
+        79275,
+        130661,
+        601952,
+        43
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        22,
+        41,
+        66,
+        126,
+        347
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        135,
+        184,
+        260,
+        498
+      ],
+      "outer_met_by_4_8_16_k": [
+        194943,
+        259290,
+        323368,
+        357261
+      ],
+      "parents": 8589934592,
+      "rank": 34
+    },
+    {
+      "both_met_by_18k_24k": [
+        1041027,
+        1041589
+      ],
+      "center_lands_after_both_outers": 888339,
+      "double_misses": 1041589,
+      "equal_sibling_deadlines": 869061,
+      "first_1_by_6k_arm_bitmask": [
+        90944,
+        38088,
+        124410,
+        0,
+        46465,
+        741682,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        30656,
+        215303,
+        30657
+      ],
+      "flags_LRC": [
+        17177135469,
+        71422,
+        141179,
+        1117087,
+        133801,
+        228637,
+        1041538,
+        51
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        22,
+        41,
+        66,
+        130,
+        336
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        139,
+        189,
+        266,
+        580
+      ],
+      "outer_met_by_4_8_16_k": [
+        337118,
+        448619,
+        559364,
+        619878
+      ],
+      "parents": 17179869184,
+      "rank": 35
+    },
+    {
+      "both_met_by_18k_24k": [
+        1806803,
+        1807540
+      ],
+      "center_lands_after_both_outers": 1539071,
+      "double_misses": 1807540,
+      "equal_sibling_deadlines": 1506889,
+      "first_1_by_6k_arm_bitmask": [
+        157459,
+        65386,
+        218640,
+        0,
+        79301,
+        1286754,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        52803,
+        368467,
+        52802
+      ],
+      "flags_LRC": [
+        34355006631,
+        121663,
+        235560,
+        1942677,
+        223357,
+        400940,
+        1807468,
+        72
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        22,
+        41,
+        66,
+        130,
+        333
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        143,
+        195,
+        273,
+        625
+      ],
+      "outer_met_by_4_8_16_k": [
+        585513,
+        779455,
+        970241,
+        1080008
+      ],
+      "parents": 34359738368,
+      "rank": 36
+    },
+    {
+      "both_met_by_18k_24k": [
+        3131823,
+        3132982
+      ],
+      "center_lands_after_both_outers": 2661978,
+      "double_misses": 3132982,
+      "equal_sibling_deadlines": 2612055,
+      "first_1_by_6k_arm_bitmask": [
+        267985,
+        111664,
+        386207,
+        0,
+        133788,
+        2233338,
+        0,
+        0
+      ],
+      "first_low_after_12k_left_center_right": [
+        90232,
+        617349,
+        90231
+      ],
+      "flags_LRC": [
+        68711280128,
+        208376,
+        398769,
+        3375128,
+        379069,
+        702284,
+        3132874,
+        108
+      ],
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        22,
+        41,
+        67,
+        131,
+        355
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        13,
+        147,
+        200,
+        281,
+        580
+      ],
+      "outer_met_by_4_8_16_k": [
+        1013541,
+        1350778,
+        1680609,
+        1878098
+      ],
+      "parents": 68719476736,
+      "rank": 37
+    },
+    {
+      "both_met_by_18k_24k": [
+        5414308,
+        5416052
+      ],
+      "center_lands_after_both_outers": 4591929,
+      "double_misses": 5416052,
+      "equal_sibling_deadlines": 4525226,
+      "first_1_by_6k_arm_bitmask": [
+        469222,
+        190731,
+        675544,
+        0,
+        227701,
+        3852854,
+        0,
+        0
+      ],
+      "first_join_at_20_mask": [
+        1655701,
+        346959,
+        343800,
+        3069592
+      ],
+      "first_low_after_12k_left_center_right": [
+        157957,
+        1062972,
+        157945
+      ],
+      "flags_LRC": [
+        137424759667,
+        361651,
+        686912,
+        5853571,
+        654558,
+        1221061,
+        5415908,
+        144
+      ],
+      "fourstep": {
+        "center_lands_later": 1319446,
+        "count": 1755954,
+        "equal_sibling_deadlines": 1755954,
+        "median_center_minus_outer_landing_to_2": 20,
+        "median_signed_landing_lag": 280
+      },
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        9,
+        21,
+        41,
+        67,
+        133,
+        363
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        12,
+        150,
+        204,
+        286,
+        594
+      ],
+      "outer_met_by_4_8_16_k": [
+        1755954,
+        2342756,
+        2914012,
+        3265390
+      ],
+      "parents": 137438953472,
+      "rank": 38,
+      "sevenstep": {
+        "center_lands_later": 49466,
+        "count": 99370,
+        "equal_sibling_deadlines": 99370,
+        "median_signed_landing_lag": -128
+      }
+    },
+    {
+      "all_stages_at_12k": {
+        "codes": {
+          "3": 6062853,
+          "4": 117,
+          "5": 23,
+          "6": 1829575,
+          "7": 50,
+          "8": 6,
+          "10": 1159971,
+          "11": 1,
+          "12": 77,
+          "13": 78,
+          "15": 40,
+          "16": 28,
+          "19": 1,
+          "20": 277743,
+          "21": 26,
+          "23": 23,
+          "24": 1,
+          "26": 1
+        },
+        "no_arm_at_2": 130
+      },
+      "both_met_by_18k_24k": [
+        9328134,
+        9330614
+      ],
+      "center_lands_after_both_outers": 7892541,
+      "double_misses": 9330614,
+      "equal_sibling_deadlines": 7807527,
+      "first_1_by_6k_arm_bitmask": [
+        798282,
+        321713,
+        1184168,
+        0,
+        384416,
+        6642035,
+        0,
+        0
+      ],
+      "first_join_at_20_mask": [
+        2873636,
+        591576,
+        587892,
+        5277510
+      ],
+      "first_low_after_12k_left_center_right": [
+        277797,
+        1829701,
+        277795
+      ],
+      "flags_LRC": [
+        274853407245,
+        618739,
+        1173651,
+        10130663,
+        1119235,
+        2126797,
+        9330352,
+        262
+      ],
+      "fourstep": {
+        "center_lands_later": 2271184,
+        "count": 3031948,
+        "equal_sibling_deadlines": 3031948,
+        "median_center_minus_outer_landing_to_2": 19,
+        "median_signed_landing_lag": 285
+      },
+      "fourstep_stages_at_12k": {
+        "codes": {
+          "3": 1800636,
+          "6": 470527,
+          "10": 612448,
+          "13": 52,
+          "16": 12,
+          "20": 148259,
+          "23": 14
+        },
+        "no_arm_at_2": 78
+      },
+      "larger_sibling_excess_q0_25_50_75_90_99_100": [
+        1,
+        10,
+        21,
+        41,
+        68,
+        134,
+        368
+      ],
+      "outer_first_meeting_q0_25_50_75_90_99_100": [
+        4,
+        4,
+        12,
+        154,
+        210,
+        293,
+        596
+      ],
+      "outer_met_by_4_8_16_k": [
+        3031948,
+        4046393,
+        5032562,
+        5653825
+      ],
+      "parents": 274877906944,
+      "rank": 39,
+      "sevenstep": {
+        "center_lands_later": 86340,
+        "count": 172744,
+        "equal_sibling_deadlines": 172744,
+        "median_signed_landing_lag": -76
+      },
+      "sevenstep_stages_at_12k": {
+        "codes": {
+          "3": 69256,
+          "6": 17084,
+          "10": 69581,
+          "13": 1,
+          "20": 16822
+        },
+        "no_arm_at_2": 1
+      }
+    }
+  ]
+}

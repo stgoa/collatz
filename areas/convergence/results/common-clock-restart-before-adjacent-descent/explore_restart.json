@@ -1,0 +1,176 @@
+[
+  {
+    "k": 12,
+    "addend": 1,
+    "survivors": 2620,
+    "misses_through_12k": 5,
+    "counts_by_lower_clock": {
+      "12": {
+        "uncounted_one_early": 275,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "36": {
+        "uncounted_one_early": 1851,
+        "uncounted_both_early": 351,
+        "full_contact_12k_lost_by_restart": 1
+      },
+      "48": {
+        "uncounted_one_early": 2267,
+        "uncounted_both_early": 783,
+        "full_contact_12k_lost_by_restart": 1
+      }
+    },
+    "first_strip_only_example": {
+      "n": 4096,
+      "lower": 12,
+      "first_strip": 9,
+      "first_square": 71
+    }
+  },
+  {
+    "k": 16,
+    "addend": 1,
+    "survivors": 40295,
+    "misses_through_12k": 72,
+    "counts_by_lower_clock": {
+      "16": {
+        "uncounted_one_early": 909,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "48": {
+        "uncounted_one_early": 23778,
+        "uncounted_both_early": 3531,
+        "full_contact_12k_lost_by_restart": 16
+      },
+      "64": {
+        "uncounted_one_early": 32159,
+        "uncounted_both_early": 11221,
+        "full_contact_12k_lost_by_restart": 28
+      }
+    },
+    "first_strip_only_example": {
+      "n": 65536,
+      "lower": 16,
+      "first_strip": 13,
+      "first_square": 64
+    }
+  },
+  {
+    "k": 10,
+    "addend": 5,
+    "survivors": 1023,
+    "misses_through_12k": 791,
+    "counts_by_lower_clock": {
+      "10": {
+        "uncounted_one_early": 85,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "30": {
+        "uncounted_one_early": 223,
+        "uncounted_both_early": 107,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "40": {
+        "uncounted_one_early": 231,
+        "uncounted_both_early": 160,
+        "full_contact_12k_lost_by_restart": 0
+      }
+    },
+    "first_strip_only_example": {
+      "n": 1026,
+      "lower": 30,
+      "first_strip": 13,
+      "first_square": 43
+    }
+  },
+  {
+    "k": 10,
+    "addend": 7,
+    "survivors": 1024,
+    "misses_through_12k": 292,
+    "counts_by_lower_clock": {
+      "10": {
+        "uncounted_one_early": 144,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "30": {
+        "uncounted_one_early": 645,
+        "uncounted_both_early": 258,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "40": {
+        "uncounted_one_early": 711,
+        "uncounted_both_early": 460,
+        "full_contact_12k_lost_by_restart": 0
+      }
+    },
+    "first_strip_only_example": {
+      "n": 1024,
+      "lower": 10,
+      "first_strip": 5,
+      "first_square": 39
+    }
+  },
+  {
+    "k": 10,
+    "addend": 13,
+    "survivors": 1020,
+    "misses_through_12k": 760,
+    "counts_by_lower_clock": {
+      "10": {
+        "uncounted_one_early": 64,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "30": {
+        "uncounted_one_early": 249,
+        "uncounted_both_early": 166,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "40": {
+        "uncounted_one_early": 260,
+        "uncounted_both_early": 240,
+        "full_contact_12k_lost_by_restart": 0
+      }
+    },
+    "first_strip_only_example": {
+      "n": 1024,
+      "lower": 10,
+      "first_strip": 5,
+      "first_square": 26
+    }
+  },
+  {
+    "k": 10,
+    "addend": 61,
+    "survivors": 1011,
+    "misses_through_12k": 134,
+    "counts_by_lower_clock": {
+      "10": {
+        "uncounted_one_early": 211,
+        "uncounted_both_early": 0,
+        "full_contact_12k_lost_by_restart": 0
+      },
+      "30": {
+        "uncounted_one_early": 716,
+        "uncounted_both_early": 186,
+        "full_contact_12k_lost_by_restart": 2
+      },
+      "40": {
+        "uncounted_one_early": 803,
+        "uncounted_both_early": 311,
+        "full_contact_12k_lost_by_restart": 3
+      }
+    },
+    "first_strip_only_example": {
+      "n": 1024,
+      "lower": 10,
+      "first_strip": 3,
+      "first_square": 25
+    }
+  }
+]

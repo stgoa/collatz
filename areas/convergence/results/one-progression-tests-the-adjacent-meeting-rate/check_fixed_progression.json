@@ -1,0 +1,165 @@
+{
+  "complete_progression_slices": [
+    {
+      "d": 1,
+      "early_double": 89,
+      "full_vs_suffix_differences": 0,
+      "late_double": 0,
+      "late_left": 0,
+      "late_right": 0,
+      "rank": 14,
+      "seven_step_suffix_miss": 0,
+      "starts": 128
+    },
+    {
+      "d": 1,
+      "early_double": 1327,
+      "full_vs_suffix_differences": 0,
+      "late_double": 0,
+      "late_left": 0,
+      "late_right": 0,
+      "rank": 18,
+      "seven_step_suffix_miss": 0,
+      "starts": 2048
+    },
+    {
+      "d": 1,
+      "early_double": 5180,
+      "full_vs_suffix_differences": 0,
+      "late_double": 0,
+      "late_left": 0,
+      "late_right": 0,
+      "rank": 20,
+      "seven_step_suffix_miss": 0,
+      "starts": 8192
+    },
+    {
+      "d": 5,
+      "divisible_middle": 51,
+      "early_double": 256,
+      "late_double": 156,
+      "late_left": 190,
+      "late_right": 199,
+      "rank": 15,
+      "starts": 256
+    },
+    {
+      "d": 7,
+      "divisible_middle": 36,
+      "early_double": 256,
+      "late_double": 37,
+      "late_left": 74,
+      "late_right": 75,
+      "rank": 15,
+      "starts": 256
+    },
+    {
+      "d": 13,
+      "divisible_middle": 20,
+      "early_double": 256,
+      "late_double": 155,
+      "late_left": 194,
+      "late_right": 189,
+      "rank": 15,
+      "starts": 256
+    },
+    {
+      "d": 61,
+      "divisible_middle": 4,
+      "early_double": 256,
+      "late_double": 19,
+      "late_left": 33,
+      "late_right": 34,
+      "rank": 15,
+      "starts": 256
+    }
+  ],
+  "eight_step_selected_pair": [
+    [
+      27,
+      10,
+      3
+    ],
+    [
+      81,
+      29,
+      4
+    ]
+  ],
+  "four_step_affine": [
+    [
+      24,
+      17,
+      1
+    ],
+    [
+      216,
+      152,
+      3
+    ],
+    [
+      24,
+      17,
+      1
+    ]
+  ],
+  "selected_late_witness": {
+    "contacts_deadline_site_left_clock_right_clock": [
+      [
+        519,
+        20,
+        519,
+        481
+      ],
+      [
+        519,
+        20,
+        481,
+        519
+      ]
+    ],
+    "first_at_2": [
+      524,
+      486,
+      524
+    ],
+    "first_at_most_rank_squared": [
+      [
+        440,
+        1246
+      ],
+      [
+        458,
+        842
+      ],
+      [
+        440,
+        1246
+      ]
+    ],
+    "left_start": 942237069144,
+    "rank": 39,
+    "remaining_at_low": [
+      28,
+      10,
+      28
+    ]
+  },
+  "seven_step_affine": [
+    [
+      27,
+      20,
+      3
+    ],
+    [
+      27,
+      19,
+      3
+    ],
+    [
+      27,
+      20,
+      3
+    ]
+  ]
+}

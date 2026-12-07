@@ -1,0 +1,107 @@
+{
+  "count_order": [
+    "actual_misses",
+    "twice_endpoint_occupation",
+    "equal_endpoints",
+    "distinct_mutual_endpoint_memberships"
+  ],
+  "complete_shells": [
+    {
+      "rank": 8,
+      "d": 1,
+      "ordered_trials": 65536,
+      "summed_counts": [
+        0,
+        131072,
+        44572,
+        20964
+      ]
+    },
+    {
+      "rank": 8,
+      "d": 5,
+      "ordered_trials": 65536,
+      "summed_counts": [
+        42956,
+        45160,
+        9082,
+        13498
+      ]
+    },
+    {
+      "rank": 8,
+      "d": 7,
+      "ordered_trials": 65536,
+      "summed_counts": [
+        15964,
+        99144,
+        17940,
+        31632
+      ]
+    },
+    {
+      "rank": 8,
+      "d": 13,
+      "ordered_trials": 65536,
+      "summed_counts": [
+        44294,
+        42484,
+        7040,
+        14202
+      ]
+    },
+    {
+      "rank": 8,
+      "d": 61,
+      "ordered_trials": 65536,
+      "summed_counts": [
+        7022,
+        116374,
+        12322,
+        45538
+      ]
+    }
+  ],
+  "three_cycle": [
+    0,
+    18,
+    3,
+    6
+  ],
+  "same_anchor": {
+    "rank": 14,
+    "anchor_and_slow_start": 23529,
+    "slow_root_clock": 178,
+    "slow_endpoint": 35,
+    "partners": [
+      {
+        "other": 23552,
+        "root_clock": 21,
+        "first_contact": [
+          165,
+          92,
+          165,
+          8
+        ]
+      },
+      {
+        "other": 23616,
+        "root_clock": 21,
+        "first_contact": [
+          172,
+          20,
+          172,
+          15
+        ]
+      }
+    ]
+  },
+  "clock_only": {
+    "rank": 14,
+    "width": 128,
+    "one_slow_ordered_trials": 744284,
+    "true_one_slow_misses": 180650,
+    "minimum_errors_root_clocks_and_side": 456,
+    "minimum_errors_also_knowing_anchor_and_slow_start": 278
+  }
+}

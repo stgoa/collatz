@@ -1,0 +1,228 @@
+{
+  "map": "positive shortcut 3x+1",
+  "scope": "six selected examples; independent arrival times",
+  "witnesses": [
+    {
+      "deadline": 960,
+      "excess": 1,
+      "first_entrances_by_threshold": {
+        "80": [
+          {
+            "clock": 960,
+            "remaining_at_12k": 0,
+            "value": 70
+          },
+          {
+            "clock": 331,
+            "remaining_at_12k": 629,
+            "value": 61
+          }
+        ],
+        "6400": [
+          {
+            "clock": 948,
+            "remaining_at_12k": 12,
+            "value": 3533
+          },
+          {
+            "clock": 274,
+            "remaining_at_12k": 686,
+            "value": 4631
+          }
+        ]
+      },
+      "k": 80,
+      "meeting": 35,
+      "meeting_clocks": [
+        961,
+        335
+      ],
+      "n": 1324724683433224858355483
+    },
+    {
+      "deadline": 960,
+      "excess": 77,
+      "first_entrances_by_threshold": {
+        "80": [
+          {
+            "clock": 1032,
+            "remaining_at_12k": -72,
+            "value": 55
+          },
+          {
+            "clock": 297,
+            "remaining_at_12k": 663,
+            "value": 41
+          }
+        ],
+        "6400": [
+          {
+            "clock": 1011,
+            "remaining_at_12k": -51,
+            "value": 5851
+          },
+          {
+            "clock": 287,
+            "remaining_at_12k": 673,
+            "value": 4661
+          }
+        ]
+      },
+      "k": 80,
+      "meeting": 47,
+      "meeting_clocks": [
+        1037,
+        300
+      ],
+      "n": 1664738096058304168984575
+    },
+    {
+      "deadline": 1056,
+      "excess": 3,
+      "first_entrances_by_threshold": {
+        "88": [
+          {
+            "clock": 252,
+            "remaining_at_12k": 804,
+            "value": 62
+          },
+          {
+            "clock": 1046,
+            "remaining_at_12k": 10,
+            "value": 65
+          }
+        ],
+        "7744": [
+          {
+            "clock": 230,
+            "remaining_at_12k": 826,
+            "value": 4390
+          },
+          {
+            "clock": 1002,
+            "remaining_at_12k": 54,
+            "value": 4031
+          }
+        ]
+      },
+      "k": 88,
+      "meeting": 20,
+      "meeting_clocks": [
+        314,
+        1059
+      ],
+      "n": 396820894391699599730262014
+    },
+    {
+      "deadline": 1056,
+      "excess": 132,
+      "first_entrances_by_threshold": {
+        "88": [
+          {
+            "clock": 1179,
+            "remaining_at_12k": -123,
+            "value": 65
+          },
+          {
+            "clock": 561,
+            "remaining_at_12k": 495,
+            "value": 59
+          }
+        ],
+        "7744": [
+          {
+            "clock": 1142,
+            "remaining_at_12k": -86,
+            "value": 7625
+          },
+          {
+            "clock": 470,
+            "remaining_at_12k": 586,
+            "value": 7498
+          }
+        ]
+      },
+      "k": 88,
+      "meeting": 11,
+      "meeting_clocks": [
+        1188,
+        573
+      ],
+      "n": 359613839679449136992486247
+    },
+    {
+      "deadline": 1152,
+      "excess": 1,
+      "first_entrances_by_threshold": {
+        "96": [
+          {
+            "clock": 1086,
+            "remaining_at_12k": 66,
+            "value": 73
+          },
+          {
+            "clock": 473,
+            "remaining_at_12k": 679,
+            "value": 56
+          }
+        ],
+        "9216": [
+          {
+            "clock": 1059,
+            "remaining_at_12k": 93,
+            "value": 6130
+          },
+          {
+            "clock": 453,
+            "remaining_at_12k": 699,
+            "value": 8941
+          }
+        ]
+      },
+      "k": 96,
+      "meeting": 20,
+      "meeting_clocks": [
+        1153,
+        481
+      ],
+      "n": 140813163090892884329757019703
+    },
+    {
+      "deadline": 1152,
+      "excess": 185,
+      "first_entrances_by_threshold": {
+        "96": [
+          {
+            "clock": 784,
+            "remaining_at_12k": 368,
+            "value": 86
+          },
+          {
+            "clock": 1330,
+            "remaining_at_12k": -178,
+            "value": 50
+          }
+        ],
+        "9216": [
+          {
+            "clock": 738,
+            "remaining_at_12k": 414,
+            "value": 7073
+          },
+          {
+            "clock": 1317,
+            "remaining_at_12k": -165,
+            "value": 5041
+          }
+        ]
+      },
+      "k": 96,
+      "meeting": 11,
+      "meeting_clocks": [
+        795,
+        1337
+      ],
+      "n": 90919001926183897632407027710
+    }
+  ]
+}

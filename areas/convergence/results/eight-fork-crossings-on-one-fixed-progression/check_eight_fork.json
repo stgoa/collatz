@@ -1,0 +1,79 @@
+{
+  "positive": [
+    {
+      "rank": 16,
+      "starts": 512,
+      "early_double_survivors": 342,
+      "opposite_tags": 31,
+      "opposite_tags_on_early_survivors": 31,
+      "opposite_tags_meeting_at_8_by_k": 0,
+      "opposite_tags_meeting_at_8_between_k_and_12k": 31,
+      "opposite_tags_still_missing_at_12k": 0,
+      "all_double_misses_at_12k": 0
+    },
+    {
+      "rank": 18,
+      "starts": 2048,
+      "early_double_survivors": 1327,
+      "opposite_tags": 147,
+      "opposite_tags_on_early_survivors": 147,
+      "opposite_tags_meeting_at_8_by_k": 0,
+      "opposite_tags_meeting_at_8_between_k_and_12k": 147,
+      "opposite_tags_still_missing_at_12k": 0,
+      "all_double_misses_at_12k": 0
+    },
+    {
+      "rank": 20,
+      "starts": 8192,
+      "early_double_survivors": 5180,
+      "opposite_tags": 538,
+      "opposite_tags_on_early_survivors": 538,
+      "opposite_tags_meeting_at_8_by_k": 0,
+      "opposite_tags_meeting_at_8_between_k_and_12k": 538,
+      "opposite_tags_still_missing_at_12k": 0,
+      "all_double_misses_at_12k": 0
+    }
+  ],
+  "controls": [
+    {
+      "rank": 16,
+      "d": 5,
+      "opposite_scaled_target_tags_permanent_by_divisibility": 97
+    },
+    {
+      "rank": 16,
+      "d": 7,
+      "opposite_scaled_target_tags_permanent_by_divisibility": 68
+    },
+    {
+      "rank": 16,
+      "d": 13,
+      "opposite_scaled_target_tags_permanent_by_divisibility": 39
+    },
+    {
+      "rank": 16,
+      "d": 61,
+      "opposite_scaled_target_tags_permanent_by_divisibility": 8
+    }
+  ],
+  "selected_late_example": {
+    "rank": 24,
+    "start": 18151640,
+    "u": 141809,
+    "first_8_clocks": [
+      308,
+      107,
+      308
+    ],
+    "predecessors": [
+      16,
+      5,
+      16
+    ],
+    "meeting_deadlines": [
+      308,
+      308
+    ],
+    "deadline_test": 288
+  }
+}

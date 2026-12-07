@@ -1,0 +1,154 @@
+{
+  "physical_rows": {
+    "k": 24,
+    "m": 8,
+    "test_rank": 9,
+    "first": 66,
+    "last": 80,
+    "max_center_multiplicity": 5,
+    "maps": [
+      {
+        "addend": 1,
+        "vertical": 224,
+        "horizontal": 17280,
+        "horizontal_distinct_after_advance": 12352,
+        "numbers_by_lift_exponent": {
+          "1": 2982,
+          "2": 10979,
+          "3": 3319
+        }
+      },
+      {
+        "addend": 5,
+        "vertical": 224,
+        "horizontal": 17280,
+        "horizontal_distinct_after_advance": 17233,
+        "numbers_by_lift_exponent": {
+          "1": 2982,
+          "2": 10979,
+          "3": 3319
+        }
+      },
+      {
+        "addend": 7,
+        "vertical": 224,
+        "horizontal": 17280,
+        "horizontal_distinct_after_advance": 17190,
+        "numbers_by_lift_exponent": {
+          "1": 2982,
+          "2": 10979,
+          "3": 3319
+        }
+      },
+      {
+        "addend": 13,
+        "vertical": 224,
+        "horizontal": 17280,
+        "horizontal_distinct_after_advance": 17229,
+        "numbers_by_lift_exponent": {
+          "1": 2982,
+          "2": 10979,
+          "3": 3319
+        }
+      },
+      {
+        "addend": 61,
+        "vertical": 224,
+        "horizontal": 17280,
+        "horizontal_distinct_after_advance": 17210,
+        "numbers_by_lift_exponent": {
+          "1": 2982,
+          "2": 10979,
+          "3": 3319
+        }
+      }
+    ]
+  },
+  "complete_visit_five": [
+    {
+      "rank": 6,
+      "starts": 64,
+      "exact_crossings": 8
+    },
+    {
+      "rank": 7,
+      "starts": 128,
+      "exact_crossings": 12
+    },
+    {
+      "rank": 8,
+      "starts": 256,
+      "exact_crossings": 18
+    },
+    {
+      "rank": 9,
+      "starts": 512,
+      "exact_crossings": 46
+    },
+    {
+      "rank": 10,
+      "starts": 1024,
+      "exact_crossings": 76
+    },
+    {
+      "rank": 11,
+      "starts": 2048,
+      "exact_crossings": 144
+    },
+    {
+      "rank": 12,
+      "starts": 4096,
+      "exact_crossings": 280
+    },
+    {
+      "rank": 13,
+      "starts": 8192,
+      "exact_crossings": 528
+    },
+    {
+      "rank": 14,
+      "starts": 16384,
+      "exact_crossings": 1098
+    },
+    {
+      "rank": 15,
+      "starts": 32768,
+      "exact_crossings": 2258
+    },
+    {
+      "rank": 16,
+      "starts": 65536,
+      "exact_crossings": 4364
+    },
+    {
+      "rank": 17,
+      "starts": 131072,
+      "exact_crossings": 8654
+    },
+    {
+      "rank": 18,
+      "starts": 262144,
+      "exact_crossings": 16986
+    }
+  ],
+  "convergent_ranks": [
+    {
+      "p": 19,
+      "q": 12,
+      "rank": 7,
+      "visit_five_crossings": 12
+    },
+    {
+      "p": 84,
+      "q": 53,
+      "rank": 11,
+      "visit_five_crossings": 144
+    },
+    {
+      "p": 485,
+      "q": 306,
+      "rank": 16,
+      "visit_five_crossings": 4364
+    }
+  ]
+}

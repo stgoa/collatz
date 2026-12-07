@@ -1,0 +1,49 @@
+{
+  "cutoff": 16777216,
+  "retained_through": 8,
+  "frequency": 665,
+  "second_fixed_site": 11,
+  "seed": 702177,
+  "ranks": [
+    {
+      "rank": 128,
+      "anchor_strata": 256,
+      "sink_one": 513,
+      "sink_other": 511,
+      "unresolved": 0,
+      "adjacent_survivors": 115,
+      "adjacent_misses": 1,
+      "broad_misses": 4,
+      "broad_same_sink_in_time": 252
+    },
+    {
+      "rank": 512,
+      "anchor_strata": 256,
+      "sink_one": 480,
+      "sink_other": 544,
+      "unresolved": 0,
+      "adjacent_survivors": 91,
+      "adjacent_misses": 1,
+      "broad_misses": 3,
+      "broad_same_sink_in_time": 253
+    }
+  ],
+  "original_controls": {
+    "5": [
+      5,
+      10
+    ],
+    "7": [
+      7,
+      14
+    ],
+    "13": [
+      13,
+      26
+    ],
+    "61": [
+      61,
+      122
+    ]
+  }
+}

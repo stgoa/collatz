@@ -1,0 +1,179 @@
+{
+  "map": "positive shortcut 3x+1",
+  "clocks": "independent and inclusive",
+  "selection": "uniform in each shell, conditioned on disjointness through k",
+  "blocks": [
+    {
+      "K": 4,
+      "sum_of_conditional_miss_probabilities": "29/52",
+      "extensions": {
+        "1": {
+          "sum_of_conditional_rescue_probabilities": "0",
+          "share_of_misses": "0"
+        },
+        "2": {
+          "sum_of_conditional_rescue_probabilities": "1/8",
+          "share_of_misses": "13/58"
+        },
+        "4": {
+          "sum_of_conditional_rescue_probabilities": "1/8",
+          "share_of_misses": "13/58"
+        }
+      },
+      "ranks": [
+        {
+          "k": 4,
+          "pairs": 16,
+          "early_survivors": 13,
+          "misses_through_12k": 4,
+          "rescued_within_width": {
+            "1": 0,
+            "2": 0,
+            "4": 0
+          }
+        },
+        {
+          "k": 5,
+          "pairs": 32,
+          "early_survivors": 24,
+          "misses_through_12k": 6,
+          "rescued_within_width": {
+            "1": 0,
+            "2": 3,
+            "4": 3
+          }
+        },
+        {
+          "k": 6,
+          "pairs": 64,
+          "early_survivors": 46,
+          "misses_through_12k": 0,
+          "rescued_within_width": {
+            "1": 0,
+            "2": 0,
+            "4": 0
+          }
+        },
+        {
+          "k": 7,
+          "pairs": 128,
+          "early_survivors": 89,
+          "misses_through_12k": 0,
+          "rescued_within_width": {
+            "1": 0,
+            "2": 0,
+            "4": 0
+          }
+        }
+      ]
+    },
+    {
+      "K": 8,
+      "sum_of_conditional_miss_probabilities": "310513077959599/46901448542902380",
+      "extensions": {
+        "1": {
+          "sum_of_conditional_rescue_probabilities": "35147601/45487735220",
+          "share_of_misses": "36239953291479/310513077959599"
+        },
+        "4": {
+          "sum_of_conditional_rescue_probabilities": "12569734801/5890661710990",
+          "share_of_misses": "100080228485562/310513077959599"
+        },
+        "8": {
+          "sum_of_conditional_rescue_probabilities": "138373691357/35343970265940",
+          "share_of_misses": "183621888430739/310513077959599"
+        }
+      },
+      "ranks": [
+        {
+          "k": 8,
+          "pairs": 256,
+          "early_survivors": 174,
+          "misses_through_12k": 0,
+          "rescued_within_width": {
+            "1": 0,
+            "4": 0,
+            "8": 0
+          }
+        },
+        {
+          "k": 9,
+          "pairs": 512,
+          "early_survivors": 342,
+          "misses_through_12k": 0,
+          "rescued_within_width": {
+            "1": 0,
+            "4": 0,
+            "8": 0
+          }
+        },
+        {
+          "k": 10,
+          "pairs": 1024,
+          "early_survivors": 673,
+          "misses_through_12k": 0,
+          "rescued_within_width": {
+            "1": 0,
+            "4": 0,
+            "8": 0
+          }
+        },
+        {
+          "k": 11,
+          "pairs": 2048,
+          "early_survivors": 1327,
+          "misses_through_12k": 1,
+          "rescued_within_width": {
+            "1": 0,
+            "4": 0,
+            "8": 0
+          }
+        },
+        {
+          "k": 12,
+          "pairs": 4096,
+          "early_survivors": 2620,
+          "misses_through_12k": 5,
+          "rescued_within_width": {
+            "1": 1,
+            "4": 1,
+            "8": 4
+          }
+        },
+        {
+          "k": 13,
+          "pairs": 8192,
+          "early_survivors": 5180,
+          "misses_through_12k": 4,
+          "rescued_within_width": {
+            "1": 0,
+            "4": 3,
+            "8": 3
+          }
+        },
+        {
+          "k": 14,
+          "pairs": 16384,
+          "early_survivors": 10254,
+          "misses_through_12k": 14,
+          "rescued_within_width": {
+            "1": 3,
+            "4": 9,
+            "8": 13
+          }
+        },
+        {
+          "k": 15,
+          "pairs": 32768,
+          "early_survivors": 20318,
+          "misses_through_12k": 37,
+          "rescued_within_width": {
+            "1": 2,
+            "4": 6,
+            "8": 11
+          }
+        }
+      ]
+    }
+  ]
+}

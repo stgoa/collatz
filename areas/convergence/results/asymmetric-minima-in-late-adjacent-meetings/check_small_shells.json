@@ -1,0 +1,206 @@
+{
+  "first_fork_witnesses": {
+    "35": {
+      "first_1": [
+        105,
+        441
+      ],
+      "first_20": [
+        99,
+        435
+      ],
+      "minimum_6k": [
+        1,
+        21613439
+      ],
+      "n": 34359740742,
+      "state_at_6k": [
+        2,
+        246190589
+      ]
+    },
+    "36": {
+      "first_1": [
+        106,
+        442
+      ],
+      "first_20": [
+        100,
+        436
+      ],
+      "minimum_6k": [
+        1,
+        21613439
+      ],
+      "n": 68719481485,
+      "state_at_6k": [
+        1,
+        207723311
+      ]
+    },
+    "37": {
+      "first_1": [
+        126,
+        481
+      ],
+      "first_20": [
+        120,
+        475
+      ],
+      "minimum_6k": [
+        1,
+        37348059391
+      ],
+      "n": 137439109800,
+      "state_at_6k": [
+        1,
+        383308289666
+      ]
+    },
+    "38": {
+      "first_1": [
+        173,
+        482
+      ],
+      "first_20": [
+        167,
+        476
+      ],
+      "minimum_6k": [
+        1,
+        37348059391
+      ],
+      "n": 274878219601,
+      "state_at_6k": [
+        2,
+        107805456469
+      ]
+    },
+    "39": {
+      "first_1": [
+        166,
+        483
+      ],
+      "first_20": [
+        160,
+        477
+      ],
+      "minimum_6k": [
+        1,
+        2245945567
+      ],
+      "n": 549756085998,
+      "state_at_6k": [
+        1,
+        3368918351
+      ]
+    }
+  },
+  "literal_positive": {
+    "12": {
+      "A": 2620,
+      "E": 5,
+      "F": 5,
+      "shell": 4096
+    },
+    "16": {
+      "A": 40295,
+      "E": 72,
+      "F": 72,
+      "shell": 65536
+    }
+  },
+  "literal_rank_12_controls": {
+    "5": {
+      "counts": {
+        "A": 4096,
+        "E": 3122,
+        "F": 3122,
+        "fast_and_high": 112,
+        "fast_and_high_permanent": 112,
+        "permanent": 3122,
+        "shell": 4096
+      },
+      "joint_18k_24k": [
+        [
+          0,
+          3122
+        ]
+      ]
+    },
+    "7": {
+      "counts": {
+        "A": 4096,
+        "E": 1177,
+        "F": 1178,
+        "fast_and_high": 136,
+        "fast_and_high_permanent": 130,
+        "permanent": 1170,
+        "shell": 4096
+      },
+      "joint_18k_24k": [
+        [
+          0,
+          1170
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    "13": {
+      "counts": {
+        "A": 4094,
+        "E": 2995,
+        "F": 2995,
+        "fast_and_high": 795,
+        "fast_and_high_permanent": 795,
+        "permanent": 2995,
+        "shell": 4096
+      },
+      "joint_18k_24k": [
+        [
+          0,
+          2995
+        ]
+      ]
+    },
+    "61": {
+      "counts": {
+        "A": 4078,
+        "E": 534,
+        "F": 534,
+        "fast_and_high": 207,
+        "fast_and_high_permanent": 198,
+        "permanent": 521,
+        "shell": 4096
+      },
+      "joint_18k_24k": [
+        [
+          0,
+          521
+        ],
+        [
+          3,
+          13
+        ]
+      ]
+    }
+  },
+  "slope_intervals_intersecting_shell": {
+    "12": 0,
+    "16": 0,
+    "35": 0,
+    "36": 0,
+    "37": 0,
+    "38": 0,
+    "39": 0
+  },
+  "verified_large_receipt_totals": {
+    "adjacent_pairs": 1065151889408,
+    "denominator_full_misses": 73702490,
+    "first_20_and_fast_high_lower_bound": 37855933,
+    "survivors_through_k": 587722909799
+  }
+}

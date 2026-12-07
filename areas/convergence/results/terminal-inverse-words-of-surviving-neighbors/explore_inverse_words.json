@@ -1,0 +1,1015 @@
+{
+  "population": "Every odd n in I_k. Both (n-1,n) and (n,n+1) miss through k on independent inclusive clocks. All three first reach a by 12k. The additional separated_equal_phase selection also requires the outer first clocks to agree, and the two distinct first clocks to have the same parity and differ by at least sqrt(k).",
+  "records": "Last L inverse shortcut edges ending at the FIRST target visit from each linked start T(n),T(n+1). Rows use all members of the indicated cohort having both L-edge words. Probability fractions use exact unreduced numerator and denominator; mutual information is in bits rounded to six decimals.",
+  "shells": [
+    {
+      "rank": 12,
+      "odd_starts": 2048,
+      "both_edges_disjoint_through_k": 901,
+      "cutoff": 512,
+      "by_target": [
+        {
+          "target": 5,
+          "selection": "all_three_visits",
+          "cohort": 777,
+          "terminal_words": [
+            {
+              "pairs": 777,
+              "distinct_word_pairs": 5,
+              "distinct_words": [
+                2,
+                3
+              ],
+              "product_mass_on_observed_word_pairs": [
+                603361,
+                603729
+              ],
+              "total_variation": [
+                20652,
+                603729
+              ],
+              "mutual_information_bits": 0.004465,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 777,
+              "distinct_word_pairs": 22,
+              "distinct_words": [
+                6,
+                7
+              ],
+              "product_mass_on_observed_word_pairs": [
+                600867,
+                603729
+              ],
+              "total_variation": [
+                29716,
+                603729
+              ],
+              "mutual_information_bits": 0.021103,
+              "length": 6,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 777,
+              "distinct_word_pairs": 43,
+              "distinct_words": [
+                8,
+                12
+              ],
+              "product_mass_on_observed_word_pairs": [
+                595964,
+                603729
+              ],
+              "total_variation": [
+                44863,
+                603729
+              ],
+              "mutual_information_bits": 0.054897,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 771,
+              "distinct_word_pairs": 95,
+              "distinct_words": [
+                19,
+                25
+              ],
+              "product_mass_on_observed_word_pairs": [
+                547418,
+                594441
+              ],
+              "total_variation": [
+                88152,
+                594441
+              ],
+              "mutual_information_bits": 0.244501,
+              "length": 12,
+              "both_first_cutoffs_decoded": 1
+            },
+            {
+              "pairs": 637,
+              "distinct_word_pairs": 224,
+              "distinct_words": [
+                84,
+                66
+              ],
+              "product_mass_on_observed_word_pairs": [
+                280860,
+                405769
+              ],
+              "total_variation": [
+                152624,
+                405769
+              ],
+              "mutual_information_bits": 1.344159,
+              "length": 24,
+              "both_first_cutoffs_decoded": 86
+            }
+          ]
+        },
+        {
+          "target": 5,
+          "selection": "separated_equal_phase",
+          "cohort": 168,
+          "terminal_words": [
+            {
+              "pairs": 168,
+              "distinct_word_pairs": 4,
+              "distinct_words": [
+                2,
+                2
+              ],
+              "product_mass_on_observed_word_pairs": [
+                28224,
+                28224
+              ],
+              "total_variation": [
+                864,
+                28224
+              ],
+              "mutual_information_bits": 0.002716,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 168,
+              "distinct_word_pairs": 13,
+              "distinct_words": [
+                5,
+                6
+              ],
+              "product_mass_on_observed_word_pairs": [
+                27269,
+                28224
+              ],
+              "total_variation": [
+                2224,
+                28224
+              ],
+              "mutual_information_bits": 0.079777,
+              "length": 6,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 168,
+              "distinct_word_pairs": 20,
+              "distinct_words": [
+                7,
+                7
+              ],
+              "product_mass_on_observed_word_pairs": [
+                26586,
+                28224
+              ],
+              "total_variation": [
+                3508,
+                28224
+              ],
+              "mutual_information_bits": 0.155887,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 167,
+              "distinct_word_pairs": 39,
+              "distinct_words": [
+                13,
+                12
+              ],
+              "product_mass_on_observed_word_pairs": [
+                23961,
+                27889
+              ],
+              "total_variation": [
+                7123,
+                27889
+              ],
+              "mutual_information_bits": 0.4262,
+              "length": 12,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 139,
+              "distinct_word_pairs": 84,
+              "distinct_words": [
+                48,
+                29
+              ],
+              "product_mass_on_observed_word_pairs": [
+                11710,
+                19321
+              ],
+              "total_variation": [
+                9100,
+                19321
+              ],
+              "mutual_information_bits": 1.381814,
+              "length": 24,
+              "both_first_cutoffs_decoded": 15
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "all_three_visits",
+          "cohort": 1,
+          "terminal_words": [
+            {
+              "pairs": 1,
+              "distinct_word_pairs": 1,
+              "distinct_words": [
+                1,
+                1
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1,
+                1
+              ],
+              "total_variation": [
+                0,
+                1
+              ],
+              "mutual_information_bits": 0.0,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 1,
+              "distinct_word_pairs": 1,
+              "distinct_words": [
+                1,
+                1
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1,
+                1
+              ],
+              "total_variation": [
+                0,
+                1
+              ],
+              "mutual_information_bits": 0.0,
+              "length": 6,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 1,
+              "distinct_word_pairs": 1,
+              "distinct_words": [
+                1,
+                1
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1,
+                1
+              ],
+              "total_variation": [
+                0,
+                1
+              ],
+              "mutual_information_bits": 0.0,
+              "length": 8,
+              "both_first_cutoffs_decoded": 1
+            },
+            {
+              "pairs": 1,
+              "distinct_word_pairs": 1,
+              "distinct_words": [
+                1,
+                1
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1,
+                1
+              ],
+              "total_variation": [
+                0,
+                1
+              ],
+              "mutual_information_bits": 0.0,
+              "length": 12,
+              "both_first_cutoffs_decoded": 1
+            },
+            {
+              "pairs": 0,
+              "length": 24,
+              "both_first_cutoffs_decoded": 0
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "separated_equal_phase",
+          "cohort": 0,
+          "terminal_words": [
+            {
+              "pairs": 0,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 6,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 12,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 24,
+              "both_first_cutoffs_decoded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "odd_starts": 32768,
+      "both_edges_disjoint_through_k": 13634,
+      "cutoff": 512,
+      "by_target": [
+        {
+          "target": 5,
+          "selection": "all_three_visits",
+          "cohort": 11655,
+          "terminal_words": [
+            {
+              "pairs": 11655,
+              "distinct_word_pairs": 5,
+              "distinct_words": [
+                2,
+                3
+              ],
+              "product_mass_on_observed_word_pairs": [
+                135833113,
+                135839025
+              ],
+              "total_variation": [
+                4780424,
+                135839025
+              ],
+              "mutual_information_bits": 0.00366,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 11655,
+              "distinct_word_pairs": 51,
+              "distinct_words": [
+                8,
+                12
+              ],
+              "product_mass_on_observed_word_pairs": [
+                135453429,
+                135839025
+              ],
+              "total_variation": [
+                9499591,
+                135839025
+              ],
+              "mutual_information_bits": 0.038285,
+              "length": 8,
+              "both_first_cutoffs_decoded": 21
+            },
+            {
+              "pairs": 11647,
+              "distinct_word_pairs": 597,
+              "distinct_words": [
+                75,
+                92
+              ],
+              "product_mass_on_observed_word_pairs": [
+                124885710,
+                135652609
+              ],
+              "total_variation": [
+                24387645,
+                135652609
+              ],
+              "mutual_information_bits": 0.351531,
+              "length": 16,
+              "both_first_cutoffs_decoded": 453
+            },
+            {
+              "pairs": 10493,
+              "distinct_word_pairs": 2459,
+              "distinct_words": [
+                698,
+                602
+              ],
+              "product_mass_on_observed_word_pairs": [
+                72418673,
+                110103049
+              ],
+              "total_variation": [
+                46258141,
+                110103049
+              ],
+              "mutual_information_bits": 1.840599,
+              "length": 32,
+              "both_first_cutoffs_decoded": 3587
+            }
+          ]
+        },
+        {
+          "target": 5,
+          "selection": "separated_equal_phase",
+          "cohort": 2513,
+          "terminal_words": [
+            {
+              "pairs": 2513,
+              "distinct_word_pairs": 4,
+              "distinct_words": [
+                2,
+                2
+              ],
+              "product_mass_on_observed_word_pairs": [
+                6315169,
+                6315169
+              ],
+              "total_variation": [
+                499890,
+                6315169
+              ],
+              "mutual_information_bits": 0.018224,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 2513,
+              "distinct_word_pairs": 38,
+              "distinct_words": [
+                8,
+                8
+              ],
+              "product_mass_on_observed_word_pairs": [
+                6278239,
+                6315169
+              ],
+              "total_variation": [
+                700812,
+                6315169
+              ],
+              "mutual_information_bits": 0.060433,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 2513,
+              "distinct_word_pairs": 245,
+              "distinct_words": [
+                58,
+                63
+              ],
+              "product_mass_on_observed_word_pairs": [
+                5201907,
+                6315169
+              ],
+              "total_variation": [
+                1943974,
+                6315169
+              ],
+              "mutual_information_bits": 0.651673,
+              "length": 16,
+              "both_first_cutoffs_decoded": 42
+            },
+            {
+              "pairs": 2251,
+              "distinct_word_pairs": 767,
+              "distinct_words": [
+                326,
+                277
+              ],
+              "product_mass_on_observed_word_pairs": [
+                2910991,
+                5067001
+              ],
+              "total_variation": [
+                2658539,
+                5067001
+              ],
+              "mutual_information_bits": 2.093485,
+              "length": 32,
+              "both_first_cutoffs_decoded": 737
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "all_three_visits",
+          "cohort": 22,
+          "terminal_words": [
+            {
+              "pairs": 22,
+              "distinct_word_pairs": 2,
+              "distinct_words": [
+                2,
+                2
+              ],
+              "product_mass_on_observed_word_pairs": [
+                340,
+                484
+              ],
+              "total_variation": [
+                144,
+                484
+              ],
+              "mutual_information_bits": 0.684038,
+              "length": 4,
+              "both_first_cutoffs_decoded": 8
+            },
+            {
+              "pairs": 22,
+              "distinct_word_pairs": 7,
+              "distinct_words": [
+                5,
+                4
+              ],
+              "product_mass_on_observed_word_pairs": [
+                282,
+                484
+              ],
+              "total_variation": [
+                202,
+                484
+              ],
+              "mutual_information_bits": 1.023804,
+              "length": 8,
+              "both_first_cutoffs_decoded": 20
+            },
+            {
+              "pairs": 22,
+              "distinct_word_pairs": 15,
+              "distinct_words": [
+                13,
+                6
+              ],
+              "product_mass_on_observed_word_pairs": [
+                161,
+                484
+              ],
+              "total_variation": [
+                323,
+                484
+              ],
+              "mutual_information_bits": 1.964256,
+              "length": 16,
+              "both_first_cutoffs_decoded": 22
+            },
+            {
+              "pairs": 8,
+              "distinct_word_pairs": 5,
+              "distinct_words": [
+                5,
+                3
+              ],
+              "product_mass_on_observed_word_pairs": [
+                30,
+                64
+              ],
+              "total_variation": [
+                34,
+                64
+              ],
+              "mutual_information_bits": 1.298795,
+              "length": 32,
+              "both_first_cutoffs_decoded": 8
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "separated_equal_phase",
+          "cohort": 0,
+          "terminal_words": [
+            {
+              "pairs": 0,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 16,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 32,
+              "both_first_cutoffs_decoded": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "odd_starts": 131072,
+      "both_edges_disjoint_through_k": 53362,
+      "cutoff": 512,
+      "by_target": [
+        {
+          "target": 5,
+          "selection": "all_three_visits",
+          "cohort": 45839,
+          "terminal_words": [
+            {
+              "pairs": 45839,
+              "distinct_word_pairs": 5,
+              "distinct_words": [
+                2,
+                3
+              ],
+              "product_mass_on_observed_word_pairs": [
+                2101191456,
+                2101213921
+              ],
+              "total_variation": [
+                103444982,
+                2101213921
+              ],
+              "mutual_information_bits": 0.007029,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 45839,
+              "distinct_word_pairs": 55,
+              "distinct_words": [
+                8,
+                12
+              ],
+              "product_mass_on_observed_word_pairs": [
+                2096939446,
+                2101213921
+              ],
+              "total_variation": [
+                179027920,
+                2101213921
+              ],
+              "mutual_information_bits": 0.045287,
+              "length": 8,
+              "both_first_cutoffs_decoded": 107
+            },
+            {
+              "pairs": 45839,
+              "distinct_word_pairs": 84,
+              "distinct_words": [
+                11,
+                16
+              ],
+              "product_mass_on_observed_word_pairs": [
+                2094003121,
+                2101213921
+              ],
+              "total_variation": [
+                180483686,
+                2101213921
+              ],
+              "mutual_information_bits": 0.053847,
+              "length": 9,
+              "both_first_cutoffs_decoded": 162
+            },
+            {
+              "pairs": 45830,
+              "distinct_word_pairs": 1431,
+              "distinct_words": [
+                139,
+                170
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1941526965,
+                2100388900
+              ],
+              "total_variation": [
+                400083685,
+                2100388900
+              ],
+              "mutual_information_bits": 0.398488,
+              "length": 18,
+              "both_first_cutoffs_decoded": 2706
+            },
+            {
+              "pairs": 42868,
+              "distinct_word_pairs": 9024,
+              "distinct_words": [
+                2171,
+                2060
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1165231053,
+                1837665424
+              ],
+              "total_variation": [
+                830391504,
+                1837665424
+              ],
+              "mutual_information_bits": 2.148928,
+              "length": 36,
+              "both_first_cutoffs_decoded": 15701
+            }
+          ]
+        },
+        {
+          "target": 5,
+          "selection": "separated_equal_phase",
+          "cohort": 10060,
+          "terminal_words": [
+            {
+              "pairs": 10060,
+              "distinct_word_pairs": 4,
+              "distinct_words": [
+                2,
+                2
+              ],
+              "product_mass_on_observed_word_pairs": [
+                101203600,
+                101203600
+              ],
+              "total_variation": [
+                6594088,
+                101203600
+              ],
+              "mutual_information_bits": 0.012358,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 10060,
+              "distinct_word_pairs": 43,
+              "distinct_words": [
+                8,
+                8
+              ],
+              "product_mass_on_observed_word_pairs": [
+                100856417,
+                101203600
+              ],
+              "total_variation": [
+                9930919,
+                101203600
+              ],
+              "mutual_information_bits": 0.044748,
+              "length": 8,
+              "both_first_cutoffs_decoded": 4
+            },
+            {
+              "pairs": 10060,
+              "distinct_word_pairs": 63,
+              "distinct_words": [
+                11,
+                11
+              ],
+              "product_mass_on_observed_word_pairs": [
+                100537691,
+                101203600
+              ],
+              "total_variation": [
+                11066316,
+                101203600
+              ],
+              "mutual_information_bits": 0.065045,
+              "length": 9,
+              "both_first_cutoffs_decoded": 4
+            },
+            {
+              "pairs": 10059,
+              "distinct_word_pairs": 571,
+              "distinct_words": [
+                115,
+                121
+              ],
+              "product_mass_on_observed_word_pairs": [
+                83666386,
+                101183481
+              ],
+              "total_variation": [
+                28879750,
+                101183481
+              ],
+              "mutual_information_bits": 0.627289,
+              "length": 18,
+              "both_first_cutoffs_decoded": 323
+            },
+            {
+              "pairs": 9355,
+              "distinct_word_pairs": 2722,
+              "distinct_words": [
+                985,
+                961
+              ],
+              "product_mass_on_observed_word_pairs": [
+                46906014,
+                87516025
+              ],
+              "total_variation": [
+                48444086,
+                87516025
+              ],
+              "mutual_information_bits": 2.529632,
+              "length": 36,
+              "both_first_cutoffs_decoded": 3405
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "all_three_visits",
+          "cohort": 92,
+          "terminal_words": [
+            {
+              "pairs": 92,
+              "distinct_word_pairs": 2,
+              "distinct_words": [
+                2,
+                2
+              ],
+              "product_mass_on_observed_word_pairs": [
+                5914,
+                8464
+              ],
+              "total_variation": [
+                2550,
+                8464
+              ],
+              "mutual_information_bits": 0.690429,
+              "length": 4,
+              "both_first_cutoffs_decoded": 36
+            },
+            {
+              "pairs": 92,
+              "distinct_word_pairs": 13,
+              "distinct_words": [
+                6,
+                6
+              ],
+              "product_mass_on_observed_word_pairs": [
+                5698,
+                8464
+              ],
+              "total_variation": [
+                3356,
+                8464
+              ],
+              "mutual_information_bits": 0.928388,
+              "length": 8,
+              "both_first_cutoffs_decoded": 81
+            },
+            {
+              "pairs": 92,
+              "distinct_word_pairs": 17,
+              "distinct_words": [
+                7,
+                7
+              ],
+              "product_mass_on_observed_word_pairs": [
+                5210,
+                8464
+              ],
+              "total_variation": [
+                3840,
+                8464
+              ],
+              "mutual_information_bits": 1.130231,
+              "length": 9,
+              "both_first_cutoffs_decoded": 81
+            },
+            {
+              "pairs": 92,
+              "distinct_word_pairs": 50,
+              "distinct_words": [
+                30,
+                18
+              ],
+              "product_mass_on_observed_word_pairs": [
+                1590,
+                8464
+              ],
+              "total_variation": [
+                6881,
+                8464
+              ],
+              "mutual_information_bits": 2.882758,
+              "length": 18,
+              "both_first_cutoffs_decoded": 92
+            },
+            {
+              "pairs": 63,
+              "distinct_word_pairs": 46,
+              "distinct_words": [
+                41,
+                30
+              ],
+              "product_mass_on_observed_word_pairs": [
+                266,
+                3969
+              ],
+              "total_variation": [
+                3703,
+                3969
+              ],
+              "mutual_information_bits": 4.305481,
+              "length": 36,
+              "both_first_cutoffs_decoded": 63
+            }
+          ]
+        },
+        {
+          "target": 85,
+          "selection": "separated_equal_phase",
+          "cohort": 0,
+          "terminal_words": [
+            {
+              "pairs": 0,
+              "length": 4,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 8,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 9,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 18,
+              "both_first_cutoffs_decoded": 0
+            },
+            {
+              "pairs": 0,
+              "length": 36,
+              "both_first_cutoffs_decoded": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "individually_selected": [
+    {
+      "odd_start": 1049177,
+      "rank": 20,
+      "target": 5,
+      "three_first_target_clocks": [
+        78,
+        86,
+        78
+      ],
+      "linked_word_length": 20,
+      "linked_reverse_words": [
+        "00101100110001101000",
+        "00001110010001010100"
+      ]
+    },
+    {
+      "odd_start": 1051225,
+      "rank": 20,
+      "target": 5,
+      "three_first_target_clocks": [
+        105,
+        113,
+        105
+      ],
+      "linked_word_length": 20,
+      "linked_reverse_words": [
+        "00101110001010110000",
+        "00001110010001010100"
+      ]
+    },
+    {
+      "odd_start": 552856281,
+      "rank": 29,
+      "target": 85,
+      "three_first_target_clocks": [
+        132,
+        48,
+        132
+      ],
+      "linked_word_length": 29,
+      "linked_reverse_words": [
+        "01001010010000011101010000101",
+        "01000010000000000001100100001"
+      ]
+    }
+  ]
+}

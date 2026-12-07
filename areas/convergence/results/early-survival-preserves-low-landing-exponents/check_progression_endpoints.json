@@ -1,0 +1,1128 @@
+{
+  "AP": "all odd n in [2^k,2^(k+1)), restricted to n mod 3^s",
+  "TV": "numerator,denominator in lowest terms",
+  "early_conditioning": [
+    {
+      "R": 32,
+      "counts": {
+        "A_rank": [
+          673,
+          298,
+          673,
+          0
+        ],
+        "W_prefix": [
+          768,
+          343,
+          768,
+          0
+        ],
+        "all": [
+          1024,
+          454,
+          1024,
+          0
+        ]
+      },
+      "d": 1,
+      "k": 10,
+      "live_u_bit_residues": 24,
+      "u": 5
+    },
+    {
+      "R": 32,
+      "counts": {
+        "A_rank": [
+          1023,
+          463,
+          155,
+          791
+        ],
+        "W_prefix": [
+          1024,
+          463,
+          155,
+          791
+        ],
+        "all": [
+          1024,
+          463,
+          155,
+          791
+        ]
+      },
+      "d": 5,
+      "k": 10,
+      "live_u_bit_residues": 32,
+      "u": 5
+    },
+    {
+      "R": 32,
+      "counts": {
+        "A_rank": [
+          1024,
+          497,
+          703,
+          292
+        ],
+        "W_prefix": [
+          1024,
+          497,
+          703,
+          292
+        ],
+        "all": [
+          1024,
+          497,
+          703,
+          292
+        ]
+      },
+      "d": 7,
+      "k": 10,
+      "live_u_bit_residues": 32,
+      "u": 5
+    },
+    {
+      "R": 32,
+      "counts": {
+        "A_rank": [
+          1020,
+          287,
+          482,
+          760
+        ],
+        "W_prefix": [
+          1024,
+          290,
+          485,
+          760
+        ],
+        "all": [
+          1024,
+          290,
+          485,
+          760
+        ]
+      },
+      "d": 13,
+      "k": 10,
+      "live_u_bit_residues": 32,
+      "u": 5
+    },
+    {
+      "R": 32,
+      "counts": {
+        "A_rank": [
+          1011,
+          719,
+          931,
+          134
+        ],
+        "W_prefix": [
+          1024,
+          728,
+          943,
+          134
+        ],
+        "all": [
+          1024,
+          728,
+          943,
+          134
+        ]
+      },
+      "d": 61,
+      "k": 10,
+      "live_u_bit_residues": 32,
+      "u": 5
+    },
+    {
+      "R": 64,
+      "counts": {
+        "A_rank": [
+          5180,
+          3318,
+          5165,
+          4
+        ],
+        "W_prefix": [
+          5888,
+          3732,
+          5872,
+          4
+        ],
+        "all": [
+          8192,
+          5198,
+          8174,
+          4
+        ]
+      },
+      "d": 1,
+      "k": 13,
+      "live_u_bit_residues": 46,
+      "u": 6
+    },
+    {
+      "R": 64,
+      "counts": {
+        "A_rank": [
+          8192,
+          2979,
+          1149,
+          6137
+        ],
+        "W_prefix": [
+          8192,
+          2979,
+          1149,
+          6137
+        ],
+        "all": [
+          8192,
+          2979,
+          1149,
+          6137
+        ]
+      },
+      "d": 5,
+      "k": 13,
+      "live_u_bit_residues": 64,
+      "u": 6
+    },
+    {
+      "R": 64,
+      "counts": {
+        "A_rank": [
+          8192,
+          4038,
+          5655,
+          2352
+        ],
+        "W_prefix": [
+          8192,
+          4038,
+          5655,
+          2352
+        ],
+        "all": [
+          8192,
+          4038,
+          5655,
+          2352
+        ]
+      },
+      "d": 7,
+      "k": 13,
+      "live_u_bit_residues": 64,
+      "u": 6
+    },
+    {
+      "R": 64,
+      "counts": {
+        "A_rank": [
+          8192,
+          2682,
+          3904,
+          5890
+        ],
+        "W_prefix": [
+          8192,
+          2682,
+          3904,
+          5890
+        ],
+        "all": [
+          8192,
+          2682,
+          3904,
+          5890
+        ]
+      },
+      "d": 13,
+      "k": 13,
+      "live_u_bit_residues": 64,
+      "u": 6
+    },
+    {
+      "R": 64,
+      "counts": {
+        "A_rank": [
+          8173,
+          1974,
+          7530,
+          1096
+        ],
+        "W_prefix": [
+          8192,
+          1979,
+          7548,
+          1096
+        ],
+        "all": [
+          8192,
+          1979,
+          7548,
+          1096
+        ]
+      },
+      "d": 61,
+      "k": 13,
+      "live_u_bit_residues": 64,
+      "u": 6
+    },
+    {
+      "R": 256,
+      "counts": {
+        "A_rank": [
+          40295,
+          20066,
+          40211,
+          72
+        ],
+        "W_prefix": [
+          44544,
+          22097,
+          44454,
+          72
+        ],
+        "all": [
+          65536,
+          32550,
+          65431,
+          72
+        ]
+      },
+      "d": 1,
+      "k": 16,
+      "live_u_bit_residues": 174,
+      "u": 8
+    }
+  ],
+  "endpoint_rows": [
+    {
+      "all_odd_starts": 512,
+      "b": 2,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        172031,
+        262144
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          337,
+          512
+        ],
+        0
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          335,
+          512
+        ],
+        1
+      ],
+      "full_joint_atoms": 504,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          169
+        ],
+        [
+          1,
+          170
+        ],
+        [
+          2,
+          171
+        ]
+      ],
+      "inverse_last_total_inclusive": 12,
+      "k": 10,
+      "s": 1,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 4,
+        "right": 0,
+        "union": 4
+      },
+      "whole_starts_above_inverse_total": 2,
+      "words_per_checked_AP": 66
+    },
+    {
+      "all_odd_starts": 4096,
+      "b": 5,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        6540633,
+        8388608
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          1458727,
+          1863680
+        ],
+        2
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          1444621,
+          1863680
+        ],
+        5
+      ],
+      "full_joint_atoms": 3025,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          438
+        ],
+        [
+          1,
+          432
+        ],
+        [
+          2,
+          434
+        ],
+        [
+          3,
+          444
+        ],
+        [
+          4,
+          439
+        ],
+        [
+          5,
+          441
+        ],
+        [
+          6,
+          432
+        ],
+        [
+          7,
+          440
+        ],
+        [
+          8,
+          443
+        ]
+      ],
+      "inverse_last_total_inclusive": 16,
+      "k": 13,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 136,
+        "right": 29,
+        "union": 136
+      },
+      "whole_starts_above_inverse_total": 153,
+      "words_per_checked_AP": 4368
+    },
+    {
+      "all_odd_starts": 32768,
+      "b": 1,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        357913941,
+        536870912
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          10923,
+          16384
+        ],
+        0
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          21845,
+          32768
+        ],
+        1
+      ],
+      "full_joint_atoms": 32768,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          10922
+        ],
+        [
+          1,
+          10923
+        ],
+        [
+          2,
+          10923
+        ]
+      ],
+      "inverse_last_total_inclusive": 18,
+      "k": 16,
+      "s": 1,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 0,
+        "right": 0,
+        "union": 0
+      },
+      "whole_starts_above_inverse_total": 0,
+      "words_per_checked_AP": 18
+    },
+    {
+      "all_odd_starts": 32768,
+      "b": 7,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        58193425,
+        134217728
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          12975767,
+          29827072
+        ],
+        1
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          75333,
+          174752
+        ],
+        0
+      ],
+      "full_joint_atoms": 19779,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          9589
+        ],
+        [
+          1,
+          9630
+        ],
+        [
+          2,
+          9659
+        ]
+      ],
+      "inverse_last_total_inclusive": 18,
+      "k": 16,
+      "s": 1,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 1128,
+        "right": 72,
+        "union": 1152
+      },
+      "whole_starts_above_inverse_total": 3890,
+      "words_per_checked_AP": 31824
+    },
+    {
+      "all_odd_starts": 32768,
+      "b": 7,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        903768497,
+        1073741824
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          4218379,
+          4972544
+        ],
+        13
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          8300785,
+          9945088
+        ],
+        9
+      ],
+      "full_joint_atoms": 19779,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          1078
+        ],
+        [
+          1,
+          1069
+        ],
+        [
+          2,
+          1080
+        ],
+        [
+          3,
+          1060
+        ],
+        [
+          4,
+          1066
+        ],
+        [
+          5,
+          1081
+        ],
+        [
+          6,
+          1059
+        ],
+        [
+          7,
+          1063
+        ],
+        [
+          8,
+          1080
+        ],
+        [
+          9,
+          1054
+        ],
+        [
+          10,
+          1065
+        ],
+        [
+          11,
+          1068
+        ],
+        [
+          12,
+          1071
+        ],
+        [
+          13,
+          1080
+        ],
+        [
+          14,
+          1056
+        ],
+        [
+          15,
+          1054
+        ],
+        [
+          16,
+          1074
+        ],
+        [
+          17,
+          1071
+        ],
+        [
+          18,
+          1080
+        ],
+        [
+          19,
+          1066
+        ],
+        [
+          20,
+          1075
+        ],
+        [
+          21,
+          1065
+        ],
+        [
+          22,
+          1083
+        ],
+        [
+          23,
+          1084
+        ],
+        [
+          24,
+          1068
+        ],
+        [
+          25,
+          1064
+        ],
+        [
+          26,
+          1064
+        ]
+      ],
+      "inverse_last_total_inclusive": 18,
+      "k": 16,
+      "s": 3,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 1128,
+        "right": 72,
+        "union": 1152
+      },
+      "whole_starts_above_inverse_total": 3890,
+      "words_per_checked_AP": 31824
+    },
+    {
+      "all_odd_starts": 32768,
+      "b": 12,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        19768133,
+        67108864
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          13239041,
+          44740608
+        ],
+        2
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          26266405,
+          89473024
+        ],
+        0
+      ],
+      "full_joint_atoms": 12423,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          1315
+        ],
+        [
+          1,
+          1284
+        ],
+        [
+          2,
+          1282
+        ]
+      ],
+      "inverse_last_total_inclusive": 18,
+      "k": 16,
+      "s": 1,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 8166,
+        "right": 995,
+        "union": 8190
+      },
+      "whole_starts_above_inverse_total": 28887,
+      "words_per_checked_AP": 18564
+    },
+    {
+      "all_odd_starts": 32768,
+      "b": 20,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        184748459,
+        1073741824
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          31010069,
+          178946048
+        ],
+        0
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          1906193,
+          11185152
+        ],
+        1
+      ],
+      "full_joint_atoms": 6522,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "inverse_last_total_inclusive": 25,
+      "k": 16,
+      "s": 1,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 25104,
+        "right": 6073,
+        "union": 25111
+      },
+      "whole_starts_above_inverse_total": 32703,
+      "words_per_checked_AP": 53130
+    },
+    {
+      "all_odd_starts": 1024,
+      "b": 4,
+      "d": 1,
+      "full_TV_AP_mass_weighted_mean": [
+        862189,
+        1048576
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          107,
+          128
+        ],
+        4
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          47197,
+          58368
+        ],
+        8
+      ],
+      "full_joint_atoms": 838,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          105
+        ],
+        [
+          1,
+          108
+        ],
+        [
+          2,
+          107
+        ],
+        [
+          3,
+          108
+        ],
+        [
+          4,
+          109
+        ],
+        [
+          5,
+          109
+        ],
+        [
+          6,
+          111
+        ],
+        [
+          7,
+          108
+        ],
+        [
+          8,
+          106
+        ]
+      ],
+      "inverse_last_total_inclusive": 13,
+      "k": 11,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 36,
+        "right": 2,
+        "union": 36
+      },
+      "whole_starts_above_inverse_total": 53,
+      "words_per_checked_AP": 715
+    },
+    {
+      "all_odd_starts": 1024,
+      "b": 4,
+      "d": 5,
+      "full_TV_AP_mass_weighted_mean": [
+        869241,
+        1048576
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          431,
+          512
+        ],
+        4
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          837,
+          1024
+        ],
+        6
+      ],
+      "full_joint_atoms": 845,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          110
+        ],
+        [
+          1,
+          109
+        ],
+        [
+          2,
+          106
+        ],
+        [
+          3,
+          110
+        ],
+        [
+          4,
+          109
+        ],
+        [
+          5,
+          106
+        ],
+        [
+          6,
+          109
+        ],
+        [
+          7,
+          109
+        ],
+        [
+          8,
+          109
+        ]
+      ],
+      "inverse_last_total_inclusive": 13,
+      "k": 11,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 90,
+        "right": 26,
+        "union": 104
+      },
+      "whole_starts_above_inverse_total": 47,
+      "words_per_checked_AP": 715
+    },
+    {
+      "all_odd_starts": 1024,
+      "b": 4,
+      "d": 7,
+      "full_TV_AP_mass_weighted_mean": [
+        877339,
+        1048576
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          865,
+          1024
+        ],
+        3
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          213,
+          256
+        ],
+        7
+      ],
+      "full_joint_atoms": 854,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          109
+        ],
+        [
+          1,
+          109
+        ],
+        [
+          2,
+          108
+        ],
+        [
+          3,
+          108
+        ],
+        [
+          4,
+          107
+        ],
+        [
+          5,
+          109
+        ],
+        [
+          6,
+          109
+        ],
+        [
+          7,
+          109
+        ],
+        [
+          8,
+          108
+        ]
+      ],
+      "inverse_last_total_inclusive": 13,
+      "k": 11,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 101,
+        "right": 36,
+        "union": 122
+      },
+      "whole_starts_above_inverse_total": 48,
+      "words_per_checked_AP": 715
+    },
+    {
+      "all_odd_starts": 1024,
+      "b": 4,
+      "d": 13,
+      "full_TV_AP_mass_weighted_mean": [
+        219875,
+        262144
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          869,
+          1024
+        ],
+        6
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          425,
+          512
+        ],
+        0
+      ],
+      "full_joint_atoms": 854,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          106
+        ],
+        [
+          1,
+          109
+        ],
+        [
+          2,
+          105
+        ],
+        [
+          3,
+          110
+        ],
+        [
+          4,
+          111
+        ],
+        [
+          5,
+          110
+        ],
+        [
+          6,
+          111
+        ],
+        [
+          7,
+          107
+        ],
+        [
+          8,
+          108
+        ]
+      ],
+      "inverse_last_total_inclusive": 13,
+      "k": 11,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 144,
+        "right": 50,
+        "union": 164
+      },
+      "whole_starts_above_inverse_total": 47,
+      "words_per_checked_AP": 715
+    },
+    {
+      "all_odd_starts": 1024,
+      "b": 4,
+      "d": 61,
+      "full_TV_AP_mass_weighted_mean": [
+        900889,
+        1048576
+      ],
+      "full_TV_max_and_arg_residue": [
+        [
+          885,
+          1024
+        ],
+        6
+      ],
+      "full_TV_min_and_arg_residue": [
+        [
+          219,
+          256
+        ],
+        5
+      ],
+      "full_joint_atoms": 901,
+      "inverse_checked_AP_and_retained_mass": [
+        [
+          0,
+          108
+        ],
+        [
+          1,
+          107
+        ],
+        [
+          2,
+          109
+        ],
+        [
+          3,
+          108
+        ],
+        [
+          4,
+          109
+        ],
+        [
+          5,
+          110
+        ],
+        [
+          6,
+          108
+        ],
+        [
+          7,
+          105
+        ],
+        [
+          8,
+          109
+        ]
+      ],
+      "inverse_last_total_inclusive": 13,
+      "k": 11,
+      "s": 2,
+      "whole_odd_starts_in_word_dependent_boundary_strips": {
+        "left": 306,
+        "right": 139,
+        "union": 351
+      },
+      "whole_starts_above_inverse_total": 51,
+      "words_per_checked_AP": 715
+    }
+  ],
+  "format": 1,
+  "late_mark_columns": [
+    "denominator",
+    "first <=R by 12k on left, site =1 mod 3",
+    "left visits 1 by 12k",
+    "full [0,12k]^2 miss"
+  ]
+}
