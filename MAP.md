@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**360 results, 33 attempts, 40 questions, 53 sources.**
+**361 results, 33 attempts, 40 questions, 53 sources.**
 
 ## Frontier: open questions
 
@@ -233,6 +233,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`survivor-concentration-in-aligned-dyadic-blocks`](areas/convergence/results/survivor-concentration-in-aligned-dyadic-blocks/README.md) | A positive share of adjacent survivors occupies unusually dense dyadic blocks | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`tao-printed-window-vacuity`](areas/convergence/results/tao-printed-window-vacuity/README.md) | With its printed parameters, Tao's first-passage window is empty below log x ≈ 6.27·10^13… | reviewed | reviewed | `tao-2019-almost-all` |  |
 | [`the-other-state-predicts-the-wait-after-a-low-entrance`](areas/convergence/results/the-other-state-predicts-the-wait-after-a-low-entrance/README.md) | The other state predicts the wait for a finite meeting after a low entrance | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-first-passage-translated-intervals` |  |
+| [`three-arm-clock-census-of-simultaneous-adjacent-misses`](areas/convergence/results/three-arm-clock-census-of-simultaneous-adjacent-misses/README.md) | Three-arm clock census of simultaneous adjacent misses | written | written | — |  |
 | [`tripling-doubling-pair-decomposition`](areas/convergence/results/tripling-doubling-pair-decomposition/README.md) | After the run bridge, every complementary root reduces exactly to tripling and doubling p… | reviewed | reviewed | — |  |
 | [`twelve-family-rho-dispatcher`](areas/convergence/results/twelve-family-rho-dispatcher/README.md) | Twelve conditional strict-rank families under one fixed-priority dispatcher | reviewed | reviewed | — |  |
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
@@ -828,7 +829,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 |---|---|---|---|
 | ChatGPT main lane | 47.4% | 203 | 9 |
 | Claude side lane | 11.7% | 34 | 132 |
-| Codex research team | 11.1% | 55 | 0 |
+| Codex research team | 11.2% | 56 | 0 |
 | Claude review lane | 6.8% | 0 | 126 |
 | Claude cycles lane | 5.7% | 29 | 0 |
 | Claude Lean lane | 4.3% | 3 | 69 |
@@ -838,7 +839,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex root research lane | 1.2% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.9% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
-| Codex residue research lane | 0.7% | 12 | 0 |
+| Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.6% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
 | Codex main research lane | 0.4% | 6 | 0 |
