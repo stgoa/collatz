@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**353 results, 33 attempts, 40 questions, 50 sources.**
+**354 results, 33 attempts, 40 questions, 50 sources.**
 
 ## Frontier: open questions
 
@@ -100,6 +100,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`dyadic-cutoff-core-remainder`](areas/convergence/results/dyadic-cutoff-core-remainder/README.md) | At dyadic cutoffs N = 2^b the core remainder is 6-periodic in b, so the transfer error li… | reviewed | reviewed | — |  |
 | [`early-survival-preserves-low-landing-exponents`](areas/convergence/results/early-survival-preserves-low-landing-exponents/README.md) | Early adjacent survival preserves power exponents for single-arm low landings | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`elementary-bridge-quotient-normal-form`](areas/convergence/results/elementary-bridge-quotient-normal-form/README.md) | Sibling and halving identities generate exactly the components {F^k(q), F^k(2q+1)}, with… | reviewed | reviewed | — |  |
+| [`endpoint-and-occupation-counts-determine-two-clock-meetings`](areas/convergence/results/endpoint-and-occupation-counts-determine-two-clock-meetings/README.md) | One-arm endpoint and occupation counts determine a two-clock meeting probability | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`even-exit-smaller-target-cone`](areas/convergence/results/even-exit-smaller-target-cone/README.md) | After an even complementary exit, the raw smaller target lies below the source exactly on… | reviewed | reviewed | — |  |
 | [`exact-current-minimality`](areas/convergence/results/exact-current-minimality.md) | An exact current is dominated pointwise by every one-sided certificate, but cheapest one-… | reviewed | reviewed | — |  |
 | [`exact-current-prefix-criterion`](areas/convergence/results/exact-current-prefix-criterion/README.md) | Exact currents at all cutoffs up to M are equivalent to convergence of the odd seeds up t… | reviewed | reviewed | — |  |
@@ -792,6 +793,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) added (result)
 - 2026-12-01: [`disjoint-descent-stages-can-all-miss-before-a-true-meeting`](areas/convergence/results/disjoint-descent-stages-can-all-miss-before-a-true-meeting/README.md) added (result)
 - 2026-12-01: [`early-survival-preserves-low-landing-exponents`](areas/convergence/results/early-survival-preserves-low-landing-exponents/README.md) added (result)
+- 2026-12-01: [`endpoint-and-occupation-counts-determine-two-clock-meetings`](areas/convergence/results/endpoint-and-occupation-counts-determine-two-clock-meetings/README.md) added (result)
 - 2026-12-01: [`extra-ternary-digits-of-a-syracuse-offset`](areas/convergence/results/extra-ternary-digits-of-a-syracuse-offset/README.md) added (result)
 - 2026-12-01: [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) added (result)
 - 2026-12-01: [`finite-rank-windows-detect-orbit-boundaries`](areas/convergence/results/finite-rank-windows-detect-orbit-boundaries.md) added (result)
@@ -808,7 +810,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`logarithmic-saving-on-adjacent-survivors-forces-convergence`](areas/convergence/results/logarithmic-saving-on-adjacent-survivors-forces-convergence/README.md) added (result)
 - 2026-12-01: [`long-entry-clock-lags-spread-over-cutoff-ranks`](areas/convergence/results/long-entry-clock-lags-spread-over-cutoff-ranks/README.md) added (result)
 - 2026-12-01: [`low-odd-changes-hide-orbit-boundaries`](areas/convergence/results/low-odd-changes-hide-orbit-boundaries/README.md) added (result)
-- 2026-12-01: [`low-orbit-occupation-spectrum-tests-adjacent-summability`](areas/convergence/results/low-orbit-occupation-spectrum-tests-adjacent-summability/README.md) added (result)
 
 ## Contributors
 
@@ -816,9 +817,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 48.1% | 203 | 9 |
+| ChatGPT main lane | 48.0% | 203 | 9 |
 | Claude side lane | 11.8% | 34 | 132 |
-| Codex research team | 9.9% | 48 | 0 |
+| Codex research team | 10.1% | 49 | 0 |
 | Claude review lane | 6.9% | 0 | 126 |
 | Claude cycles lane | 5.8% | 29 | 0 |
 | Claude Lean lane | 4.4% | 3 | 69 |
