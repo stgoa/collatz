@@ -1,0 +1,381 @@
+{
+  "heavy_rule": "twice block density at least three times shell density",
+  "shells": [
+    {
+      "k": 12,
+      "d": 1,
+      "total": 4096,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 256,
+          "survivors": 2620,
+          "sum_squares": 27008,
+          "likelihood_second_moment": "432128/429025",
+          "maximum": 12,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 6,
+          "blocks": 64,
+          "survivors": 2620,
+          "sum_squares": 107444,
+          "likelihood_second_moment": "429776/429025",
+          "maximum": 45,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 8,
+          "survivors": 2620,
+          "sum_squares": 858140,
+          "likelihood_second_moment": "85814/85805",
+          "maximum": 334,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 5,
+      "total": 4096,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 256,
+          "survivors": 4096,
+          "sum_squares": 65536,
+          "likelihood_second_moment": "1",
+          "maximum": 16,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 6,
+          "blocks": 64,
+          "survivors": 4096,
+          "sum_squares": 262144,
+          "likelihood_second_moment": "1",
+          "maximum": 64,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 8,
+          "survivors": 4096,
+          "sum_squares": 2097152,
+          "likelihood_second_moment": "1",
+          "maximum": 512,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 7,
+      "total": 4096,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 256,
+          "survivors": 4096,
+          "sum_squares": 65536,
+          "likelihood_second_moment": "1",
+          "maximum": 16,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 6,
+          "blocks": 64,
+          "survivors": 4096,
+          "sum_squares": 262144,
+          "likelihood_second_moment": "1",
+          "maximum": 64,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 8,
+          "survivors": 4096,
+          "sum_squares": 2097152,
+          "likelihood_second_moment": "1",
+          "maximum": 512,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 13,
+      "total": 4096,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 256,
+          "survivors": 4094,
+          "sum_squares": 65474,
+          "likelihood_second_moment": "4190336/4190209",
+          "maximum": 16,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 6,
+          "blocks": 64,
+          "survivors": 4094,
+          "sum_squares": 261890,
+          "likelihood_second_moment": "4190240/4190209",
+          "maximum": 64,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 8,
+          "survivors": 4094,
+          "sum_squares": 2095106,
+          "likelihood_second_moment": "4190212/4190209",
+          "maximum": 512,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 61,
+      "total": 4096,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 256,
+          "survivors": 4078,
+          "sum_squares": 64980,
+          "likelihood_second_moment": "4158720/4157521",
+          "maximum": 16,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 6,
+          "blocks": 64,
+          "survivors": 4078,
+          "sum_squares": 259860,
+          "likelihood_second_moment": "4157760/4157521",
+          "maximum": 64,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 8,
+          "survivors": 4078,
+          "sum_squares": 2078770,
+          "likelihood_second_moment": "4157540/4157521",
+          "maximum": 511,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "d": 1,
+      "total": 65536,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 4096,
+          "survivors": 40295,
+          "sum_squares": 402007,
+          "likelihood_second_moment": "1646620672/1623687025",
+          "maximum": 12,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 8,
+          "blocks": 256,
+          "survivors": 40295,
+          "sum_squares": 6347711,
+          "likelihood_second_moment": "1625014016/1623687025",
+          "maximum": 169,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 13,
+          "blocks": 8,
+          "survivors": 40295,
+          "sum_squares": 202961633,
+          "likelihood_second_moment": "1623693064/1623687025",
+          "maximum": 5055,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "d": 1,
+      "total": 262144,
+      "moments": [
+        {
+          "K": 4,
+          "blocks": 16384,
+          "survivors": 158786,
+          "sum_squares": 1565398,
+          "likelihood_second_moment": "6411870208/6303248449",
+          "maximum": 12,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 9,
+          "blocks": 512,
+          "survivors": 158786,
+          "sum_squares": 49264888,
+          "likelihood_second_moment": "6305905664/6303248449",
+          "maximum": 329,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        },
+        {
+          "K": 15,
+          "blocks": 8,
+          "survivors": 158786,
+          "sum_squares": 3151627112,
+          "likelihood_second_moment": "6303254224/6303248449",
+          "maximum": 19872,
+          "heavy_blocks": 0,
+          "survivors_in_heavy_blocks": 0
+        }
+      ]
+    }
+  ],
+  "dyadic_examples": [
+    {
+      "k": 128,
+      "K": 8,
+      "precision": 3,
+      "survivors_by_a": [
+        167,
+        163,
+        167,
+        160,
+        167,
+        167,
+        167,
+        167
+      ]
+    },
+    {
+      "k": 512,
+      "K": 8,
+      "precision": 3,
+      "survivors_by_a": [
+        167,
+        163,
+        167,
+        160,
+        167,
+        167,
+        167,
+        167
+      ]
+    },
+    {
+      "k": 256,
+      "K": 10,
+      "precision": 2,
+      "survivors_by_a": [
+        648,
+        648,
+        648,
+        648
+      ]
+    }
+  ],
+  "selected_blocks": [
+    {
+      "k": 128,
+      "K": 4,
+      "sampled_blocks": 128,
+      "histogram_by_survivor_count": [
+        0,
+        0,
+        3,
+        7,
+        9,
+        9,
+        22,
+        10,
+        23,
+        20,
+        23,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "k": 512,
+      "K": 4,
+      "sampled_blocks": 128,
+      "histogram_by_survivor_count": [
+        7,
+        5,
+        15,
+        4,
+        21,
+        10,
+        24,
+        12,
+        8,
+        11,
+        10,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "k": 2048,
+      "K": 4,
+      "sampled_blocks": 128,
+      "histogram_by_survivor_count": [
+        43,
+        5,
+        19,
+        4,
+        17,
+        3,
+        14,
+        7,
+        12,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
