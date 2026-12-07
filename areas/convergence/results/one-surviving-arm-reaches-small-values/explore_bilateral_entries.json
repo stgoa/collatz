@@ -1,0 +1,582 @@
+{
+  "1": [
+    {
+      "k": 12,
+      "shell_size": 4096,
+      "A_full_disjoint_through_k": 2620,
+      "E_full_disjoint_through_12k": 5,
+      "cutoffs": [
+        {
+          "cutoff": 3,
+          "one_arm_misses_n": 1413,
+          "one_arm_misses_n_plus_one": 1413,
+          "given_A_counts_0_1_2_enter": [
+            277,
+            1274,
+            1069
+          ],
+          "given_E_counts_0_1_2_enter": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "cutoff": 12,
+          "one_arm_misses_n": 1290,
+          "one_arm_misses_n_plus_one": 1290,
+          "given_A_counts_0_1_2_enter": [
+            230,
+            1190,
+            1200
+          ],
+          "given_E_counts_0_1_2_enter": [
+            0,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "shell_size": 65536,
+      "A_full_disjoint_through_k": 40295,
+      "E_full_disjoint_through_12k": 72,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 18427,
+          "one_arm_misses_n_plus_one": 18427,
+          "given_A_counts_0_1_2_enter": [
+            3505,
+            16124,
+            20666
+          ],
+          "given_E_counts_0_1_2_enter": [
+            5,
+            67,
+            0
+          ]
+        },
+        {
+          "cutoff": 16,
+          "one_arm_misses_n": 16002,
+          "one_arm_misses_n_plus_one": 16002,
+          "given_A_counts_0_1_2_enter": [
+            2790,
+            14608,
+            22897
+          ],
+          "given_E_counts_0_1_2_enter": [
+            4,
+            68,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "shell_size": 262144,
+      "A_full_disjoint_through_k": 158786,
+      "E_full_disjoint_through_12k": 207,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 70320,
+          "one_arm_misses_n_plus_one": 70320,
+          "given_A_counts_0_1_2_enter": [
+            13181,
+            60356,
+            85249
+          ],
+          "given_E_counts_0_1_2_enter": [
+            11,
+            196,
+            0
+          ]
+        },
+        {
+          "cutoff": 18,
+          "one_arm_misses_n": 60512,
+          "one_arm_misses_n_plus_one": 60512,
+          "given_A_counts_0_1_2_enter": [
+            10142,
+            54464,
+            94180
+          ],
+          "given_E_counts_0_1_2_enter": [
+            10,
+            197,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "k": 12,
+      "shell_size": 4096,
+      "A_full_disjoint_through_k": 4096,
+      "E_full_disjoint_through_12k": 3122,
+      "cutoffs": [
+        {
+          "cutoff": 3,
+          "one_arm_misses_n": 3539,
+          "one_arm_misses_n_plus_one": 3539,
+          "given_A_counts_0_1_2_enter": [
+            3049,
+            980,
+            67
+          ],
+          "given_E_counts_0_1_2_enter": [
+            2145,
+            977,
+            0
+          ]
+        },
+        {
+          "cutoff": 12,
+          "one_arm_misses_n": 1215,
+          "one_arm_misses_n_plus_one": 1215,
+          "given_A_counts_0_1_2_enter": [
+            391,
+            1648,
+            2057
+          ],
+          "given_E_counts_0_1_2_enter": [
+            346,
+            1444,
+            1332
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "shell_size": 65536,
+      "A_full_disjoint_through_k": 65536,
+      "E_full_disjoint_through_12k": 48703,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 57099,
+          "one_arm_misses_n_plus_one": 57099,
+          "given_A_counts_0_1_2_enter": [
+            49644,
+            14910,
+            982
+          ],
+          "given_E_counts_0_1_2_enter": [
+            33998,
+            14705,
+            0
+          ]
+        },
+        {
+          "cutoff": 16,
+          "one_arm_misses_n": 19136,
+          "one_arm_misses_n_plus_one": 19136,
+          "given_A_counts_0_1_2_enter": [
+            5497,
+            27278,
+            32761
+          ],
+          "given_E_counts_0_1_2_enter": [
+            4511,
+            22978,
+            21214
+          ]
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "shell_size": 262144,
+      "A_full_disjoint_through_k": 262144,
+      "E_full_disjoint_through_12k": 194525,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 228591,
+          "one_arm_misses_n_plus_one": 228591,
+          "given_A_counts_0_1_2_enter": [
+            198949,
+            59284,
+            3911
+          ],
+          "given_E_counts_0_1_2_enter": [
+            136004,
+            58521,
+            0
+          ]
+        },
+        {
+          "cutoff": 18,
+          "one_arm_misses_n": 76234,
+          "one_arm_misses_n_plus_one": 76234,
+          "given_A_counts_0_1_2_enter": [
+            21791,
+            108886,
+            131467
+          ],
+          "given_E_counts_0_1_2_enter": [
+            17760,
+            91651,
+            85114
+          ]
+        }
+      ]
+    }
+  ],
+  "7": [
+    {
+      "k": 12,
+      "shell_size": 4096,
+      "A_full_disjoint_through_k": 4096,
+      "E_full_disjoint_through_12k": 1177,
+      "cutoffs": [
+        {
+          "cutoff": 3,
+          "one_arm_misses_n": 1528,
+          "one_arm_misses_n_plus_one": 1528,
+          "given_A_counts_0_1_2_enter": [
+            509,
+            2038,
+            1549
+          ],
+          "given_E_counts_0_1_2_enter": [
+            339,
+            838,
+            0
+          ]
+        },
+        {
+          "cutoff": 12,
+          "one_arm_misses_n": 386,
+          "one_arm_misses_n_plus_one": 386,
+          "given_A_counts_0_1_2_enter": [
+            24,
+            724,
+            3348
+          ],
+          "given_E_counts_0_1_2_enter": [
+            16,
+            340,
+            821
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "shell_size": 65536,
+      "A_full_disjoint_through_k": 65536,
+      "E_full_disjoint_through_12k": 18821,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 25300,
+          "one_arm_misses_n_plus_one": 25300,
+          "given_A_counts_0_1_2_enter": [
+            8832,
+            32936,
+            23768
+          ],
+          "given_E_counts_0_1_2_enter": [
+            5137,
+            13684,
+            0
+          ]
+        },
+        {
+          "cutoff": 16,
+          "one_arm_misses_n": 6743,
+          "one_arm_misses_n_plus_one": 6743,
+          "given_A_counts_0_1_2_enter": [
+            662,
+            12162,
+            52712
+          ],
+          "given_E_counts_0_1_2_enter": [
+            268,
+            4437,
+            14116
+          ]
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "shell_size": 262144,
+      "A_full_disjoint_through_k": 262144,
+      "E_full_disjoint_through_12k": 75436,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 102403,
+          "one_arm_misses_n_plus_one": 102403,
+          "given_A_counts_0_1_2_enter": [
+            36834,
+            131138,
+            94172
+          ],
+          "given_E_counts_0_1_2_enter": [
+            21859,
+            53577,
+            0
+          ]
+        },
+        {
+          "cutoff": 18,
+          "one_arm_misses_n": 25606,
+          "one_arm_misses_n_plus_one": 25606,
+          "given_A_counts_0_1_2_enter": [
+            2390,
+            46432,
+            213322
+          ],
+          "given_E_counts_0_1_2_enter": [
+            1049,
+            16515,
+            57872
+          ]
+        }
+      ]
+    }
+  ],
+  "13": [
+    {
+      "k": 12,
+      "shell_size": 4096,
+      "A_full_disjoint_through_k": 4094,
+      "E_full_disjoint_through_12k": 2995,
+      "cutoffs": [
+        {
+          "cutoff": 3,
+          "one_arm_misses_n": 2162,
+          "one_arm_misses_n_plus_one": 2162,
+          "given_A_counts_0_1_2_enter": [
+            1073,
+            2178,
+            843
+          ],
+          "given_E_counts_0_1_2_enter": [
+            851,
+            2144,
+            0
+          ]
+        },
+        {
+          "cutoff": 12,
+          "one_arm_misses_n": 2148,
+          "one_arm_misses_n_plus_one": 2148,
+          "given_A_counts_0_1_2_enter": [
+            1059,
+            2178,
+            857
+          ],
+          "given_E_counts_0_1_2_enter": [
+            837,
+            2158,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "shell_size": 65536,
+      "A_full_disjoint_through_k": 65536,
+      "E_full_disjoint_through_12k": 47261,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 36001,
+          "one_arm_misses_n_plus_one": 36001,
+          "given_A_counts_0_1_2_enter": [
+            19365,
+            33272,
+            12899
+          ],
+          "given_E_counts_0_1_2_enter": [
+            15370,
+            31891,
+            0
+          ]
+        },
+        {
+          "cutoff": 16,
+          "one_arm_misses_n": 31135,
+          "one_arm_misses_n_plus_one": 31135,
+          "given_A_counts_0_1_2_enter": [
+            14256,
+            33758,
+            17522
+          ],
+          "given_E_counts_0_1_2_enter": [
+            10281,
+            32840,
+            4140
+          ]
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "shell_size": 262144,
+      "A_full_disjoint_through_k": 262143,
+      "E_full_disjoint_through_12k": 188006,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 144810,
+          "one_arm_misses_n_plus_one": 144810,
+          "given_A_counts_0_1_2_enter": [
+            77209,
+            135200,
+            49734
+          ],
+          "given_E_counts_0_1_2_enter": [
+            60275,
+            127731,
+            0
+          ]
+        },
+        {
+          "cutoff": 18,
+          "one_arm_misses_n": 124742,
+          "one_arm_misses_n_plus_one": 124742,
+          "given_A_counts_0_1_2_enter": [
+            57276,
+            134930,
+            69937
+          ],
+          "given_E_counts_0_1_2_enter": [
+            40442,
+            129724,
+            17840
+          ]
+        }
+      ]
+    }
+  ],
+  "61": [
+    {
+      "k": 12,
+      "shell_size": 4096,
+      "A_full_disjoint_through_k": 4078,
+      "E_full_disjoint_through_12k": 534,
+      "cutoffs": [
+        {
+          "cutoff": 3,
+          "one_arm_misses_n": 1989,
+          "one_arm_misses_n_plus_one": 1989,
+          "given_A_counts_0_1_2_enter": [
+            911,
+            2131,
+            1036
+          ],
+          "given_E_counts_0_1_2_enter": [
+            257,
+            277,
+            0
+          ]
+        },
+        {
+          "cutoff": 12,
+          "one_arm_misses_n": 1104,
+          "one_arm_misses_n_plus_one": 1104,
+          "given_A_counts_0_1_2_enter": [
+            275,
+            1642,
+            2161
+          ],
+          "given_E_counts_0_1_2_enter": [
+            127,
+            407,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "shell_size": 65536,
+      "A_full_disjoint_through_k": 65513,
+      "E_full_disjoint_through_12k": 8808,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 27632,
+          "one_arm_misses_n_plus_one": 27632,
+          "given_A_counts_0_1_2_enter": [
+            11252,
+            32743,
+            21518
+          ],
+          "given_E_counts_0_1_2_enter": [
+            3136,
+            5672,
+            0
+          ]
+        },
+        {
+          "cutoff": 16,
+          "one_arm_misses_n": 15246,
+          "one_arm_misses_n_plus_one": 15246,
+          "given_A_counts_0_1_2_enter": [
+            3348,
+            23787,
+            38378
+          ],
+          "given_E_counts_0_1_2_enter": [
+            1576,
+            7232,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "k": 18,
+      "shell_size": 262144,
+      "A_full_disjoint_through_k": 262125,
+      "E_full_disjoint_through_12k": 34325,
+      "cutoffs": [
+        {
+          "cutoff": 4,
+          "one_arm_misses_n": 104664,
+          "one_arm_misses_n_plus_one": 104664,
+          "given_A_counts_0_1_2_enter": [
+            42085,
+            125158,
+            94882
+          ],
+          "given_E_counts_0_1_2_enter": [
+            13074,
+            21251,
+            0
+          ]
+        },
+        {
+          "cutoff": 18,
+          "one_arm_misses_n": 58199,
+          "one_arm_misses_n_plus_one": 58199,
+          "given_A_counts_0_1_2_enter": [
+            12646,
+            91106,
+            158373
+          ],
+          "given_E_counts_0_1_2_enter": [
+            5830,
+            28495,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

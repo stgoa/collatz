@@ -1,0 +1,56 @@
+{
+  "offsets_checked": [
+    1,
+    5,
+    7,
+    13,
+    61
+  ],
+  "cases": [
+    {
+      "letters": 3,
+      "valuation_total": 6,
+      "extra_digits": 1,
+      "words": 10,
+      "occupied_residues": 10,
+      "total_variation_numerator": 40,
+      "total_variation_denominator": 60
+    },
+    {
+      "letters": 4,
+      "valuation_total": 7,
+      "extra_digits": 2,
+      "words": 20,
+      "occupied_residues": 20,
+      "total_variation_numerator": 320,
+      "total_variation_denominator": 360
+    },
+    {
+      "letters": 5,
+      "valuation_total": 10,
+      "extra_digits": 2,
+      "words": 126,
+      "occupied_residues": 126,
+      "total_variation_numerator": 1928,
+      "total_variation_denominator": 2268
+    },
+    {
+      "letters": 6,
+      "valuation_total": 12,
+      "extra_digits": 1,
+      "words": 462,
+      "occupied_residues": 430,
+      "total_variation_numerator": 1374,
+      "total_variation_denominator": 2772
+    },
+    {
+      "letters": 7,
+      "valuation_total": 14,
+      "extra_digits": 1,
+      "words": 1716,
+      "occupied_residues": 1498,
+      "total_variation_numerator": 4402,
+      "total_variation_denominator": 10296
+    }
+  ]
+}

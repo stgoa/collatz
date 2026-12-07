@@ -1,0 +1,225 @@
+{
+  "description": "Exact individual traces on deterministic diagnostic windows.",
+  "rows": [
+    {
+      "rank": 16,
+      "d": 1,
+      "trials": 384,
+      "two_edge_chains": 248,
+      "offsets_reaching_anchor_mark": 248,
+      "windows_with_multiple_mark_visits": 41,
+      "top_bottom_opposite_divisibility": 0,
+      "largest_composed_high_clock": 106,
+      "largest_composed_low_clock": 8
+    },
+    {
+      "rank": 16,
+      "d": 5,
+      "trials": 384,
+      "two_edge_chains": 40,
+      "offsets_reaching_anchor_mark": 40,
+      "windows_with_multiple_mark_visits": 12,
+      "top_bottom_opposite_divisibility": 113,
+      "largest_composed_high_clock": 94,
+      "largest_composed_low_clock": 11
+    },
+    {
+      "rank": 16,
+      "d": 7,
+      "trials": 384,
+      "two_edge_chains": 230,
+      "offsets_reaching_anchor_mark": 230,
+      "windows_with_multiple_mark_visits": 36,
+      "top_bottom_opposite_divisibility": 105,
+      "largest_composed_high_clock": 108,
+      "largest_composed_low_clock": 22
+    },
+    {
+      "rank": 16,
+      "d": 13,
+      "trials": 384,
+      "two_edge_chains": 112,
+      "offsets_reaching_anchor_mark": 112,
+      "windows_with_multiple_mark_visits": 31,
+      "top_bottom_opposite_divisibility": 25,
+      "largest_composed_high_clock": 95,
+      "largest_composed_low_clock": 8
+    },
+    {
+      "rank": 16,
+      "d": 61,
+      "trials": 384,
+      "two_edge_chains": 257,
+      "offsets_reaching_anchor_mark": 257,
+      "windows_with_multiple_mark_visits": 44,
+      "top_bottom_opposite_divisibility": 10,
+      "largest_composed_high_clock": 120,
+      "largest_composed_low_clock": 47
+    },
+    {
+      "rank": 32,
+      "d": 1,
+      "trials": 384,
+      "two_edge_chains": 315,
+      "offsets_reaching_anchor_mark": 315,
+      "windows_with_multiple_mark_visits": 47,
+      "top_bottom_opposite_divisibility": 0,
+      "largest_composed_high_clock": 231,
+      "largest_composed_low_clock": 67
+    },
+    {
+      "rank": 32,
+      "d": 5,
+      "trials": 384,
+      "two_edge_chains": 48,
+      "offsets_reaching_anchor_mark": 48,
+      "windows_with_multiple_mark_visits": 13,
+      "top_bottom_opposite_divisibility": 107,
+      "largest_composed_high_clock": 191,
+      "largest_composed_low_clock": 18
+    },
+    {
+      "rank": 32,
+      "d": 7,
+      "trials": 384,
+      "two_edge_chains": 229,
+      "offsets_reaching_anchor_mark": 229,
+      "windows_with_multiple_mark_visits": 37,
+      "top_bottom_opposite_divisibility": 73,
+      "largest_composed_high_clock": 204,
+      "largest_composed_low_clock": 27
+    },
+    {
+      "rank": 32,
+      "d": 13,
+      "trials": 384,
+      "two_edge_chains": 54,
+      "offsets_reaching_anchor_mark": 54,
+      "windows_with_multiple_mark_visits": 14,
+      "top_bottom_opposite_divisibility": 68,
+      "largest_composed_high_clock": 207,
+      "largest_composed_low_clock": 14
+    },
+    {
+      "rank": 32,
+      "d": 61,
+      "trials": 384,
+      "two_edge_chains": 262,
+      "offsets_reaching_anchor_mark": 262,
+      "windows_with_multiple_mark_visits": 43,
+      "top_bottom_opposite_divisibility": 9,
+      "largest_composed_high_clock": 257,
+      "largest_composed_low_clock": 52
+    },
+    {
+      "rank": 64,
+      "d": 1,
+      "trials": 384,
+      "two_edge_chains": 336,
+      "offsets_reaching_anchor_mark": 336,
+      "windows_with_multiple_mark_visits": 47,
+      "top_bottom_opposite_divisibility": 0,
+      "largest_composed_high_clock": 384,
+      "largest_composed_low_clock": 100
+    },
+    {
+      "rank": 64,
+      "d": 5,
+      "trials": 384,
+      "two_edge_chains": 35,
+      "offsets_reaching_anchor_mark": 35,
+      "windows_with_multiple_mark_visits": 9,
+      "top_bottom_opposite_divisibility": 102,
+      "largest_composed_high_clock": 389,
+      "largest_composed_low_clock": 62
+    },
+    {
+      "rank": 64,
+      "d": 7,
+      "trials": 384,
+      "two_edge_chains": 217,
+      "offsets_reaching_anchor_mark": 217,
+      "windows_with_multiple_mark_visits": 33,
+      "top_bottom_opposite_divisibility": 103,
+      "largest_composed_high_clock": 401,
+      "largest_composed_low_clock": 62
+    },
+    {
+      "rank": 64,
+      "d": 13,
+      "trials": 384,
+      "two_edge_chains": 67,
+      "offsets_reaching_anchor_mark": 67,
+      "windows_with_multiple_mark_visits": 20,
+      "top_bottom_opposite_divisibility": 51,
+      "largest_composed_high_clock": 374,
+      "largest_composed_low_clock": 35
+    },
+    {
+      "rank": 64,
+      "d": 61,
+      "trials": 384,
+      "two_edge_chains": 258,
+      "offsets_reaching_anchor_mark": 258,
+      "windows_with_multiple_mark_visits": 39,
+      "top_bottom_opposite_divisibility": 16,
+      "largest_composed_high_clock": 442,
+      "largest_composed_low_clock": 84
+    },
+    {
+      "rank": 128,
+      "d": 1,
+      "trials": 384,
+      "two_edge_chains": 366,
+      "offsets_reaching_anchor_mark": 366,
+      "windows_with_multiple_mark_visits": 48,
+      "top_bottom_opposite_divisibility": 0,
+      "largest_composed_high_clock": 811,
+      "largest_composed_low_clock": 234
+    },
+    {
+      "rank": 128,
+      "d": 5,
+      "trials": 384,
+      "two_edge_chains": 61,
+      "offsets_reaching_anchor_mark": 61,
+      "windows_with_multiple_mark_visits": 13,
+      "top_bottom_opposite_divisibility": 149,
+      "largest_composed_high_clock": 766,
+      "largest_composed_low_clock": 184
+    },
+    {
+      "rank": 128,
+      "d": 7,
+      "trials": 384,
+      "two_edge_chains": 231,
+      "offsets_reaching_anchor_mark": 231,
+      "windows_with_multiple_mark_visits": 35,
+      "top_bottom_opposite_divisibility": 81,
+      "largest_composed_high_clock": 768,
+      "largest_composed_low_clock": 142
+    },
+    {
+      "rank": 128,
+      "d": 13,
+      "trials": 384,
+      "two_edge_chains": 47,
+      "offsets_reaching_anchor_mark": 47,
+      "windows_with_multiple_mark_visits": 11,
+      "top_bottom_opposite_divisibility": 98,
+      "largest_composed_high_clock": 749,
+      "largest_composed_low_clock": 89
+    },
+    {
+      "rank": 128,
+      "d": 61,
+      "trials": 384,
+      "two_edge_chains": 301,
+      "offsets_reaching_anchor_mark": 301,
+      "windows_with_multiple_mark_visits": 43,
+      "top_bottom_opposite_divisibility": 15,
+      "largest_composed_high_clock": 783,
+      "largest_composed_low_clock": 162
+    }
+  ]
+}

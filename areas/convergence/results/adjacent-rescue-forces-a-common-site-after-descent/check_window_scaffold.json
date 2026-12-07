@@ -1,0 +1,168 @@
+{
+  "width": 64,
+  "release": 30,
+  "radius_parameter": 8,
+  "burn": 9,
+  "edge_budget": 192,
+  "rows": [
+    {
+      "anchor": 4103,
+      "d": 1,
+      "edges": 54,
+      "good_offsets": 13,
+      "distinct_after_burn_edges": 35,
+      "missed_edges": 0,
+      "maximum_edge_deadline": 76,
+      "radius": 2660,
+      "verified_site": 2
+    },
+    {
+      "anchor": 4103,
+      "d": 5,
+      "edges": 64,
+      "good_offsets": 18,
+      "distinct_after_burn_edges": 64,
+      "missed_edges": 48
+    },
+    {
+      "anchor": 4103,
+      "d": 7,
+      "edges": 69,
+      "good_offsets": 10,
+      "distinct_after_burn_edges": 68,
+      "missed_edges": 21
+    },
+    {
+      "anchor": 4103,
+      "d": 13,
+      "edges": 84,
+      "good_offsets": 6,
+      "distinct_after_burn_edges": 82,
+      "missed_edges": 44
+    },
+    {
+      "anchor": 4103,
+      "d": 61,
+      "edges": 204,
+      "good_offsets": 1,
+      "distinct_after_burn_edges": 203,
+      "missed_edges": 8
+    },
+    {
+      "anchor": 5701,
+      "d": 1,
+      "edges": 54,
+      "good_offsets": 9,
+      "distinct_after_burn_edges": 35,
+      "missed_edges": 0,
+      "maximum_edge_deadline": 75,
+      "radius": 2625,
+      "verified_site": 2
+    },
+    {
+      "anchor": 5701,
+      "d": 5,
+      "edges": 64,
+      "good_offsets": 24,
+      "distinct_after_burn_edges": 64,
+      "missed_edges": 43
+    },
+    {
+      "anchor": 5701,
+      "d": 7,
+      "edges": 69,
+      "good_offsets": 12,
+      "distinct_after_burn_edges": 68,
+      "missed_edges": 19
+    },
+    {
+      "anchor": 5701,
+      "d": 13,
+      "edges": 84,
+      "good_offsets": 5,
+      "distinct_after_burn_edges": 83,
+      "missed_edges": 46
+    },
+    {
+      "anchor": 5701,
+      "d": 61,
+      "edges": 204,
+      "good_offsets": 1,
+      "distinct_after_burn_edges": 203,
+      "missed_edges": 10
+    },
+    {
+      "anchor": 7993,
+      "d": 1,
+      "edges": 54,
+      "good_offsets": 10,
+      "distinct_after_burn_edges": 36,
+      "missed_edges": 0,
+      "maximum_edge_deadline": 85,
+      "radius": 3060,
+      "verified_site": 2
+    },
+    {
+      "anchor": 7993,
+      "d": 5,
+      "edges": 64,
+      "good_offsets": 10,
+      "distinct_after_burn_edges": 64,
+      "missed_edges": 49
+    },
+    {
+      "anchor": 7993,
+      "d": 7,
+      "edges": 69,
+      "good_offsets": 12,
+      "distinct_after_burn_edges": 68,
+      "missed_edges": 19
+    },
+    {
+      "anchor": 7993,
+      "d": 13,
+      "edges": 84,
+      "good_offsets": 1,
+      "distinct_after_burn_edges": 84,
+      "missed_edges": 43
+    },
+    {
+      "anchor": 7993,
+      "d": 61,
+      "edges": 204,
+      "good_offsets": 1,
+      "distinct_after_burn_edges": 204,
+      "missed_edges": 16
+    }
+  ],
+  "positive_late_witnesses": [
+    {
+      "rank": 64,
+      "anchor": 18459941244938380821,
+      "offsets": [
+        174397812,
+        3492096211
+      ],
+      "meeting": [
+        781,
+        20,
+        781,
+        193
+      ]
+    },
+    {
+      "rank": 128,
+      "anchor": 589069744197082561267165553754370273219,
+      "offsets": [
+        13938693773296253670,
+        6425847668361976338
+      ],
+      "meeting": [
+        1543,
+        8,
+        1543,
+        885
+      ]
+    }
+  ]
+}
