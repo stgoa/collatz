@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**372 results, 33 attempts, 40 questions, 53 sources.**
+**373 results, 33 attempts, 40 questions, 53 sources.**
 
 ## Frontier: open questions
 
@@ -136,6 +136,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`forward-blocks-low-exponent-tests`](areas/convergence/results/forward-blocks-low-exponent-tests/README.md) | Complete forward blocks on the nonselected critical-five domain, with exact low-exponent… | reviewed | reviewed | — |  |
 | [`four-target-history-classification`](areas/convergence/results/four-target-history-classification/README.md) | On a whole remaining cell, only the original source reaches the direct target and its fir… | reviewed | reviewed | — |  |
 | [`fourteen-step-window-original-source`](areas/convergence/results/fourteen-step-window-original-source/README.md) | Fourteen more inverse-history steps admit only the original source at the repeated target | written | written | — |  |
+| [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) | How soon surviving adjacent trajectories can meet after the binary horizon | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`growing-prefix-unhandled-leading-input`](areas/convergence/results/growing-prefix-unhandled-leading-input/README.md) | Arbitrarily long growing prefixes keep an unhandled leading input for the seven direct ru… | reviewed | reviewed | — |  |
 | [`growth-norm-transport-barrier`](areas/convergence/results/growth-norm-transport-barrier/README.md) | First-half transport cannot contract any power-growth norm on arbitrary targets, although… | reviewed | reviewed | — |  |
 | [`guarded-cycle-exit-phases`](areas/convergence/results/guarded-cycle-exit-phases/README.md) | Exact guarded cycles and all exit phases on the R54 entry phase, with a descending exit a… | reviewed | reviewed | — |  |
@@ -554,9 +555,9 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 13 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 2 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 23 |
-| [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 13 |
-| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 32 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 24 |
+| [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 14 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 33 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -826,11 +827,11 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`first-uncounted-meetings-track-the-later-entrance`](areas/convergence/results/first-uncounted-meetings-track-the-later-entrance/README.md) added (result)
 - 2026-12-01: [`fixed-product-tail-controls-every-finite-meeting`](areas/convergence/results/fixed-product-tail-controls-every-finite-meeting.md) added (result)
 - 2026-12-01: [`fixed-root-power-tails-require-pointwise-stopping-times`](areas/convergence/results/fixed-root-power-tails-require-pointwise-stopping-times.md) added (result)
+- 2026-12-01: [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) added (result)
 - 2026-12-01: [`held-out-site-visits-in-power-length-windows`](areas/convergence/results/held-out-site-visits-in-power-length-windows/README.md) added (result)
 - 2026-12-01: [`horizontal-steps-in-the-one-rank-meeting-graph`](areas/convergence/results/horizontal-steps-in-the-one-rank-meeting-graph/README.md) added (result)
 - 2026-12-01: [`independent-grade-and-landing-test-adjacent-meetings`](areas/convergence/results/independent-grade-and-landing-test-adjacent-meetings/README.md) added (result)
 - 2026-12-01: [`independent-terminal-sites-in-near-full-windows`](areas/convergence/results/independent-terminal-sites-in-near-full-windows/README.md) added (result)
-- 2026-12-01: [`landing-dependence-after-both-arrival-clocks`](areas/convergence/results/landing-dependence-after-both-arrival-clocks/README.md) added (result)
 
 ## Contributors
 
@@ -838,8 +839,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 46.4% | 203 | 9 |
-| Codex research team | 12.7% | 64 | 0 |
+| ChatGPT main lane | 46.3% | 203 | 9 |
+| Codex research team | 12.9% | 65 | 0 |
 | Claude side lane | 11.4% | 34 | 132 |
 | Claude review lane | 6.6% | 0 | 126 |
 | Claude cycles lane | 5.6% | 29 | 0 |
