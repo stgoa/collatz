@@ -1,0 +1,120 @@
+{
+  "map": "raw 3x+1 shortcut",
+  "target": 2,
+  "sample": "each (n,n+1) for 2^k <= n < 2^(k+1)",
+  "shells": [
+    {
+      "k": 22,
+      "pairs": 4194304,
+      "horizon": 264,
+      "pairs_by_number_late": [
+        4189353,
+        4034,
+        917
+      ],
+      "unmet_by_number_late": [
+        0,
+        2252,
+        0
+      ],
+      "two_late_misses": []
+    },
+    {
+      "k": 24,
+      "pairs": 16777216,
+      "horizon": 288,
+      "pairs_by_number_late": [
+        16761474,
+        12570,
+        3172
+      ],
+      "unmet_by_number_late": [
+        0,
+        7438,
+        0
+      ],
+      "two_late_misses": []
+    },
+    {
+      "k": 25,
+      "pairs": 33554432,
+      "horizon": 300,
+      "pairs_by_number_late": [
+        33524810,
+        23590,
+        6032
+      ],
+      "unmet_by_number_late": [
+        0,
+        13218,
+        0
+      ],
+      "two_late_misses": []
+    },
+    {
+      "k": 26,
+      "pairs": 67108864,
+      "horizon": 312,
+      "pairs_by_number_late": [
+        67054478,
+        43102,
+        11284
+      ],
+      "unmet_by_number_late": [
+        0,
+        24699,
+        4
+      ],
+      "two_late_misses": [
+        {
+          "n": 72073382,
+          "root_clocks": [
+            336,
+            317
+          ],
+          "first_common_state": 29,
+          "meeting_clocks": [
+            324,
+            305
+          ]
+        },
+        {
+          "n": 108110074,
+          "root_clocks": [
+            335,
+            316
+          ],
+          "first_common_state": 29,
+          "meeting_clocks": [
+            323,
+            304
+          ]
+        },
+        {
+          "n": 108110075,
+          "root_clocks": [
+            316,
+            335
+          ],
+          "first_common_state": 29,
+          "meeting_clocks": [
+            304,
+            323
+          ]
+        },
+        {
+          "n": 121623835,
+          "root_clocks": [
+            313,
+            332
+          ],
+          "first_common_state": 29,
+          "meeting_clocks": [
+            301,
+            320
+          ]
+        }
+      ]
+    }
+  ]
+}
