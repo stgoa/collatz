@@ -1,0 +1,435 @@
+{
+  "window": "X <= n <= X^(1001/1000); weight 1/n",
+  "statistic": "maximum across separate site labels y >= gate and one shared repeat label",
+  "exact_score_encoding": "bit i in the hexadecimal mask selects source X+i; the score is the sum of its selected reciprocals divided by all window reciprocals",
+  "stopping_controls": {
+    "native_4_to_1_ordinary_steps": 2,
+    "absorbing_start": 1,
+    "control_cycle": [
+      "d",
+      "4d",
+      "2d",
+      "d"
+    ],
+    "first_repeat_ordinary_steps": 3
+  },
+  "windows": [
+    {
+      "X": 1024,
+      "inclusive_last_source": 1031,
+      "source_count": 8,
+      "gate": 5,
+      "ordinary_clock_range": [
+        80,
+        88
+      ],
+      "results": [
+        {
+          "d": 1,
+          "ordinary_stops": {
+            "one": 5,
+            "repeat": 0,
+            "deadline": 3
+          },
+          "best_sites": [
+            8,
+            16
+          ],
+          "first_best_site_score": {
+            "support_count": 5,
+            "support_mask_hex": "8f",
+            "probability_billionths_floor": 625548273
+          },
+          "repeat_score": {
+            "support_count": 0,
+            "support_mask_hex": "0",
+            "probability_billionths_floor": 0
+          },
+          "maximum_billionths_floor": 625548273,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 5,
+          "ordinary_stops": {
+            "one": 1,
+            "repeat": 6,
+            "deadline": 1
+          },
+          "best_sites": [
+            19,
+            31,
+            38,
+            49,
+            62,
+            76,
+            98,
+            152
+          ],
+          "first_best_site_score": {
+            "support_count": 4,
+            "support_mask_hex": "ac",
+            "probability_billionths_floor": 499634559
+          },
+          "repeat_score": {
+            "support_count": 6,
+            "support_mask_hex": "be",
+            "probability_billionths_floor": 749877395
+          },
+          "maximum_billionths_floor": 749877395,
+          "repeat_is_a_maximizer": true
+        },
+        {
+          "d": 7,
+          "ordinary_stops": {
+            "one": 7,
+            "repeat": 0,
+            "deadline": 1
+          },
+          "best_sites": [
+            8,
+            16,
+            32,
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 7,
+            "support_mask_hex": "df",
+            "probability_billionths_floor": 875182836
+          },
+          "repeat_score": {
+            "support_count": 0,
+            "support_mask_hex": "0",
+            "probability_billionths_floor": 0
+          },
+          "maximum_billionths_floor": 875182836,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 13,
+          "ordinary_stops": {
+            "one": 4,
+            "repeat": 4,
+            "deadline": 0
+          },
+          "best_sites": [
+            8,
+            16,
+            32,
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 4,
+            "support_mask_hex": "93",
+            "probability_billionths_floor": 500244493
+          },
+          "repeat_score": {
+            "support_count": 4,
+            "support_mask_hex": "6c",
+            "probability_billionths_floor": 499755506
+          },
+          "maximum_billionths_floor": 500244493,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 61,
+          "ordinary_stops": {
+            "one": 6,
+            "repeat": 0,
+            "deadline": 2
+          },
+          "best_sites": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256
+          ],
+          "first_best_site_score": {
+            "support_count": 6,
+            "support_mask_hex": "b7",
+            "probability_billionths_floor": 750243783
+          },
+          "repeat_score": {
+            "support_count": 0,
+            "support_mask_hex": "0",
+            "probability_billionths_floor": 0
+          },
+          "maximum_billionths_floor": 750243783,
+          "repeat_is_a_maximizer": false
+        }
+      ]
+    },
+    {
+      "X": 16384,
+      "inclusive_last_source": 16543,
+      "source_count": 160,
+      "gate": 7,
+      "ordinary_clock_range": [
+        112,
+        120
+      ],
+      "results": [
+        {
+          "d": 1,
+          "ordinary_stops": {
+            "one": 93,
+            "repeat": 0,
+            "deadline": 67
+          },
+          "best_sites": [
+            40
+          ],
+          "first_best_site_score": {
+            "support_count": 107,
+            "support_mask_hex": "f2c03f838fff7dff3ff3fd7f3531770f8f3dcafe",
+            "probability_billionths_floor": 668784686
+          },
+          "repeat_score": {
+            "support_count": 0,
+            "support_mask_hex": "0",
+            "probability_billionths_floor": 0
+          },
+          "maximum_billionths_floor": 668784686,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 5,
+          "ordinary_stops": {
+            "one": 26,
+            "repeat": 112,
+            "deadline": 22
+          },
+          "best_sites": [
+            19,
+            31,
+            38,
+            49,
+            62,
+            76,
+            98,
+            152
+          ],
+          "first_best_site_score": {
+            "support_count": 77,
+            "support_mask_hex": "21008e7585633ad6b58d6b50cef39cc77b563120",
+            "probability_billionths_floor": 481362111
+          },
+          "repeat_score": {
+            "support_count": 112,
+            "support_mask_hex": "ffbdef7da563bed7b58def518ceb7adfff7ffd62",
+            "probability_billionths_floor": 699959088
+          },
+          "maximum_billionths_floor": 699959088,
+          "repeat_is_a_maximizer": true
+        },
+        {
+          "d": 7,
+          "ordinary_stops": {
+            "one": 94,
+            "repeat": 41,
+            "deadline": 25
+          },
+          "best_sites": [
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 104,
+            "support_mask_hex": "5dba7cfcd9f36f5db97efdfb55ed5d3b76cd9125",
+            "probability_billionths_floor": 649858648
+          },
+          "repeat_score": {
+            "support_count": 41,
+            "support_mask_hex": "22458303240080a246800200a002a28408306cda",
+            "probability_billionths_floor": 256337318
+          },
+          "maximum_billionths_floor": 649858648,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 13,
+          "ordinary_stops": {
+            "one": 66,
+            "repeat": 75,
+            "deadline": 19
+          },
+          "best_sites": [
+            32,
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 69,
+            "support_mask_hex": "a8116023801d62e297563a3dd1e28534aa83551b",
+            "probability_billionths_floor": 431404775
+          },
+          "repeat_score": {
+            "support_count": 75,
+            "support_mask_hex": "55ee8fd47fa29d1d68a145822615728315542ae4",
+            "probability_billionths_floor": 468524254
+          },
+          "maximum_billionths_floor": 468524254,
+          "repeat_is_a_maximizer": true
+        },
+        {
+          "d": 61,
+          "ordinary_stops": {
+            "one": 97,
+            "repeat": 3,
+            "deadline": 60
+          },
+          "best_sites": [
+            136
+          ],
+          "first_best_site_score": {
+            "support_count": 111,
+            "support_mask_hex": "6ea3e33eb6dadff7571f53dfbfb2ffbb18fbbff6",
+            "probability_billionths_floor": 693880645
+          },
+          "repeat_score": {
+            "support_count": 3,
+            "support_mask_hex": "8000000000000004000000000000002000000",
+            "probability_billionths_floor": 18742624
+          },
+          "maximum_billionths_floor": 693880645,
+          "repeat_is_a_maximizer": false
+        }
+      ]
+    },
+    {
+      "X": 131072,
+      "inclusive_last_source": 132625,
+      "source_count": 1554,
+      "gate": 8,
+      "ordinary_clock_range": [
+        136,
+        144
+      ],
+      "results": [
+        {
+          "d": 1,
+          "ordinary_stops": {
+            "one": 990,
+            "repeat": 0,
+            "deadline": 564
+          },
+          "best_sites": [
+            10,
+            20,
+            40
+          ],
+          "first_best_site_score": {
+            "support_count": 1036,
+            "support_mask_hex": "3fffffff38fffff333df3fd31fffff800ca73ff0cfafeffffffff02ff0dfd82ceff8ffffffff1f7c0ff7087fff800fdff3700880205fff73ff70f35cef8708acefffffdc008fcffffff7ffffff58f7ffffffdfdff7dfd3f3fc00335f107ff753ff77f0ac2878fffffffff7fffffff0fffffffffff077f3531008f0a310d0d0fff3f7d000205fd0031007100000701000ec8fd00330583cafff7810000f8fefffff5ffffc0fafcff3f3dfffa0e7d0d053fc283fdfdfafeffc2fd7effffff7f7ffffffe",
+            "probability_billionths_floor": 666565684
+          },
+          "repeat_score": {
+            "support_count": 0,
+            "support_mask_hex": "0",
+            "probability_billionths_floor": 0
+          },
+          "maximum_billionths_floor": 666565684,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 5,
+          "ordinary_stops": {
+            "one": 217,
+            "repeat": 1125,
+            "deadline": 212
+          },
+          "best_sites": [
+            19,
+            38,
+            62
+          ],
+          "first_best_site_score": {
+            "support_count": 670,
+            "support_mask_hex": "1a420ce7294e631802009e6108ce21020208e5314a71808e10002521ce790e67b58c3b4a42142529020094ad2b4a842da50842908ce14ade7339e5395af3942d39ced6318c6b8ac69cef39ca529ca7214ad6bd6b695e75b5ed7b4a5239e57952529ce118423314a53100d21000234094b52139ce7190c6314233108c1a4cb5298c63cad6b5af6394f5316112529431084296d4392961dcf5bd6b4a5296a5a10ad6b53d6b7bd85010c4399ee3102d318473942529c616352b0002b5a5cc520ac6a5ad4",
+            "probability_billionths_floor": 431211646
+          },
+          "repeat_score": {
+            "support_count": 1125,
+            "support_mask_hex": "3fde5ef7adeffb5a3300ff79ccffa5231acef5bd4a7b86afdc73bd63fd7f7f77f7b57ffffff7f5bd7318fffdeffff737b7adfffbdeffef7b5a73bf697bffff7fbf6bff7bdcff2f6bd6b53f6fffd6b5a56b52f5396b7bdcf7fdff6bde5afdbf63dedef9da423f7fffbd63d21a18e3ccf7ff73fdff79fff739f7335ef59ce912089623fffffffde739ff7b7bd6f71c7b56e7bfff7b7bf7fdf5ff7bcadeb7adfb5effff7f7bfffd7bd6d4bdbfef7b7df7b5ffff7d7ff7bf773b9623b5a7ded6abc6eff7c",
+            "probability_billionths_floor": 723975500
+          },
+          "maximum_billionths_floor": 723975500,
+          "repeat_is_a_maximizer": true
+        },
+        {
+          "d": 7,
+          "ordinary_stops": {
+            "one": 873,
+            "repeat": 461,
+            "deadline": 220
+          },
+          "best_sites": [
+            32,
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 894,
+            "support_mask_hex": "1b1666d9bb469dbb976ec5bf7ed9bbe7cf953856fddba76ed7bb76eddb972eddbb56ddbb956ed7bb56edd9972cd7bf7eed93266edd3676d9fb8766df9d76fdd9b3244a91324cb9d3af4cbb561cfbd52ecfbb7ee5dbb56854bb529d0a974c9b9932e5fbd72e5c9932edab344c9bbf76ddbbd5cb9fb57edd9bb74cdb977cf5fb568f103840916ad7ab9d2c72d59b162c589162f5e39504101032201826669d1216adb170e5dbbb56adb93462d9bb6ecdb356265e910a68f962668b3e6ce9dba5ebd78f3",
+            "probability_billionths_floor": 575127217
+          },
+          "repeat_score": {
+            "support_count": 461,
+            "support_mask_hex": "44899020400020468913040812644181008428902245891204489122468d10204892244081000048112040891000081120c181000c9810604181820628100264cd991068d120628100244a962042ad120040018204893a1408d205428326446851a040891a142851054c9b364408102040030604a81224448b12068830a04a950edc3970c14285040c1810224a950a766950a1c2872e5ef851e66d99960e948104a8d0a0404001244cb9d26441030488981002cf197069d9974c193162452142870c",
+            "probability_billionths_floor": 296839024
+          },
+          "maximum_billionths_floor": 575127217,
+          "repeat_is_a_maximizer": false
+        },
+        {
+          "d": 13,
+          "ordinary_stops": {
+            "one": 686,
+            "repeat": 688,
+            "deadline": 180
+          },
+          "best_sites": [
+            8,
+            16,
+            32,
+            64
+          ],
+          "first_best_site_score": {
+            "support_count": 686,
+            "support_mask_hex": "11b48da45522a13f496241926e917c9926552aa9934e82449226992c89e6dd22c912d89c46d02e910c0aa0cf2ae9974c8c6cf36f117083848e26e1270998ccc24c12b09f84cc2ee12509aacde26f13709b8cdc66333949c8ce5662b31198cc4664b325192ac9d6c8b25592841c24f12719b2cd8648b2559224996c61671b385dd6ecb77db963990cc86651b895d66ea565b3a51f00e20780b885562801709ba851424a1048ba45524a90449aac5f62e12599bc45920e906c93e41522c924d9b0c1925",
+            "probability_billionths_floor": 441424615
+          },
+          "repeat_score": {
+            "support_count": 688,
+            "support_mask_hex": "2e4b7251a89d5ec03699be65912e036659a8d55460b1559a6cd16613361922cd36ed2763b12dd16ef37553305512609370930c106c8b745370991e50f627333db3e94f407831511adad654301990c48a64532219cc46b23731a99d446e2131b99b4c5ae2553229174c2a617923d906c864493259904482245b20931c88e4c78020134800049866c33619a2472a2991489a4c5a609d1cf847463a29538e8e64412e9934c92641b289b44dba651320110c5a6643ba6df167936419e25d36db264f3e6da",
+            "probability_billionths_floor": 442695688
+          },
+          "maximum_billionths_floor": 442695688,
+          "repeat_is_a_maximizer": true
+        },
+        {
+          "d": 61,
+          "ordinary_stops": {
+            "one": 890,
+            "repeat": 52,
+            "deadline": 612
+          },
+          "best_sites": [
+            92,
+            184
+          ],
+          "first_best_site_score": {
+            "support_count": 1028,
+            "support_mask_hex": "1a3b70cf165bd7fc8dd35e7af2eab5f67e1a73c513d7fda1f47b743e5aa7ff3fb3d9e1645fb5f97d9c75cbbe29bde1eee33e77795f7df76f1577714afbddf978fbbdf2dfdefd5b475d7566fe7f7c7ab8e7b15ffdb3f37fd5bfb4ff7f57b71c3d7d35f36c7db871697f3f79f7ed633b7bf1fd7f3f77195bf74f7d797970ce5510fb7f7bd9c6f0f2bddb7b7ed6f3b5f5fe5ff3763195bdb772f79333986ddffbbf7e99f4496a6f7df1f66dea5f5b595fbf377d707e1e5afff9f9f5f3feb6f5ff6f5d3f6",
+            "probability_billionths_floor": 661584883
+          },
+          "repeat_score": {
+            "support_count": 52,
+            "support_mask_hex": "1040000000008000020000000000000010000000000000208800000000000004000000000000082000020000400041000010000200000808000000104000404000000002000200080000001000100041000000000080000000000000040000000000000020000000000000010000000000000008002000000000004000000000000002000020000000001000000000000000080000000000000440000000000000200000000000000100000000020000080000000010000040000000008000022000",
+            "probability_billionths_floor": 33444569
+          },
+          "maximum_billionths_floor": 661584883,
+          "repeat_is_a_maximizer": false
+        }
+      ]
+    }
+  ]
+}
