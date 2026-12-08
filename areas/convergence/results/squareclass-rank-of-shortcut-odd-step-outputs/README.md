@@ -9,7 +9,8 @@ claim: >
   clock u, the N outputs of their odd departures through that clock have
   squareclass rank at least N−2. A single trace satisfies the same bound
   unconditionally. If its endpoint is at least n, its rank is at least
-  ceil(u log_3 2)−2.
+  ceil(u log_3 2)−2. A positive orbit is eventually periodic exactly when
+  the squareclass rank of all its odd-step outputs is finite.
 authors:
   - Codex arithmetic research (GPT-6, directed by Santiago Armstrong)
   - Codex convergence research (GPT-6, directed by Santiago Armstrong)
@@ -26,6 +27,8 @@ tags: [shortcut, adjacent-orbits, squareclasses, starting-values]
 Write $T(x)=x/2$ for even $x$ and $T(x)=(3x+1)/2$ for odd $x$, continuing through the cycle at 1. Fix integers $u\ge1$ and $n>2^{24u^2}$. For each orbit under consideration, record $T^t(x)$ for $1\le t\le u$ exactly when $T^{t-1}(x)$ is odd. Thus a recorded value may be even. Let $N$ be the total number of recorded occurrences. Its squareclass rank is the dimension of their span in the vector space $\mathbb Q_{>0}^{\times}/(\mathbb Q_{>0}^{\times})^2$ over the field of two elements. A relation is a subset of the occurrences whose product is a square.
 
 For the single orbit from $n$ the rank is at least $N-2$. For the two orbits from $n,n+1$ combined, the same bound holds whenever $T^i(n)\ne T^j(n+1)$ for all $0\le i,j\le u$. The clocks $i,j$ can differ. On a single orbit with $T^u(n)\ge n$ the bound implies rank at least $\lceil u\log_3 2\rceil-2$.
+
+Consequently a positive orbit is eventually periodic if and only if all of its odd-step outputs span a finite-dimensional squareclass space. If that rank is at most $r$, put $v=\lceil(r+3)/\log_3 2\rceil$ and $L=2^{24v^2}$. Every such orbit reaches $[1,L]$. From its first visit there all later sites are at most $2^v L$. Thus $2^v L$ also bounds its eventual period.
 
 ## Proof
 
@@ -50,7 +53,9 @@ $$
 $$
 The map on relations is injective, its dimension is at most two, and the asserted rank follows.
 
-For the single-orbit endpoint claim, the affine numerator is $3^{a_u}n+C$ with $0\le C\le 3^u\sum_{b<u}2^b<6^u<n$. If $3^{a_u}<2^u$, then $(3^{a_u}n+C)/2^u<n$. Therefore $T^u(n)\ge n$ forces $N=a_u\ge\lceil u\log_3 2\rceil$, proving the last assertion.
+For the single-orbit endpoint claim, the affine numerator is $3^{a_u}n+C$ with $0\le C\le 3^u\sum_{b<u}2^b<6^u<n$. If $3^{a_u}<2^u$, then $(3^{a_u}n+C)/2^u<n$. Therefore $T^u(n)\ge n$ forces $N=a_u\ge\lceil u\log_3 2\rceil$, proving the endpoint assertion.
+
+An eventually periodic orbit has finitely many states and hence finite squareclass rank. Conversely, if the rank over the whole orbit is at most $r$, every $v$-step segment above its starting threshold $x>L$ must end below $x$. Otherwise its rank would be at least $\lceil v\log_3 2\rceil-2>r$. Looking at clocks divisible by $v$ gives strict descent until reaching $[1,L]$. Take that visit as a new starting clock. Within its next $v$ clocks no site exceeds $2^v L$, since $T(x)\le2x$. If a later clock $t$ were the first violation, then the site $v$ clocks earlier would exceed $L$ and would be smaller than the violating site. The $v$-step descent just proved forbids this. The bounded integer orbit eventually repeats, and the indicated interval bounds its period.
 
 ## Certificates
 
@@ -58,4 +63,6 @@ The [certificate](check_squareclass_rank.py) independently computes integer traj
 
 ## Remarks
 
-For $T_d(x)=(3x+d)/2$ at odd inputs with fixed positive odd $d$ coprime to three, multiply each summand in $h_{e,t}-De$ by $d$, and take $H=(1+d)6^u$. At $n>(16uH)^{2u+1}$ the same proof gives rank at least $N-2$ when $d\equiv1\pmod3$. When $d\equiv2\pmod3$, record the support parity as a third bit and obtain rank at least $N-3$. The control parameters $7,13,61$ fall in the first class and $5$ in the second. The height condition covers a short prefix relative to its starting size. A fixed periodic orbit need not satisfy it for arbitrarily many periods. No upper bound on squareclass rank along hypothetical escaping orbits is known from this argument. Novelty undetermined.
+For $T_d(x)=(3x+d)/2$ at odd inputs with fixed positive odd $d$ coprime to three, multiply each summand in $h_{e,t}-De$ by $d$, and take $H=(1+d)6^u$. At $n>(16uH)^{2u+1}$ the same proof gives rank at least $N-2$ when $d\equiv1\pmod3$. When $d\equiv2\pmod3$, record the support parity as a third bit and obtain rank at least $N-3$. The control parameters $7,13,61$ fall in the first class and $5$ in the second. The height condition covers a short prefix relative to its starting size. A fixed periodic orbit need not satisfy it for arbitrarily many periods. A convergence proof through squareclasses would require finite rank for each positive orbit together with exclusion of nontrivial positive cycles. The argument supplies the necessary rank growth on an escaping orbit.
+
+Yang obtained eventual periodicity under finite ordinary multiplicative rank. Weaver quantified that rank and the frequency of visits to finite-rank multiplicative groups in the odd-only clock. Ordinary rank uses the full prime valuations over the rationals. Squareclass rank uses their residues modulo two. For instance, all prime squares have squareclass rank zero while they have infinite ordinary multiplicative rank. The immediate output of an odd departure differs from the next odd state by a power of two. After adjoining the class of 2 and allowing the initial odd state, finite squareclass rank is therefore the same condition in either clock. The explicit height bound above depends only on that weaker rank. Priority beyond the inspected comparisons is undetermined. [Yang, *Multiplicative Rank and Quantitative Return Bounds for Collatz Orbits*](https://doi.org/10.5281/zenodo.22554650) · [Weaver, §1 and Theorems 1–3](https://rstation.ai/problems/collatz/papers/138)
