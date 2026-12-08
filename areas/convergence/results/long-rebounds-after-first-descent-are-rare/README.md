@@ -17,7 +17,7 @@ authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
 depends_on: [power-sparse-sets-are-avoided-through-first-descent]
-assumes: [tao-2019-almost-all, inselmann-2024-shortcut-trajectory-approximation]
+assumes: [tao-2019-almost-all, inselmann-2024-shortcut-trajectory-approximation, lau-2026-all-cutoff-predecessor-density]
 certificates: [check_post_descent.py]
 evidence: [check_post_descent.json]
 tags: [convergence, first-passage, rebound, occupation, ordinary-clock]
@@ -166,6 +166,43 @@ $\lceil(\ln Y)^2\rceil$ window is longer. At the end of the ordinary
 trajectory approximation the path is small, but the elementary two-step
 bound can grow exponentially in the additional time. The full-window list above localizes this gap: the weights of its individual
 members remain uncontrolled. The unrestricted remainder of $D(n)$ is open as well.
+
+There is a specific obstruction to removing the list merely by smoothing the
+landing distribution. Fix an odd $b$ prime to three on a hypothetical
+unbounded orbit. Write $M_b(t)=\max_{0\le j\le t} C^j(b)$. If for some
+$\delta>0$ there are arbitrarily large $t$ with
+$\ln M_b(t)\ge(1+\delta)\sqrt t$, then at $K=\lceil(\ln Y)^2\rceil$
+the maximum individual visit fraction has **positive upper limit**.
+If the growth inequality holds for every sufficiently large $t$, the
+maximum has positive lower limit. The former assertion still allows a
+subsequence with vanishing maximum. Neither growth hypothesis is established.
+
+To see this, the all-cutoff predecessor theorem and summation by parts
+supply a fixed positive fraction $p_b$ of every sufficiently large
+reciprocal window reaching $b$ by $10.46\ln(n/b)$ ordinary steps. In
+detail, their odd-source prefix count is at least $c_b u-O(1)$ with
+$c_b>0$, so their reciprocal weight on $[X,V]$ is at least
+$c_b\ln(V/X)-O(1)$, where $V=X^{1001/1000}$. These paths have no repeat
+or visit to 1. Fix $W\ge b$ sufficiently large that the probability of
+encountering $B_\epsilon$ before first entry at or below $W$, or never
+entering, is below $p_b/2$. Here choose also $\epsilon<1/4$. At a block
+start $v>W$ as in the list proof, the endpoint after
+$\lfloor\mu\ln v\rfloor$ steps is at most $v^{1/2}$ when $W$ is large.
+Thus arrival at or below $W$ from the first $R$-landing takes at most
+$2\mu\ln R+O(1)$ steps, by summing the geometric sequence of logarithms.
+From any of the finitely many resulting labels that lead to $b$ the
+remaining first-hit time is bounded by a constant depending on $W,b$.
+The original deadline also leaves more than $K$ steps after $b$ for large
+$X$, since $8/\ln2>10.46$.
+
+Every member of this positive cohort can therefore follow at least
+$K-O_b(\ln R+1)$ subsequent steps from $b$. For an offending $t$ take
+$Y=\lfloor\exp((1+\delta/2)\sqrt t)\rfloor$ and $X=2^{2Y}$. There
+is room for $t$ steps, and all members record the very same site $M_b(t)$
+above the gate. For the all-$t$ assertion use
+$t=\lfloor(\ln Y/(1+\delta/2))^2\rfloor$ at each large gate. This
+obstruction uses Lau in addition to the two inputs for the upper bounds.
+[Replayed predecessor theorem](../../../../sources/lau-2026-all-cutoff-predecessor-density/README.md)
 
 Inselmann quantifies trajectories from typical integer seeds. The transfer
 to the first physical landing of the original reciprocal sample and the
