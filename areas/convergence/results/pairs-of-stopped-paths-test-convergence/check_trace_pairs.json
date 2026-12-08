@@ -1,0 +1,137 @@
+[
+  {
+    "X": 64,
+    "d": 1,
+    "gate": 3,
+    "required": 1,
+    "successful_ordered_pairs": 324,
+    "total_ordered_pairs": 4096,
+    "same_recorded_cycle": 0
+  },
+  {
+    "X": 64,
+    "d": 5,
+    "gate": 3,
+    "required": 1,
+    "successful_ordered_pairs": 1409,
+    "total_ordered_pairs": 4096,
+    "same_recorded_cycle": 1390
+  },
+  {
+    "X": 64,
+    "d": 7,
+    "gate": 3,
+    "required": 1,
+    "successful_ordered_pairs": 206,
+    "total_ordered_pairs": 4096,
+    "same_recorded_cycle": 202
+  },
+  {
+    "X": 64,
+    "d": 13,
+    "gate": 3,
+    "required": 1,
+    "successful_ordered_pairs": 316,
+    "total_ordered_pairs": 4096,
+    "same_recorded_cycle": 148
+  },
+  {
+    "X": 64,
+    "d": 61,
+    "gate": 3,
+    "required": 1,
+    "successful_ordered_pairs": 587,
+    "total_ordered_pairs": 4096,
+    "same_recorded_cycle": 1
+  },
+  {
+    "X": 256,
+    "d": 1,
+    "gate": 4,
+    "required": 1,
+    "successful_ordered_pairs": 7128,
+    "total_ordered_pairs": 65536,
+    "same_recorded_cycle": 0
+  },
+  {
+    "X": 256,
+    "d": 5,
+    "gate": 4,
+    "required": 1,
+    "successful_ordered_pairs": 18337,
+    "total_ordered_pairs": 65536,
+    "same_recorded_cycle": 16202
+  },
+  {
+    "X": 256,
+    "d": 7,
+    "gate": 4,
+    "required": 1,
+    "successful_ordered_pairs": 2825,
+    "total_ordered_pairs": 65536,
+    "same_recorded_cycle": 2605
+  },
+  {
+    "X": 256,
+    "d": 13,
+    "gate": 4,
+    "required": 1,
+    "successful_ordered_pairs": 5301,
+    "total_ordered_pairs": 65536,
+    "same_recorded_cycle": 3922
+  },
+  {
+    "X": 256,
+    "d": 61,
+    "gate": 4,
+    "required": 1,
+    "successful_ordered_pairs": 7527,
+    "total_ordered_pairs": 65536,
+    "same_recorded_cycle": 16
+  },
+  {
+    "X": 4096,
+    "d": 1,
+    "gate": 6,
+    "required": 2,
+    "successful_ordered_pairs": 1655678,
+    "total_ordered_pairs": 16777216,
+    "same_recorded_cycle": 0
+  },
+  {
+    "X": 4096,
+    "d": 5,
+    "gate": 6,
+    "required": 2,
+    "successful_ordered_pairs": 4275004,
+    "total_ordered_pairs": 16777216,
+    "same_recorded_cycle": 3792215
+  },
+  {
+    "X": 4096,
+    "d": 7,
+    "gate": 6,
+    "required": 2,
+    "successful_ordered_pairs": 711941,
+    "total_ordered_pairs": 16777216,
+    "same_recorded_cycle": 588953
+  },
+  {
+    "X": 4096,
+    "d": 13,
+    "gate": 6,
+    "required": 2,
+    "successful_ordered_pairs": 1177468,
+    "total_ordered_pairs": 16777216,
+    "same_recorded_cycle": 835015
+  },
+  {
+    "X": 4096,
+    "d": 61,
+    "gate": 6,
+    "required": 2,
+    "successful_ordered_pairs": 1671665,
+    "total_ordered_pairs": 16777216,
+    "same_recorded_cycle": 2916
+  }
+]
