@@ -1,0 +1,195 @@
+{
+  "control_scope": "Control-map return sums use the displayed finite positive source sets.",
+  "native_least_sources_through_nine": {
+    "11": [
+      11,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "17": [
+      17,
+      11,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "23": [
+      23,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "41": [
+      41,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27
+    ],
+    "5": [
+      5,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "7": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "97": [
+      97,
+      97,
+      97,
+      97,
+      97,
+      97,
+      97,
+      97,
+      97,
+      97
+    ]
+  },
+  "positive_3x_plus_1_layers": {
+    "depth": 4,
+    "first_at_one": [
+      "1",
+      "1/4",
+      "11/28",
+      "1310/9709",
+      "5832454289672/31771425942649"
+    ],
+    "literal_max_exponent": 12,
+    "odd_roots": 81,
+    "raw_at_one": [
+      "1",
+      "1",
+      "8/7",
+      "1376/1387",
+      "29472044464736/31771425942649"
+    ]
+  },
+  "positive_cycles": [
+    {
+      "d": 1,
+      "finite_depth": 3,
+      "lap_weight": "3/4",
+      "least_sources_through_six": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "odd_period": 1,
+      "positive_sources_tested": 4,
+      "target": 1
+    },
+    {
+      "d": 5,
+      "finite_depth": 7,
+      "lap_weight": "27/32",
+      "least_sources_through_six": [
+        19,
+        11,
+        11,
+        7,
+        3,
+        3,
+        3
+      ],
+      "odd_period": 3,
+      "positive_sources_tested": 12,
+      "target": 19
+    },
+    {
+      "d": 7,
+      "finite_depth": 5,
+      "lap_weight": "9/16",
+      "least_sources_through_six": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "odd_period": 2,
+      "positive_sources_tested": 8,
+      "target": 5
+    },
+    {
+      "d": 13,
+      "finite_depth": 11,
+      "lap_weight": "243/256",
+      "least_sources_through_six": [
+        211,
+        211,
+        211,
+        211,
+        155,
+        99,
+        99
+      ],
+      "odd_period": 5,
+      "positive_sources_tested": 19,
+      "target": 211
+    },
+    {
+      "d": 61,
+      "finite_depth": 83,
+      "lap_weight": "36472996377170786403/73786976294838206464",
+      "least_sources_through_six": [
+        235,
+        235,
+        175,
+        175,
+        175,
+        175,
+        175
+      ],
+      "odd_period": 41,
+      "positive_sources_tested": 151,
+      "target": 235
+    }
+  ]
+}
