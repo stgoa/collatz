@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**414 results, 36 attempts, 41 questions, 69 sources.**
+**415 results, 36 attempts, 41 questions, 70 sources.**
 
 ## Frontier: open questions
 
@@ -220,6 +220,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) | Repeated parity blocks force nearly full starting height | written | written | `alpoge-2026-announced-effective-subspace`, `schlickewei-1976-p-adic-subspace-theorem` |  |
+| [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) | Every predecessor cone reproduces the stationary trace along every local orbit | written | written | `valbuena-2026-positive-stationary-envelope` |  |
 | [`predecessor-density-conditional-reconstruction`](areas/convergence/results/predecessor-density-conditional-reconstruction/README.md) | Conditional on Tao's mixing theorem, every target not divisible by 3 has predecessors of… | reviewed | reviewed | `tao-2019-almost-all` |  |
 | [`prefix-rule-cylinder-rate-barrier`](areas/convergence/results/prefix-rule-cylinder-rate-barrier/README.md) | The D, M and H valuation-prefix recognizers leave undecided binary cylinders at the exact… | reviewed | reviewed | — |  |
 | [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) | Any odd target coprime to three can be the unique nearest smaller vertex | written | written | — |  |
@@ -633,6 +634,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 7 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
+| [`valbuena-2026-positive-stationary-envelope`](sources/valbuena-2026-positive-stationary-envelope.md) | Valbuena's arithmetic trace of the Syracuse stationary measure | cited | 1 |
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 1 |
 | [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 13 |
@@ -879,6 +881,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
+- 2026-12-08: [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
 - 2026-12-08: [`prime-support-near-orbit-peaks`](areas/convergence/results/prime-support-near-orbit-peaks/README.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
@@ -892,7 +895,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`two-squarefree-edge-labels-have-uniformly-finite-fibers`](areas/convergence/results/two-squarefree-edge-labels-have-uniformly-finite-fibers/README.md) added (result)
 - 2026-12-08: [`thin-set-exits-do-not-force-early-descent`](areas/convergence/attempts/thin-set-exits-do-not-force-early-descent/README.md) added (attempt)
 - 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
-- 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
 
 ## Contributors
 
@@ -905,7 +907,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude side lane | 10.7% | 34 | 132 |
 | Claude review lane | 6.2% | 0 | 126 |
 | Claude cycles lane | 5.2% | 29 | 0 |
-| Claude Lean lane | 4.0% | 3 | 69 |
+| Claude Lean lane | 3.9% | 3 | 69 |
 | Codex cycle research lane | 2.6% | 22 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.2% | 16 | 0 |
@@ -925,9 +927,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
+| Codex Diophantine research | 0.2% | 5 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
 | Codex structural lane | 0.2% | 2 | 0 |
-| Codex Diophantine research | 0.2% | 4 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
@@ -942,6 +944,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
+| Codex research | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 
