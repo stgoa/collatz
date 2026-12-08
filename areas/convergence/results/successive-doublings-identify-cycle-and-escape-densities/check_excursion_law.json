@@ -1,0 +1,534 @@
+{
+  "threshold": "strictly greater than twice the current base; reset at the actual crossing height; shortcut clock",
+  "walk": {
+    "horizon": 800,
+    "finite_crossing_word_count": "2849704040044315845585725303917587473627054852845573962011241165255752375581579018465819356143846049405086973950353004939556180959405683359218684621125546802786075562602948160936645594030759443353176139987897577499771909222725060597120373380",
+    "finite_total_word_count": "2^800",
+    "chernoff_ratio_upper": "967/1000",
+    "tail_upper_formula": "(967/1000)^801/(1-967/1000)",
+    "tail_upper_rounded_up": "0.000000000065",
+    "infinite_probability_interval_outward": [
+      "0.427369206939",
+      "0.427369207005"
+    ],
+    "two_successes_infinite_probability_interval_outward": [
+      "0.182644439039",
+      "0.182644439097"
+    ],
+    "two_rung_finite_convolution": {
+      "horizon": 15,
+      "full_words": 32768,
+      "words_completing_at_least_two_climbs": 4586,
+      "completion_clock_counts_among_full_words": {
+        "4": 2048,
+        "7": 1024,
+        "10": 576,
+        "12": 480,
+        "13": 112,
+        "15": 346
+      }
+    },
+    "crossing_by_horizon_counts_verified_by_enumeration_through": 12
+  },
+  "literal_integer_octaves": [
+    {
+      "d": 1,
+      "start_inclusive": 128,
+      "end_exclusive": 256,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 40,
+      "physical_prefix_strict_crossings": 40,
+      "physical_all_time_strict_crossings": 65,
+      "physical_no_crossing_certified_by_repeat": 63,
+      "largest_crossing_or_repeat_clock": 33,
+      "at_least_one_two_three_relative_climbs": [
+        65,
+        51,
+        49
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 63
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 14
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 2
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "start_inclusive": 512,
+      "end_exclusive": 1024,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 160,
+      "physical_prefix_strict_crossings": 160,
+      "physical_all_time_strict_crossings": 318,
+      "physical_no_crossing_certified_by_repeat": 194,
+      "largest_crossing_or_repeat_clock": 54,
+      "at_least_one_two_three_relative_climbs": [
+        318,
+        183,
+        19
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 194
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 135
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 164
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "start_inclusive": 4096,
+      "end_exclusive": 8192,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 1280,
+      "physical_prefix_strict_crossings": 1280,
+      "physical_all_time_strict_crossings": 1676,
+      "physical_no_crossing_certified_by_repeat": 2420,
+      "largest_crossing_or_repeat_clock": 114,
+      "at_least_one_two_three_relative_climbs": [
+        1676,
+        722,
+        339
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 2420
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 954
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 1,
+          "shortcut_period": 2,
+          "starts": 383
+        }
+      ]
+    }
+  ],
+  "other_offset_octave_controls": [
+    {
+      "d": 5,
+      "start_inclusive": 128,
+      "end_exclusive": 256,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 40,
+      "physical_prefix_strict_crossings": 44,
+      "physical_all_time_strict_crossings": 50,
+      "physical_no_crossing_certified_by_repeat": 78,
+      "largest_crossing_or_repeat_clock": 30,
+      "at_least_one_two_three_relative_climbs": [
+        50,
+        16,
+        8
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 3,
+          "starts": 9
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 5,
+          "shortcut_period": 2,
+          "starts": 17
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 19,
+          "shortcut_period": 5,
+          "starts": 42
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 23,
+          "shortcut_period": 5,
+          "starts": 10
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 3,
+          "starts": 5
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 5,
+          "shortcut_period": 2,
+          "starts": 5
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 19,
+          "shortcut_period": 5,
+          "starts": 23
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 23,
+          "shortcut_period": 5,
+          "starts": 1
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 1,
+          "shortcut_period": 3,
+          "starts": 2
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 19,
+          "shortcut_period": 5,
+          "starts": 6
+        }
+      ]
+    },
+    {
+      "d": 7,
+      "start_inclusive": 128,
+      "end_exclusive": 256,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 40,
+      "physical_prefix_strict_crossings": 47,
+      "physical_all_time_strict_crossings": 50,
+      "physical_no_crossing_certified_by_repeat": 78,
+      "largest_crossing_or_repeat_clock": 39,
+      "at_least_one_two_three_relative_climbs": [
+        50,
+        20,
+        7
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 5,
+          "shortcut_period": 4,
+          "starts": 66
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 7,
+          "shortcut_period": 2,
+          "starts": 12
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 5,
+          "shortcut_period": 4,
+          "starts": 26
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 7,
+          "shortcut_period": 2,
+          "starts": 4
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 5,
+          "shortcut_period": 4,
+          "starts": 13
+        }
+      ]
+    },
+    {
+      "d": 13,
+      "start_inclusive": 128,
+      "end_exclusive": 256,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 40,
+      "physical_prefix_strict_crossings": 47,
+      "physical_all_time_strict_crossings": 65,
+      "physical_no_crossing_certified_by_repeat": 63,
+      "largest_crossing_or_repeat_clock": 33,
+      "at_least_one_two_three_relative_climbs": [
+        65,
+        47,
+        24
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 4,
+          "starts": 56
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 13,
+          "shortcut_period": 2,
+          "starts": 7
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 4,
+          "starts": 13
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 13,
+          "shortcut_period": 2,
+          "starts": 2
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 251,
+          "shortcut_period": 8,
+          "starts": 2
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 287,
+          "shortcut_period": 8,
+          "starts": 1
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 13,
+          "shortcut_period": 2,
+          "starts": 1
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 131,
+          "shortcut_period": 24,
+          "starts": 11
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 211,
+          "shortcut_period": 8,
+          "starts": 3
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 227,
+          "shortcut_period": 8,
+          "starts": 2
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 251,
+          "shortcut_period": 8,
+          "starts": 1
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 259,
+          "shortcut_period": 8,
+          "starts": 3
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 287,
+          "shortcut_period": 8,
+          "starts": 2
+        }
+      ]
+    },
+    {
+      "d": 61,
+      "start_inclusive": 128,
+      "end_exclusive": 256,
+      "prefix_clock": 7,
+      "slope_prefix_strict_crossings": 40,
+      "physical_prefix_strict_crossings": 58,
+      "physical_all_time_strict_crossings": 97,
+      "physical_no_crossing_certified_by_repeat": 31,
+      "largest_crossing_or_repeat_clock": 46,
+      "at_least_one_two_three_relative_climbs": [
+        97,
+        30,
+        19
+      ],
+      "first_failed_rung_and_terminal_cycle": [
+        {
+          "rung": 1,
+          "cycle_minimum": 1,
+          "shortcut_period": 6,
+          "starts": 30
+        },
+        {
+          "rung": 1,
+          "cycle_minimum": 61,
+          "shortcut_period": 2,
+          "starts": 1
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 1,
+          "shortcut_period": 6,
+          "starts": 66
+        },
+        {
+          "rung": 2,
+          "cycle_minimum": 61,
+          "shortcut_period": 2,
+          "starts": 1
+        },
+        {
+          "rung": 3,
+          "cycle_minimum": 1,
+          "shortcut_period": 6,
+          "starts": 11
+        }
+      ]
+    }
+  ],
+  "literal_periodic_controls": [
+    {
+      "d": 1,
+      "seed": 1,
+      "odd_period": 1,
+      "shortcut_period": 2,
+      "maximum": 2,
+      "rotations_with_strict_crossing": 0
+    },
+    {
+      "d": 5,
+      "seed": 19,
+      "odd_period": 3,
+      "shortcut_period": 5,
+      "maximum": 76,
+      "rotations_with_strict_crossing": 2
+    },
+    {
+      "d": 7,
+      "seed": 5,
+      "odd_period": 2,
+      "shortcut_period": 4,
+      "maximum": 20,
+      "rotations_with_strict_crossing": 1
+    },
+    {
+      "d": 13,
+      "seed": 211,
+      "odd_period": 5,
+      "shortcut_period": 8,
+      "maximum": 1688,
+      "rotations_with_strict_crossing": 5
+    },
+    {
+      "d": 61,
+      "seed": 235,
+      "odd_period": 41,
+      "shortcut_period": 66,
+      "maximum": 49916,
+      "rotations_with_strict_crossing": 62
+    }
+  ],
+  "complete_relative_climbs": [
+    {
+      "d": 1,
+      "start": 1,
+      "successful_climbs": 0,
+      "first_crossing_heights": [],
+      "first_crossing_shortcut_clocks": [],
+      "terminal_cycle_minimum_and_shortcut_period": [
+        1,
+        2
+      ]
+    },
+    {
+      "d": 1,
+      "start": 3,
+      "successful_climbs": 1,
+      "first_crossing_heights": [
+        8
+      ],
+      "first_crossing_shortcut_clocks": [
+        2
+      ],
+      "terminal_cycle_minimum_and_shortcut_period": [
+        1,
+        2
+      ]
+    },
+    {
+      "d": 1,
+      "start": 27,
+      "successful_climbs": 5,
+      "first_crossing_heights": [
+        62,
+        161,
+        350,
+        890,
+        2429
+      ],
+      "first_crossing_shortcut_clocks": [
+        2,
+        7,
+        17,
+        22,
+        38
+      ],
+      "terminal_cycle_minimum_and_shortcut_period": [
+        1,
+        2
+      ]
+    },
+    {
+      "d": 1,
+      "start": 703,
+      "successful_climbs": 6,
+      "first_crossing_heights": [
+        1583,
+        3563,
+        8018,
+        22841,
+        48788,
+        125252
+      ],
+      "first_crossing_shortcut_clocks": [
+        2,
+        4,
+        6,
+        14,
+        24,
+        48
+      ],
+      "terminal_cycle_minimum_and_shortcut_period": [
+        1,
+        2
+      ]
+    }
+  ],
+  "scope": "The integer rows are exact finite counts; the probability enclosure concerns the independent fair-parity walk."
+}
