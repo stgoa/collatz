@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**454 results, 36 attempts, 41 questions, 89 sources.**
+**455 results, 36 attempts, 41 questions, 89 sources.**
 
 ## Frontier: open questions
 
@@ -295,6 +295,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`site-majorities-detect-local-orbit-meetings`](areas/convergence/results/site-majorities-detect-local-orbit-meetings/README.md) | A majority of marked sites tests true local Collatz meetings on one path | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`small-predecessor-gains-with-prescribed-first-drop`](areas/convergence/results/small-predecessor-gains-with-prescribed-first-drop/README.md) | Small predecessor gains along climbs with prescribed first-drop times | written | written | `freelan-lab-2026-predecessor-density-growth` |  |
 | [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) | Most surviving adjacent pairs have a smaller adjacent pair with the same two future traje… | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
+| [`sparse-edits-realize-the-post-descent-clock-bound`](areas/convergence/results/sparse-edits-realize-the-post-descent-clock-bound/README.md) | A sparse change to the Collatz map realizes the post-descent clock bound | written | written | `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-all-cutoff-predecessor-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`sparse-paired-exact-current-criterion`](areas/convergence/results/sparse-paired-exact-current-criterion/README.md) | Exact currents at arbitrarily sparse pairs of cutoffs N_j, N_j − 1 imply Collatz converge… | reviewed | reviewed | — |  |
 | [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) | Squareclass rank of shortcut odd-step outputs | written | written | — |  |
 | [`squarefree-edge-record-identifies-every-odd-start`](areas/convergence/results/squarefree-edge-record-identifies-every-odd-start/README.md) | Squarefree edge records identify every positive odd Collatz start | written | written | — | yes |
@@ -644,13 +645,13 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`hindry-silverman-weil-height-machine`](sources/hindry-silverman-weil-height-machine.md) | The Weil height machine on projective varieties | cited | 1 |
-| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 3 |
+| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 4 |
 | [`knight-2026-high-cycles`](sources/knight-2026-high-cycles.md) | Knight: Collatz high cycles do not exist | cited | 0 |
 | [`krasikov-2003-predecessors`](sources/krasikov-2003-predecessors.md) | Krasikov–Lagarias: predecessor counts at least X^0.84 | cited | 1 |
 | [`kurtz-simon-2007-generalized-collatz`](sources/kurtz-simon-2007-generalized-collatz.md) | Kurtz–Simon (2007): the generalized Collatz problem is Π⁰₂-complete | cited | 0 |
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
-| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 3 |
+| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 4 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 22 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
@@ -684,7 +685,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 15 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 16 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -960,13 +961,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 41.2% | 203 | 9 |
+| ChatGPT main lane | 41.1% | 203 | 9 |
 | Codex research team | 14.2% | 81 | 0 |
 | Claude side lane | 10.1% | 34 | 132 |
-| Claude review lane | 5.9% | 0 | 126 |
+| Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 5.0% | 30 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
-| OpenAI Codex research sessions | 3.4% | 27 | 0 |
+| OpenAI Codex research sessions | 3.5% | 28 | 0 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |

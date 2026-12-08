@@ -1,0 +1,152 @@
+{
+  "scope": "Finite checks on the two specified maps and selected inputs; these rows do not estimate any limiting density.",
+  "sparsity": {
+    "exclusive_limit": 131072,
+    "changed_inputs": 19,
+    "largest_edit": 10,
+    "exceptional_initial_dyadic_lifts": 102,
+    "largest_plant_count_any_wide_shell_through_limit": 9,
+    "shell_columns": [
+      "log2_N",
+      "plant_in_[N/2,N)",
+      "plant_in_[N/32,N)"
+    ],
+    "shells": [
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        9,
+        2,
+        4
+      ],
+      [
+        10,
+        2,
+        6
+      ],
+      [
+        11,
+        2,
+        8
+      ],
+      [
+        12,
+        1,
+        8
+      ],
+      [
+        13,
+        2,
+        9
+      ],
+      [
+        14,
+        2,
+        9
+      ],
+      [
+        15,
+        1,
+        8
+      ],
+      [
+        16,
+        2,
+        8
+      ],
+      [
+        17,
+        2,
+        9
+      ]
+    ]
+  },
+  "safe_parent": {
+    "start": 5461,
+    "ordinary_states": [
+      5461,
+      16384,
+      8192,
+      4096,
+      2048,
+      1024,
+      512,
+      256,
+      128,
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "ordinary_steps_to_one": 15,
+    "odd_steps_to_one": 1,
+    "distinct_safe_mothers": 5461,
+    "tested_exponents": [
+      6,
+      32766,
+      6
+    ],
+    "largest_mother_bit_length": 32777
+  },
+  "original_sampling_window": {
+    "X_is_2_to": 32768,
+    "Y": 16384,
+    "R": 128,
+    "square_log_clock": 95,
+    "native_85_to_256_changed_to": 246,
+    "paths": [
+      {
+        "edited": {
+          "odd_core": 85,
+          "dyadic_padding": 32762,
+          "first_entry_clock": 32762,
+          "deadline": 262152,
+          "post_entry_stop": "window",
+          "last_clock_after_entry": 95,
+          "first_high_after_entry": [
+            23,
+            20430
+          ],
+          "distinct_high_sites": 71
+        },
+        "native_steps_to_one_after_entry": 9
+      },
+      {
+        "edited": {
+          "odd_core": 113,
+          "dyadic_padding": 32762,
+          "first_entry_clock": 32762,
+          "deadline": 262152,
+          "post_entry_stop": "window",
+          "last_clock_after_entry": 95,
+          "first_high_after_entry": [
+            26,
+            20430
+          ],
+          "distinct_high_sites": 68
+        },
+        "native_steps_to_one_after_entry": 12
+      },
+      {
+        "edited": {
+          "odd_core": 65,
+          "dyadic_padding": 32762,
+          "first_entry_clock": 32762,
+          "deadline": 262152,
+          "post_entry_stop": "one",
+          "last_clock_after_entry": 27,
+          "first_high_after_entry": null,
+          "distinct_high_sites": 0
+        },
+        "native_steps_to_one_after_entry": 27
+      }
+    ],
+    "common_high_sites_of_first_two": 68
+  }
+}
