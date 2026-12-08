@@ -1,0 +1,208 @@
+{
+  "measure": "uniform on odd seeds through 257 plus three unit parents per tested unit",
+  "tested_odd_bound": 15,
+  "first_odd_landing_cutoff": 63,
+  "controls": {
+    "1": {
+      "sample_size": 134,
+      "least_sites_of_sample_cycles": [
+        1
+      ],
+      "sampled_first_landing_failures": 0,
+      "reference_sites": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "directed_yes_no": [
+        27,
+        37
+      ],
+      "component_unit_yes_no": [
+        40,
+        0
+      ],
+      "private_parent_exclusions": 165,
+      "outside_component_races": 0,
+      "product_decoder": {
+        "ordered_source_pairs": 17956,
+        "meeting_source_pairs": 17956,
+        "meeting_pairs_with_two_finite_landings": 17956,
+        "tested_unit_pairs_same_distinct": [
+          10,
+          0
+        ],
+        "least_positive_gap_in_pair_counts": 76
+      }
+    },
+    "5": {
+      "sample_size": 133,
+      "least_sites_of_sample_cycles": [
+        1,
+        5,
+        19,
+        23,
+        187,
+        347
+      ],
+      "sampled_first_landing_failures": 4,
+      "reference_sites": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "directed_yes_no": [
+        16,
+        48
+      ],
+      "component_unit_yes_no": [
+        16,
+        24
+      ],
+      "private_parent_exclusions": 73,
+      "outside_component_races": 72,
+      "product_decoder": {
+        "ordered_source_pairs": 17689,
+        "meeting_source_pairs": 6615,
+        "meeting_pairs_with_two_finite_landings": 6605,
+        "tested_unit_pairs_same_distinct": [
+          3,
+          7
+        ],
+        "least_positive_gap_in_pair_counts": 140
+      }
+    },
+    "7": {
+      "sample_size": 134,
+      "least_sites_of_sample_cycles": [
+        5,
+        7
+      ],
+      "sampled_first_landing_failures": 0,
+      "reference_sites": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "directed_yes_no": [
+        25,
+        39
+      ],
+      "component_unit_yes_no": [
+        29,
+        11
+      ],
+      "private_parent_exclusions": 141,
+      "outside_component_races": 39,
+      "product_decoder": {
+        "ordered_source_pairs": 17956,
+        "meeting_source_pairs": 13586,
+        "meeting_pairs_with_two_finite_landings": 13586,
+        "tested_unit_pairs_same_distinct": [
+          6,
+          4
+        ],
+        "least_positive_gap_in_pair_counts": 30
+      }
+    },
+    "13": {
+      "sample_size": 134,
+      "least_sites_of_sample_cycles": [
+        1,
+        13,
+        131,
+        211,
+        227,
+        251,
+        259,
+        287
+      ],
+      "sampled_first_landing_failures": 25,
+      "reference_sites": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "directed_yes_no": [
+        19,
+        45
+      ],
+      "component_unit_yes_no": [
+        29,
+        11
+      ],
+      "private_parent_exclusions": 129,
+      "outside_component_races": 36,
+      "product_decoder": {
+        "ordered_source_pairs": 17956,
+        "meeting_source_pairs": 6800,
+        "meeting_pairs_with_two_finite_landings": 6173,
+        "tested_unit_pairs_same_distinct": [
+          6,
+          4
+        ],
+        "least_positive_gap_in_pair_counts": 78
+      }
+    },
+    "61": {
+      "sample_size": 139,
+      "least_sites_of_sample_cycles": [
+        1,
+        61,
+        235
+      ],
+      "sampled_first_landing_failures": 3,
+      "reference_sites": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        61
+      ],
+      "directed_yes_no": [
+        22,
+        50
+      ],
+      "component_unit_yes_no": [
+        40,
+        5
+      ],
+      "private_parent_exclusions": 485,
+      "outside_component_races": 5,
+      "product_decoder": {
+        "ordered_source_pairs": 19321,
+        "meeting_source_pairs": 17449,
+        "meeting_pairs_with_two_finite_landings": 17440,
+        "tested_unit_pairs_same_distinct": [
+          10,
+          5
+        ],
+        "least_positive_gap_in_pair_counts": 12
+      }
+    }
+  }
+}
