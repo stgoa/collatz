@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**395 results, 35 attempts, 41 questions, 58 sources.**
+**396 results, 35 attempts, 41 questions, 58 sources.**
 
 ## Frontier: open questions
 
@@ -331,6 +331,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`cycle-word-repeat-bound`](areas/cycles/results/cycle-word-repeat-bound/README.md) | No long factor repeats in a cycle word: the run bound as a factor-complexity statement | reviewed | reviewed | `musson-collatz-gap-all` |  |
 | [`denjoy-koksma-denominator-law`](areas/cycles/results/denjoy-koksma-denominator-law/README.md) | A denominator law for any number of mismatches, from the Denjoy–Koksma height bound | formal | reviewed | — | yes |
 | [`denjoy-koksma-height-bound`](areas/cycles/results/denjoy-koksma-height-bound/README.md) | A Denjoy–Koksma height bound: B ≤ (K(h/m) − 1)·(V_h + 2δ) for every rotation coprime to t… | formal | formal | — | yes |
+| [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) | The denominator gap for a candidate cycle minimum | written | written | `musson-collatz-gap-all` |  |
 | [`distance-three-height-family`](areas/cycles/results/distance-three-height-family.md) | Rotation distance three, q ≤ L and vanishing drift do not bound the height of a cycle | reviewed | reviewed | — |  |
 | [`doubled-word-cancellation-formula`](areas/cycles/results/doubled-word-cancellation-formula/README.md) | The cancellation of a doubled word from a common factor of the half-intercepts, machine-c… | formal | formal | — | yes |
 | [`doubled-word-factor-gcd-identities`](areas/cycles/results/doubled-word-factor-gcd-identities/README.md) | Doubled words: gcd identities for the two factors of D, machine-checked | formal | formal | — | yes |
@@ -593,7 +594,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`mazur-2026-predecessor-density`](sources/mazur-2026-predecessor-density.md) | Mazur: positive lower density of Collatz predecessors (manuscript) | cited | 0 |
 | [`monks-2006-sufficiency`](sources/monks-2006-sufficiency.md) | Monks (2006): sufficiency of arithmetic progressions | cited | 0 |
 | [`monks-2013-strongly-sufficient`](sources/monks-2013-strongly-sufficient.md) | Monks–Monks–Monks–Monks (2013): strongly sufficient sets | cited | 0 |
-| [`musson-collatz-gap-all`](sources/musson-collatz-gap-all.md) | mmusson/collatz: the effective gap Collatz.gap_all (Lean 4) | replayed | 41 |
+| [`musson-collatz-gap-all`](sources/musson-collatz-gap-all.md) | mmusson/collatz: the effective gap Collatz.gap_all (Lean 4) | replayed | 42 |
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 0 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
@@ -841,6 +842,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
+- 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
 - 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
 - 2026-12-08: [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) added (result)
 - 2026-12-08: [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) added (result)
@@ -861,7 +863,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`disjoint-descent-stages-can-all-miss-before-a-true-meeting`](areas/convergence/results/disjoint-descent-stages-can-all-miss-before-a-true-meeting/README.md) added (result)
 - 2026-12-01: [`double-surviving-neighbors-reach-a-prescribed-target`](areas/convergence/results/double-surviving-neighbors-reach-a-prescribed-target/README.md) added (result)
 - 2026-12-01: [`early-survival-preserves-low-landing-exponents`](areas/convergence/results/early-survival-preserves-low-landing-exponents/README.md) added (result)
-- 2026-12-01: [`early-tripling-tests-for-surviving-adjacent-orbits`](areas/convergence/results/early-tripling-tests-for-surviving-adjacent-orbits/README.md) added (result)
 
 ## Contributors
 
@@ -892,6 +893,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
 | Codex structural research | 0.2% | 3 | 0 |
+| OpenAI Codex | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
@@ -899,7 +901,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
-| OpenAI Codex | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |

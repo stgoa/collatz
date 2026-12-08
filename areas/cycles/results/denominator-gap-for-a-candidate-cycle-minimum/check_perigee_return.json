@@ -1,0 +1,129 @@
+{
+  "positive_scan": {
+    "first_odd_start": 1,
+    "last_odd_start": 4095,
+    "starts": 2048,
+    "maximum_steps": 96,
+    "candidates": [
+      {
+        "d": 1,
+        "start": 1,
+        "steps": 2,
+        "odds": 1,
+        "displacement": 0,
+        "determinant": 1,
+        "cancellation": 1,
+        "denominator": 1,
+        "suffix_odds": 1,
+        "suffix_steps": 2,
+        "modulus": 3,
+        "residue": 1
+      },
+      {
+        "d": 1,
+        "start": 27,
+        "steps": 59,
+        "odds": 37,
+        "displacement": -4,
+        "determinant": 126176846412426125,
+        "cancellation": 1,
+        "denominator": 126176846412426125,
+        "suffix_odds": 3,
+        "suffix_steps": 9,
+        "modulus": 27,
+        "residue": 23
+      },
+      {
+        "d": 1,
+        "start": 47,
+        "steps": 54,
+        "odds": 34,
+        "displacement": -1,
+        "determinant": 1337216809815415,
+        "cancellation": 1,
+        "denominator": 1337216809815415,
+        "suffix_odds": 3,
+        "suffix_steps": 8,
+        "modulus": 27,
+        "residue": 19
+      },
+      {
+        "d": 1,
+        "start": 63,
+        "steps": 54,
+        "odds": 34,
+        "displacement": -2,
+        "determinant": 1337216809815415,
+        "cancellation": 1,
+        "denominator": 1337216809815415,
+        "suffix_odds": 3,
+        "suffix_steps": 8,
+        "modulus": 27,
+        "residue": 7
+      }
+    ]
+  },
+  "additive_controls": [
+    {
+      "d": 5,
+      "start": 19,
+      "steps": 5,
+      "odds": 3,
+      "displacement": 0,
+      "determinant": 5,
+      "cancellation": 5,
+      "denominator": 1,
+      "suffix_odds": 2,
+      "suffix_steps": 4,
+      "modulus": 9,
+      "residue": 1
+    },
+    {
+      "d": 7,
+      "start": 5,
+      "steps": 4,
+      "odds": 2,
+      "displacement": 0,
+      "determinant": 7,
+      "cancellation": 7,
+      "denominator": 1,
+      "suffix_odds": 2,
+      "suffix_steps": 4,
+      "modulus": 9,
+      "residue": 5
+    },
+    {
+      "d": 13,
+      "start": 211,
+      "steps": 8,
+      "odds": 5,
+      "displacement": 0,
+      "determinant": 13,
+      "cancellation": 13,
+      "denominator": 1,
+      "suffix_odds": 3,
+      "suffix_steps": 6,
+      "modulus": 27,
+      "residue": 22
+    },
+    {
+      "d": 61,
+      "start": 235,
+      "steps": 66,
+      "odds": 41,
+      "displacement": 0,
+      "determinant": 37313979917667420061,
+      "cancellation": 37313979917667420061,
+      "denominator": 1,
+      "suffix_odds": 8,
+      "suffix_steps": 17,
+      "modulus": 6561,
+      "residue": 235
+    }
+  ],
+  "uncapped_false_positive": [
+    13,
+    20,
+    10
+  ]
+}
