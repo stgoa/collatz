@@ -134,6 +134,21 @@ of the listed trajectories. This proves the full-window exceptional-list
 bound, including the union over all sites outside the list. The procedure
 only uses the unstopped continuation for upper bounds.
 
+The list can be shortened by computing only excursions that actually
+leave $[1,W]$. For any hit after first entering $[1,W]$, let $u$ be the
+last site at or below $W$ before that hit. From $u$ the path attains
+the gate within $K$ steps, before any positive-time return to $[1,W]$.
+Test this condition directly for each $u\le W$. Every passing $u$ is
+odd and satisfies $(W-1)/3<u\le W$, since its very next step exceeds
+$W$. For large $W$, a passing $u$ must belong to $B_\epsilon$: otherwise
+its ordinary trajectory up to $\lfloor\mu\ln u\rfloor$ stays below
+$W^{1+\epsilon}<Y$ and its last value is below $W$. Thus at most
+$O(W^{1-\eta})$ starting labels pass. Listing their high sites only up
+to $K$ or their first return to $[1,W]$ costs $O(K W^{1-\eta})$ sites,
+with the same probability bound outside the list. For the first high
+crossing after the $R$-entry each such label contributes only its first
+crossing site, an integer in $[Y,3Y+1]$. The pre-$W$ error is unchanged.
+
 **Actual high visits in the allowed range.** Take integer $h\ge3$,
 $Y=2^{3h}$, $X=2^{2Y}$, $\beta=2/3$, $R=2^{2h}$ and $m=R-1$.
 Choose $n=m2^{2Y-2h+1}$ in $[X,2X)\subseteq[X,X^{1001/1000}]$.
