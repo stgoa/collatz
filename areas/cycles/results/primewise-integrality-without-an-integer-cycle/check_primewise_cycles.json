@@ -1,0 +1,320 @@
+{
+  "critical_census": {
+    "previous_length_grade_gcd_contains_one": [
+      [
+        2,
+        1,
+        1,
+        true
+      ],
+      [
+        3,
+        1,
+        5,
+        false
+      ],
+      [
+        4,
+        2,
+        7,
+        false
+      ],
+      [
+        5,
+        3,
+        5,
+        false
+      ],
+      [
+        6,
+        3,
+        37,
+        false
+      ],
+      [
+        7,
+        4,
+        47,
+        false
+      ],
+      [
+        8,
+        5,
+        13,
+        false
+      ],
+      [
+        9,
+        5,
+        269,
+        false
+      ],
+      [
+        10,
+        6,
+        59,
+        false
+      ],
+      [
+        11,
+        6,
+        1319,
+        false
+      ],
+      [
+        12,
+        7,
+        83,
+        false
+      ],
+      [
+        13,
+        8,
+        233,
+        false
+      ]
+    ],
+    "length": 14,
+    "grade": 8,
+    "difference": 9823,
+    "primitive_rooted_histogram": {
+      "11": 14,
+      "209": 42,
+      "517": 126,
+      "893": 224,
+      "9823": 2562
+    },
+    "fewest_cover_words": 2,
+    "witnesses": {
+      "11": {
+        "word": "11101011100100",
+        "numerator": 11609
+      },
+      "893": {
+        "word": "11111100101000",
+        "numerator": 7777
+      }
+    }
+  },
+  "length_eighteen_grade_seven_masks": [
+    134438,
+    134441,
+    133604,
+    139419,
+    134442,
+    139421,
+    40528,
+    139463,
+    139422,
+    134449,
+    134444,
+    139475,
+    134450,
+    139477,
+    133608,
+    139791
+  ],
+  "covers": [
+    {
+      "base_length": 8,
+      "base_grade": 5,
+      "multiplier": 12,
+      "length": 96,
+      "grade": 60,
+      "difference_bits": 95,
+      "base_difference": 13,
+      "cyclotomic_factor_bits": {
+        "1": 4,
+        "2": 9,
+        "3": 18,
+        "4": 17,
+        "6": 16,
+        "12": 32
+      },
+      "witnesses": {
+        "proper_orders": {
+          "word_sha256": "db6954095681027be99804813f69b9af1bba4011cd9cf0eb5a5f2a0fe4ce99c9",
+          "denominator_bits": 36,
+          "denominator_sha256": "87d21893e3c3ab9295e145012fcdf9187ce54806624eb683cf1e81cafb211d25",
+          "covered_orders": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "retained_order_factor": 12,
+          "denominator": 50854913629
+        },
+        "orders_one_and_full": {
+          "word_sha256": "05c9308e6860c297f1c96ddbbc23702868270400b6c032e390dd02777b951ec1",
+          "denominator_bits": 60,
+          "denominator_sha256": "b3e9d7fc114b76b0305959cb12983425cce998277223658bb2d47d5df6e39ffa",
+          "covered_orders": [
+            1,
+            12
+          ],
+          "retained_order_factor": 4,
+          "denominator": 724354867806556315,
+          "first_interior_one_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "common_reduced_denominator": 1
+    },
+    {
+      "base_length": 65,
+      "base_grade": 41,
+      "multiplier": 48,
+      "length": 3120,
+      "grade": 1968,
+      "difference_bits": 3119,
+      "base_difference": 420491770248316829,
+      "cyclotomic_factor_bits": {
+        "1": 59,
+        "2": 66,
+        "3": 132,
+        "4": 131,
+        "6": 130,
+        "8": 261,
+        "12": 260,
+        "16": 521,
+        "24": 520,
+        "48": 1040
+      },
+      "witnesses": {
+        "proper_orders": {
+          "word_sha256": "77a1e02a062ea2ed3f9f6e2f50815df8b515331ce1e41365da5ff64c884fe44f",
+          "denominator_bits": 1099,
+          "denominator_sha256": "b1dd46f184f7d924c2391465b84aa2e3aa3e2a41bb62549cb25c97bad76b8012",
+          "covered_orders": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            12,
+            16,
+            24
+          ],
+          "retained_order_factor": 48
+        },
+        "orders_one_and_full": {
+          "word_sha256": "d854b45227f0fb3254e48dedda3aa74bdd32b35fed6105e13659674b62924680",
+          "denominator_bits": 2021,
+          "denominator_sha256": "2dfe7adafa3dd7758f0a223ab25b8690d42acdcabb634d661b72bb2806e4357c",
+          "covered_orders": [
+            1,
+            48
+          ],
+          "retained_order_factor": 16,
+          "slots_per_distinct_chunk": [
+            5,
+            5,
+            5
+          ],
+          "zero_delays": [
+            0,
+            20,
+            40
+          ],
+          "digit_unit": 257593593755324284,
+          "target": 403697243317987065,
+          "digits_low_first": [
+            9,
+            15,
+            6,
+            14,
+            5,
+            12,
+            0,
+            0,
+            1,
+            8,
+            8,
+            3,
+            10,
+            9,
+            5
+          ]
+        }
+      },
+      "common_reduced_denominator": 1
+    }
+  ],
+  "integer_exclusions": [
+    {
+      "length": 96,
+      "grade": 60,
+      "excluded_minimum_from": 33,
+      "odd_starts_checked": 16,
+      "maximum_clocks_to_one": 70,
+      "trivial_grade": 48,
+      "odd_start_to_one_clocks": {
+        "1": 0,
+        "3": 5,
+        "5": 4,
+        "7": 11,
+        "9": 13,
+        "11": 10,
+        "13": 7,
+        "15": 12,
+        "17": 9,
+        "19": 14,
+        "21": 6,
+        "23": 11,
+        "25": 16,
+        "27": 70,
+        "29": 13,
+        "31": 67
+      }
+    },
+    {
+      "length": 3120,
+      "grade": 1968,
+      "excluded_minimum_from": 1201,
+      "odd_starts_checked": 600,
+      "maximum_clocks_to_one": 115,
+      "trivial_grade": 1560
+    }
+  ],
+  "controls": [
+    {
+      "additive": 1,
+      "start": 1,
+      "length": 2,
+      "grade": 1
+    },
+    {
+      "additive": 5,
+      "start": 19,
+      "length": 5,
+      "grade": 3
+    },
+    {
+      "additive": 7,
+      "start": 5,
+      "length": 4,
+      "grade": 2
+    },
+    {
+      "additive": 13,
+      "start": 1,
+      "length": 4,
+      "grade": 1
+    },
+    {
+      "additive": 61,
+      "start": 235,
+      "length": 66,
+      "grade": 41
+    }
+  ]
+}
