@@ -1,0 +1,280 @@
+{
+  "cycles": [
+    {
+      "D": 1,
+      "S": 1,
+      "b": 1,
+      "bits": "10",
+      "p": 2,
+      "q": 1,
+      "start": 1
+    },
+    {
+      "D": 5,
+      "S": 1,
+      "b": 5,
+      "bits": "100",
+      "p": 3,
+      "q": 1,
+      "start": 1
+    },
+    {
+      "D": 7,
+      "S": 5,
+      "b": 7,
+      "bits": "1100",
+      "p": 4,
+      "q": 2,
+      "start": 5
+    },
+    {
+      "D": 13,
+      "S": 1,
+      "b": 13,
+      "bits": "1000",
+      "p": 4,
+      "q": 1,
+      "start": 1
+    },
+    {
+      "D": 61,
+      "S": 1,
+      "b": 61,
+      "bits": "100000",
+      "p": 6,
+      "q": 1,
+      "start": 1
+    }
+  ],
+  "definition": "rooted shortcut words; q is the greatest integer with 3^q < 2^p",
+  "rows": [
+    {
+      "all": {
+        "max": 7,
+        "min": 0,
+        "twice_tv_times_modulus_times_words": 37703120,
+        "words": 8008,
+        "zero": 0
+      },
+      "complete_gcd_histograms": [
+        {
+          "outcomes": [
+            {
+              "all_words": 7296,
+              "gcd": 1,
+              "primitive_words": 7296,
+              "uniform_residues": 5976
+            },
+            {
+              "all_words": 656,
+              "gcd": 13,
+              "primitive_words": 656,
+              "uniform_residues": 498
+            },
+            {
+              "all_words": 56,
+              "gcd": 499,
+              "primitive_words": 0,
+              "uniform_residues": 12
+            },
+            {
+              "all_words": 0,
+              "gcd": 6487,
+              "primitive_words": 0,
+              "uniform_residues": 1
+            }
+          ],
+          "z": 0
+        },
+        {
+          "outcomes": [
+            {
+              "all_words": 7420,
+              "gcd": 1,
+              "primitive_words": 7367,
+              "uniform_residues": 5976
+            },
+            {
+              "all_words": 576,
+              "gcd": 13,
+              "primitive_words": 573,
+              "uniform_residues": 498
+            },
+            {
+              "all_words": 10,
+              "gcd": 499,
+              "primitive_words": 10,
+              "uniform_residues": 12
+            },
+            {
+              "all_words": 2,
+              "gcd": 6487,
+              "primitive_words": 2,
+              "uniform_residues": 1
+            }
+          ],
+          "z": 1
+        },
+        {
+          "outcomes": [
+            {
+              "all_words": 7356,
+              "gcd": 1,
+              "primitive_words": 7304,
+              "uniform_residues": 5976
+            },
+            {
+              "all_words": 634,
+              "gcd": 13,
+              "primitive_words": 630,
+              "uniform_residues": 498
+            },
+            {
+              "all_words": 17,
+              "gcd": 499,
+              "primitive_words": 17,
+              "uniform_residues": 12
+            },
+            {
+              "all_words": 1,
+              "gcd": 6487,
+              "primitive_words": 1,
+              "uniform_residues": 1
+            }
+          ],
+          "z": -7
+        }
+      ],
+      "log_gcd_prime_power_counts": [
+        {
+          "all_divisible": 656,
+          "power": 13,
+          "prime": 13,
+          "primitive_divisible": 656,
+          "z": 0
+        },
+        {
+          "all_divisible": 56,
+          "power": 499,
+          "prime": 499,
+          "primitive_divisible": 0,
+          "z": 0
+        },
+        {
+          "all_divisible": 578,
+          "power": 13,
+          "prime": 13,
+          "primitive_divisible": 575,
+          "z": 1
+        },
+        {
+          "all_divisible": 12,
+          "power": 499,
+          "prime": 499,
+          "primitive_divisible": 12,
+          "z": 1
+        },
+        {
+          "all_divisible": 635,
+          "power": 13,
+          "prime": 13,
+          "primitive_divisible": 631,
+          "z": -7
+        },
+        {
+          "all_divisible": 18,
+          "power": 499,
+          "prime": 499,
+          "primitive_divisible": 18,
+          "z": -7
+        }
+      ],
+      "modulus": 6487,
+      "p": 16,
+      "primitive": {
+        "max": 6,
+        "min": 0,
+        "twice_tv_times_modulus_times_words": 37422000,
+        "words": 7952,
+        "zero": 0
+      },
+      "q": 10
+    },
+    {
+      "all": {
+        "max": 2492250,
+        "min": 2462992,
+        "twice_tv_times_modulus_times_words": 11569740,
+        "words": 86493225,
+        "zero": 2492250
+      },
+      "modulus": 35,
+      "p": 30,
+      "primitive": {
+        "max": 2491718,
+        "min": 2462493,
+        "twice_tv_times_modulus_times_words": 11575620,
+        "words": 86488020,
+        "zero": 2491350
+      },
+      "q": 18
+    },
+    {
+      "all": {
+        "max": 3856195764660432,
+        "min": 3856118821427996,
+        "twice_tv_times_modulus_times_words": 106968735967860,
+        "words": 250649105469666120,
+        "zero": 3856195764660432
+      },
+      "modulus": 65,
+      "p": 64,
+      "primitive": {
+        "max": 3856195761156544,
+        "min": 3856118817965498,
+        "twice_tv_times_modulus_times_words": 106968711466240,
+        "words": 250649105243873280,
+        "zero": 3856195761156544
+      },
+      "q": 40
+    },
+    {
+      "all": {
+        "max": 704124195748222186122781,
+        "min": 704124166220457140293752,
+        "twice_tv_times_modulus_times_words": 2019603519460687075188,
+        "words": 320376499329908113689172368,
+        "zero": 704124195747410928465080
+      },
+      "modulus": 455,
+      "p": 96,
+      "primitive": {
+        "max": 704124195748141858586910,
+        "min": 704124166220457140293752,
+        "twice_tv_times_modulus_times_words": 2019599528289517333432,
+        "words": 320376499329900803626386432,
+        "zero": 704124195747330597542592
+      },
+      "q": 60
+    },
+    {
+      "all": {
+        "max": 3044232255607597294232933242119,
+        "min": 3044232253635009448106226583313,
+        "twice_tv_times_modulus_times_words": 19943327514555272717600550,
+        "words": 532740644481094886758462147192950,
+        "zero": 3044232255607597178936006630255
+      },
+      "modulus": 175,
+      "p": 118,
+      "primitive": {
+        "max": 3044232255607597264612008070108,
+        "min": 3044232253635009109637943882542,
+        "twice_tv_times_modulus_times_words": 19943327514570365356048500,
+        "words": 532740644481094877794084719193320,
+        "zero": 3044232255607596820374841150404
+      },
+      "q": 74
+    }
+  ]
+}
