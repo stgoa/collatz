@@ -1,0 +1,132 @@
+{
+  "scope": "Finite native identities; no asymptotic probabilities are estimated",
+  "first_entry_cylinders": [
+    {
+      "R": 128,
+      "odd_sources_in": [
+        129,
+        224
+      ],
+      "sources": 48,
+      "shortcut_cap": 8,
+      "misses_at_cap": 10,
+      "nonempty_prefixes": 15,
+      "future_bits": 2,
+      "complete_periods": 4,
+      "parameters_in_complete_periods": 16
+    },
+    {
+      "R": 257,
+      "odd_sources_in": [
+        258,
+        449
+      ],
+      "sources": 96,
+      "shortcut_cap": 8,
+      "misses_at_cap": 27,
+      "nonempty_prefixes": 14,
+      "future_bits": 3,
+      "complete_periods": 4,
+      "parameters_in_complete_periods": 32
+    },
+    {
+      "R": 1024,
+      "odd_sources_in": [
+        1025,
+        1792
+      ],
+      "sources": 384,
+      "shortcut_cap": 9,
+      "misses_at_cap": 87,
+      "nonempty_prefixes": 35,
+      "future_bits": 5,
+      "complete_periods": 4,
+      "parameters_in_complete_periods": 128
+    }
+  ],
+  "stopped_multiplier": [
+    {
+      "target": 2,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": false,
+      "successful_prefixes": 40,
+      "fair_mass": "189/512",
+      "tilted_mass": "451485/524288",
+      "tilted_expectation_of_inverse_multiplier_on_success": "189/512",
+      "largest_stopped_multiplier": "729/256"
+    },
+    {
+      "target": 2,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": true,
+      "successful_prefixes": 1,
+      "fair_mass": "1/4",
+      "tilted_mass": "9/16",
+      "tilted_expectation_of_inverse_multiplier_on_success": "1/4",
+      "largest_stopped_multiplier": "9/4"
+    },
+    {
+      "target": 4,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": false,
+      "successful_prefixes": 93,
+      "fair_mass": "299/2048",
+      "tilted_mass": "6095817/8388608",
+      "tilted_expectation_of_inverse_multiplier_on_success": "299/2048",
+      "largest_stopped_multiplier": "729/128"
+    },
+    {
+      "target": 4,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": true,
+      "successful_prefixes": 11,
+      "fair_mass": "89/1024",
+      "tilted_mass": "1860003/4194304",
+      "tilted_expectation_of_inverse_multiplier_on_success": "89/1024",
+      "largest_stopped_multiplier": "729/128"
+    },
+    {
+      "target": 7,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": false,
+      "successful_prefixes": 31,
+      "fair_mass": "129/2048",
+      "tilted_mass": "2187243/4194304",
+      "tilted_expectation_of_inverse_multiplier_on_success": "129/2048",
+      "largest_stopped_multiplier": "19683/2048"
+    },
+    {
+      "target": 7,
+      "horizon": 12,
+      "kill_on_return_to_at_most_1": true,
+      "successful_prefixes": 13,
+      "fair_mass": "97/2048",
+      "tilted_mass": "1592379/4194304",
+      "tilted_expectation_of_inverse_multiplier_on_success": "97/2048",
+      "largest_stopped_multiplier": "19683/2048"
+    }
+  ],
+  "ordinary_example": {
+    "source": 992,
+    "R": 32,
+    "Y": 100,
+    "first_entry_clock": 5,
+    "ordinary_path_through_first_observed_high": [
+      992,
+      496,
+      248,
+      124,
+      62,
+      31,
+      94,
+      47,
+      142
+    ],
+    "post_entry_shortcut_path_through_first_high": [
+      31,
+      47,
+      71,
+      107
+    ]
+  }
+}
