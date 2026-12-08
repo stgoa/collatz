@@ -1,0 +1,125 @@
+{
+  "controls": {
+    "1": {
+      "configuration_counts": {
+        "3": 84,
+        "4": 140,
+        "5": 140,
+        "6": 84,
+        "7": 28,
+        "with_extra_charged_boundary_prime": 476,
+        "with_nonintegral_puncture": 476,
+        "with_repeated_odd_site": 119,
+        "with_uncharged_site_prime": 357
+      },
+      "cycle_root": 1,
+      "odd_cycle_length": 1,
+      "seeds": [
+        1,
+        27,
+        127,
+        703
+      ]
+    },
+    "13": {
+      "configuration_counts": {
+        "3": 105,
+        "4": 175,
+        "5": 175,
+        "6": 105,
+        "7": 35,
+        "with_extra_charged_boundary_prime": 595,
+        "with_nonintegral_puncture": 595,
+        "with_repeated_odd_site": 209,
+        "with_uncharged_site_prime": 469
+      },
+      "cycle_root": 211,
+      "odd_cycle_length": 5,
+      "seeds": [
+        13,
+        27,
+        115,
+        211,
+        703
+      ]
+    },
+    "5": {
+      "configuration_counts": {
+        "3": 105,
+        "4": 175,
+        "5": 175,
+        "6": 105,
+        "7": 35,
+        "with_extra_charged_boundary_prime": 595,
+        "with_nonintegral_puncture": 595,
+        "with_repeated_odd_site": 232,
+        "with_uncharged_site_prime": 449
+      },
+      "cycle_root": 19,
+      "odd_cycle_length": 3,
+      "seeds": [
+        5,
+        19,
+        27,
+        123,
+        703
+      ]
+    },
+    "61": {
+      "configuration_counts": {
+        "3": 105,
+        "4": 175,
+        "5": 175,
+        "6": 105,
+        "7": 35,
+        "with_extra_charged_boundary_prime": 595,
+        "with_nonintegral_puncture": 595,
+        "with_repeated_odd_site": 119,
+        "with_uncharged_site_prime": 476
+      },
+      "cycle_root": 235,
+      "odd_cycle_length": 41,
+      "seeds": [
+        27,
+        61,
+        67,
+        235,
+        703
+      ]
+    },
+    "7": {
+      "configuration_counts": {
+        "3": 105,
+        "4": 175,
+        "5": 175,
+        "6": 105,
+        "7": 35,
+        "with_extra_charged_boundary_prime": 595,
+        "with_nonintegral_puncture": 595,
+        "with_repeated_odd_site": 345,
+        "with_uncharged_site_prime": 298
+      },
+      "cycle_root": 5,
+      "odd_cycle_length": 2,
+      "seeds": [
+        5,
+        7,
+        27,
+        121,
+        703
+      ]
+    }
+  },
+  "odd_sites_per_seed": 8,
+  "total": {
+    "3": 504,
+    "4": 840,
+    "5": 840,
+    "6": 504,
+    "7": 168,
+    "with_extra_charged_boundary_prime": 2856,
+    "with_nonintegral_puncture": 2856,
+    "with_repeated_odd_site": 1024,
+    "with_uncharged_site_prime": 2049
+  }
+}

@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**432 results, 36 attempts, 41 questions, 81 sources.**
+**433 results, 36 attempts, 41 questions, 84 sources.**
 
 ## Frontier: open questions
 
@@ -201,6 +201,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`mixed-rank-growing-blocks`](areas/convergence/results/mixed-rank-growing-blocks/README.md) | Arbitrarily long growing blocks from two valid comparisons of different ranks, with an ex… | reviewed | reviewed | — |  |
 | [`mixed-shrinking-pair-rules`](areas/convergence/results/mixed-shrinking-pair-rules/README.md) | Three recursive branches O, E1, E2 for the tripling pair P(w) = delta_(3w) - delta_w give… | reviewed | reviewed | — |  |
 | [`more-frequent-decoding-of-surviving-adjacent-orbits`](areas/convergence/results/more-frequent-decoding-of-surviving-adjacent-orbits/README.md) | More frequent single-integer tests of surviving adjacent Collatz orbits | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
+| [`moving-radicals-bound-square-loss-in-short-orbit-windows`](areas/convergence/results/moving-radicals-bound-square-loss-in-short-orbit-windows/README.md) | Moving radicals bound the square loss in short orbit windows | written | written | `alpoge-2026-announced-rational-truncated-vojta`, `granville-2007-squarefree-twists`, `hindry-silverman-weil-height-machine`, `log-resolution-preserving-the-snc-locus`, `siegel-1929-integral-points` |  |
 | [`native-critical-nine-continuation`](areas/convergence/results/native-critical-nine-continuation/README.md) | Native critical-nine continuation at the original rank: complete native and next-A2 decis… | reviewed | reviewed | — |  |
 | [`native-growth-original-rank-exit-obstruction`](areas/convergence/results/native-growth-original-rank-exit-obstruction/README.md) | Guarded native critical-nine growth has exact return counts, and its exit fails the origi… | reviewed | reviewed | — |  |
 | [`native-height-inverse-obstruction`](areas/convergence/results/native-height-inverse-obstruction/README.md) | Adjacent currents: an all-ray inverse barrier at the native height, with a fixed forward… | reviewed | reviewed | — |  |
@@ -594,6 +595,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) | Alpöge's announced explicit subspace theorem statement | cited | 3 |
 | [`alpoge-2026-announced-number-field-abc`](sources/alpoge-2026-announced-number-field-abc.md) | Alpöge's announced abc inequality uniform over number fields of fixed degree | cited | 1 |
 | [`alpoge-2026-announced-rational-abc`](sources/alpoge-2026-announced-rational-abc.md) | Alpöge's announced rational abc inequality with an explicit constant | cited | 1 |
+| [`alpoge-2026-announced-rational-truncated-vojta`](sources/alpoge-2026-announced-rational-truncated-vojta.md) | Alpöge's announced truncated Vojta inequality on rational points | cited | 1 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 19 |
 | [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) | Bennett on positive solutions of binomial Thue equations | cited | 1 |
@@ -619,6 +621,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 4 |
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
+| [`hindry-silverman-weil-height-machine`](sources/hindry-silverman-weil-height-machine.md) | The Weil height machine on projective varieties | cited | 1 |
 | [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 1 |
 | [`knight-2026-high-cycles`](sources/knight-2026-high-cycles.md) | Knight: Collatz high cycles do not exist | cited | 0 |
 | [`krasikov-2003-predecessors`](sources/krasikov-2003-predecessors.md) | Krasikov–Lagarias: predecessor counts at least X^0.84 | cited | 1 |
@@ -632,6 +635,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 44 |
 | [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
+| [`log-resolution-preserving-the-snc-locus`](sources/log-resolution-preserving-the-snc-locus.md) | Log resolution preserving a simple-normal-crossings open set | cited | 1 |
 | [`lopez-stoll-2021-real-parity-series`](sources/lopez-stoll-2021-real-parity-series.md) | López and Stoll on the real and 2-adic parity series | cited | 1 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 1 |
@@ -916,13 +920,13 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 - 2026-12-08: [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
+- 2026-12-08: [`moving-radicals-bound-square-loss-in-short-orbit-windows`](areas/convergence/results/moving-radicals-bound-square-loss-in-short-orbit-windows/README.md) added (result)
 - 2026-12-08: [`nearby-gaussian-records-from-every-source-octave`](areas/convergence/results/nearby-gaussian-records-from-every-source-octave/README.md) added (result)
 - 2026-12-08: [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) added (result)
 - 2026-12-08: [`polynomially-small-basin-gains-during-logarithmic-ascents`](areas/convergence/results/polynomially-small-basin-gains-during-logarithmic-ascents.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
-- 2026-12-08: [`prime-support-near-orbit-peaks`](areas/convergence/results/prime-support-near-orbit-peaks/README.md) added (result)
 
 ## Contributors
 
@@ -930,7 +934,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.3% | 203 | 9 |
+| ChatGPT main lane | 42.2% | 203 | 9 |
 | Codex research team | 14.6% | 81 | 0 |
 | Claude side lane | 10.4% | 34 | 132 |
 | Claude review lane | 6.0% | 0 | 126 |
@@ -941,9 +945,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
-| OpenAI Codex research sessions | 0.9% | 7 | 0 |
-| Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
+| OpenAI Codex research sessions | 1.0% | 8 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
+| Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | OpenAI Codex | 0.6% | 5 | 0 |
