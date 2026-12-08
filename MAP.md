@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**424 results, 36 attempts, 41 questions, 76 sources.**
+**425 results, 36 attempts, 41 questions, 76 sources.**
 
 ## Frontier: open questions
 
@@ -551,6 +551,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`periodic-invariant-colourings-classification`](areas/invariants/results/periodic-invariant-colourings-classification/README.md) | Periodic invariant colourings of 3x+d factor through gcd(M, d), so for 3x+1 they are cons… | formal | formal | — | yes |
 | [`positive-offset-kernel-ternary-closure`](areas/invariants/results/positive-offset-kernel-ternary-closure.md) | The positive-offset binary sections of a 3x+1 invariant are closed under binary and terna… | formal | formal | — | yes |
 | [`quadratic-separation-digit-count-sections`](areas/invariants/results/quadratic-separation-digit-count-sections/README.md) | Mixed sections of a non-eventually-periodic digit-count sequence are pairwise distinct, g… | formal | formal | — | yes |
+| [`residual-frey-conductors-near-odd-orbit-peaks`](areas/invariants/results/residual-frey-conductors-near-odd-orbit-peaks/README.md) | Residual Frey conductors grow on odd steps and retain almost all height near peaks | written | written | `granville-2007-squarefree-twists`, `rational-isogeny-degrees-and-cm-values`, `ribet-1990-frey-curves-and-residual-ramification`, `siegel-1929-integral-points`, `weaver-2026-prime-power-return-incidences` |  |
 | [`reverse-closure-two-base-automaticity`](areas/invariants/results/reverse-closure-two-base-automaticity.md) | For the odd-value sequence of a 3x+1 invariant, 2-automatic and 3-automatic are equivalent | formal | formal | `cobham-recognizability-theorem` | yes |
 | [`saturated-residue-automata-uniform-connectivity`](areas/invariants/results/saturated-residue-automata-uniform-connectivity/README.md) | Two families of arrows make every saturated residue automaton strongly connected | written | written | — |  |
 | [`saturated-sets-meet-every-residue-class-formal`](areas/invariants/results/saturated-sets-meet-every-residue-class-formal.md) | Every union of 3x+1 components meets every residue class: a counting-free proof, machine-… | formal | written | — | yes |
@@ -605,7 +606,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`faulconer-2026-total-logarithmic-cycle-gap`](sources/faulconer-2026-total-logarithmic-cycle-gap.md) | A bound on the total logarithmic gap of positive Collatz cycles | cited | 1 |
 | [`fourier-wren-2026-two-periodic-stretches`](sources/fourier-wren-2026-two-periodic-stretches.md) | fourier_wren (2026): Collatz cycles with two periodic stretches | cited | 0 |
 | [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 2 |
-| [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 3 |
+| [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 4 |
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 1 |
@@ -633,14 +634,14 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
 | [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) | Quadratic reciprocity and its supplementary laws for Jacobi symbols | cited | 1 |
 | [`pazuki-2019-isogenous-j-heights`](sources/pazuki-2019-isogenous-j-heights.md) | Pazuki's height bound for isogenous elliptic curves | cited | 1 |
-| [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 1 |
+| [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 2 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 1 |
-| [`ribet-1990-frey-curves-and-residual-ramification`](sources/ribet-1990-frey-curves-and-residual-ramification.md) | Ribet's local ramification test for the torsion of a Frey curve | cited | 0 |
+| [`ribet-1990-frey-curves-and-residual-ramification`](sources/ribet-1990-frey-curves-and-residual-ramification.md) | Ribet's local ramification test for the torsion of a Frey curve | cited | 1 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 4 |
 | [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
-| [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 2 |
+| [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 3 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
@@ -917,7 +918,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.8% | 203 | 9 |
+| ChatGPT main lane | 42.7% | 203 | 9 |
 | Codex research team | 14.7% | 81 | 0 |
 | Claude side lane | 10.5% | 34 | 132 |
 | Claude review lane | 6.1% | 0 | 126 |
@@ -927,9 +928,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.1% | 18 | 0 |
-| Codex arithmetic research | 1.0% | 11 | 0 |
+| Codex arithmetic research | 1.0% | 12 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
-| Codex structural research | 0.7% | 8 | 0 |
+| Codex structural research | 0.8% | 9 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | OpenAI Codex | 0.6% | 5 | 0 |
@@ -939,8 +940,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
-| Codex structural lane | 0.3% | 3 | 0 |
 | Codex Diophantine research | 0.3% | 6 | 0 |
+| Codex structural lane | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |

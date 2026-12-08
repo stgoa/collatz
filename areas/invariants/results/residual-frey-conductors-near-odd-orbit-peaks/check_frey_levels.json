@@ -1,0 +1,122 @@
+{
+  "controls": [
+    {
+      "d": 1,
+      "cycle_minimum": 1,
+      "odd_period": 1,
+      "tail_start": 25,
+      "tail_edges": 7,
+      "landing": 1
+    },
+    {
+      "d": 5,
+      "cycle_minimum": 19,
+      "odd_period": 3,
+      "tail_start": 27,
+      "tail_edges": 10,
+      "landing": 19
+    },
+    {
+      "d": 7,
+      "cycle_minimum": 5,
+      "odd_period": 2,
+      "tail_start": 9,
+      "tail_edges": 9,
+      "landing": 5
+    },
+    {
+      "d": 13,
+      "cycle_minimum": 211,
+      "odd_period": 5,
+      "tail_start": 435,
+      "tail_edges": 10,
+      "landing": 211
+    },
+    {
+      "d": 61,
+      "cycle_minimum": 235,
+      "odd_period": 41,
+      "tail_start": 963,
+      "tail_edges": 10,
+      "landing": 14747
+    }
+  ],
+  "residual_primes": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "cycle_and_tail_edges": 98,
+  "valuation_divisible_by_three": [
+    {
+      "d": 1,
+      "x": 83,
+      "y": 125,
+      "c4": 996016,
+      "delta": 62001000000,
+      "retained": {
+        "3": [
+          83
+        ],
+        "5": [
+          83
+        ],
+        "7": [
+          5,
+          83
+        ],
+        "11": [
+          5,
+          83
+        ]
+      }
+    },
+    {
+      "d": 1,
+      "x": 125,
+      "y": 47,
+      "c4": 2256016,
+      "delta": 318096000000,
+      "retained": {
+        "3": [
+          47
+        ],
+        "5": [
+          47
+        ],
+        "7": [
+          5,
+          47
+        ],
+        "11": [
+          5,
+          47
+        ]
+      }
+    }
+  ],
+  "adaptive_residual_prime": {
+    "d": 1,
+    "x": 7,
+    "y": 11,
+    "c4": 7408,
+    "delta": 3415104,
+    "retained": {
+      "3": [
+        7,
+        11
+      ],
+      "5": [
+        7,
+        11
+      ],
+      "7": [
+        11
+      ],
+      "11": [
+        7
+      ]
+    }
+  }
+}
