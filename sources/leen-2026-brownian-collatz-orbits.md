@@ -34,3 +34,5 @@ Leen's main TeX, in the input *Sparsity of orbit sets*, records a bound `C_θ h^
 ## History
 
 2026-12-08. The fate–clock and arithmetic-progression theorems give joint convergence on the odd inputs of the first shortcut clock at the attained minimum and the minimum label itself. The standardized clock has a standard normal limit independent of the discrete label. With natural logarithms and $\lambda=\log(4/3)$ the centering coefficient is $2/\lambda$ and the variance coefficient is $2(\log 3)^2/\lambda^3$. [Author’s main text, constants and main theorems](https://zenodo.org/api/records/23252395/files/collatz-brownian-motion.tex/content)
+
+On 2026-12-08 we checked the theorem titled *Invariant sets* in the main manuscript. Every set whose membership is preserved by each ordinary step above a fixed threshold has a natural density. On the part of the set that enters the threshold, the centered and normalized first shortcut entrance time has the stated normal limit, multiplied by the density of that part. Both the set and threshold are fixed for the limit. [Main manuscript](https://zenodo.org/api/records/23252395/files/collatz-brownian-motion.tex/content)
