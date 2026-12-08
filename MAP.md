@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**406 results, 35 attempts, 41 questions, 63 sources.**
+**407 results, 35 attempts, 41 questions, 64 sources.**
 
 ## Frontier: open questions
 
@@ -217,6 +217,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) | Repeated parity blocks force nearly full starting height | written | written | `alpoge-2026-announced-effective-subspace`, `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`predecessor-density-conditional-reconstruction`](areas/convergence/results/predecessor-density-conditional-reconstruction/README.md) | Conditional on Tao's mixing theorem, every target not divisible by 3 has predecessors of… | reviewed | reviewed | `tao-2019-almost-all` |  |
 | [`prefix-rule-cylinder-rate-barrier`](areas/convergence/results/prefix-rule-cylinder-rate-barrier/README.md) | The D, M and H valuation-prefix recognizers leave undecided binary cylinders at the exact… | reviewed | reviewed | — |  |
+| [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) | Convergent starts with a prescribed undirected distance to every smaller odd start inside… | written | written | — |  |
 | [`prescribed-scale-adjacent-representative`](areas/convergence/results/prescribed-scale-adjacent-representative.md) | Bisection finds a smaller adjacent representative at a prescribed shell loss | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`prescribed-ternary-child-unbounded-clocks`](areas/convergence/results/prescribed-ternary-child-unbounded-clocks/README.md) | The prescribed ternary child of the coupled cell cannot be reached at uniformly bounded c… | reviewed | reviewed | — |  |
 | [`progress-measures-control-3x-61`](areas/convergence/results/progress-measures-control-3x-61.md) | On 3x+61 the annular progress measures behave like those of 3x+1, yet a positive componen… | reviewed | reviewed | — |  |
@@ -623,6 +624,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 1 |
 | [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 12 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
+| [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 1 |
 | [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 1 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 9 |
@@ -859,6 +861,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
+- 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
 - 2026-12-08: [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
@@ -877,7 +880,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
 - 2026-12-08: [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
-- 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
 
 ## Contributors
 
@@ -924,6 +926,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
+| Codex main lane | 0.1% | 1 | 0 |
+| Codex structural lane | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 
