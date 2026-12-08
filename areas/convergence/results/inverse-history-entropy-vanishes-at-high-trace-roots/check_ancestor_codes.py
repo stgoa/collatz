@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from fractions import Fraction
 from functools import cache
 from pathlib import Path
 
@@ -116,13 +117,45 @@ def cycle_control(parameter: int, root: int, expected_period: int) -> dict:
     return {"d": parameter, "root": root, "odd_period": expected_period, "rows": rows}
 
 
+def small_period_bounds() -> dict:
+    cutoff = 1024
+    verified_floor = 1 << 71
+    best_bound = Fraction(0)
+    best_period = 0
+    best_exponent = 0
+    for period in range(1, cutoff):
+        odd_power = 3 ** period
+        exponent = odd_power.bit_length()
+        upper_power = 1 << exponent
+        require(upper_power // 2 < odd_power < upper_power,
+                "incorrect upper power of two")
+        bound = Fraction(period * upper_power, 3 * (upper_power - odd_power))
+        require(bound < verified_floor, "small-period bound exceeded the verified floor")
+        if bound > best_bound:
+            best_bound = bound
+            best_period = period
+            best_exponent = exponent
+    require(2 ** cutoff * (2 * cutoff) ** 15 < 3 ** cutoff,
+            "large-period base inequality failed")
+    best_floor = best_bound.numerator // best_bound.denominator
+    require((best_period, best_exponent, best_floor) == (971, 1539, 330911),
+            "maximum differs from the stated small-period bound")
+    return {"first_odd_period": 1, "last_odd_period": cutoff - 1,
+            "verified_floor": verified_floor, "maximizing_odd_period": best_period,
+            "upper_power_of_two_exponent": best_exponent,
+            "largest_floored_minimum_bound": best_floor,
+            "large_period_base_checked": cutoff}
+
+
 def main() -> None:
     controls = ((1, 1, 1), (5, 19, 3), (7, 5, 2), (13, 211, 5), (61, 235, 41))
     receipt = {"first_landings": finite_landings(),
-               "cycle_controls": [cycle_control(*record) for record in controls]}
+               "cycle_controls": [cycle_control(*record) for record in controls],
+               "full_depth_cycle_bounds": small_period_bounds()}
     output = Path(__file__).with_suffix(".json")
     output.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n")
-    print(f"Checked {receipt['first_landings']['tested']} first landings and {len(controls)} cycles.")
+    print(f"Checked {receipt['first_landings']['tested']} first landings, {len(controls)} cycles "
+          f"and all odd periods from 1 through {receipt['full_depth_cycle_bounds']['last_odd_period']}.")
 
 
 if __name__ == "__main__":

@@ -9,9 +9,10 @@ claim: >
   uniformly for j at most log base 3/2 of y plus a fixed constant. This holds
   also for the natural arrival law at nonperiodic roots. A three-percent
   split at a shorter depth on forward-nondescending roots would suffice
-  for convergence.
+  for convergence. The same upper bound on each word probability at the
+  ceiling of log base 3/2 of the root would also suffice.
 depends_on: [periodic-sites-have-a-uniform-normalized-trace-gap, primewise-integrality-without-an-integer-cycle]
-assumes: [weaver-2026-first-landing-power-bounds, weaver-2026-uniform-first-landing-floor, valbuena-2026-positive-stationary-envelope, barina-2025-convergence-2-71, faulconer-2026-total-logarithmic-cycle-gap]
+assumes: [weaver-2026-first-landing-power-bounds, weaver-2026-uniform-first-landing-floor, valbuena-2026-positive-stationary-envelope, barina-2025-convergence-2-71, faulconer-2026-total-logarithmic-cycle-gap, rhin-1987-irrationality-measure]
 authors:
   - Codex arithmetic lane (OpenAI; directed by Santiago Armstrong)
   - Codex structural and Diophantine research lanes (OpenAI; directed by Santiago Armstrong)
@@ -105,6 +106,23 @@ Indeed, a nonrepeating positive odd orbit tends to infinity. Its successive tail
 
 The same ceiling at every odd unit above the verified floor is sufficient as well. If the unrestricted test instead uses any fixed word length, arbitrarily large convergent roots violate that fixed-depth test. The [prescribed-history construction](../any-prescribed-inverse-history-can-have-probability-near-one/README.md) with target 1 produces examples reaching 1 within $O(\log y)$ shortcut steps, so every sufficiently large such example drops out under the forward test.
 
+## A three-percent test at the full logarithmic depth
+
+Suppose that for **every positive odd integer $y>2^{71}$ coprime to three**, each canonical inverse word of length $J(y)=\lceil\log_{3/2}y\rceil$ has probability at most $0.97$. Then every positive integer reaches 1. This ceiling is open. It uses only the root and its inverse law, with no test on future iterates.
+
+An escaping odd orbit consists of ternary units after its first step. Its normalized trace tends to a positive limit, so the theorem with $C_0=1$ gives word probabilities tending to one along that orbit. For a nontrivial primitive cycle, write $m$ for its least odd member, $q$ for its odd period and $D$ for its division sum. We show $J(m)\le q$. The cycle product gives $D\le 2q$ and
+$$
+ (2q)^{-13.3}\le D\log 2-q\log 3
+   =\sum_{x\in C}\log(1+1/(3x))< q/(3m),
+$$
+where the first inequality is [Rhin's two-logarithm bound](../../../../sources/rhin-1987-irrationality-measure.md) with height $D$. Thus $m<(2q)^{15}$. For $q\ge1024$ we have $(2q)^{15}<(3/2)^q$. At $q=1024$ the left side is $2^{165}$ and the right side exceeds $2^{512}$. The logarithm of their ratio in the order right over left has derivative $\log(3/2)-15/q>0$ thereafter.
+
+For $1\le q<1024$, let $A_q$ be the smallest power of two above $3^q$. Since $2^D\ge A_q$, the logarithmic gap is at least $\log(A_q/3^q)\ge(A_q-3^q)/A_q$. Hence $m<qA_q/[3(A_q-3^q)]$. The [exact integer check](check_ancestor_codes.py) gives a largest floored bound of $330{,}911$, at $q=971$. All these candidate minima are inside [Bařina's verified range](../../../../sources/barina-2025-convergence-2-71.md).
+
+Consequently any additional cycle has $m>2^{71}$ and $J(m)\le q$. Its prescribed backward prefix contains the full-lap event, so its probability is at least $\lambda_C>1-0.023835>0.97$ by [Faulconer's aggregate bound](../../../../sources/faulconer-2026-total-logarithmic-cycle-gap.md). This contradicts the proposed ceiling. The implication also holds if the full-depth ceiling is required only on the forward-nondescending roots in the preceding section. In the escaping case use arbitrarily large successive tail minima, and in the periodic case use the cycle minimum.
+
+For any fixed nonempty inverse block $w$ of length $r$ and division sum $D_w$, write $I_w(y)=(2^{D_w}y-b)/3^r$ and $F(y)=(2^{D_w}-3^r)y-b$. Since $F(I_w(y))=2^{D_w}F(y)/3^r$, an integral path repeating this block $t$ times requires $3^{rt}\mid F(y)$. For $t=\lfloor J(y)/r\rfloor$ the divisor grows faster than $y$, while $|F(y)|=O_w(y)$. Thus at large $y$ only the block's single fixed point could qualify. In particular, fixed repeating blocks cannot produce an unbounded family of violations. The [convergent climbs with power-small density gains](../polynomially-small-basin-gains-during-logarithmic-ascents.md) have a highly probable exponent-one history at a smaller multiple of their logarithmic height.
+
 ## Scope and finite checks
 
 Weaver's Theorem 9 gives positive upper frequencies for each finite word along the infinite canonical chain at every fixed root. Section 6 of the first-landing paper bounds one-step entropy using the least ancestor. Here the growing depth requires counting all possible intermediate first entrances before the remote endpoint reaches the root. The limit supplies an absolute depth coefficient and allows the onset to depend on the trace threshold and desired error. [Fixed-root word theorem](../../../../sources/weaver-2026-uniform-first-landing-floor.md) · [One-step coding theorem](../../../../sources/weaver-2026-first-landing-power-bounds.md)
@@ -114,5 +132,4 @@ The [finite checker](check_ancestor_codes.py) replays 31,581 first-landing inclu
 ## History
 
 - 2026-12-08. Written for the unabsorbed positive odd map and its canonical inverse law.
-
-2026-12-08. The full growth depth $J(y)=\lceil\log_{3/2} y\rceil$ is also within the entropy theorem. Along any escaping orbit the largest inverse word probability tends to one at this depth. The proposed ceiling at every odd unit exceeding the verified floor would therefore exclude escape.
+- 2026-12-08. Added the unscreened sufficient criterion at $\lceil\log_{3/2}y\rceil$ and the exact small-period check.
