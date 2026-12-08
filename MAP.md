@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**418 results, 36 attempts, 41 questions, 73 sources.**
+**419 results, 36 attempts, 41 questions, 73 sources.**
 
 ## Frontier: open questions
 
@@ -222,6 +222,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`polynomially-small-basin-gains-during-logarithmic-ascents`](areas/convergence/results/polynomially-small-basin-gains-during-logarithmic-ascents.md) | Polynomially small basin gains during logarithmically long odd ascents | written | written | `weaver-2026-first-landing-power-bounds`, `weaver-2026-small-gains-at-first-doublings`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) | Repeated parity blocks force nearly full starting height | written | written | `alpoge-2026-announced-effective-subspace`, `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) | Every predecessor cone reproduces the stationary trace along every local orbit | written | written | `valbuena-2026-positive-stationary-envelope` |  |
 | [`predecessor-density-conditional-reconstruction`](areas/convergence/results/predecessor-density-conditional-reconstruction/README.md) | Conditional on Tao's mixing theorem, every target not divisible by 3 has predecessors of… | reviewed | reviewed | `tao-2019-almost-all` |  |
@@ -642,12 +643,12 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`valbuena-2026-positive-stationary-envelope`](sources/valbuena-2026-positive-stationary-envelope.md) | Valbuena's arithmetic trace of the Syracuse stationary measure | cited | 4 |
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 1 |
-| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 14 |
+| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 15 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
-| [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 0 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 3 |
+| [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 1 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 4 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 9 |
 
 ## Legacy IDs
@@ -889,6 +890,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) added (result)
+- 2026-12-08: [`polynomially-small-basin-gains-during-logarithmic-ascents`](areas/convergence/results/polynomially-small-basin-gains-during-logarithmic-ascents.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
@@ -900,7 +902,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`squarefree-edge-record-identifies-every-odd-start`](areas/convergence/results/squarefree-edge-record-identifies-every-odd-start/README.md) added (result)
 - 2026-12-08: [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
-- 2026-12-08: [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) added (result)
 
 ## Contributors
 
@@ -920,9 +921,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex root research lane | 1.1% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 11 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
+| Codex structural research | 0.7% | 8 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
-| Codex structural research | 0.6% | 7 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
 | Codex arithmetic lane | 0.5% | 5 | 0 |
