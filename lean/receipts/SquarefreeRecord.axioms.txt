@@ -1,0 +1,2 @@
+source sha256: 26f67b8685618e1946dac73794874c277b680747f32d1648b5e9a81f81437ac5
+'LeanLane.SquarefreeRecord.no_opposite_along' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+source sha256: a443f57162ce267a43af77a99141e9a9fe2ce0200b814368ddff588dbb913d03
+'LeanLane.SquarefreeOrbit.equal_start_of_equal_records' depends on axioms: [propext, Classical.choice, Quot.sound]
