@@ -1,0 +1,108 @@
+{
+  "scope": "Exact finite native arithmetic, word counts, and original stopped paths.",
+  "affine_and_rotations": {
+    "maximum_length": 10,
+    "words": 2046,
+    "ordinary_spikes": 1023,
+    "words_with_positive_final_gain": 411,
+    "words_with_all_prefix_gains_positive": 153
+  },
+  "landing_intervals": [
+    {
+      "R": 4096,
+      "t": 5,
+      "a": 4,
+      "complete_periods": 10,
+      "positive_words": 3,
+      "least_unit_landings_per_positive_word": 21
+    },
+    {
+      "R": 5003,
+      "t": 7,
+      "a": 5,
+      "complete_periods": 3,
+      "positive_words": 7,
+      "least_unit_landings_per_positive_word": 6
+    },
+    {
+      "R": 8193,
+      "t": 8,
+      "a": 6,
+      "complete_periods": 2,
+      "positive_words": 12,
+      "least_unit_landings_per_positive_word": 5
+    }
+  ],
+  "first_entry_guards": [
+    {
+      "R": 35,
+      "m": 31,
+      "Y": 100,
+      "parent_witnesses": [
+        {
+          "e": 6,
+          "parent": 661,
+          "source": 14101,
+          "ordinary_clock_at_first_entry": 14,
+          "post_entry_sites_through_first_high": [
+            31,
+            94,
+            47,
+            142
+          ]
+        },
+        {
+          "e": 12,
+          "parent": 42325,
+          "source": 225733,
+          "ordinary_clock_at_first_entry": 18,
+          "post_entry_sites_through_first_high": [
+            31,
+            94,
+            47,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "R": 50,
+      "m": 47,
+      "Y": 400,
+      "parent_witnesses": [
+        {
+          "e": 7,
+          "parent": 2005,
+          "source": 10693,
+          "ordinary_clock_at_first_entry": 13,
+          "post_entry_sites_through_first_high": [
+            47,
+            142,
+            71,
+            214,
+            107,
+            322,
+            161,
+            484
+          ]
+        },
+        {
+          "e": 13,
+          "parent": 128341,
+          "source": 10951765,
+          "ordinary_clock_at_first_entry": 23,
+          "post_entry_sites_through_first_high": [
+            47,
+            142,
+            71,
+            214,
+            107,
+            322,
+            161,
+            484
+          ]
+        }
+      ]
+    }
+  ]
+}
