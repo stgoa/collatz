@@ -1,0 +1,536 @@
+{
+  "ordinary_maps": [
+    1,
+    5,
+    7,
+    13,
+    61
+  ],
+  "universal_screens": {
+    "checked": 450,
+    "safe": 256,
+    "unsafe": 194
+  },
+  "screen_witness_at_inclusive_budget": [
+    3,
+    10,
+    5,
+    16,
+    8,
+    4
+  ],
+  "plus_seven_repeat_and_raw_return": [
+    20,
+    10,
+    5,
+    22,
+    11,
+    40,
+    20,
+    10,
+    5
+  ],
+  "fully_matched_native_reciprocal_window": {
+    "d": 1,
+    "source_inclusive": [
+      393216,
+      398314
+    ],
+    "sources": 5099,
+    "Y": 9,
+    "R": 3,
+    "K": 5,
+    "F": 25,
+    "largest_passing_dyadic_cutoff": 2,
+    "screen_budget": 50,
+    "event_columns": [
+      "pre_low_high",
+      "returning_high",
+      "return_after_prior_low",
+      "return_past_original_stop"
+    ],
+    "rows": [
+      {
+        "W": 1,
+        "screen_passes": true,
+        "counts": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "mass_floor_ppm": [
+          197,
+          197,
+          0,
+          0
+        ]
+      },
+      {
+        "W": 2,
+        "screen_passes": true,
+        "counts": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "mass_floor_ppm": [
+          197,
+          197,
+          0,
+          0
+        ]
+      }
+    ],
+    "U": 3,
+    "J": 25
+  },
+  "native_positive_example": {
+    "source": 393216,
+    "first_R_clock": 17,
+    "raw_suffix": [
+      3,
+      10,
+      5,
+      16,
+      8,
+      4,
+      2,
+      1
+    ]
+  },
+  "separate_finite_control_octave": [
+    {
+      "d": 1,
+      "source_inclusive": [
+        256,
+        511
+      ],
+      "sources": 256,
+      "Y": 32,
+      "R": 16,
+      "K": 12,
+      "F": 16,
+      "largest_passing_dyadic_cutoff": 4,
+      "screen_budget": 28,
+      "event_columns": [
+        "pre_low_high",
+        "returning_high",
+        "return_after_prior_low",
+        "return_past_original_stop"
+      ],
+      "rows": [
+        {
+          "W": 1,
+          "screen_passes": true,
+          "counts": [
+            115,
+            115,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            449852,
+            449852,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 2,
+          "screen_passes": true,
+          "counts": [
+            115,
+            115,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            449852,
+            449852,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 4,
+          "screen_passes": true,
+          "counts": [
+            115,
+            115,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            449852,
+            449852,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 8,
+          "screen_passes": false,
+          "counts": [
+            78,
+            115,
+            37,
+            0
+          ],
+          "mass_floor_ppm": [
+            302434,
+            449852,
+            147417,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "source_inclusive": [
+        256,
+        511
+      ],
+      "sources": 256,
+      "Y": 32,
+      "R": 16,
+      "K": 12,
+      "F": 16,
+      "largest_passing_dyadic_cutoff": 8,
+      "screen_budget": 28,
+      "event_columns": [
+        "pre_low_high",
+        "returning_high",
+        "return_after_prior_low",
+        "return_past_original_stop"
+      ],
+      "rows": [
+        {
+          "W": 1,
+          "screen_passes": true,
+          "counts": [
+            119,
+            1,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            469108,
+            5002,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 2,
+          "screen_passes": true,
+          "counts": [
+            119,
+            1,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            469108,
+            5002,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 4,
+          "screen_passes": true,
+          "counts": [
+            118,
+            1,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            465356,
+            5002,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 8,
+          "screen_passes": true,
+          "counts": [
+            57,
+            2,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            225812,
+            8003,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": 7,
+      "source_inclusive": [
+        256,
+        511
+      ],
+      "sources": 256,
+      "Y": 32,
+      "R": 16,
+      "K": 12,
+      "F": 16,
+      "largest_passing_dyadic_cutoff": 4,
+      "screen_budget": 28,
+      "event_columns": [
+        "pre_low_high",
+        "returning_high",
+        "return_after_prior_low",
+        "return_past_original_stop"
+      ],
+      "rows": [
+        {
+          "W": 1,
+          "screen_passes": true,
+          "counts": [
+            58,
+            16,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            228679,
+            62202,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 2,
+          "screen_passes": true,
+          "counts": [
+            58,
+            16,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            228679,
+            62202,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 4,
+          "screen_passes": true,
+          "counts": [
+            58,
+            16,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            228679,
+            62202,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 8,
+          "screen_passes": false,
+          "counts": [
+            54,
+            58,
+            4,
+            4
+          ],
+          "mass_floor_ppm": [
+            212068,
+            228679,
+            16610,
+            16610
+          ]
+        }
+      ]
+    },
+    {
+      "d": 13,
+      "source_inclusive": [
+        256,
+        511
+      ],
+      "sources": 256,
+      "Y": 32,
+      "R": 16,
+      "K": 12,
+      "F": 16,
+      "largest_passing_dyadic_cutoff": 2,
+      "screen_budget": 28,
+      "event_columns": [
+        "pre_low_high",
+        "returning_high",
+        "return_after_prior_low",
+        "return_past_original_stop"
+      ],
+      "rows": [
+        {
+          "W": 1,
+          "screen_passes": true,
+          "counts": [
+            123,
+            105,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            483805,
+            413267,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 2,
+          "screen_passes": true,
+          "counts": [
+            123,
+            105,
+            0,
+            0
+          ],
+          "mass_floor_ppm": [
+            483805,
+            413267,
+            0,
+            0
+          ]
+        },
+        {
+          "W": 4,
+          "screen_passes": false,
+          "counts": [
+            122,
+            105,
+            1,
+            0
+          ],
+          "mass_floor_ppm": [
+            480053,
+            413267,
+            3751,
+            0
+          ]
+        },
+        {
+          "W": 8,
+          "screen_passes": false,
+          "counts": [
+            74,
+            105,
+            50,
+            0
+          ],
+          "mass_floor_ppm": [
+            290598,
+            413267,
+            198208,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": 61,
+      "source_inclusive": [
+        256,
+        511
+      ],
+      "sources": 256,
+      "Y": 32,
+      "R": 16,
+      "K": 12,
+      "F": 16,
+      "largest_passing_dyadic_cutoff": null,
+      "screen_budget": 28,
+      "event_columns": [
+        "pre_low_high",
+        "returning_high",
+        "return_after_prior_low",
+        "return_past_original_stop"
+      ],
+      "rows": [
+        {
+          "W": 1,
+          "screen_passes": false,
+          "counts": [
+            159,
+            91,
+            0,
+            22
+          ],
+          "mass_floor_ppm": [
+            618213,
+            356859,
+            0,
+            88598
+          ]
+        },
+        {
+          "W": 2,
+          "screen_passes": false,
+          "counts": [
+            159,
+            91,
+            0,
+            20
+          ],
+          "mass_floor_ppm": [
+            618213,
+            356859,
+            0,
+            81319
+          ]
+        },
+        {
+          "W": 4,
+          "screen_passes": false,
+          "counts": [
+            158,
+            91,
+            0,
+            20
+          ],
+          "mass_floor_ppm": [
+            614461,
+            356859,
+            0,
+            81319
+          ]
+        },
+        {
+          "W": 8,
+          "screen_passes": false,
+          "counts": [
+            63,
+            119,
+            91,
+            19
+          ],
+          "mass_floor_ppm": [
+            240871,
+            464200,
+            356859,
+            75983
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Every source, including misses, has weight 1/n in its stated interval. The ppm entries are exact floors. The control octave tests the same stopping and normalization rules at separately chosen cutoffs. No analytic rate is tested."
+}
