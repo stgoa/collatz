@@ -1,0 +1,104 @@
+{
+  "admissible_count_words_through_length_9": 14409,
+  "complete_scans": [
+    {
+      "d": 1,
+      "distinct_pairs_equal_first_two_labels": 0,
+      "distinct_pairs_equal_one_label": 0,
+      "distinct_sources_with_unequal_middle_and_two_cheap_matches": 0
+    },
+    {
+      "d": 5,
+      "distinct_pairs_equal_first_two_labels": 0,
+      "distinct_pairs_equal_one_label": 1,
+      "distinct_sources_with_unequal_middle_and_two_cheap_matches": 0
+    },
+    {
+      "d": 7,
+      "distinct_pairs_equal_first_two_labels": 1,
+      "distinct_pairs_equal_one_label": 3,
+      "distinct_sources_with_unequal_middle_and_two_cheap_matches": 0
+    },
+    {
+      "d": 13,
+      "distinct_pairs_equal_first_two_labels": 1,
+      "distinct_pairs_equal_one_label": 1,
+      "distinct_sources_with_unequal_middle_and_two_cheap_matches": 0
+    },
+    {
+      "d": 61,
+      "distinct_pairs_equal_first_two_labels": 0,
+      "distinct_pairs_equal_one_label": 0,
+      "distinct_sources_with_unequal_middle_and_two_cheap_matches": 0
+    }
+  ],
+  "largest_odd_source_in_each_complete_scan": 8191,
+  "local_arithmetic": {
+    "admissible_class_at_first_clock": [
+      5,
+      7
+    ],
+    "first_arm_modulo_8": 3,
+    "terminal_bracket_modulo_16": 15
+  },
+  "one_edge_collision_separated_by_second_edge": [
+    [
+      {
+        "exponent": 2,
+        "label": 429200874179841645805,
+        "next": 17941590109,
+        "source": 23922120145
+      },
+      {
+        "exponent": 3,
+        "label": 120712745867005185719,
+        "next": 6728096291,
+        "source": 17941590109
+      }
+    ],
+    [
+      {
+        "exponent": 1,
+        "label": 429200874179841645805,
+        "next": 634331001563,
+        "source": 422887334375
+      },
+      {
+        "exponent": 1,
+        "label": 603563729316195228165235,
+        "next": 951496502345,
+        "source": 634331001563
+      }
+    ]
+  ],
+  "two_phases_of_3x_plus_7_cycle": [
+    [
+      {
+        "exponent": 1,
+        "label": 55,
+        "next": 11,
+        "source": 5
+      },
+      {
+        "exponent": 3,
+        "label": 55,
+        "next": 5,
+        "source": 11
+      }
+    ],
+    [
+      {
+        "exponent": 3,
+        "label": 55,
+        "next": 5,
+        "source": 11
+      },
+      {
+        "exponent": 1,
+        "label": 55,
+        "next": 11,
+        "source": 5
+      }
+    ]
+  ]
+}
