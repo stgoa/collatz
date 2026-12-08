@@ -1,0 +1,225 @@
+{
+  "largest_odd_start": 16383,
+  "starts_per_map": 8192,
+  "unordered_distinct_pairs_per_map": 33550336,
+  "maps": [
+    {
+      "d": 1,
+      "one_edge_matches": 14,
+      "two_edge_matches": 0,
+      "two_matches_with_no_equal_clock": 0,
+      "examples": []
+    },
+    {
+      "d": 5,
+      "one_edge_matches": 44,
+      "two_edge_matches": 6,
+      "two_matches_with_no_equal_clock": 3,
+      "examples": [
+        {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            5,
+            5,
+            5
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        },
+        {
+          "left": [
+            5,
+            5,
+            5
+          ],
+          "right": [
+            9,
+            1,
+            1
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        },
+        {
+          "left": [
+            5,
+            5,
+            5
+          ],
+          "right": [
+            169,
+            1,
+            1
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "d": 7,
+      "one_edge_matches": 49,
+      "two_edge_matches": 2,
+      "two_matches_with_no_equal_clock": 1,
+      "examples": [
+        {
+          "left": [
+            5,
+            11,
+            5
+          ],
+          "right": [
+            11,
+            5,
+            11
+          ],
+          "edges": [
+            55,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "d": 13,
+      "one_edge_matches": 45,
+      "two_edge_matches": 4,
+      "two_matches_with_no_equal_clock": 2,
+      "examples": [
+        {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            13,
+            13,
+            13
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        },
+        {
+          "left": [
+            13,
+            13,
+            13
+          ],
+          "right": [
+            81,
+            1,
+            1
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "d": 61,
+      "one_edge_matches": 50,
+      "two_edge_matches": 4,
+      "two_matches_with_no_equal_clock": 1,
+      "examples": [
+        {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            61,
+            61,
+            61
+          ],
+          "edges": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "scaled_parallel_blocks": [
+    {
+      "d": 1,
+      "starts": [
+        962072674297,
+        687194767355
+      ],
+      "endpoints": [
+        3954013510727,
+        2824295364805
+      ],
+      "odd_steps": 24,
+      "certified_ratio_visits": 13
+    },
+    {
+      "d": 5,
+      "starts": [
+        4810363371485,
+        3435973836775
+      ],
+      "endpoints": [
+        19770067553635,
+        14121476824025
+      ],
+      "odd_steps": 24,
+      "certified_ratio_visits": 13
+    },
+    {
+      "d": 7,
+      "starts": [
+        6734508720079,
+        4810363371485
+      ],
+      "endpoints": [
+        27678094575089,
+        19770067553635
+      ],
+      "odd_steps": 24,
+      "certified_ratio_visits": 13
+    },
+    {
+      "d": 13,
+      "starts": [
+        12506944765861,
+        8933531975615
+      ],
+      "endpoints": [
+        51402175639451,
+        36715839742465
+      ],
+      "odd_steps": 24,
+      "certified_ratio_visits": 13
+    },
+    {
+      "d": 61,
+      "starts": [
+        58686433132117,
+        41918880808655
+      ],
+      "endpoints": [
+        241194824154347,
+        172282017253105
+      ],
+      "odd_steps": 24,
+      "certified_ratio_visits": 13
+    }
+  ]
+}
