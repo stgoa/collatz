@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**438 results, 36 attempts, 41 questions, 86 sources.**
+**439 results, 36 attempts, 41 questions, 86 sources.**
 
 ## Frontier: open questions
 
@@ -419,6 +419,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`narrow-cycle-spectrum-law`](areas/cycles/results/narrow-cycle-spectrum-law.md) | Narrow-cycle spectrum of 3x+d: one cycle per coprime (A, m) with 0 < 2^A − 3^m dividing d | reviewed | reviewed | — |  |
 | [`narrow-cycles-are-mechanical`](areas/cycles/results/narrow-cycles-are-mechanical/README.md) | A cycle with H < 2L is exactly a mechanical word, so every nontrivial 3x+1 cycle has H >… | formal | formal | — | yes |
 | [`near-circuit-rotation-forced-relation`](areas/cycles/results/near-circuit-rotation-forced-relation/README.md) | Heuristic: a near-circuit with a rotation of four or five mismatches is forced into a sma… | proposed | proposed | `musson-collatz-gap-all` |  |
+| [`near-critical-cycles-have-small-prime-overlap-at-every-shift`](areas/cycles/results/near-critical-cycles-have-small-prime-overlap-at-every-shift/README.md) | Near-critical cycles can share little prime-power mass at every cyclic shift | written | written | — |  |
 | [`near-critical-four-mismatch-corpus-counterexample`](areas/cycles/results/near-critical-four-mismatch-corpus-counterexample/README.md) | An existing 3x+295 cycle refutes both near-critical half-cancellation bounds | written | written | — |  |
 | [`near-doubled-crossing-orbit-exclusion`](areas/cycles/results/near-doubled-crossing-orbit-exclusion/README.md) | Finite signed crossing orbits exclude near-doubled cancellation for gaps through twelve | written | written | — |  |
 | [`near-doubled-words-primitive-factor-test`](areas/cycles/results/near-doubled-words-primitive-factor-test/README.md) | The primitive factor at gcd(A, m) = 2 never divides the intercept of a near-doubled word:… | written | written | — |  |
@@ -948,7 +949,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude cycles lane | 5.0% | 29 | 0 |
 | Claude Lean lane | 3.8% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
-| OpenAI Codex research sessions | 1.6% | 13 | 0 |
+| OpenAI Codex research sessions | 1.7% | 14 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
