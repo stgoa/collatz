@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**399 results, 35 attempts, 41 questions, 61 sources.**
+**400 results, 35 attempts, 41 questions, 61 sources.**
 
 ## Frontier: open questions
 
@@ -90,6 +90,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) | Restart both adjacent orbits at a common clock just before descent | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`common-critical-rank-basis`](areas/convergence/results/common-critical-rank-basis/README.md) | Keeping both critical pair types lets sigma rules and rho rules share one strict rank aft… | reviewed | reviewed | — |  |
 | [`complementary-run-bridges`](areas/convergence/results/complementary-run-bridges/README.md) | Complete run-block bridges on the complementary family certify about 55.28% of its leadin… | reviewed | reviewed | — |  |
+| [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) | Computable multiplicative characters distinguish escape from eventual periodicity | written | written | — |  |
 | [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) | Adjacent first landings remain far from independent after conditioning | written | written | `shaik-2026-polylogarithmic-descent` |  |
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
 | [`critical-image-rank-composition`](areas/convergence/results/critical-image-rank-composition/README.md) | The critical-image rank rho(w) = nu(3w) bounds every formal request and composes strict-r… | reviewed | reviewed | — |  |
@@ -845,6 +846,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 ## Recent activity
 
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
+- 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
@@ -868,7 +870,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`adjacent-savings-limit-individual-stopping-times`](areas/convergence/results/adjacent-savings-limit-individual-stopping-times/README.md) added (result)
 - 2026-12-01: [`annular-deadlines-for-surviving-adjacent-orbits`](areas/convergence/results/annular-deadlines-for-surviving-adjacent-orbits/README.md) added (result)
 - 2026-12-01: [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) added (result)
-- 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
 
 ## Contributors
 
@@ -876,14 +877,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.4% | 203 | 9 |
-| Codex research team | 14.9% | 80 | 0 |
+| ChatGPT main lane | 44.3% | 203 | 9 |
+| Codex research team | 15.0% | 81 | 0 |
 | Claude side lane | 10.9% | 34 | 132 |
 | Claude review lane | 6.3% | 0 | 126 |
-| Claude cycles lane | 5.4% | 29 | 0 |
+| Claude cycles lane | 5.3% | 29 | 0 |
 | Claude Lean lane | 4.0% | 3 | 69 |
 | Codex cycle research lane | 2.6% | 22 | 0 |
-| Claude PR1 lane | 1.6% | 6 | 9 |
+| Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.2% | 16 | 0 |
 | Codex root research lane | 1.1% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
@@ -895,8 +896,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | OpenAI Codex | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
-| Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex arithmetic research | 0.3% | 4 | 0 |
+| Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex structural research | 0.3% | 3 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
@@ -908,10 +909,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
+| Codex convergence research | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
-| Codex convergence research | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
