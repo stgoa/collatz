@@ -1,0 +1,103 @@
+{
+  "two_step_bound_inputs": [
+    1,
+    65536
+  ],
+  "square_root_example": {
+    "low": 27,
+    "gate": 729,
+    "first_high": [
+      34,
+      790
+    ]
+  },
+  "mersenne_examples": [
+    {
+      "h": 3,
+      "R": 64,
+      "Y": 512,
+      "ordinary_steps_after_entry": 7,
+      "first_high_state": 646
+    },
+    {
+      "h": 4,
+      "R": 256,
+      "Y": 4096,
+      "ordinary_steps_after_entry": 11,
+      "first_high_state": 5830
+    },
+    {
+      "h": 5,
+      "R": 1024,
+      "Y": 32768,
+      "ordinary_steps_after_entry": 13,
+      "first_high_state": 34990
+    },
+    {
+      "h": 8,
+      "R": 65536,
+      "Y": 16777216,
+      "ordinary_steps_after_entry": 23,
+      "first_high_state": 17006110
+    },
+    {
+      "h": 16,
+      "R": 4294967296,
+      "Y": 281474976710656,
+      "ordinary_steps_after_entry": 51,
+      "first_high_state": 325358826026110
+    },
+    {
+      "h": 32,
+      "R": 18446744073709551616,
+      "Y": 79228162514264337593543950336,
+      "ordinary_steps_after_entry": 105,
+      "first_high_state": 79393774254817361497279377406
+    },
+    {
+      "h": 64,
+      "R": 340282366920938463463374607431768211456,
+      "Y": 6277101735386680763835789423207666416102355444464034512896,
+      "ordinary_steps_after_entry": 215,
+      "first_high_state": 7091292814228012595528799821270333354564182242699113398270
+    }
+  ],
+  "control_scope": {
+    "starts": "[64,128)",
+    "low": 16,
+    "gate": 32,
+    "window": 32
+  },
+  "controls": [
+    {
+      "d": 1,
+      "starts": 64,
+      "entries": 46,
+      "post_entry_hits": 33
+    },
+    {
+      "d": 5,
+      "starts": 64,
+      "entries": 50,
+      "post_entry_hits": 32
+    },
+    {
+      "d": 7,
+      "starts": 64,
+      "entries": 64,
+      "post_entry_hits": 16
+    },
+    {
+      "d": 13,
+      "starts": 64,
+      "entries": 45,
+      "post_entry_hits": 38
+    },
+    {
+      "d": 61,
+      "starts": 64,
+      "entries": 48,
+      "post_entry_hits": 41
+    }
+  ]
+}
