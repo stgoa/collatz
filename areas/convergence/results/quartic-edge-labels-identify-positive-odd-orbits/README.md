@@ -14,6 +14,8 @@ authors: ["Codex structural research (GPT-6, directed by Santiago Armstrong)"]
 created: 2026-12-08
 depends_on: [fourth-power-classes-reconstruct-odd-steps]
 assumes: [bennett-2001-binomial-thue-uniqueness]
+lean:
+  - LeanLane.QuarticEdge.two_cheap_edges_cannot_match
 certificates: [check_quartic_decoding.py]
 evidence: [check_quartic_decoding.json]
 tags: [odd-only, fourth-powers, orbit-reconstruction, hamming-distance]
@@ -88,3 +90,9 @@ For (2), if either path hits 1, every subsequent label differs because synchrono
 ## Controls and checks
 
 The two phases of the actual $3x+7$ odd cycle $5\to11\to5$ both have the constant fourth-power-free label 55. This shows why the reconstruction assertion needs the additive constant one. The certificate also replays the earlier pair of distinct positive starts that share one label and records the second edge that separates them. It checks the modular restrictions, the run-count bound on all admissible cost words through nine clocks and complete odd-start scans through 8,191 on each of the five maps. [Certificate](check_quartic_decoding.py) · [Receipt](check_quartic_decoding.json) The proof above supplies the unbounded statement. Novelty undetermined.
+
+## Lean
+
+The [Lean module](../../../../lean/LeanLane/QuarticEdge.lean) proves the two-edge obstruction in the first proof section. Its declaration `LeanLane.QuarticEdge.two_cheap_edges_cannot_match` evaluates the fourth-power-free part by prime factorization and the full division exponent by the exponent of 2 in $3x+1$. Given two odd starting values whose first two pairs of division exponents each sum to three, the theorem excludes equality of both edge labels.
+
+Bennett's positive-solution uniqueness assertion at exponent four is an explicit hypothesis named `BennettQuartic`. The proof derives the ratio factors dividing 5 and 7, the order of the second pair of division exponents, and the final contradiction modulo 16. The longer-prefix decoding and Hamming bounds above use additional arguments given in prose. [Build receipt](../../../../lean/receipts/QuarticEdge.build.txt) · [Axiom report](../../../../lean/receipts/QuarticEdge.axioms.txt)
