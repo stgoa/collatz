@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**426 results, 36 attempts, 41 questions, 78 sources.**
+**427 results, 36 attempts, 41 questions, 78 sources.**
 
 ## Frontier: open questions
 
@@ -159,6 +159,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`growth-norm-transport-barrier`](areas/convergence/results/growth-norm-transport-barrier/README.md) | First-half transport cannot contract any power-growth norm on arbitrary targets, although… | reviewed | reviewed | — |  |
 | [`guarded-cycle-exit-phases`](areas/convergence/results/guarded-cycle-exit-phases/README.md) | Exact guarded cycles and all exit phases on the R54 entry phase, with a descending exit a… | reviewed | reviewed | — |  |
 | [`halving-coalescence-return`](areas/convergence/results/halving-coalescence-return/README.md) | A halving identity certifies the selected half of the outer residual from smaller seeds,… | reviewed | reviewed | — |  |
+| [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) | Repeated descent within any marked set of odd units | written | written | `matomaki-radziwill-short-interval-norms`, `weaver-2026-growing-synchronized-blocks`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`held-out-site-visits-in-power-length-windows`](areas/convergence/results/held-out-site-visits-in-power-length-windows/README.md) | Held-out visits to a shared site in sampled Collatz windows | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`high-smaller-origin-history`](areas/convergence/results/high-smaller-origin-history/README.md) | A smaller origin meeting the target above its height gives a decreasing plan on a blocked… | reviewed | reviewed | — |  |
 | [`history-beyond-prescribed-growth`](areas/convergence/results/history-beyond-prescribed-growth/README.md) | For every prescribed number of native returns, explicit cells have a smaller-origin histo… | reviewed | reviewed | — |  |
@@ -627,7 +628,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 1 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
-| [`matomaki-radziwill-short-interval-norms`](sources/matomaki-radziwill-short-interval-norms.md) | Matomäki and Radziwiłł on integer norms in short intervals | cited | 1 |
+| [`matomaki-radziwill-short-interval-norms`](sources/matomaki-radziwill-short-interval-norms.md) | Matomäki and Radziwiłł on integer norms in short intervals | cited | 2 |
 | [`matveev-2000-linear-forms`](sources/matveev-2000-linear-forms.md) | Matveev (2000): explicit lower bound for linear forms in logarithms | cited | 2 |
 | [`mazur-2026-predecessor-density`](sources/mazur-2026-predecessor-density.md) | Mazur: positive lower density of Collatz predecessors (manuscript) | cited | 0 |
 | [`monks-2006-sufficiency`](sources/monks-2006-sufficiency.md) | Monks (2006): sufficiency of arithmetic progressions | cited | 0 |
@@ -660,7 +661,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 8 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 9 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -901,6 +902,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
+- 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
@@ -913,7 +915,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
 - 2026-12-08: [`rational-cover-images-have-zero-orbit-density`](areas/convergence/results/rational-cover-images-have-zero-orbit-density/README.md) added (result)
 - 2026-12-08: [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) added (result)
-- 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 
 ## Contributors
 
@@ -921,7 +922,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.7% | 203 | 9 |
+| ChatGPT main lane | 42.6% | 203 | 9 |
 | Codex research team | 14.7% | 81 | 0 |
 | Claude side lane | 10.5% | 34 | 132 |
 | Claude review lane | 6.1% | 0 | 126 |
@@ -947,6 +948,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex structural lane | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
+| OpenAI Codex research sessions | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
 | Codex main lane | 0.2% | 2 | 0 |
@@ -963,7 +965,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research | 0.1% | 2 | 0 |
 | Codex research and arithmetic sessions | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
-| OpenAI Codex research sessions | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Codex structural and Diophantine research lanes | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
