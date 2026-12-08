@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**405 results, 35 attempts, 41 questions, 63 sources.**
+**406 results, 35 attempts, 41 questions, 63 sources.**
 
 ## Frontier: open questions
 
@@ -279,6 +279,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
 | [`two-selected-inverse-choices`](areas/convergence/results/two-selected-inverse-choices/README.md) | Two selected inverse choices give exact strict-rank domains and escape arbitrarily long f… | reviewed | reviewed | — |  |
 | [`two-source-normalisation-first-departure`](areas/convergence/results/two-source-normalisation-first-departure/README.md) | Both original histories normalise the coupled pair to [864z - 257] - [z], with a complete… | reviewed | reviewed | — |  |
+| [`two-squarefree-edge-labels-have-uniformly-finite-fibers`](areas/convergence/results/two-squarefree-edge-labels-have-uniformly-finite-fibers/README.md) | Two squarefree edge labels leave uniformly few possible odd starts | written | written | `evertse-schlickewei-schmidt-2002-unit-equations` |  |
 | [`unbounded-exposure-depth-necessary`](areas/convergence/results/unbounded-exposure-depth-necessary/README.md) | For every fixed exposure depth D, infinitely many required-ray annuli have a complete pos… | reviewed | reviewed | — |  |
 | [`uniform-fixed-word-pair-exclusion`](areas/convergence/results/uniform-fixed-word-pair-exclusion/README.md) | No uniformly smaller affine W5 partner with four fixed valuation words on the whole mixed… | reviewed | reviewed | — |  |
 | [`universal-annular-partial-current`](areas/convergence/results/universal-annular-partial-current/README.md) | Every annulus A_N has an explicit partial current that removes positive mass 73N/48 + O(1… | reviewed | reviewed | — |  |
@@ -580,7 +581,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`eliahou-1993-cycle-length`](sources/eliahou-1993-cycle-length.md) | Eliahou (1993): lower bound on nontrivial cycle length | cited | 0 |
 | [`everett-1977-stopping-time`](sources/everett-1977-stopping-time.md) | Everett (1977): density one of integers with finite stopping time | cited | 0 |
 | [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) | Evertse: vanishing sums of integers with small parts outside a fixed set of primes | cited | 1 |
-| [`evertse-schlickewei-schmidt-2002-unit-equations`](sources/evertse-schlickewei-schmidt-2002-unit-equations.md) | Evertse, Schlickewei and Schmidt on linear equations in a multiplicative group | cited | 1 |
+| [`evertse-schlickewei-schmidt-2002-unit-equations`](sources/evertse-schlickewei-schmidt-2002-unit-equations.md) | Evertse, Schlickewei and Schmidt on linear equations in a multiplicative group | cited | 2 |
 | [`fourier-wren-2026-two-periodic-stretches`](sources/fourier-wren-2026-two-periodic-stretches.md) | fourier_wren (2026): Collatz cycles with two periodic stretches | cited | 0 |
 | [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 1 |
 | [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 2 |
@@ -865,6 +866,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
 - 2026-12-08: [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) added (result)
+- 2026-12-08: [`two-squarefree-edge-labels-have-uniformly-finite-fibers`](areas/convergence/results/two-squarefree-edge-labels-have-uniformly-finite-fibers/README.md) added (result)
 - 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
 - 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
 - 2026-12-08: [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) added (result)
@@ -876,7 +878,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
 - 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
-- 2026-12-08: [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) added (source)
 
 ## Contributors
 
@@ -884,7 +885,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.0% | 203 | 9 |
+| ChatGPT main lane | 43.9% | 203 | 9 |
 | Codex research team | 15.0% | 81 | 0 |
 | Claude side lane | 10.8% | 34 | 132 |
 | Claude review lane | 6.3% | 0 | 126 |
@@ -895,8 +896,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex four-arc research lane | 1.2% | 16 | 0 |
 | Codex root research lane | 1.1% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
+| Codex arithmetic research | 0.7% | 6 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
-| Codex arithmetic research | 0.6% | 6 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
@@ -908,9 +909,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
+| Codex arithmetic geometry | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
-| Codex arithmetic geometry | 0.1% | 1 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
 | Codex cycle-frontier lane | 0.1% | 1 | 0 |
