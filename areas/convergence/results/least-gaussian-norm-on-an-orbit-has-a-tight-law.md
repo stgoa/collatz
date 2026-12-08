@@ -13,8 +13,10 @@ claim: >
   the first clock of the unrestricted orbit minimum. Its standardized
   clock converges to a standard normal independent of the least norm.
   The same laws hold for odd Gaussian-norm starts and their ternary units.
-depends_on: [harmonic-descent-within-arbitrary-sets-of-odd-units, algebraic-norm-starts-sample-the-full-collatz-future]
-assumes: [weaver-2026-uniform-first-landing-floor, leen-2026-brownian-collatz-orbits]
+  For every epsilon > 0 the limiting mass missing all marks up to R is
+  O_epsilon((log R)^(-1/6+epsilon)).
+depends_on: [harmonic-descent-within-arbitrary-sets-of-odd-units, algebraic-norm-starts-sample-the-full-collatz-future, stopped-landing-measure-controls-adjacent-clocks]
+assumes: [weaver-2026-uniform-first-landing-floor, leen-2026-brownian-collatz-orbits, matomaki-radziwill-short-interval-norms, weaver-2026-growing-synchronized-blocks, weaver-2026-first-landing-power-bounds]
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
@@ -61,6 +63,39 @@ where $\Phi$ is the standard normal distribution function. Indeed $\{m_G=w\}$ is
 
 The same least-value distribution, bounded-in-probability clock difference and joint law (2) hold under uniform sampling from the **odd sums of two squares** in the octave or from $G$ in the octave. For fixed $M$, through shortcut time $t=\lceil(\log\log X)^9\rceil$ every state is at least $X/2^t>M$. All tests just used on $E_M$, including both clocks, therefore depend only on $T^t(n)$ and $t$ when centered at $\log X$. The norm sampling theorem, with the odd and ternary-unit restrictions justified in the marked-descent node, compares these endpoint laws to ordinary starts in total variation. Transfer the fixed-$M$ tests, then let $M\to\infty$. [Norm sampling](algebraic-norm-starts-sample-the-full-collatz-future/README.md)
 
+**A quantitative tail for the least Gaussian mark.**
+
+Let $G$ be the odd sums of two squares coprime to three. Write $T_G(R)=1-d\{m_G\le R\}$, and use $S$ for the shortcut map in this subsection. For every $\epsilon>0$,
+
+$$
+ T_G(R)\ll_\epsilon (\log R)^{-1/6+\epsilon}. \tag{3}
+$$
+
+Thus the limiting least-mark law has a finite moment of $\log(2+m_G)$ of each order $0<s<1/6$. The estimate uses the written marked-descent, synchronization and stopped-landing estimates. The implicit constants are not numerically evaluated here.
+
+Put $K=\log R$, $t=\lceil K^{1/3}\rceil$ and $A=G\cap[\sqrt R,R]$. Call $m\in A$ bad if its orbit makes no marked drop by a factor strictly exceeding $2^{t+2}$ within the ordinary deadline in the marked-descent theorem. By its one-drop estimate the bad marks have total reciprocal weight $O(t)$. There are $\gg K$ complete dyadic octaves $[Z,2Z)$ in $[\sqrt R,R]$, so one contains at most $O(t Z/K)$ bad marks; here $1/m\ge1/(2Z)$. Fix this $Z$. [Marked descent, equation (1)](harmonic-descent-within-arbitrary-sets-of-odd-units/README.md)
+
+Set $H=\lfloor K^b\rfloor$, where $b$ is a sufficiently large fixed constant. Apart from $O(Z/K)$ integer anchors $n\in[Z,2Z)$, there are at least $cH/\sqrt K$ members of $G$ in $(n,n+H]$. To see this, write the count as $A_1-A_2-A_9+A_{18}$, where $A_d$ counts all Gaussian norms in $(n/d,(n+H)/d]$. By Matomäki and Radziwiłł's Theorem 1.4 the four main terms are $C_{\mathbb Q(i)}(H/d)\delta_{\mathbb Q(i)}(Z/d)$. For fixed $d$ the density-product ratio to $\delta_{\mathbb Q(i)}(Z)$ tends to one (Mertens' estimate over a fixed multiplicative interval), and $\delta_{\mathbb Q(i)}(Z)\asymp K^{-1/2}$. The signed main term has positive limiting coefficient $1-1/2-1/9+1/18=4/9$. Choose a fixed tolerance small enough relative to that coefficient and the field constant. For each of the four counts the exceptional fraction is $O((H/\sqrt K)^{-\eta})$ with fixed $\eta>0$. Passing to $\lfloor n/d\rfloor$ costs at most two boundary integers per count and each rounded anchor has at most $d$ preimages. Taking $(b-1/2)\eta>1$ gives the asserted bound. [Matomäki and Radziwiłł, Theorem 1.4](../../../sources/matomaki-radziwill-short-interval-norms.md)
+
+Outside a further fraction $O((1+\log H)^4/\sqrt t+2^t/Z)$ of all anchors, every $n,\ldots,n+H$ has the same shortcut state and odd-departure count at time $t$, by Weaver's growing-block Theorem 1 and equation (18). Discard the last $H$ anchors to keep every neighbor below $2Z$. If any neighbor $m\in G$ is a good mark, it visits some $v\in A$ with $v<m/2^{t+2}<Z/2^t$. Until time $t$ every shortcut state from $m$ is at least $Z/2^t$. The visit is therefore on the common future and $n$ visits $G\cap[1,R]$. Consequently every remaining anchor that never visits this target set has at least $cH/\sqrt K$ bad marked neighbors. Each bad mark can be paired with at most $H$ anchors. The fraction of the entire octave that never visits the target set is consequently
+
+$$
+ O\!\left(\frac{t}{\sqrt K}+\frac{(1+\log H)^4}{\sqrt t}
+              +K^{-1}+\frac{H+2^t}{Z}\right)
+ \ll K^{-1/6}(1+\log K)^4 . \tag{4}
+$$
+
+[Weaver, growing-block Theorem 1 and the integer-interval error](../../../sources/weaver-2026-growing-synchronized-blocks.md)
+
+Use cutoff $r=2Z$. For an odd source above $r$, nonentry below $r$ has probability $O(r^{-\eta_0})$ for an absolute $\eta_0>0$, uniformly in high source octaves. When entry occurs, its first shortcut site lies in $(Z,2Z]$. Its proportion of bad sites as measured under uniform integers is bounded by (4) plus $O(1/Z)$ for the switched endpoint. Failing to visit $G\cap[1,R]$ requires either nonentry at $r$ or such a bad landing. The stopped-landing estimate (1) bounds this probability on arbitrarily high odd source octaves by
+
+$$
+ C r^{-\eta_0}+C_q\!\left(K^{-1/6}(1+\log K)^4+Z^{-1}\right)^{1/q}
+    +C_D(\log r)^{-D},\qquad q>1.
+$$
+
+Here $Z\ge\sqrt R$. Pass to the source limit at fixed $R$; the density on odd octaves equals the ordinary density since the target event is preserved by doubling. Take $D=1$ and then a fixed $q>1$ sufficiently close to one to get (3). The logarithmic moments follow by tail integration. [Stopped-landing estimate, equation (1)](stopped-landing-measure-controls-adjacent-clocks/README.md) [Weaver, first-landing Theorem 1](../../../sources/weaver-2026-first-landing-power-bounds.md)
+
 ## Remarks
 
 **Which labels can obstruct convergence.** For each $w\in G$, $p_w>0$ if and only if the forward orbit of $w$ visits no smaller member of $G$. In this case $p_w\ge c_1/w$ with an absolute $c_1>0$. Indeed a smaller subsequent mark rules out $w$ as the least mark of every orbit that visits it. In the opposite case every incoming odd source whose first odd landing at or below $w$ equals $w$ has least mark $w$. The lower floor (40) at cutoff $w$, followed by the fixed-label density limit, proves the inequality.
@@ -76,3 +111,7 @@ As a control, for $3x+5$ both 1 and 5 are fixed on the odd clock and are Gaussia
 The fact that $1\in G$ alone gives only the contribution $d(\operatorname{Pred}(1))$. For $A=\{1\}$, both $d_\infty$ and the density of $\{m_A(n)\le n\}$ are exactly this undetermined density. The input about visits to Gaussian norms is what supplies total mass one in the argument. A fixed finite list may still miss a positive fraction of starts, and the theorem leaves open whether any individual orbit avoids all the marks. The first-landing and Brownian inputs apply to the positive $3x+1$ map; no transfer of those estimates to the $3x+d$ control maps is used.
 
 Novelty beyond the comparison with the cited results is undetermined.
+
+## History
+
+On 2026-12-08 we added the explicit inverse-logarithmic exponent in (3). Equations (3) and (4) quantify the earlier conclusion that the missed mass tends to zero. The cited passage and synchronization estimates are external analytic inputs.
