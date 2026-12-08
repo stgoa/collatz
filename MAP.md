@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**391 results, 35 attempts, 41 questions, 56 sources.**
+**392 results, 35 attempts, 41 questions, 58 sources.**
 
 ## Frontier: open questions
 
@@ -250,6 +250,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`small-predecessor-gains-with-prescribed-first-drop`](areas/convergence/results/small-predecessor-gains-with-prescribed-first-drop/README.md) | Small predecessor gains along climbs with prescribed first-drop times | written | written | `freelan-lab-2026-predecessor-density-growth` |  |
 | [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) | Most surviving adjacent pairs have a smaller adjacent pair with the same two future traje… | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`sparse-paired-exact-current-criterion`](areas/convergence/results/sparse-paired-exact-current-criterion/README.md) | Exact currents at arbitrarily sparse pairs of cutoffs N_j, N_j − 1 imply Collatz converge… | reviewed | reviewed | — |  |
+| [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) | Squarefree parts retain almost all odd-orbit height under abc | written | written | `granville-2007-squarefree-twists`, `siegel-1929-integral-points` |  |
 | [`stopped-landing-measure-controls-adjacent-clocks`](areas/convergence/results/stopped-landing-measure-controls-adjacent-clocks/README.md) | First-landing weights bound clock predictions at proportional cutoffs | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`subdiffusive-windows-for-adjacent-meeting-deadlines`](areas/convergence/results/subdiffusive-windows-for-adjacent-meeting-deadlines/README.md) | Few surviving adjacent orbits first meet in a short window around a late deadline | written | written | `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`summable-cycle-errors-in-window-meeting-tests`](areas/convergence/results/summable-cycle-errors-in-window-meeting-tests/README.md) | Cycle phases have finite harmonic cost in ordinary one-site meeting tests | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -567,6 +568,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`evertse-1984-sums-of-s-units`](sources/evertse-1984-sums-of-s-units.md) | Evertse: vanishing sums of integers with small parts outside a fixed set of primes | cited | 1 |
 | [`fourier-wren-2026-two-periodic-stretches`](sources/fourier-wren-2026-two-periodic-stretches.md) | fourier_wren (2026): Collatz cycles with two periodic stretches | cited | 0 |
 | [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 1 |
+| [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 1 |
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 1 |
@@ -594,6 +596,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
+| [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 1 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
@@ -833,9 +836,12 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
+- 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
 - 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
 - 2026-12-08: [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) added (source)
+- 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
+- 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
 - 2026-12-01: [`a-fixed-clock-selects-one-meeting-site-per-leading-cell`](areas/convergence/results/a-fixed-clock-selects-one-meeting-site-per-leading-cell/README.md) added (result)
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
 - 2026-12-01: [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) added (result)
@@ -853,9 +859,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`eight-fork-crossings-on-one-fixed-progression`](areas/convergence/results/eight-fork-crossings-on-one-fixed-progression/README.md) added (result)
 - 2026-12-01: [`endpoint-and-occupation-counts-determine-two-clock-meetings`](areas/convergence/results/endpoint-and-occupation-counts-determine-two-clock-meetings/README.md) added (result)
 - 2026-12-01: [`extra-ternary-digits-of-a-syracuse-offset`](areas/convergence/results/extra-ternary-digits-of-a-syracuse-offset/README.md) added (result)
-- 2026-12-01: [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) added (result)
-- 2026-12-01: [`finite-rank-windows-detect-orbit-boundaries`](areas/convergence/results/finite-rank-windows-detect-orbit-boundaries.md) added (result)
-- 2026-12-01: [`first-uncounted-meetings-track-the-later-entrance`](areas/convergence/results/first-uncounted-meetings-track-the-later-entrance/README.md) added (result)
 
 ## Contributors
 
@@ -864,7 +867,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
 | ChatGPT main lane | 44.8% | 203 | 9 |
-| Codex research team | 15.0% | 79 | 0 |
+| Codex research team | 14.9% | 79 | 0 |
 | Claude side lane | 11.0% | 34 | 132 |
 | Claude review lane | 6.4% | 0 | 126 |
 | Claude cycles lane | 5.4% | 29 | 0 |
@@ -878,13 +881,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| Codex arithmetic lane | 0.5% | 4 | 0 |
+| Codex arithmetic lane | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
 | Codex arithmetic research | 0.2% | 2 | 0 |
+| Codex structural research | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
@@ -897,7 +901,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
-| Codex structural research | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 

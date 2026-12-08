@@ -1,0 +1,80 @@
+{
+  "control_maps": {
+    "1": {
+      "affine": {
+        "at_least_three_odd_sites": 219,
+        "cylinders": 256,
+        "twist_above_one": 255
+      },
+      "pell": {
+        "checked_pairs": 12,
+        "first_distinct_pair_in_shortcut_time": [
+          225,
+          338,
+          169
+        ]
+      }
+    },
+    "13": {
+      "affine": {
+        "at_least_three_odd_sites": 219,
+        "cylinders": 256,
+        "twist_above_one": 253
+      },
+      "pell": {
+        "checked_pairs": 12,
+        "first_distinct_pair_in_shortcut_time": [
+          2925,
+          4394,
+          2197
+        ]
+      }
+    },
+    "5": {
+      "affine": {
+        "at_least_three_odd_sites": 219,
+        "cylinders": 256,
+        "twist_above_one": 254
+      },
+      "pell": {
+        "checked_pairs": 12,
+        "first_distinct_pair_in_shortcut_time": [
+          1125,
+          1690,
+          845
+        ]
+      }
+    },
+    "61": {
+      "affine": {
+        "at_least_three_odd_sites": 219,
+        "cylinders": 256,
+        "twist_above_one": 255
+      },
+      "pell": {
+        "checked_pairs": 12,
+        "first_distinct_pair_in_shortcut_time": [
+          13725,
+          20618,
+          10309
+        ]
+      }
+    },
+    "7": {
+      "affine": {
+        "at_least_three_odd_sites": 219,
+        "cylinders": 256,
+        "twist_above_one": 255
+      },
+      "pell": {
+        "checked_pairs": 12,
+        "first_distinct_pair_in_shortcut_time": [
+          1575,
+          2366,
+          1183
+        ]
+      }
+    }
+  },
+  "window_shortcut_departures": 8
+}
