@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**423 results, 36 attempts, 41 questions, 75 sources.**
+**424 results, 36 attempts, 41 questions, 75 sources.**
 
 ## Frontier: open questions
 
@@ -543,6 +543,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`digit-count-invariant-colourings-constant`](areas/invariants/results/digit-count-invariant-colourings-constant/README.md) | A 3x+1 invariant colouring that depends only on the binary digit count is constant | reviewed | reviewed | — |  |
 | [`digit-count-section-forces-quadratic-growth`](areas/invariants/results/digit-count-section-forces-quadratic-growth.md) | A nonconstant 3x+1 invariant with one digit-count section has quadratically many binary s… | reviewed | reviewed | `cobham-recognizability-theorem`, `eilenberg-finite-kernel` |  |
 | [`first-shell-three-state-rigidity`](areas/invariants/results/first-shell-three-state-rigidity/README.md) | A sequence with the three scalar identities and at most three distinct first-shell sectio… | reviewed | reviewed | — |  |
+| [`isogenous-elliptic-labels-require-separated-odd-clocks`](areas/invariants/results/isogenous-elliptic-labels-require-separated-odd-clocks/README.md) | Isogenous elliptic labels require separated odd clocks at large sites | written | written | `pazuki-2019-isogenous-j-heights`, `rational-isogeny-degrees-and-cm-values` |  |
 | [`linear-growth-short-detection`](areas/invariants/results/linear-growth-short-detection.md) | Linear joint section growth forces every nonzero combination of depth-A sections to be de… | reviewed | reviewed | — |  |
 | [`linear-growth-uniform-future-cuts`](areas/invariants/results/linear-growth-uniform-future-cuts.md) | A linear cumulative bound on a rooted section graph gives arbitrarily late cuts with a un… | reviewed | reviewed | — |  |
 | [`monochromatic-cylinder-forces-constancy`](areas/invariants/results/monochromatic-cylinder-forces-constancy/README.md) | An invariant colouring of 3x+d that is eventually constant on one dyadic residue class is… | reviewed | reviewed | — |  |
@@ -631,8 +632,8 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`musson-collatz-gap-all`](sources/musson-collatz-gap-all.md) | mmusson/collatz: the effective gap Collatz.gap_all (Lean 4) | replayed | 42 |
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
 | [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) | Quadratic reciprocity and its supplementary laws for Jacobi symbols | cited | 1 |
-| [`pazuki-2019-isogenous-j-heights`](sources/pazuki-2019-isogenous-j-heights.md) | Pazuki's height bound for isogenous elliptic curves | cited | 0 |
-| [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 0 |
+| [`pazuki-2019-isogenous-j-heights`](sources/pazuki-2019-isogenous-j-heights.md) | Pazuki's height bound for isogenous elliptic curves | cited | 1 |
+| [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 1 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 1 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 4 |
@@ -915,9 +916,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.9% | 203 | 9 |
-| Codex research team | 14.8% | 81 | 0 |
-| Claude side lane | 10.6% | 34 | 132 |
+| ChatGPT main lane | 42.8% | 203 | 9 |
+| Codex research team | 14.7% | 81 | 0 |
+| Claude side lane | 10.5% | 34 | 132 |
 | Claude review lane | 6.1% | 0 | 126 |
 | Claude cycles lane | 5.2% | 29 | 0 |
 | Claude Lean lane | 3.9% | 3 | 69 |
@@ -930,10 +931,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex structural research | 0.7% | 8 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
+| OpenAI Codex | 0.6% | 5 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex arithmetic lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| OpenAI Codex | 0.5% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
