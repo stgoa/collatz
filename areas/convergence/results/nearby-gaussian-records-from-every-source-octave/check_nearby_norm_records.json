@@ -1,0 +1,445 @@
+{
+  "source_integers": "[256,512)",
+  "ordinary_budget": 64,
+  "marks": "odd sums of two squares, coprime to 3, in [R/8,R]",
+  "rows": [
+    {
+      "d": 1,
+      "cutoff": 32,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 32,
+        "physical_landings_by_budget": 193,
+        "even_physical_landings": 71,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 63,
+        "record_by_residual_budget": 150,
+        "record_only_with_fresh_budget": 6
+      },
+      "witnesses": {
+        "global_record": [
+          260,
+          65,
+          28,
+          7,
+          11,
+          24,
+          5
+        ],
+        "fresh_clock_only": [
+          263,
+          23,
+          63,
+          10,
+          5
+        ]
+      }
+    },
+    {
+      "d": 1,
+      "cutoff": 64,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 64,
+        "physical_landings_by_budget": 216,
+        "even_physical_landings": 100,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 40,
+        "record_by_residual_budget": 59,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          260,
+          65,
+          49,
+          49,
+          5,
+          8,
+          37
+        ]
+      }
+    },
+    {
+      "d": 1,
+      "cutoff": 128,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 128,
+        "physical_landings_by_budget": 248,
+        "even_physical_landings": 134,
+        "odd_landing_after_physical_budget": 2,
+        "no_physical_landing_by_budget": 8,
+        "record_by_residual_budget": 121,
+        "record_only_with_fresh_budget": 2
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          109,
+          109,
+          9,
+          13,
+          41
+        ],
+        "fresh_clock_only": [
+          466,
+          122,
+          64,
+          1,
+          61
+        ]
+      }
+    },
+    {
+      "d": 5,
+      "cutoff": 32,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 32,
+        "physical_landings_by_budget": 222,
+        "even_physical_landings": 145,
+        "odd_landing_after_physical_budget": 1,
+        "no_physical_landing_by_budget": 34,
+        "record_by_residual_budget": 88,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          260,
+          65,
+          25,
+          25,
+          6,
+          11,
+          5
+        ]
+      }
+    },
+    {
+      "d": 5,
+      "cutoff": 64,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 64,
+        "physical_landings_by_budget": 222,
+        "even_physical_landings": 126,
+        "odd_landing_after_physical_budget": 1,
+        "no_physical_landing_by_budget": 34,
+        "record_by_residual_budget": 126,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          37,
+          37,
+          8,
+          11,
+          29
+        ]
+      }
+    },
+    {
+      "d": 5,
+      "cutoff": 128,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 128,
+        "physical_landings_by_budget": 225,
+        "even_physical_landings": 110,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 31,
+        "record_by_residual_budget": 126,
+        "record_only_with_fresh_budget": 1
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          97,
+          97,
+          4,
+          8,
+          37
+        ],
+        "fresh_clock_only": [
+          471,
+          109,
+          54,
+          11,
+          73
+        ]
+      }
+    },
+    {
+      "d": 7,
+      "cutoff": 32,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 32,
+        "physical_landings_by_budget": 245,
+        "even_physical_landings": 98,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 11,
+        "record_by_residual_budget": 93,
+        "record_only_with_fresh_budget": 1
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          31,
+          31,
+          29,
+          32,
+          25
+        ],
+        "fresh_clock_only": [
+          319,
+          31,
+          63,
+          3,
+          25
+        ]
+      }
+    },
+    {
+      "d": 7,
+      "cutoff": 64,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 64,
+        "physical_landings_by_budget": 245,
+        "even_physical_landings": 145,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 11,
+        "record_by_residual_budget": 140,
+        "record_only_with_fresh_budget": 1
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          62,
+          31,
+          28,
+          32,
+          25
+        ],
+        "fresh_clock_only": [
+          319,
+          62,
+          62,
+          4,
+          25
+        ]
+      }
+    },
+    {
+      "d": 7,
+      "cutoff": 128,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 128,
+        "physical_landings_by_budget": 248,
+        "even_physical_landings": 139,
+        "odd_landing_after_physical_budget": 1,
+        "no_physical_landing_by_budget": 8,
+        "record_by_residual_budget": 160,
+        "record_only_with_fresh_budget": 4
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          124,
+          31,
+          27,
+          32,
+          25
+        ],
+        "fresh_clock_only": [
+          319,
+          124,
+          61,
+          5,
+          25
+        ]
+      }
+    },
+    {
+      "d": 13,
+      "cutoff": 32,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 32,
+        "physical_landings_by_budget": 165,
+        "even_physical_landings": 92,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 91,
+        "record_by_residual_budget": 81,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          20,
+          5,
+          9,
+          11,
+          5
+        ]
+      }
+    },
+    {
+      "d": 13,
+      "cutoff": 64,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 64,
+        "physical_landings_by_budget": 186,
+        "even_physical_landings": 107,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 70,
+        "record_by_residual_budget": 52,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          258,
+          129,
+          50,
+          25,
+          5,
+          6,
+          25
+        ]
+      }
+    },
+    {
+      "d": 13,
+      "cutoff": 128,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 128,
+        "physical_landings_by_budget": 199,
+        "even_physical_landings": 79,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 57,
+        "record_by_residual_budget": 79,
+        "record_only_with_fresh_budget": 0
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          98,
+          49,
+          4,
+          5,
+          49
+        ]
+      }
+    },
+    {
+      "d": 61,
+      "cutoff": 32,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 32,
+        "physical_landings_by_budget": 206,
+        "even_physical_landings": 83,
+        "odd_landing_after_physical_budget": 0,
+        "no_physical_landing_by_budget": 50,
+        "record_by_residual_budget": 106,
+        "record_only_with_fresh_budget": 31
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          26,
+          13,
+          6,
+          7,
+          13
+        ],
+        "fresh_clock_only": [
+          265,
+          31,
+          48,
+          32,
+          25
+        ]
+      }
+    },
+    {
+      "d": 61,
+      "cutoff": 64,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 64,
+        "physical_landings_by_budget": 222,
+        "even_physical_landings": 125,
+        "odd_landing_after_physical_budget": 1,
+        "no_physical_landing_by_budget": 34,
+        "record_by_residual_budget": 109,
+        "record_only_with_fresh_budget": 38
+      },
+      "witnesses": {
+        "global_record": [
+          257,
+          257,
+          52,
+          13,
+          5,
+          7,
+          13
+        ],
+        "fresh_clock_only": [
+          265,
+          59,
+          27,
+          53,
+          25
+        ]
+      }
+    },
+    {
+      "d": 61,
+      "cutoff": 128,
+      "counts": {
+        "sources": 256,
+        "odd_part_below_twice_cutoff": 128,
+        "physical_landings_by_budget": 227,
+        "even_physical_landings": 112,
+        "odd_landing_after_physical_budget": 1,
+        "no_physical_landing_by_budget": 29,
+        "record_by_residual_budget": 108,
+        "record_only_with_fresh_budget": 28
+      },
+      "witnesses": {
+        "global_record": [
+          263,
+          263,
+          113,
+          113,
+          12,
+          17,
+          25
+        ],
+        "fresh_clock_only": [
+          275,
+          71,
+          18,
+          59,
+          25
+        ]
+      }
+    }
+  ]
+}
