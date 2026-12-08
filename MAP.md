@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**429 results, 36 attempts, 41 questions, 78 sources.**
+**430 results, 36 attempts, 41 questions, 80 sources.**
 
 ## Frontier: open questions
 
@@ -264,6 +264,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`same-seed-factor-complexity-bound`](areas/convergence/results/same-seed-factor-complexity-bound/README.md) | A fixed positive survivor of the exit-18 return system has factor complexity above 18.28… | written | written | — |  |
 | [`selected-critical-five-forward-tables`](areas/convergence/results/selected-critical-five-forward-tables/README.md) | Complete forward tables for selected critical-five inputs, with infinite decreasing domai… | reviewed | reviewed | — |  |
 | [`seventeen-family-rho-dispatcher`](areas/convergence/results/seventeen-family-rho-dispatcher/README.md) | Seventeen conditional strict-rank families with fixed inner resolvers | reviewed | reviewed | — |  |
+| [`sharp-ascent-length-after-an-odd-square`](areas/convergence/results/sharp-ascent-length-after-an-odd-square/README.md) | The sharp length of the first rising run after an odd square | written | written | `alpoge-2026-announced-rational-abc`, `bugeaud-evertse-gyory-polynomial-s-parts`, `ridout-1958-p-adic-roth` |  |
 | [`shell-misses-force-a-square-root-excess-time-tail`](areas/convergence/results/shell-misses-force-a-square-root-excess-time-tail/README.md) | Shell misses force a square-root lower tail for the excess meeting time | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`short-delay-all-phase-obstruction`](areas/convergence/results/short-delay-all-phase-obstruction/README.md) | The three-source chain stays isolated in 17/18 and 53/54 of the ternary phases, refuting… | reviewed | reviewed | — |  |
 | [`short-first-entry-clock-lags-force-adjacent-meetings`](areas/convergence/results/short-first-entry-clock-lags-force-adjacent-meetings/README.md) | Short first-entry clock lags force adjacent paths to meet except on a controlled survivor… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
@@ -589,12 +590,14 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 |---|---|---|---|
 | [`adamczewski-2013-mahler-functions`](sources/adamczewski-2013-mahler-functions.md) | Adamczewski–Bell: a problem about Mahler functions | cited | 0 |
 | [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) | Alpöge's announced explicit subspace theorem statement | cited | 3 |
+| [`alpoge-2026-announced-rational-abc`](sources/alpoge-2026-announced-rational-abc.md) | Alpöge's announced rational abc inequality with an explicit constant | cited | 1 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 19 |
 | [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) | Bennett on positive solutions of binomial Thue equations | cited | 1 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
 | [`borgatta-2026-physical-inverse-cuts`](sources/borgatta-2026-physical-inverse-cuts.md) | A logarithmic clock for Krasikov–Lagarias inverse-tree cuts | cited | 1 |
 | [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 12 |
+| [`bugeaud-evertse-gyory-polynomial-s-parts`](sources/bugeaud-evertse-gyory-polynomial-s-parts.md) | Bugeaud, Evertse and Győry on prime-power factors of polynomial values | cited | 1 |
 | [`cerda-bennassar-2026-periodic-perturbations`](sources/cerda-bennassar-2026-periodic-perturbations.md) | Cerdá Bennassar (2026): perturbations of the periodic word (1,2) | cited | 0 |
 | [`chim-2025-padic-two-logarithms`](sources/chim-2025-padic-two-logarithms.md) | Chim (2025): explicit bounds for two p-adic logarithms | cited | 1 |
 | [`cluckers-et-al-2025-effective-hilbert-irreducibility`](sources/cluckers-et-al-2025-effective-hilbert-irreducibility.md) | A coefficient-uniform count of reducible integral specializations | cited | 1 |
@@ -642,7 +645,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 2 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 1 |
 | [`ribet-1990-frey-curves-and-residual-ramification`](sources/ribet-1990-frey-curves-and-residual-ramification.md) | Ribet's local ramification test for the torsion of a Frey curve | cited | 1 |
-| [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
+| [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 3 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 4 |
 | [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
@@ -924,21 +927,21 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.5% | 203 | 9 |
+| ChatGPT main lane | 42.4% | 203 | 9 |
 | Codex research team | 14.7% | 81 | 0 |
-| Claude side lane | 10.5% | 34 | 132 |
+| Claude side lane | 10.4% | 34 | 132 |
 | Claude review lane | 6.1% | 0 | 126 |
 | Claude cycles lane | 5.1% | 29 | 0 |
 | Claude Lean lane | 3.9% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
-| Codex root research lane | 1.1% | 18 | 0 |
+| Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
+| OpenAI Codex research sessions | 0.7% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
-| OpenAI Codex research sessions | 0.6% | 4 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | OpenAI Codex | 0.6% | 5 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
