@@ -1,0 +1,110 @@
+{
+  "sampling": "independent ordered uniform odd starts in half-open dyadic octaves",
+  "central_deadline": "largest t such that 4^t <= 2^(2k) * 3^t",
+  "central_counts": [
+    {
+      "ranks": [
+        8,
+        8
+      ],
+      "shortcut_deadlines": [
+        38,
+        38
+      ],
+      "ordered_pairs": 16384,
+      "intersecting_pairs": 8914,
+      "exact_fraction": "4457/8192",
+      "observed_forest_components": 1,
+      "directly_cross_checked": true
+    },
+    {
+      "ranks": [
+        12,
+        12
+      ],
+      "shortcut_deadlines": [
+        57,
+        57
+      ],
+      "ordered_pairs": 4194304,
+      "intersecting_pairs": 1874790,
+      "exact_fraction": "937395/2097152",
+      "observed_forest_components": 3,
+      "directly_cross_checked": false
+    },
+    {
+      "ranks": [
+        16,
+        16
+      ],
+      "shortcut_deadlines": [
+        77,
+        77
+      ],
+      "ordered_pairs": 1073741824,
+      "intersecting_pairs": 467202964,
+      "exact_fraction": "116800741/268435456",
+      "observed_forest_components": 14,
+      "directly_cross_checked": false
+    }
+  ],
+  "asymmetric_controls": [
+    {
+      "ranks": [
+        4,
+        4
+      ],
+      "shortcut_deadlines": [
+        0,
+        3
+      ],
+      "ordered_pairs": 64,
+      "intersecting_pairs": 12,
+      "exact_fraction": "3/16",
+      "observed_forest_components": 5,
+      "directly_cross_checked": true
+    },
+    {
+      "ranks": [
+        5,
+        7
+      ],
+      "shortcut_deadlines": [
+        9,
+        21
+      ],
+      "ordered_pairs": 1024,
+      "intersecting_pairs": 313,
+      "exact_fraction": "313/1024",
+      "observed_forest_components": 1,
+      "directly_cross_checked": true
+    },
+    {
+      "ranks": [
+        7,
+        5
+      ],
+      "shortcut_deadlines": [
+        21,
+        9
+      ],
+      "ordered_pairs": 1024,
+      "intersecting_pairs": 313,
+      "exact_fraction": "313/1024",
+      "observed_forest_components": 1,
+      "directly_cross_checked": true
+    }
+  ],
+  "branch_control": {
+    "odd_parents": [
+      5,
+      85
+    ],
+    "first_common_shortcut_site": 8,
+    "individual_shortcut_clocks": [
+      1,
+      5
+    ],
+    "only_common_odd_site": 1
+  }
+}
