@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**460 results, 36 attempts, 41 questions, 90 sources.**
+**461 results, 36 attempts, 41 questions, 90 sources.**
 
 ## Frontier: open questions
 
@@ -247,6 +247,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`perfect-powers-two-odd-steps-apart`](areas/convergence/results/perfect-powers-two-odd-steps-apart/README.md) | Radicals two odd steps after a perfect power | written | written | `alpoge-2026-announced-rational-abc`, `alpoge-2026-announced-rational-truncated-vojta` |  |
 | [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`polynomial-rebounds-after-first-descent`](areas/convergence/results/polynomial-rebounds-after-first-descent/README.md) | The probability and first-high entropy of fast polynomial rebounds after descent | written | written | `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`polynomially-small-basin-gains-during-logarithmic-ascents`](areas/convergence/results/polynomially-small-basin-gains-during-logarithmic-ascents.md) | Polynomially small basin gains during logarithmically long odd ascents | written | written | `weaver-2026-first-landing-power-bounds`, `weaver-2026-small-gains-at-first-doublings`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`post-descent-clock-concentrates-between-low-thresholds`](areas/convergence/results/post-descent-clock-concentrates-between-low-thresholds/README.md) | The ordinary clock between two low Collatz landings concentrates | written | written | `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`power-sparse-sets-are-avoided-through-first-descent`](areas/convergence/results/power-sparse-sets-are-avoided-through-first-descent.md) | Power-sparse sets are avoided throughout the descent to a lower cutoff | written | written | `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
@@ -699,14 +700,14 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 2 |
 | [`weaver-2026-first-excursion-peaks`](sources/weaver-2026-first-excursion-peaks.md) | Weaver on peak heights before the first Collatz orbit minimum | cited | 3 |
-| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 26 |
+| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 27 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
 | [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 3 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
 | [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 2 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 15 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 16 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -967,12 +968,12 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 40.8% | 203 | 9 |
+| ChatGPT main lane | 40.7% | 203 | 9 |
 | Codex research team | 14.0% | 81 | 0 |
 | Claude side lane | 10.0% | 34 | 132 |
 | Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 4.9% | 30 | 0 |
-| OpenAI Codex research sessions | 4.3% | 33 | 0 |
+| OpenAI Codex research sessions | 4.4% | 34 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
