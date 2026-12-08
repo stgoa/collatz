@@ -1,0 +1,178 @@
+{
+  "actual_control": {
+    "hits_by_source_residue_mod_5": [
+      25,
+      0,
+      0,
+      0,
+      0
+    ],
+    "odd_source_range": [
+      1,
+      249
+    ],
+    "offset": 5,
+    "starts_per_residue_mod_5": 25,
+    "target": 5
+  },
+  "branch_jacobian": {
+    "cells_checked": 2226,
+    "moduli": [
+      6,
+      30,
+      72,
+      210
+    ],
+    "valuation_range": [
+      1,
+      7
+    ]
+  },
+  "coprime_chains": {
+    "irreducible_aperiodic_moduli": [
+      5,
+      7,
+      11,
+      25,
+      35,
+      55,
+      77
+    ]
+  },
+  "safe_continuations": [
+    {
+      "actual_passing_starts": 121,
+      "certified_by_low_set": 108,
+      "inclusive_source_interval": [
+        32,
+        256
+      ],
+      "low_cutoff": 32,
+      "offset": 1,
+      "safe_low_sites": 27
+    },
+    {
+      "actual_passing_starts": 368,
+      "certified_by_low_set": 323,
+      "inclusive_source_interval": [
+        128,
+        1024
+      ],
+      "low_cutoff": 128,
+      "offset": 1,
+      "safe_low_sites": 95
+    },
+    {
+      "actual_passing_starts": 19,
+      "certified_by_low_set": 19,
+      "inclusive_source_interval": [
+        32,
+        256
+      ],
+      "low_cutoff": 32,
+      "offset": 5,
+      "safe_low_sites": 8
+    },
+    {
+      "actual_passing_starts": 75,
+      "certified_by_low_set": 67,
+      "inclusive_source_interval": [
+        128,
+        1024
+      ],
+      "low_cutoff": 128,
+      "offset": 5,
+      "safe_low_sites": 18
+    },
+    {
+      "actual_passing_starts": 90,
+      "certified_by_low_set": 54,
+      "inclusive_source_interval": [
+        32,
+        256
+      ],
+      "low_cutoff": 32,
+      "offset": 7,
+      "safe_low_sites": 16
+    },
+    {
+      "actual_passing_starts": 344,
+      "certified_by_low_set": 289,
+      "inclusive_source_interval": [
+        128,
+        1024
+      ],
+      "low_cutoff": 128,
+      "offset": 7,
+      "safe_low_sites": 77
+    },
+    {
+      "actual_passing_starts": 101,
+      "certified_by_low_set": 48,
+      "inclusive_source_interval": [
+        32,
+        256
+      ],
+      "low_cutoff": 32,
+      "offset": 13,
+      "safe_low_sites": 15
+    },
+    {
+      "actual_passing_starts": 326,
+      "certified_by_low_set": 274,
+      "inclusive_source_interval": [
+        128,
+        1024
+      ],
+      "low_cutoff": 128,
+      "offset": 13,
+      "safe_low_sites": 84
+    },
+    {
+      "actual_passing_starts": 48,
+      "certified_by_low_set": 7,
+      "inclusive_source_interval": [
+        32,
+        256
+      ],
+      "low_cutoff": 32,
+      "offset": 61,
+      "safe_low_sites": 6
+    },
+    {
+      "actual_passing_starts": 393,
+      "certified_by_low_set": 152,
+      "inclusive_source_interval": [
+        128,
+        1024
+      ],
+      "low_cutoff": 128,
+      "offset": 61,
+      "safe_low_sites": 46
+    }
+  ],
+  "ternary_offsets": {
+    "coarse_projections_checked": 10,
+    "depth_2_positive_masses": {
+      "1": "8/63",
+      "2": "16/63",
+      "4": "11/63",
+      "5": "4/63",
+      "7": "2/63",
+      "8": "22/63"
+    },
+    "depths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "unused_binary_suffix": {
+    "binary_modulus": 16,
+    "coprime_modulus": 35,
+    "integer_roots_replayed": 10920,
+    "words": 39
+  }
+}

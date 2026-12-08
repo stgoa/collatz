@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**439 results, 36 attempts, 41 questions, 86 sources.**
+**440 results, 36 attempts, 41 questions, 86 sources.**
 
 ## Frontier: open questions
 
@@ -223,6 +223,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`one-terminal-law-prices-ordinary-finite-meeting-bands`](areas/convergence/results/one-terminal-law-prices-ordinary-finite-meeting-bands.md) | A single terminal law gives harmonic summability of ordinary finite meeting bands | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`one-vertex-change-preserves-landings-and-forces-unbounded-excess`](areas/convergence/results/one-vertex-change-preserves-landings-and-forces-unbounded-excess.md) | Changing one successor preserves joint first landings and forces unbounded excess meeting… | written | written | `lau-2026-positive-density`, `lean-assurance-lab-2026-affine-branch-separation`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent` |  |
 | [`orbit-component-current-criterion`](areas/convergence/results/orbit-component-current-criterion/README.md) | A finite current exists exactly when every nonabsorbing orbit component has the right tot… | reviewed | reviewed | — |  |
+| [`orbit-components-are-independent-of-finite-residue-data`](areas/convergence/results/orbit-components-are-independent-of-finite-residue-data/README.md) | Arithmetic progressions sample the same orbit components on logarithmic intervals | written | written | `lau-2026-positive-density`, `tao-2019-almost-all` |  |
 | [`ordinary-decoded-pairs-reach-one-on-every-rank`](areas/convergence/results/ordinary-decoded-pairs-reach-one-on-every-rank/README.md) | A positive fraction of ordinary decoded pairs reaches 1 on every large rank | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`ordinary-decoders-share-late-clocks-with-pure-dilations`](areas/convergence/results/ordinary-decoders-share-late-clocks-with-pure-dilations/README.md) | Late decoded meeting times agree with tests on pure powers of three | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`ordinary-first-landings-preserve-meeting-rectangles`](areas/convergence/results/ordinary-first-landings-preserve-meeting-rectangles.md) | Ordinary first landings preserve two-clock meetings up to any prescribed power error | written | written | `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent` |  |
@@ -634,7 +635,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`kurtz-simon-2007-generalized-collatz`](sources/kurtz-simon-2007-generalized-collatz.md) | Kurtz–Simon (2007): the generalized Collatz problem is Π⁰₂-complete | cited | 0 |
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
-| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 16 |
+| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 17 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
 | [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 32 |
@@ -666,7 +667,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 8 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 9 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 2 |
@@ -933,8 +934,8 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`moving-radicals-bound-square-loss-in-short-orbit-windows`](areas/convergence/results/moving-radicals-bound-square-loss-in-short-orbit-windows/README.md) added (result)
 - 2026-12-08: [`nearby-gaussian-records-from-every-source-octave`](areas/convergence/results/nearby-gaussian-records-from-every-source-octave/README.md) added (result)
 - 2026-12-08: [`one-first-hit-layer-detects-orbit-escape-at-every-scale`](areas/convergence/results/one-first-hit-layer-detects-orbit-escape-at-every-scale/README.md) added (result)
+- 2026-12-08: [`orbit-components-are-independent-of-finite-residue-data`](areas/convergence/results/orbit-components-are-independent-of-finite-residue-data/README.md) added (result)
 - 2026-12-08: [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) added (result)
-- 2026-12-08: [`polynomially-small-basin-gains-during-logarithmic-ascents`](areas/convergence/results/polynomially-small-basin-gains-during-logarithmic-ascents.md) added (result)
 
 ## Contributors
 
@@ -942,14 +943,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 41.9% | 203 | 9 |
-| Codex research team | 14.5% | 81 | 0 |
+| ChatGPT main lane | 41.8% | 203 | 9 |
+| Codex research team | 14.4% | 81 | 0 |
 | Claude side lane | 10.3% | 34 | 132 |
 | Claude review lane | 6.0% | 0 | 126 |
 | Claude cycles lane | 5.0% | 29 | 0 |
 | Claude Lean lane | 3.8% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
-| OpenAI Codex research sessions | 1.7% | 14 | 0 |
+| OpenAI Codex research sessions | 1.8% | 15 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |

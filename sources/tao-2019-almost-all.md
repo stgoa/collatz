@@ -35,3 +35,5 @@ Parts referenced:
 ## History
 
 On 2026-12-08 we checked Proposition 1.11 and equations (1.18)–(1.20) in the corrected v7 text. With α=1.001 the sources are odd integers with harmonic weights on [y,y^α], for y equal to x^α or x^(α²). Each source law misses the first odd landing at or below x with probability O(x^(−c)). Their landing laws differ in total variation by O((log x)^(−c)) for some absolute c>0. The paper assigns the value 1 on a miss. Using a separate symbol costs at most the two failure probabilities in this comparison. [Corrected text, Proposition 1.11](https://arxiv.org/html/1909.03562v7)
+
+On 2026-12-08 we also checked the corrected Section 1.4, Proposition 1.14, equations (1.26)–(1.29). The ternary offset laws at depth n project to the depth-m laws for m≤n. After lifting both as Haar densities on the ternary integers, their L¹ distance is bounded by a constant times m^(−A) for each fixed A>0. This gives uniform integrability of these densities. [Corrected Section 1.4](https://arxiv.org/html/1909.03562v7#S1.SS4)
