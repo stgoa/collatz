@@ -1,0 +1,156 @@
+{
+  "examples": [
+    {
+      "base": 1,
+      "lifted_root": 765275041,
+      "forward_anchor": 1,
+      "lifted_forward_anchor": 430467211,
+      "target": 1,
+      "first_hit": 117,
+      "extra_modulus": 5,
+      "layers": [
+        {
+          "depth": 0,
+          "legal_words": 1,
+          "distinct_base_sites": 1,
+          "distinct_lifted_sites": 1,
+          "illegal_one_letter_extensions": 1
+        },
+        {
+          "depth": 1,
+          "legal_words": 2,
+          "distinct_base_sites": 1,
+          "distinct_lifted_sites": 2,
+          "illegal_one_letter_extensions": 0
+        },
+        {
+          "depth": 2,
+          "legal_words": 6,
+          "distinct_base_sites": 2,
+          "distinct_lifted_sites": 5,
+          "illegal_one_letter_extensions": 6
+        },
+        {
+          "depth": 3,
+          "legal_words": 12,
+          "distinct_base_sites": 2,
+          "distinct_lifted_sites": 6,
+          "illegal_one_letter_extensions": 0
+        },
+        {
+          "depth": 4,
+          "legal_words": 36,
+          "distinct_base_sites": 4,
+          "distinct_lifted_sites": 13
+        }
+      ],
+      "empty_word_and_TT": [
+        [
+          1,
+          1
+        ],
+        [
+          765275041,
+          573956281
+        ]
+      ]
+    },
+    {
+      "base": 3,
+      "lifted_root": 1071385059,
+      "forward_anchor": 2,
+      "lifted_forward_anchor": 602654096,
+      "target": 1,
+      "first_hit": 81,
+      "extra_modulus": 7,
+      "layers": [
+        {
+          "depth": 0,
+          "legal_words": 1,
+          "distinct_base_sites": 1,
+          "distinct_lifted_sites": 1,
+          "illegal_one_letter_extensions": 1
+        },
+        {
+          "depth": 1,
+          "legal_words": 2,
+          "distinct_base_sites": 2,
+          "distinct_lifted_sites": 2,
+          "illegal_one_letter_extensions": 1
+        },
+        {
+          "depth": 2,
+          "legal_words": 5,
+          "distinct_base_sites": 4,
+          "distinct_lifted_sites": 4,
+          "illegal_one_letter_extensions": 4
+        },
+        {
+          "depth": 3,
+          "legal_words": 11,
+          "distinct_base_sites": 6,
+          "distinct_lifted_sites": 6,
+          "illegal_one_letter_extensions": 6
+        },
+        {
+          "depth": 4,
+          "legal_words": 27,
+          "distinct_base_sites": 9,
+          "distinct_lifted_sites": 9
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "lifted_root": 123974556486,
+      "forward_anchor": 2,
+      "lifted_forward_anchor": 34867844012,
+      "target": 5,
+      "first_hit": 114,
+      "extra_modulus": 5,
+      "layers": [
+        {
+          "depth": 0,
+          "legal_words": 1,
+          "distinct_base_sites": 1,
+          "distinct_lifted_sites": 1,
+          "illegal_one_letter_extensions": 1
+        },
+        {
+          "depth": 1,
+          "legal_words": 2,
+          "distinct_base_sites": 2,
+          "distinct_lifted_sites": 2,
+          "illegal_one_letter_extensions": 2
+        },
+        {
+          "depth": 2,
+          "legal_words": 4,
+          "distinct_base_sites": 3,
+          "distinct_lifted_sites": 3,
+          "illegal_one_letter_extensions": 3
+        },
+        {
+          "depth": 3,
+          "legal_words": 9,
+          "distinct_base_sites": 5,
+          "distinct_lifted_sites": 5,
+          "illegal_one_letter_extensions": 8
+        },
+        {
+          "depth": 4,
+          "legal_words": 19,
+          "distinct_base_sites": 7,
+          "distinct_lifted_sites": 7,
+          "illegal_one_letter_extensions": 13
+        },
+        {
+          "depth": 5,
+          "legal_words": 44,
+          "distinct_base_sites": 10,
+          "distinct_lifted_sites": 10
+        }
+      ]
+    }
+  ]
+}
