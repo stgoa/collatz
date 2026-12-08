@@ -1,0 +1,485 @@
+{
+  "cap": "strict crossing above twice the individual start",
+  "clock": "positive shortcut",
+  "fixtures": [
+    {
+      "closed_source_interval": [
+        4096,
+        4130
+      ],
+      "counts": {
+        "capped_hits_with_landing": 24,
+        "landing_groups_with_winner": 24,
+        "mixed_landing_groups": 0,
+        "no_finite_clock_landing": 8,
+        "no_finite_clock_landing_but_later_hit_target": 8,
+        "reached_target": 35,
+        "repeated_before_target": 0,
+        "rescued_sources_with_direct_target_replay": 0
+      },
+      "cutoff": 4096,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": null,
+        "groups_with_capped_lower_half_donor": 0,
+        "personal_cap_misses_replayed": 0,
+        "valid_groups": 18,
+        "winning_groups": 17
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          2945746700,
+          2945746701
+        ],
+        "one_trial": [
+          2945746700,
+          2945746701
+        ],
+        "preselected_dyadic_volunteer": [
+          2086515089,
+          2086515090
+        ],
+        "two_trials": [
+          2945746700,
+          2945746701
+        ]
+      },
+      "landing_horizon": 3,
+      "mixed_group_witness": null,
+      "offset": 1,
+      "target": 1,
+      "window_type": "theorem clock and power interval"
+    },
+    {
+      "closed_source_interval": [
+        12,
+        100
+      ],
+      "counts": {
+        "capped_hits_with_landing": 59,
+        "landing_groups_with_winner": 6,
+        "mixed_landing_groups": 4,
+        "no_finite_clock_landing": 16,
+        "no_finite_clock_landing_but_later_hit_target": 16,
+        "reached_target": 89,
+        "repeated_before_target": 0,
+        "rescued_sources_with_direct_target_replay": 14
+      },
+      "cutoff": 12,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": [
+          15,
+          80,
+          10
+        ],
+        "groups_with_capped_lower_half_donor": 6,
+        "personal_cap_misses_replayed": 14,
+        "valid_groups": 6,
+        "winning_groups": 6
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          3743797345,
+          3743797346
+        ],
+        "one_trial": [
+          3005385422,
+          3005385423
+        ],
+        "preselected_dyadic_volunteer": [
+          3743797345,
+          3743797346
+        ],
+        "two_trials": [
+          3553957274,
+          3553957275
+        ]
+      },
+      "landing_horizon": 32,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 15,
+        "landing": 10,
+        "largest_prefix_admissible_winner": 93,
+        "rescued_actual_peak": 80,
+        "rescued_clock_to_landing": 7,
+        "rescued_personal_cap": 30,
+        "shared_suffix_clock_to_target": 5
+      },
+      "offset": 1,
+      "target": 1,
+      "window_type": "finite demonstration"
+    },
+    {
+      "closed_source_interval": [
+        12,
+        100
+      ],
+      "counts": {
+        "capped_hits_with_landing": 52,
+        "landing_groups_with_winner": 5,
+        "mixed_landing_groups": 3,
+        "no_finite_clock_landing": 16,
+        "no_finite_clock_landing_but_later_hit_target": 16,
+        "reached_target": 81,
+        "repeated_before_target": 8,
+        "rescued_sources_with_direct_target_replay": 13
+      },
+      "cutoff": 12,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": [
+          15,
+          80,
+          10
+        ],
+        "groups_with_capped_lower_half_donor": 5,
+        "personal_cap_misses_replayed": 13,
+        "valid_groups": 6,
+        "winning_groups": 5
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          3312207415,
+          3312207416
+        ],
+        "one_trial": [
+          2600215897,
+          2600215898
+        ],
+        "preselected_dyadic_volunteer": [
+          3312207415,
+          3312207416
+        ],
+        "two_trials": [
+          3123984708,
+          3123984709
+        ]
+      },
+      "landing_horizon": 32,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 15,
+        "landing": 10,
+        "largest_prefix_admissible_winner": 93,
+        "rescued_actual_peak": 80,
+        "rescued_clock_to_landing": 7,
+        "rescued_personal_cap": 30,
+        "shared_suffix_clock_to_target": 1
+      },
+      "offset": 1,
+      "target": 5,
+      "window_type": "finite demonstration"
+    },
+    {
+      "closed_source_interval": [
+        24,
+        72
+      ],
+      "counts": {
+        "capped_hits_with_landing": 17,
+        "landing_groups_with_winner": 7,
+        "mixed_landing_groups": 3,
+        "no_finite_clock_landing": 0,
+        "no_finite_clock_landing_but_later_hit_target": 0,
+        "reached_target": 26,
+        "repeated_before_target": 23,
+        "rescued_sources_with_direct_target_replay": 9
+      },
+      "cutoff": 24,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": [
+          27,
+          52,
+          13
+        ],
+        "groups_with_capped_lower_half_donor": 4,
+        "personal_cap_misses_replayed": 9,
+        "valid_groups": 12,
+        "winning_groups": 7
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          2328009514,
+          2328009515
+        ],
+        "one_trial": [
+          1550444239,
+          1550444240
+        ],
+        "preselected_dyadic_volunteer": [
+          2328009514,
+          2328009515
+        ],
+        "two_trials": [
+          1959526893,
+          1959526894
+        ]
+      },
+      "landing_horizon": 64,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 27,
+        "landing": 13,
+        "largest_prefix_admissible_winner": 66,
+        "rescued_actual_peak": 274,
+        "rescued_clock_to_landing": 14,
+        "rescued_personal_cap": 54,
+        "shared_suffix_clock_to_target": 3
+      },
+      "offset": 5,
+      "target": 19,
+      "window_type": "finite demonstration"
+    },
+    {
+      "closed_source_interval": [
+        16,
+        72
+      ],
+      "counts": {
+        "capped_hits_with_landing": 29,
+        "landing_groups_with_winner": 7,
+        "mixed_landing_groups": 3,
+        "no_finite_clock_landing": 0,
+        "no_finite_clock_landing_but_later_hit_target": 0,
+        "reached_target": 49,
+        "repeated_before_target": 8,
+        "rescued_sources_with_direct_target_replay": 20
+      },
+      "cutoff": 16,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": [
+          17,
+          64,
+          16
+        ],
+        "groups_with_capped_lower_half_donor": 6,
+        "personal_cap_misses_replayed": 20,
+        "valid_groups": 8,
+        "winning_groups": 7
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          3726590448,
+          3726590449
+        ],
+        "one_trial": [
+          2195350360,
+          2195350361
+        ],
+        "preselected_dyadic_volunteer": [
+          3726590448,
+          3726590449
+        ],
+        "two_trials": [
+          2835223427,
+          2835223428
+        ]
+      },
+      "landing_horizon": 64,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 17,
+        "landing": 16,
+        "largest_prefix_admissible_winner": 71,
+        "rescued_actual_peak": 92,
+        "rescued_clock_to_landing": 12,
+        "rescued_personal_cap": 34,
+        "shared_suffix_clock_to_target": 5
+      },
+      "offset": 7,
+      "target": 5,
+      "window_type": "finite demonstration"
+    },
+    {
+      "closed_source_interval": [
+        220,
+        320
+      ],
+      "counts": {
+        "capped_hits_with_landing": 2,
+        "landing_groups_with_winner": 2,
+        "mixed_landing_groups": 1,
+        "no_finite_clock_landing": 9,
+        "no_finite_clock_landing_but_later_hit_target": 0,
+        "reached_target": 3,
+        "repeated_before_target": 98,
+        "rescued_sources_with_direct_target_replay": 1
+      },
+      "cutoff": 220,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": null,
+        "groups_with_capped_lower_half_donor": 0,
+        "personal_cap_misses_replayed": 0,
+        "valid_groups": 51,
+        "winning_groups": 1
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          125038059,
+          125038060
+        ],
+        "one_trial": [
+          77563370,
+          77563371
+        ],
+        "preselected_dyadic_volunteer": [
+          36601454,
+          36601455
+        ],
+        "two_trials": [
+          99552615,
+          99552616
+        ]
+      },
+      "landing_horizon": 96,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 239,
+        "landing": 211,
+        "largest_prefix_admissible_winner": 277,
+        "rescued_actual_peak": 554,
+        "rescued_clock_to_landing": 5,
+        "rescued_personal_cap": 478,
+        "shared_suffix_clock_to_target": 0
+      },
+      "offset": 13,
+      "target": 211,
+      "window_type": "finite demonstration"
+    },
+    {
+      "closed_source_interval": [
+        235,
+        500
+      ],
+      "counts": {
+        "capped_hits_with_landing": 5,
+        "landing_groups_with_winner": 3,
+        "mixed_landing_groups": 1,
+        "no_finite_clock_landing": 0,
+        "no_finite_clock_landing_but_later_hit_target": 0,
+        "reached_target": 12,
+        "repeated_before_target": 254,
+        "rescued_sources_with_direct_target_replay": 7
+      },
+      "cutoff": 235,
+      "dyadic_witness": {
+        "example_miss_volunteer_landing": [
+          367,
+          470,
+          235
+        ],
+        "groups_with_capped_lower_half_donor": 1,
+        "personal_cap_misses_replayed": 7,
+        "valid_groups": 118,
+        "winning_groups": 3
+      },
+      "harmonic_probability_enclosures": {
+        "infinite_trials": [
+          179460382,
+          179460383
+        ],
+        "one_trial": [
+          84978663,
+          84978664
+        ],
+        "preselected_dyadic_volunteer": [
+          179460382,
+          179460383
+        ],
+        "two_trials": [
+          119938999,
+          119939000
+        ]
+      },
+      "landing_horizon": 160,
+      "mixed_group_witness": {
+        "capped_miss_rescued": 367,
+        "landing": 235,
+        "largest_prefix_admissible_winner": 470,
+        "rescued_actual_peak": 49916,
+        "rescued_clock_to_landing": 60,
+        "rescued_personal_cap": 734,
+        "shared_suffix_clock_to_target": 0
+      },
+      "offset": 61,
+      "target": 235,
+      "window_type": "finite demonstration"
+    }
+  ],
+  "nonlanding_by_horizon": "zero payout; actual later target hits are counted separately",
+  "payout": "one or more capped winners among independent draws sharing a finite landing",
+  "probability_interval_denominator": 4294967296,
+  "uniform_octave": {
+    "closed_source_interval": [
+      64,
+      127
+    ],
+    "counts": {
+      "capped_hits_with_landing": 32,
+      "landing_groups_with_winner": 5,
+      "mixed_landing_groups": 2,
+      "no_finite_clock_landing": 18,
+      "no_finite_clock_landing_but_later_hit_target": 18,
+      "reached_target": 59,
+      "repeated_before_target": 5,
+      "rescued_sources_with_direct_target_replay": 9
+    },
+    "cutoff": 12,
+    "dyadic_octave_example": {
+      "actual_peak_to_target": 152,
+      "first_dyadic_lift_into_octave": 88,
+      "first_landing": 11,
+      "genuine_miss_first_landing": 8,
+      "genuine_miss_repeated_state": 2,
+      "genuine_miss_source": 64,
+      "personal_cap": 134,
+      "prefix_to_landing": [
+        67,
+        101,
+        152,
+        76,
+        38,
+        19,
+        29,
+        44,
+        22,
+        11
+      ],
+      "rescued_source": 67,
+      "volunteer_suffix_to_target": [
+        11,
+        17,
+        26,
+        13,
+        20,
+        10,
+        5
+      ]
+    },
+    "dyadic_witness": {
+      "example_miss_volunteer_landing": [
+        67,
+        88,
+        11
+      ],
+      "groups_with_capped_lower_half_donor": 0,
+      "personal_cap_misses_replayed": 9,
+      "valid_groups": 6,
+      "winning_groups": 5
+    },
+    "landing_horizon": 35,
+    "mixed_group_witness": {
+      "capped_miss_rescued": 67,
+      "landing": 11,
+      "largest_prefix_admissible_winner": 118,
+      "rescued_actual_peak": 152,
+      "rescued_clock_to_landing": 9,
+      "rescued_personal_cap": 134,
+      "shared_suffix_clock_to_target": 6
+    },
+    "offset": 1,
+    "target": 5,
+    "uniform_probabilities_exact": {
+      "infinite_trials": "41/64",
+      "one_trial": "1/2",
+      "preselected_dyadic_volunteer": "41/64",
+      "two_trials": "19/32"
+    },
+    "window_type": "uniform natural octave above the first-landing cutoff"
+  },
+  "weights": "reciprocal in fixtures; equal in the separate uniform octave"
+}
