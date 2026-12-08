@@ -28,3 +28,5 @@ Sections 8–10.1 also identify the stationary inverse path law from the arithme
 The interval, parity restriction, unit condition, first-passage requirement and linear source threshold were checked in the theorem and its inverse-word proof. The paper describes its analytic inputs in Lemma 13. Its fixed-total valuation estimate and the upstream mixing results are external. The argument using this count has written status.
 
 On 2026-12-08 the harmonic identity, the nonperiodic-root hypothesis and the two-sided law comparison were checked directly in §§8–10.1.
+
+On 2026-12-08, equation (41) of Theorem 14 was checked for the clock restriction on its witnesses. Write $Y$ for the common source scale, $R$ for the cutoff, $a$ for the first odd landing and $\lambda=\log(4/3)$. The same lower count can be realized with odd-departure count $J=\log(Y/R)/\lambda+O(1+\sqrt{\log(Y/R)})$ and shortcut time $D=2\log(Y/R)/\lambda+\log_2(R/a)+O(1+\sqrt{\log(Y/R)})$. The ordinary time between these odd sites is $D+J$. The bounds are uniform in the theorem's range, including periodic targets. [Theorem 14, equations (40)–(41)](https://rstation.ai/problems/collatz/papers/12)
