@@ -31,3 +31,7 @@ Parts referenced:
 ## How it is checked
 
 `cited`. Taken as published; no constant was extracted or verified, and nothing is formal.
+
+## History
+
+On 2026-12-08 we checked Proposition 1.11 and equations (1.18)–(1.20) in the corrected v7 text. With α=1.001 the sources are odd integers with harmonic weights on [y,y^α], for y equal to x^α or x^(α²). Each source law misses the first odd landing at or below x with probability O(x^(−c)). Their landing laws differ in total variation by O((log x)^(−c)) for some absolute c>0. The paper assigns the value 1 on a miss. Using a separate symbol costs at most the two failure probabilities in this comparison. [Corrected text, Proposition 1.11](https://arxiv.org/html/1909.03562v7)
