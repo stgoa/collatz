@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**394 results, 35 attempts, 41 questions, 58 sources.**
+**395 results, 35 attempts, 41 questions, 58 sources.**
 
 ## Frontier: open questions
 
@@ -400,6 +400,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`paired-state-run-law`](areas/cycles/results/paired-state-run-law.md) | Along an agreeing run of a rotation, state differences factor as 2^(E+1)k → 2·3^t·k, boun… | formal | reviewed | — | yes |
 | [`perturbed-mechanical-block-family`](areas/cycles/results/perturbed-mechanical-block-family.md) | A primitive nonbalanced family u_m^k (2) with growing minima and denominator above 1 | reviewed | reviewed | — |  |
 | [`positive-interface-mersenne-exclusion`](areas/cycles/results/positive-interface-mersenne-exclusion/README.md) | Positive-interface Mersenne joins have effective level exclusions | written | written | `laurent-mignotte-nesterenko-1995-two-logarithms` |  |
+| [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) | Two rational cycles pass every prime at periods with no positive integer cycle | written | written | — |  |
 | [`proportional-slope-two-block-bound`](areas/cycles/results/proportional-slope-two-block-bound.md) | Proportional-slope two-block words have an explicit exponential denominator bound | formal | formal | — | yes |
 | [`q-one-inversion-pair-reduction`](areas/cycles/results/q-one-inversion-pair-reduction/README.md) | At q = 1 an image inversion needs height gap at least 3, and at gap 3 it is a sorted-adja… | formal | reviewed | — | yes |
 | [`repeated-block-cancellation-bound`](areas/cycles/results/repeated-block-cancellation-bound/README.md) | A fixed defect bounds the denominator cancellation of repeated-block words | reviewed | reviewed | — | yes |
@@ -841,6 +842,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
 - 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
+- 2026-12-08: [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) added (result)
 - 2026-12-08: [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) added (result)
 - 2026-12-08: [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) added (source)
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
@@ -860,7 +862,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`double-surviving-neighbors-reach-a-prescribed-target`](areas/convergence/results/double-surviving-neighbors-reach-a-prescribed-target/README.md) added (result)
 - 2026-12-01: [`early-survival-preserves-low-landing-exponents`](areas/convergence/results/early-survival-preserves-low-landing-exponents/README.md) added (result)
 - 2026-12-01: [`early-tripling-tests-for-surviving-adjacent-orbits`](areas/convergence/results/early-tripling-tests-for-surviving-adjacent-orbits/README.md) added (result)
-- 2026-12-01: [`eight-fork-crossings-on-one-fixed-progression`](areas/convergence/results/eight-fork-crossings-on-one-fixed-progression/README.md) added (result)
 
 ## Contributors
 
@@ -868,7 +869,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.7% | 203 | 9 |
+| ChatGPT main lane | 44.6% | 203 | 9 |
 | Codex research team | 14.9% | 79 | 0 |
 | Claude side lane | 11.0% | 34 | 132 |
 | Claude review lane | 6.4% | 0 | 126 |
@@ -898,6 +899,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
+| OpenAI Codex | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
