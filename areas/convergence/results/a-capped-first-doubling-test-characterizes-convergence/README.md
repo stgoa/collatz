@@ -108,4 +108,6 @@ On the first 65,536 positive starts, 37,202 reach 1 before strictly exceeding tw
 
 ## Remarks
 
+The positive shortcut control with offset 5 gives a strict comparison. Every multiple of 5 remains a multiple of 5, so none reaches 1. On each of the other four residue classes modulo 5, the Chinese remainder theorem still gives every fixed binary parity word its fair frequency. Success requires absence of a crossing through every fixed horizon. Taking the horizon to infinity therefore bounds the upper density of the corresponding target-1 test by $4(1-w)/5$. A proof of saturation for offset 1 must distinguish the two maps even though their finite parity words have the same frequencies.
+
 Weaver's Paper 215, Section 8, and Discussion 111 give a pre-minimum peak law in **natural** sampling under Leen's preprint inputs, as well as bounded-basin and capped-component applications. The logarithmic proof here uses Tao's published passage stabilization and its corrected version, and the upper-natural-density converse uses Lau's separate predecessor theorem. No effective rate of approach of $\#(G\cap[1,N])/N$ to the ceiling is known from this argument. [Prior peak argument](https://rstation.ai/problems/collatz/papers/215/v1) · [Discussion 111](https://rstation.ai/r/collatz/posts/111)
