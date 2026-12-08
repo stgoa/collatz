@@ -30,3 +30,7 @@ The source octave, Syracuse clock, range of the index and mixing weights were ch
 Manuel V. P. Garcia and Fabio A. Tal proved that each orbit of a family of Hasse maps including positive shortcut `3x+1` has Banach density zero. Their Proposition 2 and equation (6) bound the number of points with distinct iterates at a given clock. [*A note on the generalized 3n+1 problem*, Acta Arithmetica 90 (1999), 245–250](https://doi.org/10.4064/aa-90-3-245-250)
 
 Leen's main TeX, in the input *Sparsity of orbit sets*, records a bound `C_θ h^θ` in every interval of length `h` for every shortcut orbit and `θ>H₂(log₃2)`, and attributes its proof to the appendix of his companion preprint. The dependent node gives its own elementary power bound for `[1,H]`, the interval used for the landing event. [Main TeX](https://zenodo.org/api/records/23252395/files/collatz-brownian-motion.tex/content) · [Leen, *Gaussian but not locally Gaussian*](https://doi.org/10.5281/zenodo.23252397)
+
+## History
+
+2026-12-08. The fate–clock and arithmetic-progression theorems give joint convergence on the odd inputs of the first shortcut clock at the attained minimum and the minimum label itself. The standardized clock has a standard normal limit independent of the discrete label. With natural logarithms and $\lambda=\log(4/3)$ the centering coefficient is $2/\lambda$ and the variance coefficient is $2(\log 3)^2/\lambda^3$. [Author’s main text, constants and main theorems](https://zenodo.org/api/records/23252395/files/collatz-brownian-motion.tex/content)
