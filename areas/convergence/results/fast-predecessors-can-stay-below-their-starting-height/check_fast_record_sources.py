@@ -49,6 +49,8 @@ def padding(d, t):
     cores = 0
     levels = {1: 0, 2: 0}
     inputs = set()
+    octave_sources = set()
+    octave_caps = {1: 0, 2: 0}
     for m in range(t + 2, 514, 2):
         trace = path(m, d, t, clock(m, t, raw))
         if trace[-1] != t:
@@ -62,6 +64,19 @@ def padding(d, t):
             x = z // (z & -z)
         require(x == t, "odd replay missed target")
         cores += 1
+        if m < 512:
+            n = m
+            while n < 512:
+                n *= 2
+            require(n < 1024 and n not in octave_sources, "octave padding collision")
+            octave_sources.add(n)
+            actual = path(n, d, t, clock(n, t, raw))
+            require(actual[-len(trace):] == trace and odd_steps <= clock(n, t, odd),
+                    "octave padding changed the timely suffix")
+            for u in octave_caps:
+                if max(trace) <= u * 512:
+                    require(max(actual) <= u * n, "octave peak transfer failed")
+                    octave_caps[u] += 1
         for k in range(6):
             n = 2**k * m
             require(n not in inputs, "two padded cores coincide")
@@ -75,13 +90,16 @@ def padding(d, t):
                 levels[u] += int(fits)
     require(cores > 0 and levels[1] > 0, "empty finite fixture")
     return {"d": d, "target": t, "timely_odd_cores": cores,
-            "distinct_padded_inputs": len(inputs), "within_cap": levels}
+            "distinct_padded_inputs": len(inputs), "within_cap": levels,
+            "padded_into_octave_512": len(octave_sources),
+            "octave_sources_certified_from_core_peak": octave_caps}
 
 
 def fair_prefixes(h=11):
     mod = 2**h
     thresholds = [2, 4, 8, 16]
     crossings = dict.fromkeys(thresholds, 0)
+    odd_crossings = dict.fromkeys(thresholds, 0)
     words = set()
     for r in range(mod):
         m = 3**h * mod + r
@@ -103,9 +121,13 @@ def fair_prefixes(h=11):
         words.add(bits)
         for a in events:
             crossings[a] += 1
+            odd_crossings[a] += m % 2
     require(len(words) == mod, "complete period lacks a word")
     require(all(a * count <= 2 * mod for a, count in crossings.items()), "martingale bound")
-    return {"prefix_length": h, "words": mod, "slope_crossings_at_half_cap": crossings}
+    require(all(2 * a * count <= 3 * mod for a, count in odd_crossings.items()),
+            "odd-first-bit martingale bound")
+    return {"prefix_length": h, "words": mod, "slope_crossings_at_half_cap": crossings,
+            "slope_crossings_with_first_bit_odd": odd_crossings}
 
 
 def run():

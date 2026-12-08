@@ -27,4 +27,4 @@ The quoted inequality, clock, uniform time range, and exceptional-set convention
 
 ## History
 
-On 2026-12-08 we checked the ordinary-clock statement of Theorem 1.9 in version 3. On a set of natural density one, for any fixed positive ε, every ordinary clock j up to 3 log(m)/log(4/3) has state at most (3/4)^(j/3) m^(1+ε). This includes the inserted value 3x+1 at an odd departure. Its use here requires no numerical convergence rate for the exceptional set. [Primary text, Theorem 1.9](https://arxiv.org/html/2402.03276v3)
+On 2026-12-08 we checked the ordinary-clock statement of Theorem 1.9 in version 3. On a set of natural density one, for any fixed positive ε, every ordinary clock j up to 3 log(m)/log(4/3) has state at most (3/4)^(j/3) m^(1+ε). This includes the inserted value 3x+1 at an odd departure. Theorem 3.7 strengthens the same ordinary-clock event to *-density. Its exceptional count up to M is O(M^(1−η)) for some η>0 depending on ε. This power saving supports the simultaneous estimates over a growing set of targets. [Primary text, Theorems 1.9 and 3.7](https://arxiv.org/html/2402.03276v3)
