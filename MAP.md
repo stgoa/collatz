@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**406 results, 35 attempts, 41 questions, 63 sources.**
+**407 results, 35 attempts, 41 questions, 63 sources.**
 
 ## Frontier: open questions
 
@@ -178,6 +178,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`low-odd-changes-hide-orbit-boundaries`](areas/convergence/results/low-odd-changes-hide-orbit-boundaries/README.md) | Changing odd successors in one finite range hides a component boundary | written | written | `leen-2026-synchronization-rates`, `weaver-2026-first-passage-translated-intervals` |  |
 | [`low-orbit-occupation-spectrum-tests-adjacent-summability`](areas/convergence/results/low-orbit-occupation-spectrum-tests-adjacent-summability/README.md) | The Fourier spectrum of finite low-orbit occupations tests adjacent summability | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`maximal-inverse-cycle-continuation`](areas/convergence/results/maximal-inverse-cycle-continuation/README.md) | Maximal inverse-cycle continuation on a failed selected row, with a complete descent table | reviewed | reviewed | — |  |
+| [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) | Maximal squarefree height allows logarithmically long strict ascent | written | written | — |  |
 | [`meeting-onset-in-power-length-windows`](areas/convergence/results/meeting-onset-in-power-length-windows/README.md) | Meeting onset in power-length Collatz windows | written | written | `bugeaud-2022-two-logarithms`, `leen-2026-brownian-collatz-orbits`, `leen-2026-synchronization-rates` |  |
 | [`merger-catalogue-scope`](areas/convergence/results/merger-catalogue-scope/README.md) | Unrestricted common-tail certification equals the basin of 1, elementary closure obeys S(… | written | written | — |  |
 | [`mesh-maximum-principle-alternative-grids`](areas/convergence/results/mesh-maximum-principle-alternative-grids.md) | A mesh maximum principle reduces the current criterion to any grid of bounded ratio, with… | written | written | — |  |
@@ -858,6 +859,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
+- 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
 - 2026-12-08: [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) added (result)
@@ -877,7 +879,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
 - 2026-12-08: [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
-- 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
 
 ## Contributors
 
@@ -906,10 +907,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex structural research | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
+| Codex arithmetic geometry | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
-| Codex arithmetic geometry | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
