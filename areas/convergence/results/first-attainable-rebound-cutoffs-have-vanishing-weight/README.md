@@ -10,8 +10,10 @@ claim: >
   any such climb is positive and O(s^(-c)), and s grows at least as fast as
   a positive constant times log log Y. The deadline exceeds the critical
   logarithmic clock by a diverging number of fluctuation widths. A finite
-  test also gives the full bound at the fixed square-root cutoff on the
-  scales where it passes.
+  test gives the full bound at the fixed square-root cutoff on the scales
+  where it passes. At that cutoff the probability remains power-small for
+  a logarithmic interval beyond the earliest attainable climb, clipped at
+  the original square-log deadline.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
@@ -62,6 +64,22 @@ $$
 $$
 In particular, every scale with $K_s=k$ satisfies the original full-clock
 upper. Whether $T=k$ or $s>R_0$ on an unbounded sequence remains open.
+
+At the prescribed cutoff there is a second bound expressed directly in
+ordinary clocks. If any sampled path rebounds by $k$, let $\tau$ be the
+earliest such post-$R_0$ clock over the whole sample. It can be computed
+by the same finite landing test. Write $L=\ln R_0$ and
+$\ell=\mu-1/\ln 2>0$. Then
+$$
+ P_{R_0}\big(\min(k,\lfloor\tau+\ell L-v\sqrt L\rfloor)\big)
+       \le C e^{-c v^2},\qquad 1\le v\le\ell\sqrt L.                 \tag{3}
+$$
+For example, at $v=\ell\sqrt L/2$ the original probability is
+power-small in $R_0$ through the full deadline or through
+$\lfloor\ell L/2\rfloor$ additional steps beyond the earliest rebound,
+whichever comes first. The earliest high is included. On a gate
+where none of the sampled paths rebounds by $k$, the full-window
+probability is zero.
 
 ## Proof
 
@@ -155,6 +173,23 @@ $$
 The early-passage exception is $O(R_0^{-c})$. The extra clocks in $T$
 are spent before the visit to $w$. The smaller-cutoff witness would
 again fit $K_{s-1}$, proving (2) with the original denominator.
+
+For (3) put $R=R_0$ and choose $W=\lfloor\exp(\alpha v\sqrt L)\rfloor$
+with $0<\alpha<1/(4\ell)$. Then $W<R$. Outside an event of probability
+$O(W^{-c})$, every observed first high follows first $W$-entry. Its
+physical landing $w$ satisfies $W/2<w\le W$. If the high is seen at
+clock $t$, lifting from $w$ at the **same** cutoff $R$ gives a climb in
+at most $t-(A_W-A_R)+\log_2(R/W)+1$ clocks. The bound is at least
+$\tau$: if it exceeds $k$ use $\tau\le k$, and otherwise the lift is
+an actual witness. Thus $t\le\tau+\ell L-v\sqrt L$ implies
+$$
+ A_W-A_R\le\mu\ln(R/W)-
+                  \big(v\sqrt L-\ell\ln W-1\big).
+$$
+The deficit is at least $v\sqrt L/2$ for all large $R$. The finite-early
+bound at $v/2$ costs $O(e^{-c v^2})$, enlarging the constant when
+$v<2$. Also $W^{-c}=O(e^{-c'v^2})$ since $v\le\ell\sqrt L$. This
+proves (3) on the original stopped event.
 
 ### What failure to reach the full clock would require
 
