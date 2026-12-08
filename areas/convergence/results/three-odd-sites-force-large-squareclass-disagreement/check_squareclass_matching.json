@@ -1,0 +1,74 @@
+{
+  "controls": {
+    "1": {
+      "biquadratic_triples": 290,
+      "cycle_root": 1,
+      "equal_signature_pairs": 16,
+      "four_site_configurations": 641,
+      "odd_cycle_length": 1,
+      "site_repeated": 23,
+      "tested_starts": 32,
+      "three_distinct_sites": 281,
+      "triples": 304,
+      "triples_with_repeated_signature": 14
+    },
+    "13": {
+      "biquadratic_triples": 415,
+      "cycle_root": 211,
+      "equal_signature_pairs": 14,
+      "four_site_configurations": 1403,
+      "odd_cycle_length": 5,
+      "site_repeated": 49,
+      "tested_starts": 37,
+      "three_distinct_sites": 378,
+      "triples": 427,
+      "triples_with_repeated_signature": 12
+    },
+    "5": {
+      "biquadratic_triples": 316,
+      "cycle_root": 19,
+      "equal_signature_pairs": 57,
+      "four_site_configurations": 846,
+      "odd_cycle_length": 3,
+      "site_repeated": 101,
+      "tested_starts": 32,
+      "three_distinct_sites": 270,
+      "triples": 371,
+      "triples_with_repeated_signature": 55
+    },
+    "61": {
+      "biquadratic_triples": 999,
+      "cycle_root": 235,
+      "equal_signature_pairs": 15,
+      "four_site_configurations": 3132,
+      "odd_cycle_length": 41,
+      "site_repeated": 10,
+      "tested_starts": 73,
+      "three_distinct_sites": 1002,
+      "triples": 1012,
+      "triples_with_repeated_signature": 13
+    },
+    "7": {
+      "biquadratic_triples": 272,
+      "cycle_root": 5,
+      "equal_signature_pairs": 51,
+      "four_site_configurations": 715,
+      "odd_cycle_length": 2,
+      "site_repeated": 47,
+      "tested_starts": 32,
+      "three_distinct_sites": 270,
+      "triples": 317,
+      "triples_with_repeated_signature": 45
+    }
+  },
+  "shortcut_horizon": 10,
+  "total": {
+    "biquadratic_triples": 2292,
+    "equal_signature_pairs": 153,
+    "four_site_configurations": 6737,
+    "site_repeated": 230,
+    "three_distinct_sites": 2201,
+    "triples": 2431,
+    "triples_with_repeated_signature": 139
+  }
+}

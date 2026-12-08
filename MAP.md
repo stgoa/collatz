@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**431 results, 36 attempts, 41 questions, 80 sources.**
+**432 results, 36 attempts, 41 questions, 81 sources.**
 
 ## Frontier: open questions
 
@@ -292,6 +292,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`terminal-inverse-words-of-surviving-neighbors`](areas/convergence/results/terminal-inverse-words-of-surviving-neighbors/README.md) | The last inverse words of surviving neighboring orbits retain a positive information rate | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`the-other-state-predicts-the-wait-after-a-low-entrance`](areas/convergence/results/the-other-state-predicts-the-wait-after-a-low-entrance/README.md) | The other state predicts the wait for a finite meeting after a low entrance | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-first-passage-translated-intervals` |  |
 | [`three-arm-clock-census-of-simultaneous-adjacent-misses`](areas/convergence/results/three-arm-clock-census-of-simultaneous-adjacent-misses/README.md) | Three-arm clock census of simultaneous adjacent misses | written | written | — |  |
+| [`three-odd-sites-force-large-squareclass-disagreement`](areas/convergence/results/three-odd-sites-force-large-squareclass-disagreement/README.md) | Three nearby odd sites force a large product of primes with differing valuation parity | written | written | `alpoge-2026-announced-number-field-abc` |  |
 | [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) | Squareclass rank in positive-density samples of odd Collatz states | written | written | `evertse-schlickewei-schmidt-2002-unit-equations`, `weaver-2026-prime-power-return-incidences` |  |
 | [`time-at-small-count-gaps-before-adjacent-descent`](areas/convergence/results/time-at-small-count-gaps-before-adjacent-descent/README.md) | Surviving integer pairs spend little time at small odd-count gaps before descent | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`tripling-doubling-pair-decomposition`](areas/convergence/results/tripling-doubling-pair-decomposition/README.md) | After the run bridge, every complementary root reduces exactly to tripling and doubling p… | reviewed | reviewed | — |  |
@@ -591,6 +592,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 |---|---|---|---|
 | [`adamczewski-2013-mahler-functions`](sources/adamczewski-2013-mahler-functions.md) | Adamczewski–Bell: a problem about Mahler functions | cited | 0 |
 | [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) | Alpöge's announced explicit subspace theorem statement | cited | 3 |
+| [`alpoge-2026-announced-number-field-abc`](sources/alpoge-2026-announced-number-field-abc.md) | Alpöge's announced abc inequality uniform over number fields of fixed degree | cited | 1 |
 | [`alpoge-2026-announced-rational-abc`](sources/alpoge-2026-announced-rational-abc.md) | Alpöge's announced rational abc inequality with an explicit constant | cited | 1 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 19 |
@@ -929,18 +931,18 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
 | ChatGPT main lane | 42.3% | 203 | 9 |
-| Codex research team | 14.7% | 81 | 0 |
+| Codex research team | 14.6% | 81 | 0 |
 | Claude side lane | 10.4% | 34 | 132 |
 | Claude review lane | 6.0% | 0 | 126 |
 | Claude cycles lane | 5.1% | 29 | 0 |
-| Claude Lean lane | 3.9% | 3 | 69 |
+| Claude Lean lane | 3.8% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
+| OpenAI Codex research sessions | 0.9% | 7 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
-| OpenAI Codex research sessions | 0.8% | 6 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
