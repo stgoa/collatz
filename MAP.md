@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**449 results, 36 attempts, 41 questions, 88 sources.**
+**450 results, 36 attempts, 41 questions, 88 sources.**
 
 ## Frontier: open questions
 
@@ -150,6 +150,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`fixed-factor-stopping-explicit-constants`](areas/convergence/results/fixed-factor-stopping-explicit-constants/README.md) | Fixed-factor stopping with explicit horizons and cutoffs, and its W5 pullback (a calibrat… | reviewed | reviewed | — |  |
 | [`fixed-product-tail-controls-every-finite-meeting`](areas/convergence/results/fixed-product-tail-controls-every-finite-meeting.md) | A power tail for the fixed component product controls every finite meeting | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`fixed-root-power-tails-require-pointwise-stopping-times`](areas/convergence/results/fixed-root-power-tails-require-pointwise-stopping-times.md) | A power tail for visits to 1 requires pointwise polynomial stopping times | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) | Odd orbit tuples ending at one target are Zariski dense | written | written | — |  |
 | [`fixed-ternary-order-unbounded-depth`](areas/convergence/results/fixed-ternary-order-unbounded-depth/README.md) | With the ternary order fixed at h = 2, every exposure depth still has complete positive c… | reviewed | reviewed | — |  |
 | [`fixed-word-history-cells`](areas/convergence/results/fixed-word-history-cells/README.md) | Every merger with two fixed exact valuation words lies in one maximal integer cell, with… | reviewed | reviewed | — |  |
 | [`forward-blocks-low-exponent-tests`](areas/convergence/results/forward-blocks-low-exponent-tests/README.md) | Complete forward blocks on the nonselected critical-five domain, with exact low-exponent… | reviewed | reviewed | — |  |
@@ -936,6 +937,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fast-predecessors-can-stay-below-their-starting-height`](areas/convergence/results/fast-predecessors-can-stay-below-their-starting-height/README.md) added (result)
 - 2026-12-08: [`finite-ternary-transfer-detects-the-least-hitting-source`](areas/convergence/results/finite-ternary-transfer-detects-the-least-hitting-source/README.md) added (result)
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
+- 2026-12-08: [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
@@ -946,7 +948,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`large-signed-first-hit-imbalances-track-bounded-sources`](areas/convergence/results/large-signed-first-hit-imbalances-track-bounded-sources/README.md) added (result)
 - 2026-12-08: [`leading-digits-are-independent-of-orbit-components`](areas/convergence/results/leading-digits-are-independent-of-orbit-components/README.md) added (result)
 - 2026-12-08: [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) added (result)
-- 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 
 ## Contributors
 
@@ -954,13 +955,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 41.5% | 203 | 9 |
+| ChatGPT main lane | 41.4% | 203 | 9 |
 | Codex research team | 14.3% | 81 | 0 |
 | Claude side lane | 10.2% | 34 | 132 |
 | Claude review lane | 5.9% | 0 | 126 |
 | Claude cycles lane | 5.0% | 30 | 0 |
-| Claude Lean lane | 3.8% | 3 | 69 |
-| OpenAI Codex research sessions | 2.7% | 22 | 0 |
+| Claude Lean lane | 3.7% | 3 | 69 |
+| OpenAI Codex research sessions | 2.8% | 23 | 0 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
