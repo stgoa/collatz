@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**398 results, 35 attempts, 41 questions, 61 sources.**
+**399 results, 35 attempts, 41 questions, 61 sources.**
 
 ## Frontier: open questions
 
@@ -252,6 +252,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`smaller-adjacent-representative-after-one-binary-shell`](areas/convergence/results/smaller-adjacent-representative-after-one-binary-shell/README.md) | Most surviving adjacent pairs have a smaller adjacent pair with the same two future traje… | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`sparse-paired-exact-current-criterion`](areas/convergence/results/sparse-paired-exact-current-criterion/README.md) | Exact currents at arbitrarily sparse pairs of cutoffs N_j, N_j − 1 imply Collatz converge… | reviewed | reviewed | — |  |
 | [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) | Squareclass rank of shortcut odd-step outputs | written | written | — |  |
+| [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) | Squarefree edge products separate nonperiodic odd orbits | written | written | `granville-2007-squarefree-twists`, `siegel-1929-integral-points` |  |
 | [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) | Squarefree parts retain almost all odd-orbit height under abc | written | written | `granville-2007-squarefree-twists`, `siegel-1929-integral-points` |  |
 | [`stopped-landing-measure-controls-adjacent-clocks`](areas/convergence/results/stopped-landing-measure-controls-adjacent-clocks/README.md) | First-landing weights bound clock predictions at proportional cutoffs | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`subdiffusive-windows-for-adjacent-meeting-deadlines`](areas/convergence/results/subdiffusive-windows-for-adjacent-meeting-deadlines/README.md) | Few surviving adjacent orbits first meet in a short window around a late deadline | written | written | `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
@@ -603,7 +604,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
-| [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 1 |
+| [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 2 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
@@ -847,6 +848,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
+- 2026-12-08: [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
 - 2026-12-08: [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) added (result)
 - 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
@@ -867,7 +869,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`annular-deadlines-for-surviving-adjacent-orbits`](areas/convergence/results/annular-deadlines-for-surviving-adjacent-orbits/README.md) added (result)
 - 2026-12-01: [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) added (result)
 - 2026-12-01: [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) added (result)
-- 2026-12-01: [`certified-descent-in-rank-4096-blocks`](areas/convergence/results/certified-descent-in-rank-4096-blocks/README.md) added (result)
 
 ## Contributors
 
@@ -875,10 +876,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.5% | 203 | 9 |
-| Codex research team | 15.0% | 80 | 0 |
-| Claude side lane | 11.0% | 34 | 132 |
-| Claude review lane | 6.4% | 0 | 126 |
+| ChatGPT main lane | 44.4% | 203 | 9 |
+| Codex research team | 14.9% | 80 | 0 |
+| Claude side lane | 10.9% | 34 | 132 |
+| Claude review lane | 6.3% | 0 | 126 |
 | Claude cycles lane | 5.4% | 29 | 0 |
 | Claude Lean lane | 4.0% | 3 | 69 |
 | Codex cycle research lane | 2.6% | 22 | 0 |
@@ -891,14 +892,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
 | Codex arithmetic lane | 0.4% | 4 | 0 |
+| OpenAI Codex | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
-| OpenAI Codex | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex arithmetic research | 0.3% | 4 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
+| Codex structural research | 0.3% | 3 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
-| Codex structural research | 0.2% | 3 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
