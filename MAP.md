@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**457 results, 36 attempts, 41 questions, 89 sources.**
+**458 results, 36 attempts, 41 questions, 89 sources.**
 
 ## Frontier: open questions
 
@@ -149,6 +149,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`five-ray-current-criterion`](areas/convergence/results/five-ray-current-criterion/README.md) | Finite current certificates on five dyadic rays of cutoffs are equivalent to Collatz conv… | reviewed | reviewed | — |  |
 | [`five-ray-profile-completion-suffices`](areas/convergence/results/five-ray-profile-completion-suffices/README.md) | Completing the complementary outer profile at every interleaved five-ray cutoff would pro… | written | written | — |  |
 | [`fixed-factor-stopping-explicit-constants`](areas/convergence/results/fixed-factor-stopping-explicit-constants/README.md) | Fixed-factor stopping with explicit horizons and cutoffs, and its W5 pullback (a calibrat… | reviewed | reviewed | — |  |
+| [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) | Fixed congruences and descent estimates allow a common high rebound | written | written | `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-all-cutoff-predecessor-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`fixed-product-tail-controls-every-finite-meeting`](areas/convergence/results/fixed-product-tail-controls-every-finite-meeting.md) | A power tail for the fixed component product controls every finite meeting | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`fixed-root-power-tails-require-pointwise-stopping-times`](areas/convergence/results/fixed-root-power-tails-require-pointwise-stopping-times.md) | A power tail for visits to 1 requires pointwise polynomial stopping times | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) | Odd orbit tuples ending at one target are Zariski dense | written | written | — |  |
@@ -647,13 +648,13 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`hindry-silverman-weil-height-machine`](sources/hindry-silverman-weil-height-machine.md) | The Weil height machine on projective varieties | cited | 1 |
-| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 4 |
+| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 5 |
 | [`knight-2026-high-cycles`](sources/knight-2026-high-cycles.md) | Knight: Collatz high cycles do not exist | cited | 0 |
 | [`krasikov-2003-predecessors`](sources/krasikov-2003-predecessors.md) | Krasikov–Lagarias: predecessor counts at least X^0.84 | cited | 1 |
 | [`kurtz-simon-2007-generalized-collatz`](sources/kurtz-simon-2007-generalized-collatz.md) | Kurtz–Simon (2007): the generalized Collatz problem is Π⁰₂-complete | cited | 0 |
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
-| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 4 |
+| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 5 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 22 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
@@ -687,7 +688,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 17 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 18 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -946,6 +947,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fast-predecessors-can-stay-below-their-starting-height`](areas/convergence/results/fast-predecessors-can-stay-below-their-starting-height/README.md) added (result)
 - 2026-12-08: [`finite-ternary-transfer-detects-the-least-hitting-source`](areas/convergence/results/finite-ternary-transfer-detects-the-least-hitting-source/README.md) added (result)
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
+- 2026-12-08: [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) added (result)
 - 2026-12-08: [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
@@ -955,7 +957,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 - 2026-12-08: [`large-signed-first-hit-imbalances-track-bounded-sources`](areas/convergence/results/large-signed-first-hit-imbalances-track-bounded-sources/README.md) added (result)
-- 2026-12-08: [`leading-digits-are-independent-of-orbit-components`](areas/convergence/results/leading-digits-are-independent-of-orbit-components/README.md) added (result)
 
 ## Contributors
 
@@ -963,12 +964,12 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 41.0% | 203 | 9 |
+| ChatGPT main lane | 40.9% | 203 | 9 |
 | Codex research team | 14.1% | 81 | 0 |
 | Claude side lane | 10.1% | 34 | 132 |
 | Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 4.9% | 30 | 0 |
-| OpenAI Codex research sessions | 3.8% | 30 | 0 |
+| OpenAI Codex research sessions | 3.9% | 31 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
