@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**470 results, 37 attempts, 41 questions, 91 sources.**
+**471 results, 37 attempts, 41 questions, 91 sources.**
 
 ## Frontier: open questions
 
@@ -81,6 +81,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`arbitrary-target-linear-transport-barrier`](areas/convergence/results/arbitrary-target-linear-transport-barrier/README.md) | No finite constant bounds first-half transport into arbitrary target sets with a uniform… | reviewed | reviewed | — |  |
 | [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) | Most observed late adjacent pairs first meet at 20 with one arm already at 1 | written | written | — |  |
 | [`auxiliary-normalisation-remainder`](areas/convergence/results/auxiliary-normalisation-remainder/README.md) | A terminating, order-independent auxiliary normalization of the annulus leaves at least 2… | reviewed | reviewed | — |  |
+| [`averaging-high-visits-over-moving-height-gates`](areas/convergence/results/averaging-high-visits-over-moving-height-gates/README.md) | Averaging high visits over moving height gates | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`bad-set-transport-bootstrap`](areas/convergence/results/bad-set-transport-bootstrap.md) | What a half-descent transport inequality for the actual nonabsorbing set would give, and… | written | written | — |  |
 | [`base-inverse-phases-increasing-pairs`](areas/convergence/results/base-inverse-phases-increasing-pairs/README.md) | The two base inverse rays on the nonselected critical-five domain decrease rank on two te… | reviewed | reviewed | — |  |
 | [`baseline-obligation-transfer-controls`](areas/convergence/results/baseline-obligation-transfer-controls/README.md) | Exact 3x+d cycles refute the ordinary descent, absorption and no-cycle analogues of three… | reviewed | reviewed | — |  |
@@ -703,7 +704,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 26 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 27 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -954,6 +955,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`algebraic-norm-starts-sample-the-full-collatz-future`](areas/convergence/results/algebraic-norm-starts-sample-the-full-collatz-future/README.md) added (result)
 - 2026-12-08: [`any-prescribed-inverse-history-can-have-probability-near-one`](areas/convergence/results/any-prescribed-inverse-history-can-have-probability-near-one/README.md) added (result)
 - 2026-12-08: [`aperiodic-parity-series-with-integer-real-limit`](areas/convergence/results/aperiodic-parity-series-with-integer-real-limit/README.md) added (result)
+- 2026-12-08: [`averaging-high-visits-over-moving-height-gates`](areas/convergence/results/averaging-high-visits-over-moving-height-gates/README.md) added (result)
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
@@ -971,7 +973,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`gaussian-clock-bounds-new-high-visits-after-descent`](areas/convergence/results/gaussian-clock-bounds-new-high-visits-after-descent/README.md) added (result)
 - 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
-- 2026-12-08: [`high-target-concentration-tests-convergence`](areas/convergence/results/high-target-concentration-tests-convergence/README.md) added (result)
 
 ## Contributors
 
@@ -979,18 +980,18 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 40.2% | 203 | 9 |
+| ChatGPT main lane | 40.1% | 203 | 9 |
 | Codex research team | 13.8% | 81 | 0 |
 | Claude side lane | 9.9% | 34 | 132 |
+| OpenAI Codex research sessions | 5.9% | 45 | 0 |
 | Claude review lane | 5.7% | 0 | 126 |
-| OpenAI Codex research sessions | 5.7% | 44 | 0 |
 | Claude cycles lane | 4.8% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
-| Codex arithmetic research | 1.0% | 12 | 0 |
+| Codex arithmetic research | 0.9% | 12 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | ChatGPT handoff conversation | 0.6% | 2 | 0 |
