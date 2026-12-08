@@ -1,0 +1,89 @@
+{
+  "odd_starts": "1 through 127",
+  "odd_clock_lengths": "1 through 8",
+  "rational_quotient_models_checked": 54,
+  "level_two_example": {
+    "curve_coefficients_a_b": [
+      [
+        3,
+        1
+      ],
+      [
+        -6,
+        5
+      ]
+    ],
+    "j_values": [
+      "55296/5",
+      "148176/25"
+    ],
+    "odd_edge": [
+      3,
+      5
+    ]
+  },
+  "J_linear_numerator_slope_offset_and_denominator": [
+    -64152,
+    468936,
+    25
+  ],
+  "controls": {
+    "1": {
+      "orbit_segments": 512,
+      "distinct_affine_maps": 383,
+      "level_one_equality_count": 8,
+      "level_two_hits_start_clock_end": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "5": {
+      "orbit_segments": 512,
+      "distinct_affine_maps": 383,
+      "level_one_equality_count": 28,
+      "level_two_hits_start_clock_end": []
+    },
+    "7": {
+      "orbit_segments": 512,
+      "distinct_affine_maps": 383,
+      "level_one_equality_count": 16,
+      "level_two_hits_start_clock_end": [
+        [
+          3,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          5
+        ],
+        [
+          3,
+          8,
+          5
+        ]
+      ]
+    },
+    "13": {
+      "orbit_segments": 512,
+      "distinct_affine_maps": 383,
+      "level_one_equality_count": 16,
+      "level_two_hits_start_clock_end": []
+    },
+    "61": {
+      "orbit_segments": 512,
+      "distinct_affine_maps": 383,
+      "level_one_equality_count": 16,
+      "level_two_hits_start_clock_end": []
+    }
+  }
+}
