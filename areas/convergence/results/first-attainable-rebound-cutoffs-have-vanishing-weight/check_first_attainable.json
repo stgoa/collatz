@@ -1,0 +1,111 @@
+{
+  "scope": "Finite ordinary 3x+1 frontiers for X=4^Y; one +7 stopping control. No original-sample probability or asymptotic estimate is computed.",
+  "native": [
+    {
+      "Y": 512,
+      "X_as_power_of_two": 1024,
+      "base_clocks": 32,
+      "square_log_ceiling": 39,
+      "first_cutoff": 27,
+      "window_at_first_cutoff": 39,
+      "cutoff_and_landing_pairs_checked": 196,
+      "dyadic_witnesses": [
+        {
+          "m": 27,
+          "padding_halvings": 1020,
+          "first_high_clock": 29,
+          "first_high_site": 700,
+          "terminal_repeat": false
+        }
+      ]
+    },
+    {
+      "Y": 729,
+      "X_as_power_of_two": 1458,
+      "base_clocks": 34,
+      "square_log_ceiling": 44,
+      "first_cutoff": 27,
+      "window_at_first_cutoff": 44,
+      "cutoff_and_landing_pairs_checked": 196,
+      "dyadic_witnesses": [
+        {
+          "m": 27,
+          "padding_halvings": 1454,
+          "first_high_clock": 34,
+          "first_high_site": 790,
+          "terminal_repeat": false
+        }
+      ]
+    },
+    {
+      "Y": 2048,
+      "X_as_power_of_two": 4096,
+      "base_clocks": 38,
+      "square_log_ceiling": 59,
+      "first_cutoff": 31,
+      "window_at_first_cutoff": 59,
+      "cutoff_and_landing_pairs_checked": 256,
+      "dyadic_witnesses": [
+        {
+          "m": 31,
+          "padding_halvings": 4092,
+          "first_high_clock": 56,
+          "first_high_site": 2158,
+          "terminal_repeat": false
+        }
+      ]
+    },
+    {
+      "Y": 4096,
+      "X_as_power_of_two": 8192,
+      "base_clocks": 42,
+      "square_log_ceiling": 70,
+      "first_cutoff": 27,
+      "window_at_first_cutoff": 69,
+      "cutoff_and_landing_pairs_checked": 196,
+      "dyadic_witnesses": [
+        {
+          "m": 27,
+          "padding_halvings": 8188,
+          "first_high_clock": 65,
+          "first_high_site": 4858,
+          "terminal_repeat": false
+        }
+      ]
+    },
+    {
+      "Y": 8192,
+      "X_as_power_of_two": 16384,
+      "base_clocks": 46,
+      "square_log_ceiling": 82,
+      "first_cutoff": 31,
+      "window_at_first_cutoff": 77,
+      "cutoff_and_landing_pairs_checked": 256,
+      "dyadic_witnesses": [
+        {
+          "m": 27,
+          "padding_halvings": 16380,
+          "first_high_clock": 77,
+          "first_high_site": 9232,
+          "terminal_repeat": false
+        },
+        {
+          "m": 31,
+          "padding_halvings": 16380,
+          "first_high_clock": 72,
+          "first_high_site": 9232,
+          "terminal_repeat": false
+        }
+      ]
+    }
+  ],
+  "plus_7_control": {
+    "source": 80,
+    "cutoff": 5,
+    "gate": 30,
+    "landing_clock": 4,
+    "postlanding_first_high_clock": 3,
+    "terminal_high": 40,
+    "repeated_from_dyadic_prefix": true
+  }
+}
