@@ -1,0 +1,66 @@
+{
+  "native": {
+    "odd_start_range_inclusive": [
+      1,
+      4095
+    ],
+    "full_index_counts": {
+      "1": 2048
+    },
+    "normalized_index_counts": {
+      "1": 2048
+    },
+    "differing_coefficients": 256
+  },
+  "examples": {
+    "nonfundamental_odd_index": {
+      "coefficient": 3640,
+      "fundamental": [
+        181,
+        3
+      ],
+      "index": 3,
+      "quartic_solution": [
+        23718421,
+        627
+      ]
+    },
+    "odd_coefficient_index_two_parameter_range": [
+      1,
+      32
+    ],
+    "rising_squarefree_odd_sites": [
+      31,
+      47,
+      71,
+      107,
+      161
+    ]
+  },
+  "controls": [
+    {
+      "additive": 5,
+      "first": 19,
+      "odd_period": 3,
+      "norm": 25
+    },
+    {
+      "additive": 7,
+      "first": 5,
+      "odd_period": 2,
+      "norm": 49
+    },
+    {
+      "additive": 13,
+      "first": 131,
+      "odd_period": 15,
+      "norm": 169
+    },
+    {
+      "additive": 61,
+      "first": 235,
+      "odd_period": 41,
+      "norm": 3721
+    }
+  ]
+}
