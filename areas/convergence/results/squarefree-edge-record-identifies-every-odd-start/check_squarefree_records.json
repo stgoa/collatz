@@ -1,0 +1,84 @@
+{
+  "native": {
+    "odd_starts_through": 32767,
+    "starts": 16384,
+    "marked_labels": 16381,
+    "all_unordered_pairs": 134209536,
+    "pairs_matching_first": 16,
+    "largest_first_differing_edge": 2,
+    "one_edge_collision_examples": {
+      "same": {
+        "starts": [
+          1,
+          225
+        ],
+        "first_differing_edge": 2,
+        "shared_first_label": 1,
+        "first_exponents": [
+          2,
+          2
+        ]
+      },
+      "opposite": {
+        "starts": [
+          7,
+          1925
+        ],
+        "first_differing_edge": 2,
+        "shared_first_label": 77,
+        "first_exponents": [
+          1,
+          4
+        ]
+      }
+    }
+  },
+  "congruences": {
+    "binary_modulus": 1024,
+    "eligible_ordered_pairs": 2080
+  },
+  "cycles": [
+    {
+      "additive": 1,
+      "first": 1,
+      "odd_period": 1,
+      "distinct_record_phases": 1,
+      "constant_label": 1
+    },
+    {
+      "additive": 5,
+      "first": 19,
+      "odd_period": 3,
+      "distinct_record_phases": 3,
+      "constant_label": null
+    },
+    {
+      "additive": 7,
+      "first": 5,
+      "odd_period": 2,
+      "distinct_record_phases": 1,
+      "constant_label": 55
+    },
+    {
+      "additive": 13,
+      "first": 131,
+      "odd_period": 15,
+      "distinct_record_phases": 15,
+      "constant_label": null
+    },
+    {
+      "additive": 61,
+      "first": 235,
+      "odd_period": 41,
+      "distinct_record_phases": 41,
+      "constant_label": null
+    },
+    {
+      "additive": 1,
+      "first": -5,
+      "odd_period": 2,
+      "distinct_record_phases": 1,
+      "constant_label": 35
+    }
+  ]
+}
