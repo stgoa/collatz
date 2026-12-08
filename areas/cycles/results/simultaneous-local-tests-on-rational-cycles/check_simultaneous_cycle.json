@@ -1,0 +1,21 @@
+{
+  "ceiling_maximum": 3086142,
+  "ceiling_maximum_relative_error_ppm": 23659,
+  "distinct_factors": 8,
+  "factor_length": 3,
+  "floor_minimum": 57028,
+  "full_tested_odd_primary_part": 35,
+  "integer_patches": 26900,
+  "local_test_modulus": 420,
+  "odd_departures": 16972,
+  "plus_factor_bits": 13451,
+  "reduced_denominator_bits": 26889,
+  "scaled_control_denominator_bits": {
+    "1": 26889,
+    "13": 26889,
+    "5": 26889,
+    "61": 26889,
+    "7": 26889
+  },
+  "shortcut_period": 26900
+}

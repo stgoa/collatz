@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**388 results, 35 attempts, 41 questions, 54 sources.**
+**389 results, 35 attempts, 41 questions, 54 sources.**
 
 ## Frontier: open questions
 
@@ -412,6 +412,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`shared-background-denominator-law`](areas/cycles/results/shared-background-denominator-law/README.md) | A word built from one repeated background between nonconstant markers has denominator gro… | reviewed | reviewed | `languasco-2025-two-primes`, `matveev-2000-linear-forms` | yes |
 | [`short-rotation-mismatch-growth`](areas/cycles/results/short-rotation-mismatch-growth/README.md) | Short rotations of a 3x+1 cycle have mismatch counts growing like log m, and the low mism… | reviewed | reviewed | `musson-collatz-gap-all` | yes |
 | [`signed-endpoint-order-depth`](areas/cycles/results/signed-endpoint-order-depth/README.md) | Residue order depths force complementary factors into signed endpoints | written | written | — |  |
+| [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) | High rational cycles can pass growing local integrality tests at every phase | written | written | `bugeaud-2022-two-logarithms` |  |
 | [`single-forced-position-denominator`](areas/cycles/results/single-forced-position-denominator.md) | A reduced ordered cycle with a single forced position has D = q | formal | reviewed | — | yes |
 | [`single-mismatch-rotation-impossible`](areas/cycles/results/single-mismatch-rotation-impossible/README.md) | No rotation of a word differs from it in exactly one position; a primitive word has rotat… | formal | formal | — | yes |
 | [`single-sawtooth-multirotation-obstruction`](areas/cycles/results/single-sawtooth-multirotation-obstruction/README.md) | Eleven rotations force an error in the single-sawtooth witness model | written | written | — |  |
@@ -550,7 +551,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 18 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
 | [`borgatta-2026-physical-inverse-cuts`](sources/borgatta-2026-physical-inverse-cuts.md) | A logarithmic clock for Krasikov–Lagarias inverse-tree cuts | cited | 1 |
-| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 11 |
+| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 12 |
 | [`cerda-bennassar-2026-periodic-perturbations`](sources/cerda-bennassar-2026-periodic-perturbations.md) | Cerdá Bennassar (2026): perturbations of the periodic word (1,2) | cited | 0 |
 | [`chim-2025-padic-two-logarithms`](sources/chim-2025-padic-two-logarithms.md) | Chim (2025): explicit bounds for two p-adic logarithms | cited | 1 |
 | [`cobham-recognizability-theorem`](sources/cobham-recognizability-theorem.md) | Cobham's theorem: sets recognizable in two independent bases | cited | 3 |
@@ -826,6 +827,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-08: [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) added (result)
 - 2026-12-01: [`a-fixed-clock-selects-one-meeting-site-per-leading-cell`](areas/convergence/results/a-fixed-clock-selects-one-meeting-site-per-leading-cell/README.md) added (result)
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
 - 2026-12-01: [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) added (result)
@@ -850,7 +852,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`fixed-root-power-tails-require-pointwise-stopping-times`](areas/convergence/results/fixed-root-power-tails-require-pointwise-stopping-times.md) added (result)
 - 2026-12-01: [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) added (result)
 - 2026-12-01: [`held-out-site-visits-in-power-length-windows`](areas/convergence/results/held-out-site-visits-in-power-length-windows/README.md) added (result)
-- 2026-12-01: [`horizontal-steps-in-the-one-rank-meeting-graph`](areas/convergence/results/horizontal-steps-in-the-one-rank-meeting-graph/README.md) added (result)
 
 ## Contributors
 
@@ -858,7 +859,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 45.0% | 203 | 9 |
+| ChatGPT main lane | 44.9% | 203 | 9 |
 | Codex research team | 15.0% | 79 | 0 |
 | Claude side lane | 11.1% | 34 | 132 |
 | Claude review lane | 6.4% | 0 | 126 |
@@ -889,7 +890,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
+| Codex arithmetic research | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.1% | 1 | 0 |
+| Codex structural research | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 
