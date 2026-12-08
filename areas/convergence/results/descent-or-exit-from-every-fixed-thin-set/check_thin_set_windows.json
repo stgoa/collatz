@@ -1,0 +1,160 @@
+{
+  "rational_branch_shadows": {
+    "cycles": [
+      [
+        0
+      ],
+      [
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        -5,
+        -7,
+        -10
+      ]
+    ],
+    "physical_shadow_length": 12,
+    "odd_centers": [
+      -7,
+      -5,
+      -1,
+      1
+    ],
+    "residue_bits": 7,
+    "tested_positive_odd_starts": 512,
+    "starts_shadowing_a_center": 32
+  },
+  "sharpness_union": "t^2-1 or 6t^2-1, t rational",
+  "rising_family": [
+    {
+      "k": 2,
+      "start": 15,
+      "last_covered_odd_clock": 3,
+      "alternating_square_and_six_square_lifts": [
+        4,
+        2,
+        6,
+        3
+      ]
+    },
+    {
+      "k": 3,
+      "start": 63,
+      "last_covered_odd_clock": 5,
+      "alternating_square_and_six_square_lifts": [
+        8,
+        4,
+        12,
+        6,
+        18,
+        9
+      ]
+    },
+    {
+      "k": 6,
+      "start": 4095,
+      "last_covered_odd_clock": 11,
+      "alternating_square_and_six_square_lifts": [
+        64,
+        32,
+        96,
+        48,
+        144,
+        72,
+        216,
+        108,
+        324,
+        162,
+        486,
+        243
+      ]
+    }
+  ],
+  "control_union": "sharpness union together with {1,5,11}",
+  "cycles": [
+    {
+      "additive": 1,
+      "minimum_odd_site": 1,
+      "shortcut_period": 2,
+      "odd_period": 1,
+      "odd_sites_in_union": [
+        1
+      ],
+      "contained": true
+    },
+    {
+      "additive": 5,
+      "minimum_odd_site": 1,
+      "shortcut_period": 3,
+      "odd_period": 1,
+      "odd_sites_in_union": [
+        1
+      ],
+      "contained": true
+    },
+    {
+      "additive": 5,
+      "minimum_odd_site": 19,
+      "shortcut_period": 5,
+      "odd_period": 3,
+      "odd_sites_in_union": [],
+      "contained": false
+    },
+    {
+      "additive": 7,
+      "minimum_odd_site": 5,
+      "shortcut_period": 4,
+      "odd_period": 2,
+      "odd_sites_in_union": [
+        5,
+        11
+      ],
+      "contained": true
+    },
+    {
+      "additive": 13,
+      "minimum_odd_site": 1,
+      "shortcut_period": 4,
+      "odd_period": 1,
+      "odd_sites_in_union": [
+        1
+      ],
+      "contained": true
+    },
+    {
+      "additive": 13,
+      "minimum_odd_site": 211,
+      "shortcut_period": 8,
+      "odd_period": 5,
+      "odd_sites_in_union": [
+        323
+      ],
+      "contained": false
+    },
+    {
+      "additive": 61,
+      "minimum_odd_site": 1,
+      "shortcut_period": 6,
+      "odd_period": 1,
+      "odd_sites_in_union": [
+        1
+      ],
+      "contained": true
+    },
+    {
+      "additive": 61,
+      "minimum_odd_site": 235,
+      "shortcut_period": 66,
+      "odd_period": 41,
+      "odd_sites_in_union": [
+        383,
+        293
+      ],
+      "contained": false
+    }
+  ]
+}
