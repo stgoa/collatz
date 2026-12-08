@@ -1,0 +1,117 @@
+{
+  "challenge_sha256": "426365111798051010bddded03d2868f2aaa3f7ab04379eb5f45726bc2c07924",
+  "commit": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+  "comparison_source_sha256": "94b82556c0a0c8b0cd9e6d93fa831a17ee2c9b3e3d722503c45069e654b5acd4",
+  "comparison_witnesses": 4,
+  "dependency_build_objects": "cached at the pinned revisions",
+  "dependency_revisions": {
+    "Cli": "2842b9871b04862f944c032e34052cb9448ccb71",
+    "LeanSearchClient": "95e037bfdc31d3916ac615446847fb01960e2719",
+    "Qq": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+    "aesop": "75d936c7af167cc93fac0d31237682fc2204591d",
+    "batteries": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+    "importGraph": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "plausible": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+    "proofwidgets": "4c70ac059693669e5756e32a7a94b57ee1e99dc5"
+  },
+  "fresh_kernel": {
+    "comparison_roots": 4,
+    "count_basis": "Separate count of safe, nonpartial entries in the same pinned Lean environment. leanchecker does not itself print declaration counts.",
+    "eligible_declaration_entries": 512080,
+    "imported_declaration_entries": 516656,
+    "invocations": 1,
+    "module": "AuditRoots",
+    "separate_kernel_implementation": false,
+    "solution_roots": 4
+  },
+  "independent_challenge_namespace": "CheckedChallenge",
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "manifest_sha256": "7a7828b609c993e15df3e2eaec6a7df55d96e265f69e807a086f3348b65e7910",
+  "project_built_from_source": true,
+  "source_closure": {
+    "challenge_imported_by_solution": false,
+    "external_direct_import_count": 160,
+    "solution_closure_local_modules": 1047,
+    "source_manifest_sha256": "619e7eb6914145d9b47276395e1f8f96605c16c51853fa7ddf97722dea963e4d",
+    "tracked_lean_files": 1050
+  },
+  "stages": [
+    {
+      "command": [
+        "lake",
+        "--no-cache",
+        "build",
+        "Solution"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/lean/AuditRoots.olean",
+        "AuditRoots.lean"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "--verbose",
+        "AuditRoots"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "CheckClock.lean"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "CountEnvironment.lean",
+        "AuditRoots"
+      ],
+      "exit": 0
+    }
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "upstream": "https://github.com/AxiomMath/CollatzPositiveDensity",
+  "verified_axioms_for_each_solution_root": {
+    "positive_density_collatz_and_collatzAccel_reaches_of_coprime_six": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "positive_density_collatz_and_collatzAccel_reaches_of_not_three_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "positive_density_collatz_and_collatzAccel_reaches_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "positive_density_collatz_reaches_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "working_tree_tracked_clean_after_replay": true
+}
