@@ -1,0 +1,19 @@
+{
+  "rank": 60,
+  "seed": 1152921504606847679,
+  "last_clock_in_test": 62,
+  "radius": 3,
+  "number_at_each_distance": [
+    63,
+    49,
+    49,
+    97
+  ],
+  "total_vertices": 258,
+  "thin_hits": [],
+  "first_strict_descent": {
+    "clock": 99,
+    "value": 693981609359882105
+  },
+  "first_one_clock": 393
+}

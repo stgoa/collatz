@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**411 results, 35 attempts, 41 questions, 67 sources.**
+**411 results, 36 attempts, 41 questions, 68 sources.**
 
 ## Frontier: open questions
 
@@ -308,6 +308,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`rho-sigma-rank-mixing`](areas/convergence/attempts/rho-sigma-rank-mixing/README.md) | Mixing the rho and sigma dispatchers: finite dependency graphs are acyclic, but no common rank is found | written |
 | [`single-late-arm-adjacent-misses`](areas/convergence/attempts/single-late-arm-adjacent-misses/README.md) | Two neighboring paths can both be late at 2 and remain disjoint at the deadline | written |
 | [`terminal-obstruction-to-smaller-meeting-rectangles`](areas/convergence/attempts/terminal-obstruction-to-smaller-meeting-rectangles/README.md) | A late-window miss with no smaller adjacent pair covering its clock comparisons | written |
+| [`thin-set-exits-do-not-force-early-descent`](areas/convergence/attempts/thin-set-exits-do-not-force-early-descent/README.md) | Long paths above their starting value can avoid a thin set in both graph directions | written |
 | [`two-ray-point-procedure-later-target`](areas/convergence/attempts/two-ray-point-procedure-later-target/README.md) | The two-ray/point inverse procedure also fails at later Phi-exit targets | written |
 
 ### Closed questions
@@ -578,6 +579,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 12 |
 | [`cerda-bennassar-2026-periodic-perturbations`](sources/cerda-bennassar-2026-periodic-perturbations.md) | Cerdá Bennassar (2026): perturbations of the periodic word (1,2) | cited | 0 |
 | [`chim-2025-padic-two-logarithms`](sources/chim-2025-padic-two-logarithms.md) | Chim (2025): explicit bounds for two p-adic logarithms | cited | 1 |
+| [`cluckers-et-al-2025-effective-hilbert-irreducibility`](sources/cluckers-et-al-2025-effective-hilbert-irreducibility.md) | A coefficient-uniform count of reducible integral specializations | cited | 1 |
 | [`cobham-recognizability-theorem`](sources/cobham-recognizability-theorem.md) | Cobham's theorem: sets recognizable in two independent bases | cited | 3 |
 | [`conway-1972-unpredictable-iterations`](sources/conway-1972-unpredictable-iterations.md) | Conway (1972): generalized Collatz iterations are undecidable | cited | 0 |
 | [`corvaja-2005-s-unit-height`](sources/corvaja-2005-s-unit-height.md) | Corvaja–Zannier: height of a rational function at S-unit points | cited | 2 |
@@ -618,7 +620,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 0 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 4 |
-| [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 1 |
+| [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
 | [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 2 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
@@ -881,12 +883,12 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
 - 2026-12-08: [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) added (result)
 - 2026-12-08: [`two-squarefree-edge-labels-have-uniformly-finite-fibers`](areas/convergence/results/two-squarefree-edge-labels-have-uniformly-finite-fibers/README.md) added (result)
+- 2026-12-08: [`thin-set-exits-do-not-force-early-descent`](areas/convergence/attempts/thin-set-exits-do-not-force-early-descent/README.md) added (attempt)
 - 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
 - 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
 - 2026-12-08: [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) added (result)
 - 2026-12-08: [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) added (result)
 - 2026-12-08: [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) added (source)
-- 2026-12-08: [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) added (source)
 
 ## Contributors
 
@@ -909,8 +911,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
+| Codex structural research | 0.5% | 7 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| Codex structural research | 0.5% | 6 | 0 |
 | Codex arithmetic lane | 0.4% | 4 | 0 |
 | OpenAI Codex | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
@@ -919,7 +921,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
-| Codex convergence research | 0.2% | 3 | 0 |
+| Codex convergence research | 0.2% | 4 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
