@@ -1,0 +1,104 @@
+{
+  "cycles": [
+    {
+      "additive": 1,
+      "cycle_seed": 1,
+      "maximum": 2,
+      "shortcut_period": 2
+    },
+    {
+      "additive": 5,
+      "cycle_seed": 19,
+      "maximum": 76,
+      "shortcut_period": 5
+    },
+    {
+      "additive": 7,
+      "cycle_seed": 5,
+      "maximum": 20,
+      "shortcut_period": 4
+    },
+    {
+      "additive": 13,
+      "cycle_seed": 1,
+      "maximum": 8,
+      "shortcut_period": 4
+    },
+    {
+      "additive": 61,
+      "cycle_seed": 235,
+      "maximum": 49916,
+      "shortcut_period": 66
+    }
+  ],
+  "large_seeds": [
+    {
+      "additive": 1,
+      "endpoint_nondescents": 11,
+      "large_single_traces": 60,
+      "large_survivor_pairs": 27,
+      "maximum_joint_rank": 7,
+      "tested_subsets": 1473
+    },
+    {
+      "additive": 5,
+      "endpoint_nondescents": 0,
+      "large_single_traces": 60,
+      "large_survivor_pairs": 30,
+      "maximum_joint_rank": 9,
+      "tested_subsets": 3399
+    },
+    {
+      "additive": 7,
+      "endpoint_nondescents": 0,
+      "large_single_traces": 60,
+      "large_survivor_pairs": 30,
+      "maximum_joint_rank": 9,
+      "tested_subsets": 2525
+    },
+    {
+      "additive": 13,
+      "endpoint_nondescents": 0,
+      "large_single_traces": 60,
+      "large_survivor_pairs": 30,
+      "maximum_joint_rank": 10,
+      "tested_subsets": 2975
+    },
+    {
+      "additive": 61,
+      "endpoint_nondescents": 0,
+      "large_single_traces": 60,
+      "large_survivor_pairs": 30,
+      "maximum_joint_rank": 11,
+      "tested_subsets": 6841
+    }
+  ],
+  "shifted_product_checks": 984,
+  "small_pairs": [
+    {
+      "additive": 1,
+      "cross_arm_equal_shifts": 1029,
+      "survivor_pairs": 1770
+    },
+    {
+      "additive": 5,
+      "cross_arm_equal_shifts": 0,
+      "survivor_pairs": 2214
+    },
+    {
+      "additive": 7,
+      "cross_arm_equal_shifts": 0,
+      "survivor_pairs": 2159
+    },
+    {
+      "additive": 13,
+      "cross_arm_equal_shifts": 0,
+      "survivor_pairs": 2125
+    },
+    {
+      "additive": 61,
+      "cross_arm_equal_shifts": 0,
+      "survivor_pairs": 2178
+    }
+  ]
+}
