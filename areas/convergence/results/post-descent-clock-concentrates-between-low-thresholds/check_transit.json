@@ -1,0 +1,187 @@
+{
+  "parity_periods": [
+    {
+      "depth": 4,
+      "residues": 16,
+      "odd_source_codes": 8,
+      "nonempty_prefixes_checked": 64
+    },
+    {
+      "depth": 7,
+      "residues": 128,
+      "odd_source_codes": 64,
+      "nonempty_prefixes_checked": 896
+    },
+    {
+      "depth": 10,
+      "residues": 1024,
+      "odd_source_codes": 512,
+      "nonempty_prefixes_checked": 10240
+    }
+  ],
+  "grid": [
+    {
+      "H": "65537/2",
+      "integer_cutoffs": [
+        32768,
+        29532,
+        26643
+      ],
+      "odd_sources_in_half_open_interval": [
+        33111,
+        33458
+      ],
+      "sources": 174,
+      "nonodd_physical_landings": 266,
+      "same_first_and_last_clock": 133,
+      "legs": [
+        {
+          "ordinary_clock_sum": 21,
+          "clock_center": "1.084241",
+          "sample_median_lower": 0
+        },
+        {
+          "ordinary_clock_sum": 113,
+          "clock_center": "1.073399",
+          "sample_median_lower": 0
+        },
+        {
+          "ordinary_clock_sum": 134,
+          "clock_center": "2.157640",
+          "sample_median_lower": 0
+        }
+      ]
+    },
+    {
+      "H": "262145/2",
+      "integer_cutoffs": [
+        131072,
+        116502,
+        103674
+      ],
+      "odd_sources_in_half_open_interval": [
+        132627,
+        134199
+      ],
+      "sources": 786,
+      "nonodd_physical_landings": 1197,
+      "same_first_and_last_clock": 602,
+      "legs": [
+        {
+          "ordinary_clock_sum": 408,
+          "clock_center": "1.228805",
+          "sample_median_lower": 0
+        },
+        {
+          "ordinary_clock_sum": 675,
+          "clock_center": "1.216517",
+          "sample_median_lower": 0
+        },
+        {
+          "ordinary_clock_sum": 1083,
+          "clock_center": "2.445322",
+          "sample_median_lower": 0
+        }
+      ]
+    }
+  ],
+  "grid_scope": "Exact unweighted odd subintervals; legs H to H^.99, H^.99 to H^.9801, and total. Centers are 3 ln(upper/lower)/ln(4/3) at real cutoffs, decimal illustrations. No empirical rate or sampling limit is tested.",
+  "weighted_census_bracket": {
+    "odd_source_interval": [
+      289,
+      512
+    ],
+    "weights": "1/n over all odd sources, upper end excluded",
+    "R": 288,
+    "W": 256,
+    "high_gate": 512,
+    "K": 3,
+    "shortcut_prefix_budget": 3,
+    "empirical_transit_range_on_retained": [
+      0,
+      1
+    ],
+    "suffix_budgets": [
+      2,
+      3
+    ],
+    "source_count": 112,
+    "prefix_failures": 77,
+    "singletons_checked": 41,
+    "exact_mass": {
+      "lower_suffix": "103415264224164044604418527968211429509170209302739149848139254802790383008734464933697106442552221031936336737922598474615031270677077019639142987585772086595668487025/969657824827687091667921570599227463759378882888388953592516373800206628611364106739071477225029965833563231288780662987628124712106411131039371184966454293362738249472",
+      "retained_direct": "119150888227604205751145041475414123821531786431321447611269748883271990494953436038441932262779204486910441018864091482534231999822715598867706541847466305154029257375/969657824827687091667921570599227463759378882888388953592516373800206628611364106739071477225029965833563231288780662987628124712106411131039371184966454293362738249472",
+      "upper_suffix": "137655466936081961357643352025009340628765961948622150487383665771697216702260445547471117656626667089476003002203562859892041614808976448132822891491306862844669666125/969657824827687091667921570599227463759378882888388953592516373800206628611364106739071477225029965833563231288780662987628124712106411131039371184966454293362738249472",
+      "all_direct": "441635345106331823781500068312190377390111712721864709830194126315531315801337935557815499715360586515665359674960469114013679057152669912932975390075127921946987471325/969657824827687091667921570599227463759378882888388953592516373800206628611364106739071477225029965833563231288780662987628124712106411131039371184966454293362738249472",
+      "prefix_failure": "652311643099971345459531390376467628542104874790986441565126500150319382669718322322271519271146345552856221845774085019027842014944074293473898736314075887848814468887/969657824827687091667921570599227463759378882888388953592516373800206628611364106739071477225029965833563231288780662987628124712106411131039371184966454293362738249472"
+    },
+    "scope": "Finite interval and observed transit bounds. All prefix misses have an empty suffix record and remain in the denominator. No analytic error constant is tested."
+  },
+  "stopping": [
+    {
+      "offset": 1,
+      "checks": {
+        "censored": 615,
+        "complete": 117,
+        "unentered": 804
+      },
+      "absolute_trace_stops": {
+        "deadline": 298,
+        "one": 86
+      }
+    },
+    {
+      "offset": 5,
+      "checks": {
+        "censored": 768,
+        "complete": 48,
+        "unentered": 720
+      },
+      "absolute_trace_stops": {
+        "deadline": 255,
+        "one": 20,
+        "repeat": 109
+      }
+    },
+    {
+      "offset": 7,
+      "checks": {
+        "censored": 691,
+        "complete": 101,
+        "unentered": 744
+      },
+      "absolute_trace_stops": {
+        "deadline": 262,
+        "one": 76,
+        "repeat": 46
+      }
+    },
+    {
+      "offset": 13,
+      "checks": {
+        "censored": 619,
+        "complete": 93,
+        "unentered": 824
+      },
+      "absolute_trace_stops": {
+        "deadline": 285,
+        "one": 71,
+        "repeat": 28
+      }
+    },
+    {
+      "offset": 61,
+      "checks": {
+        "censored": 650,
+        "complete": 70,
+        "unentered": 816
+      },
+      "absolute_trace_stops": {
+        "deadline": 324,
+        "one": 54,
+        "repeat": 6
+      }
+    }
+  ],
+  "stopping_scope": "Finite checks for starts 33..128, H=32, h=3. Actual stopped prefix compared with streaming inclusive clocks; controls test bookkeeping."
+}
