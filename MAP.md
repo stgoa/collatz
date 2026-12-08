@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**408 results, 35 attempts, 41 questions, 64 sources.**
+**409 results, 35 attempts, 41 questions, 65 sources.**
 
 ## Frontier: open questions
 
@@ -230,6 +230,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`rank-averaged-rescues-imply-convergence`](areas/convergence/results/rank-averaged-rescues-imply-convergence/README.md) | A positive share of late adjacent pairs meeting within a near-linear extension would impl… | written | written | `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`rank-excess-absorption-classification`](areas/convergence/results/rank-excess-absorption-classification/README.md) | The unique rank excess in formal absorption, and a complete strict-rank domain in the fif… | reviewed | reviewed | — |  |
 | [`rational-basin-precision-barrier`](areas/convergence/results/rational-basin-precision-barrier/README.md) | A finite rational basin bounds every inverse word at c0, so no smaller original source re… | reviewed | reviewed | — |  |
+| [`rational-cover-images-have-zero-orbit-density`](areas/convergence/results/rational-cover-images-have-zero-orbit-density/README.md) | Rational images of fixed covers have zero density along a nonrepeating orbit | written | written | `levin-2008-effective-runge` |  |
 | [`rational-height-sampling-misses-uncounted-adjacent-meetings`](areas/convergence/results/rational-height-sampling-misses-uncounted-adjacent-meetings/README.md) | Rational sampling reproduces early survival and misses an integer source of meetings | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`ray-index-decision-count-obstruction`](areas/convergence/results/ray-index-decision-count-obstruction/README.md) | Every inverse-ray index of a two-rotation cycle/point procedure is decidable, and it acce… | reviewed | reviewed | — |  |
 | [`reflected-negative-annulus-control`](areas/convergence/results/reflected-negative-annulus-control/README.md) | A reflected annulus on the negative integers has zero work and zero band masses yet admit… | reviewed | reviewed | — |  |
@@ -601,6 +602,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 24 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 44 |
+| [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 0 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
@@ -865,6 +867,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
+- 2026-12-08: [`rational-cover-images-have-zero-orbit-density`](areas/convergence/results/rational-cover-images-have-zero-orbit-density/README.md) added (result)
 - 2026-12-08: [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-edge-record-identifies-every-odd-start`](areas/convergence/results/squarefree-edge-record-identifies-every-odd-start/README.md) added (result)
@@ -880,7 +883,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) added (source)
 - 2026-12-08: [`evertse-schlickewei-schmidt-2002-unit-equations`](sources/evertse-schlickewei-schmidt-2002-unit-equations.md) added (source)
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
-- 2026-12-08: [`nist-dlmf-quadratic-characters`](sources/nist-dlmf-quadratic-characters.md) added (source)
 
 ## Contributors
 
@@ -889,7 +891,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
 | ChatGPT main lane | 43.8% | 203 | 9 |
-| Codex research team | 15.0% | 81 | 0 |
+| Codex research team | 14.9% | 81 | 0 |
 | Claude side lane | 10.8% | 34 | 132 |
 | Claude review lane | 6.3% | 0 | 126 |
 | Claude cycles lane | 5.3% | 29 | 0 |
@@ -899,7 +901,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex four-arc research lane | 1.2% | 16 | 0 |
 | Codex root research lane | 1.1% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
-| Codex arithmetic research | 0.7% | 6 | 0 |
+| Codex arithmetic research | 0.7% | 7 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
@@ -913,6 +915,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
+| Codex convergence research | 0.1% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
@@ -922,7 +925,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
-| Codex convergence research | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |

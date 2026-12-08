@@ -1,0 +1,112 @@
+{
+  "cubic": "t^3-t+1",
+  "clocks_per_word": 9,
+  "critical_pair": "27(z-1)^2-4",
+  "uniform_local_degree_upper_bound": 54,
+  "hits_sufficing_by_degree_doubling": 6,
+  "maps": [
+    {
+      "additive": 1,
+      "complete_parity_words": 512,
+      "cycles": [
+        {
+          "start": 1,
+          "odd_period": 1,
+          "shortcut_period": 2,
+          "odd_hits": [
+            {
+              "odd_site": 1,
+              "cubic_argument": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "complete_parity_words": 512,
+      "cycles": [
+        {
+          "start": 1,
+          "odd_period": 1,
+          "shortcut_period": 3,
+          "odd_hits": [
+            {
+              "odd_site": 1,
+              "cubic_argument": 1
+            }
+          ]
+        },
+        {
+          "start": 19,
+          "odd_period": 3,
+          "shortcut_period": 5,
+          "odd_hits": []
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "complete_parity_words": 512,
+      "cycles": [
+        {
+          "start": 5,
+          "odd_period": 2,
+          "shortcut_period": 4,
+          "odd_hits": []
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "complete_parity_words": 512,
+      "cycles": [
+        {
+          "start": 1,
+          "odd_period": 1,
+          "shortcut_period": 4,
+          "odd_hits": [
+            {
+              "odd_site": 1,
+              "cubic_argument": 1
+            }
+          ]
+        },
+        {
+          "start": 211,
+          "odd_period": 5,
+          "shortcut_period": 8,
+          "odd_hits": [
+            {
+              "odd_site": 211,
+              "cubic_argument": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "complete_parity_words": 512,
+      "cycles": [
+        {
+          "start": 1,
+          "odd_period": 1,
+          "shortcut_period": 6,
+          "odd_hits": [
+            {
+              "odd_site": 1,
+              "cubic_argument": 1
+            }
+          ]
+        },
+        {
+          "start": 235,
+          "odd_period": 41,
+          "shortcut_period": 66,
+          "odd_hits": []
+        }
+      ]
+    }
+  ]
+}
