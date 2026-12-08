@@ -1,0 +1,726 @@
+{
+  "source_interval": [
+    513,
+    2047
+  ],
+  "odd_sources_per_map": 768,
+  "ordinary_deadline": 64,
+  "dyadic_cutoffs": [
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "landing_rows": "[cutoff, ordinary time from source, actual odd landing]",
+  "samples": [
+    {
+      "d": 1,
+      "marks": "all odd units; k=2 B=2",
+      "marked_targets": 85,
+      "failed_targets": 35,
+      "witnessed_failed_targets": 35,
+      "bad_source_target_incidences": 1304,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 4,
+      "maximum_source_example": {
+        "source": 515,
+        "bad_landings": [
+          [
+            256,
+            7,
+            145
+          ],
+          [
+            128,
+            10,
+            109
+          ],
+          [
+            64,
+            14,
+            41
+          ],
+          [
+            32,
+            17,
+            31
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            7,
+            145
+          ],
+          [
+            128,
+            10,
+            109
+          ],
+          [
+            64,
+            14,
+            41
+          ],
+          [
+            32,
+            17,
+            31
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 519,
+        "k": 2,
+        "B": 2,
+        "landings": [
+          [
+            256,
+            14,
+            247
+          ],
+          [
+            32,
+            41,
+            19
+          ],
+          [
+            8,
+            56,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "d": 1,
+      "marks": "Gaussian odd units; k=2 B=1",
+      "marked_targets": 37,
+      "failed_targets": 11,
+      "witnessed_failed_targets": 11,
+      "bad_source_target_incidences": 797,
+      "uniform_packing_bound": 2,
+      "maximum_actual_count": 2,
+      "maximum_source_example": {
+        "source": 513,
+        "bad_landings": [
+          [
+            8,
+            30,
+            5
+          ],
+          [
+            1,
+            35,
+            1
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            9,
+            217
+          ],
+          [
+            128,
+            20,
+            23
+          ],
+          [
+            64,
+            20,
+            23
+          ],
+          [
+            32,
+            20,
+            23
+          ],
+          [
+            16,
+            30,
+            5
+          ],
+          [
+            8,
+            30,
+            5
+          ],
+          [
+            4,
+            35,
+            1
+          ],
+          [
+            2,
+            35,
+            1
+          ],
+          [
+            1,
+            35,
+            1
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 515,
+        "k": 2,
+        "B": 1,
+        "landings": [
+          [
+            256,
+            7,
+            145
+          ],
+          [
+            128,
+            10,
+            109
+          ],
+          [
+            64,
+            14,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "d": 1,
+      "marks": "primes except 2,3; k=2 B=3",
+      "marked_targets": 52,
+      "failed_targets": 30,
+      "witnessed_failed_targets": 30,
+      "bad_source_target_incidences": 1267,
+      "uniform_packing_bound": 6,
+      "maximum_actual_count": 4,
+      "maximum_source_example": {
+        "source": 685,
+        "bad_landings": [
+          [
+            256,
+            7,
+            193
+          ],
+          [
+            128,
+            13,
+            109
+          ],
+          [
+            64,
+            17,
+            41
+          ],
+          [
+            32,
+            20,
+            31
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            7,
+            193
+          ],
+          [
+            128,
+            13,
+            109
+          ],
+          [
+            64,
+            17,
+            41
+          ],
+          [
+            32,
+            20,
+            31
+          ]
+        ]
+      },
+      "packed_chain_example": null
+    },
+    {
+      "d": 1,
+      "marks": "all odd units; (k,B)=(4,1) if 1 mod 4, else (1,8)",
+      "marked_targets": 85,
+      "failed_targets": 37,
+      "witnessed_failed_targets": 37,
+      "bad_source_target_incidences": 1376,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 4,
+      "maximum_source_example": {
+        "source": 515,
+        "bad_landings": [
+          [
+            256,
+            7,
+            145
+          ],
+          [
+            128,
+            10,
+            109
+          ],
+          [
+            64,
+            14,
+            41
+          ],
+          [
+            32,
+            17,
+            31
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            7,
+            145
+          ],
+          [
+            128,
+            10,
+            109
+          ],
+          [
+            64,
+            14,
+            41
+          ],
+          [
+            32,
+            17,
+            31
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 519,
+        "k": 1,
+        "B": 8,
+        "landings": [
+          [
+            256,
+            14,
+            247
+          ],
+          [
+            8,
+            56,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "d": 5,
+      "marks": "all odd units; k=2 B=2",
+      "marked_targets": 85,
+      "failed_targets": 36,
+      "witnessed_failed_targets": 36,
+      "bad_source_target_incidences": 1079,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 3,
+      "maximum_source_example": {
+        "source": 575,
+        "bad_landings": [
+          [
+            64,
+            17,
+            35
+          ],
+          [
+            32,
+            28,
+            25
+          ],
+          [
+            8,
+            33,
+            5
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            9,
+            245
+          ],
+          [
+            128,
+            17,
+            35
+          ],
+          [
+            64,
+            17,
+            35
+          ],
+          [
+            32,
+            28,
+            25
+          ],
+          [
+            16,
+            33,
+            5
+          ],
+          [
+            8,
+            33,
+            5
+          ]
+        ]
+      },
+      "packed_chain_example": null
+    },
+    {
+      "d": 7,
+      "marks": "all odd units; k=2 B=2",
+      "marked_targets": 85,
+      "failed_targets": 11,
+      "witnessed_failed_targets": 11,
+      "bad_source_target_incidences": 833,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 2,
+      "maximum_source_example": {
+        "source": 515,
+        "bad_landings": [
+          [
+            32,
+            18,
+            17
+          ],
+          [
+            1,
+            41,
+            1
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            5,
+            97
+          ],
+          [
+            128,
+            5,
+            97
+          ],
+          [
+            64,
+            14,
+            43
+          ],
+          [
+            32,
+            18,
+            17
+          ],
+          [
+            16,
+            41,
+            1
+          ],
+          [
+            8,
+            41,
+            1
+          ],
+          [
+            4,
+            41,
+            1
+          ],
+          [
+            2,
+            41,
+            1
+          ],
+          [
+            1,
+            41,
+            1
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 517,
+        "k": 2,
+        "B": 2,
+        "landings": [
+          [
+            256,
+            12,
+            167
+          ],
+          [
+            64,
+            27,
+            43
+          ],
+          [
+            1,
+            54,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "d": 13,
+      "marks": "all odd units; k=2 B=2",
+      "marked_targets": 85,
+      "failed_targets": 40,
+      "witnessed_failed_targets": 40,
+      "bad_source_target_incidences": 1166,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 3,
+      "maximum_source_example": {
+        "source": 595,
+        "bad_landings": [
+          [
+            256,
+            28,
+            139
+          ],
+          [
+            128,
+            36,
+            125
+          ],
+          [
+            32,
+            44,
+            19
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            28,
+            139
+          ],
+          [
+            128,
+            36,
+            125
+          ],
+          [
+            64,
+            44,
+            19
+          ],
+          [
+            32,
+            44,
+            19
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 525,
+        "k": 2,
+        "B": 2,
+        "landings": [
+          [
+            256,
+            9,
+            229
+          ],
+          [
+            64,
+            27,
+            47
+          ],
+          [
+            1,
+            53,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "d": 61,
+      "marks": "all odd units; k=2 B=2",
+      "marked_targets": 85,
+      "failed_targets": 27,
+      "witnessed_failed_targets": 27,
+      "bad_source_target_incidences": 910,
+      "uniform_packing_bound": 4,
+      "maximum_actual_count": 3,
+      "maximum_source_example": {
+        "source": 557,
+        "bad_landings": [
+          [
+            16,
+            33,
+            13
+          ],
+          [
+            8,
+            45,
+            7
+          ],
+          [
+            1,
+            62,
+            1
+          ]
+        ],
+        "all_landings": [
+          [
+            256,
+            8,
+            85
+          ],
+          [
+            128,
+            8,
+            85
+          ],
+          [
+            64,
+            33,
+            13
+          ],
+          [
+            32,
+            33,
+            13
+          ],
+          [
+            16,
+            33,
+            13
+          ],
+          [
+            8,
+            45,
+            7
+          ],
+          [
+            4,
+            62,
+            1
+          ],
+          [
+            2,
+            62,
+            1
+          ],
+          [
+            1,
+            62,
+            1
+          ]
+        ]
+      },
+      "packed_chain_example": {
+        "source": 553,
+        "k": 2,
+        "B": 2,
+        "landings": [
+          [
+            256,
+            4,
+            215
+          ],
+          [
+            32,
+            35,
+            25
+          ],
+          [
+            1,
+            61,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "sharp_interval": {
+    "B": 3,
+    "k": 4,
+    "max_mark": 81,
+    "marks": 27,
+    "failed_reciprocal_sum": "38879778706630990409997701199317/18769594476153925296077993232425"
+  },
+  "odd_multiples_of_three": {
+    "tested": 43,
+    "positive_time_hits": 0
+  },
+  "greedy": {
+    "marks": "odd primes except 3",
+    "B": 2,
+    "orbit": [
+      [
+        0,
+        37
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "greedy_choices": [
+      [
+        0,
+        37
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "longest_chain": [
+      [
+        0,
+        37
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        16,
+        5
+      ]
+    ]
+  }
+}
