@@ -9,8 +9,9 @@ claim: >
   normal on every nonperiodic 3x+1 trajectory. One algorithm computes the
   characters jointly, and Haar-almost every such family works on all seeds,
   also for the additive controls 5, 7, 13 and 61. Periodic tails have periodic
-  readings. In contrast the primitive cubic character modulo nine is never
-  normal on a positive odd 3x+1 orbit.
+  readings. On every escaping orbit the ternary character differs from every
+  periodic function of the state on a lower density greater than 1/256 of odd
+  steps. On every periodic tail some periodic function agrees exactly.
 authors:
   - Codex research team (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
@@ -30,7 +31,11 @@ For Haar-almost every family $(\chi_q)_q$, the following holds simultaneously fo
 
 There is one **computable family** with these properties. Given q and an integer n, a single algorithm returns the exponent of $\chi_q(n)$ relative to $\exp(2\pi i/q)$. For this family and any one q, the trajectory escapes to infinity if and only if the readings are normal. Indeed a positive integer trajectory with no repetition eventually leaves every finite set. A repetition makes the trajectory and its readings eventually periodic. A periodic tail of period p has at most p different length-k words, fewer than $q^k$ once k is large enough. The criterion concerns infinite frequencies. Observing a finite string does not certify escape.
 
-For the explicit primitive cubic character modulo nine, the readings after the first step of every positive odd 3x+1 trajectory fail ternary normality. This assertion makes no assumption about the eventual fate of the orbit.
+The ternary character gives a second criterion. A **periodic prediction** is any ternary function $f$ of the residue of the current odd integer modulo a fixed $M\ge1$. For the computable $\chi_3$, put
+$$
+ \rho_f=\liminf_{N\to\infty}\frac1N\#\{0\le i<N:\chi_3(x_i)\ne f(x_i\bmod M)\}.
+$$
+On every escaping orbit of any of the five maps, $\rho_f>1/256$ for **every** M and f. On every eventually periodic orbit some M and f agree at every site of the periodic tail. The first conclusion also holds for any ternary reading that is normal along the given orbit. Consequently no periodic prediction can itself have normal ternary readings on any positive trajectory of these maps. This includes the primitive cubic character modulo nine on the 3x+1 orbit after its first odd step.
 
 ## Proof
 
@@ -104,31 +109,44 @@ Let G be the complement of their union. Each event and its complement are determ
 
 Begin at the whole space, with remaining measure at least 3/4. Enumerate the coordinates (q, odd prime). At each coordinate compute successively tighter lower bounds for the remaining measure in all q possible child cylinders. At least one child's remaining measure is positive, so eventually one has a certified positive lower bound. Choose it, breaking ties in a fixed order. The nested choices determine a computable assignment. Every prefix cylinder meets G, and G is closed, so the resulting assignment lies in G. Factoring any input and multiplying its chosen prime-character values computes the requested character on all positive integers. Its retained frequency tests imply the stated normality on every nonperiodic orbit. The procedure terminates for each requested character value. Its finite searches can be very large.
 
-**The fixed cubic character.** Put $\omega=\exp(2\pi i/3)$. Since 2 generates the six units modulo nine, $\psi(2^j\bmod9)=\omega^j$ defines a character on them. Its conductor is nine since the units modulo three admit no character of order three. All odd outputs of positive 3x+1 are units modulo three, so any initial exception costs a single site. The choice of a character's value at 2 has no effect on readings at odd integers.
+**Distance from every periodic prediction.** Write $a_i=v_2(3x_i+d)$ on a nonperiodic orbit and $A=\log_2 3$. Telescoping gives
+$$
+ \sum_{i<N} a_i=\log_2(x_0/x_N)+\sum_{i<N}\log_2(3+d/x_i).
+$$
+Since $x_i\to\infty$, the upper limiting mean of the positive exponents is at most A. Let
+$$
+ F(a)=a\log_2 a-(a-1)\log_2(a-1)\quad(a>1),\qquad F(1)=0.
+$$
+A positive-integer random variable of mean a has entropy at most F(a) bits. For $a>1$, compare its law to the geometric law $a^{-1}(1-1/a)^{k-1}$ for $k\ge1$. If p is the actual law and g the geometric law, concavity of the logarithm gives $\sum_{p_k>0}p_k\log_2(g_k/p_k)\le\log_2\sum_{p_k>0}g_k\le0$. The expected negative logarithm of g is F(a), proving the bound. The function F is continuous, increasing and concave on $[1,\infty)$. All entropies below refer to a uniform choice of a starting index in a finite deterministic orbit prefix.
 
-For $a_i=v_2(3x_i+1)$ the equation $x_{i+1}\equiv(3x_i+1)2^{-a_i}\pmod9$ determines the next residue from the current one and $a_i$. Given the initial unit and h positive exponents of total at most $\alpha h$, at most $6\binom{\lfloor\alpha h\rfloor}{h}$ length-h reading words can occur, by counting the possible positive exponent vectors. Set $\alpha=8/5$. The fraction of all $3^h$ words covered by this list tends to zero exponentially, since
-$$
- \binom{\lfloor\alpha h\rfloor}{h}
- \le \left(\frac{\alpha^\alpha}{(\alpha-1)^{\alpha-1}}\right)^h,
- \qquad 8^8<3^8 5^5.
-$$
-The binomial bound follows from $(1+t)^n\ge\binom nh t^h$ at $t=1/(\alpha-1)$.
+Fix a modulus $M=2^b m$ with m odd and a word length h. Choose I uniformly from $0,\ldots,N-1$. The vector $(a_I,\ldots,a_{I+h-1})$ and the two residues $x_I\bmod m$ and $x_{I+h}\bmod 2^b$ determine all states $x_I,\ldots,x_{I+h-1}$ modulo M. Modulo m, propagate forward using $x_{j+1}=(3x_j+d)2^{-a_j}$. Modulo $2^b$, propagate backward using $x_j=3^{-1}(2^{a_j}x_{j+1}-d)$. Omit a component of modulus one. The Chinese remainder theorem joins the two residues at each site. There are at most M endpoint pairs.
 
-If the readings were ternary normal, then for fixed h the limiting frequency of starting positions in this list would be at most its cardinality divided by $3^h$. Every window outside the list costs more than $\alpha h$ divisions. Summing over the full h-windows inside a prefix counts each division at most h times. Letting the prefix length tend to infinity and then taking $h\to\infty$ therefore forces $\liminf_N N^{-1}\sum_{i<N}a_i\ge8/5$.
+Let Y denote the h predicted letters at these sites. By subadditivity and concavity, its entropy satisfies
+$$
+ H(Y)\le\log_2 M + hF\!\left(\frac1h\sum_{j<h}\mathbb E[a_{I+j}]\right).
+$$
+For fixed h and each j the expected exponent is bounded above by $N^{-1}\sum_{i<N+h}a_i$, whose upper limit is at most A. Thus $\limsup_N H(Y)\le\log_2 M+hF(A)$.
 
-On a nonperiodic positive orbit, $x_i\to\infty$. The telescoping identity
+Let Z be any ternary sequence normal on this orbit and let W be its h-letter block from I. Normality gives $H(W)\to h\log_2 3$. Write $p_j=\Pr(W_j\ne Y_j)$ and $\bar p=h^{-1}\sum_{j<h}p_j$. Given one predicted letter, encode whether it is wrong and, if so, which of the two other letters occurs. The chain rule, conditioning and concavity of binary entropy $H_2$ give
 $$
- \sum_{i<N} a_i=\log_2(x_0/x_N)+\sum_{i<N}\log_2(3+1/x_i)
+ H(W)\le H(Y)+\sum_{j<h}(H_2(p_j)+p_j)
+       \le H(Y)+h(H_2(\bar p)+\bar p).
 $$
-gives an upper limiting mean at most $\log_2 3<8/5$, as $3^5<2^8$. On an eventually periodic orbit the character readings are themselves eventually periodic. This proves the assertion for the fixed character in both cases.
+Take a sequence of N along which the mismatch fraction for the first N sites tends to its lower limit $\rho_f$. For fixed h, shifting the sampled window by j changes a mismatch fraction by at most $2j/N$, so $\bar p\to\rho_f$ on this sequence. Divide by h, take the limit along those prefixes, then let $h\to\infty$. This gives the same bound for every modulus and prediction,
+$$
+ H_2(\rho_f)+\rho_f\ \ge\ \log_2 3-F(\log_2 3)>1/20.                 \tag{3}
+$$
+For the strict bound, $3^5<2^8$ implies $A<8/5$, and $(3^8 5^5)^4>2(8^8)^4$ implies $\log_2 3-F(8/5)>1/20$. For $0\le t\le1/256$, $H_2(t)+t$ is increasing and at $t=1/256$ is at most $(8+\log_2 e+1)/256<11/256<1/20$, by $-(1-t)\ln(1-t)\le t$. Therefore (3) forces $\rho_f>1/256$. The constructed ternary character supplies Z on every nonperiodic orbit. On a periodic tail choose M larger than all its states and assign to their distinct residues the desired character values.
+
+In particular, a periodic ternary function with a normal reading would violate (3) by predicting itself on a nonperiodic orbit. On a periodic orbit its reading is eventually periodic. For an explicit example, 2 generates the six units modulo nine and $\psi(2^j\bmod9)=\exp(2\pi i j/3)$ gives their primitive cubic character. It has conductor nine since the units modulo three admit no character of order three. All odd outputs of positive 3x+1 are units modulo three. Assign arbitrary ternary values to the remaining residues to obtain a periodic prediction that agrees with the character after the first odd step.
 
 ## Certificates
 
-The [finite certificate](check_sign_probabilities.py) enumerates the possible twelve-sign binary strings after the odd seeds 27 and 63. Their projected ranks are eleven and twelve. At 27 the comparison factor is two, and the count of the overlapping word 010 differs from the independent-sign law. At 63 the entire finite sign law agrees with the independent one. It also enumerates a ternary reading distribution, replays the modulo-nine recurrence and verifies the entropy inequality. These checks exercise the linear comparison and fixed-character contrast directly. They also replay actual periodic orbits at d = 1, 5, 7, 13 and 61 and verify an omitted word for each. The finite ranges and exact probabilities are in the [receipt](check_sign_probabilities.json).
+The [finite certificate](check_sign_probabilities.py) enumerates the possible twelve-sign binary strings after the odd seeds 27 and 63. Their projected ranks are eleven and twelve. At 27 the comparison factor is two, and the count of the overlapping word 010 differs from the independent-sign law. At 63 the entire finite sign law agrees with the independent one. It also enumerates a ternary reading distribution, replays the modulo-nine recurrence, checks the forward and backward residue reconstruction for mixed moduli, and verifies the integer inequality in (3). These checks exercise the linear comparison and fixed-character contrast directly. They also replay actual periodic orbits at d = 1, 5, 7, 13 and 61 and verify an omitted word for each. The finite ranges and exact probabilities are in the [receipt](check_sign_probabilities.json).
 
 ## Remarks
 
-Fish proved that independent fair signs on the primes, extended completely multiplicatively, almost surely give a normal binary sequence in the ordinary order 1,2,3,… . Sampling instead at successive states of an actual Collatz trajectory requires control of the squareclasses on those states. Here the short-block rank controls that sampling. No normality assertion about the Liouville function follows. The explicit cubic character and the constructed ternary character have opposite readings in the sense of normality on every hypothetical escaping trajectory. An implication from normality of the constructed character to normality of the fixed character along such a trajectory would exclude escape. Establishing that implication remains open. The character argument also permits nontrivial periodic orbits. The statement assumes neither abc nor a probabilistic model of the Collatz steps. Novelty beyond the comparisons above is undetermined. [Fish, *Liouville random functions and normal sets*](https://arxiv.org/abs/math/0509315)
+Fish proved that independent fair signs on the primes, extended completely multiplicatively, almost surely give a normal binary sequence in the ordinary order 1,2,3,… . Sampling instead at successive states of an actual Collatz trajectory requires control of the squareclasses on those states. Here the short-block rank controls that sampling. No normality assertion about the Liouville function follows. The explicit cubic character and the constructed ternary character have opposite readings in the sense of normality on every hypothetical escaping trajectory. Every positive 3x+1 orbit is eventually periodic if and only if each orbit admits a periodic prediction approximating the constructed ternary reading with lower mismatch density at most 1/256. Whether every orbit has such a prediction remains open. The character argument also permits nontrivial periodic orbits. The statement assumes neither abc nor a probabilistic model of the Collatz steps. Novelty beyond the comparisons above is undetermined. [Fish, *Liouville random functions and normal sets*](https://arxiv.org/abs/math/0509315)
 
 ## History
 

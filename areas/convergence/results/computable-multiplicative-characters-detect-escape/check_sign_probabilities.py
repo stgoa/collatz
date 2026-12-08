@@ -178,6 +178,7 @@ def cubic_comparison():
         require(mod9_state == x % 9, "wrong fixed-character state")
     lhs, rhs = 8 ** 8, 3 ** 8 * 5 ** 5
     require(lhs < rhs, "geometric entropy contrast")
+    require(rhs ** 4 > 2 * lhs ** 4, "one-quarter bit entropy margin")
     return {"d": 1, "starting_odd_input": initial, "successive_odd_outputs": states,
             "odd_prime_variables": primes, "cubeclass_rank": rank, "assignments": total,
             "realized_strings": len(distribution), "strings_under_iid": iid_total,
@@ -186,7 +187,35 @@ def cubic_comparison():
             "third_color_zero": {"character_assignments": color_zero, "iid_strings": iid_zero},
             "fixed_cubic_character_mod_9": {"color_of_2": 1, "divisions": divisions,
                                            "output_colors": [unit_colors[x % 9] for x in states]},
-            "entropy_integer_comparison": {"8^8": lhs, "3^8*5^5": rhs}}
+            "entropy_integer_comparison": {"8^8": lhs, "3^8*5^5": rhs,
+                                           "(3^8*5^5)^4": rhs ** 4, "2*(8^8)^4": 2 * lhs ** 4}}
+
+
+def residues_from_divisions(start, length, modulus):
+    """Use only the first odd-modulus residue and the final dyadic residue."""
+    states = [start]
+    divisions = []
+    for _ in range(length):
+        raw = 3 * states[-1] + 1
+        divisions.append((raw & -raw).bit_length() - 1)
+        states.append(odd_step(states[-1], 1))
+    dyadic = modulus & -modulus
+    odd = modulus // dyadic
+    forward = [states[0] % odd]
+    for a in divisions:
+        forward.append(((3 * forward[-1] + 1) * pow(2, -a, odd)) % odd)
+    backward = [states[-1] % dyadic]
+    for a in reversed(divisions):
+        backward.append(((2 ** a * backward[-1] - 1) * pow(3, -1, dyadic)) % dyadic)
+    residues = []
+    for u, v in zip(forward, reversed(backward)):
+        lifts = [z for z in range(u, modulus, odd) if z % dyadic == v]
+        require(len(lifts) == 1, "ambiguous combined residue")
+        residues.append(lifts[0])
+    require(residues == [x % modulus for x in states], "incorrect even-modulus replay")
+    return {"d": 1, "modulus": modulus, "odd_input": start, "valuations": divisions,
+            "initial_residue_mod_odd_part": forward[0], "final_residue_mod_dyadic_part": backward[0],
+            "recovered_residues": residues}
 
 
 def main():
@@ -196,6 +225,7 @@ def main():
         "deviation": "Overlapping occurrences wholly in the length-m block, normalized by m. Strict tolerance 1/8.",
         "odd_output_traces": [finite_distribution(start, 12) for start in (27, 63)],
         "order_three_comparison": cubic_comparison(),
+        "periodic_readout_replays": [residues_from_divisions(73, 8, modulus) for modulus in (16, 72)],
         "primitive_cycles": [cycle_record(*row) for row in
                              ((1, 1, 1), (5, 19, 3), (7, 5, 2), (13, 211, 5), (61, 235, 41))],
     }
