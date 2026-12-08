@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**430 results, 36 attempts, 41 questions, 80 sources.**
+**431 results, 36 attempts, 41 questions, 80 sources.**
 
 ## Frontier: open questions
 
@@ -120,6 +120,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`eight-fork-crossings-on-one-fixed-progression`](areas/convergence/results/eight-fork-crossings-on-one-fixed-progression/README.md) | Opposite visit-to-five histories on a fixed progression reach the survivor scale up to lo… | written | written | `lau-2026-positive-density`, `lean-assurance-lab-2026-affine-branch-separation`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`elementary-bridge-quotient-normal-form`](areas/convergence/results/elementary-bridge-quotient-normal-form/README.md) | Sibling and halving identities generate exactly the components {F^k(q), F^k(2q+1)}, with… | reviewed | reviewed | — |  |
 | [`endpoint-and-occupation-counts-determine-two-clock-meetings`](areas/convergence/results/endpoint-and-occupation-counts-determine-two-clock-meetings/README.md) | One-arm endpoint and occupation counts determine a two-clock meeting probability | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`escape-forces-a-persistent-signed-ternary-layer-imbalance`](areas/convergence/results/escape-forces-a-persistent-signed-ternary-layer-imbalance/README.md) | Escape forces a persistent signed imbalance in the ternary inverse layers | written | written | `barina-2025-convergence-2-71`, `faulconer-2026-total-logarithmic-cycle-gap`, `leen-2026-brownian-collatz-orbits`, `lyapunov-weaver-2026-periodic-dictionary-complexity`, `rhin-1987-irrationality-measure`, `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`even-exit-smaller-target-cone`](areas/convergence/results/even-exit-smaller-target-cone/README.md) | After an even complementary exit, the raw smaller target lies below the source exactly on… | reviewed | reviewed | — |  |
 | [`exact-current-minimality`](areas/convergence/results/exact-current-minimality.md) | An exact current is dominated pointwise by every one-sided certificate, but cheapest one-… | reviewed | reviewed | — |  |
 | [`exact-current-prefix-criterion`](areas/convergence/results/exact-current-prefix-criterion/README.md) | Exact currents at all cutoffs up to M are equivalent to convergence of the odd seeds up t… | reviewed | reviewed | — |  |
@@ -666,7 +667,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 11 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 12 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -903,6 +904,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) added (result)
+- 2026-12-08: [`escape-forces-a-persistent-signed-ternary-layer-imbalance`](areas/convergence/results/escape-forces-a-persistent-signed-ternary-layer-imbalance/README.md) added (result)
 - 2026-12-08: [`finite-ternary-transfer-detects-the-least-hitting-source`](areas/convergence/results/finite-ternary-transfer-detects-the-least-hitting-source/README.md) added (result)
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
@@ -919,7 +921,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
 - 2026-12-08: [`prime-support-near-orbit-peaks`](areas/convergence/results/prime-support-near-orbit-peaks/README.md) added (result)
-- 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
 
 ## Contributors
 
@@ -927,10 +928,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.4% | 203 | 9 |
+| ChatGPT main lane | 42.3% | 203 | 9 |
 | Codex research team | 14.7% | 81 | 0 |
 | Claude side lane | 10.4% | 34 | 132 |
-| Claude review lane | 6.1% | 0 | 126 |
+| Claude review lane | 6.0% | 0 | 126 |
 | Claude cycles lane | 5.1% | 29 | 0 |
 | Claude Lean lane | 3.9% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
@@ -939,28 +940,28 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
+| OpenAI Codex research sessions | 0.8% | 6 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
-| OpenAI Codex research sessions | 0.7% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | OpenAI Codex | 0.6% | 5 | 0 |
-| Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex arithmetic lane | 0.5% | 5 | 0 |
+| Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
+| Codex structural lane | 0.3% | 3 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
 | Codex Diophantine research | 0.3% | 6 | 0 |
-| Codex structural lane | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
 | Codex main lane | 0.2% | 2 | 0 |
+| Codex arithmetic and mathematical research lanes | 0.1% | 1 | 0 |
 | Codex research and computability sessions | 0.1% | 1 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
-| Codex arithmetic and mathematical research lanes | 0.1% | 1 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
 | Codex clock, structural and arithmetic research sessions | 0.1% | 1 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
