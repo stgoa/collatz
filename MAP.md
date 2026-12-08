@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**428 results, 36 attempts, 41 questions, 78 sources.**
+**429 results, 36 attempts, 41 questions, 78 sources.**
 
 ## Frontier: open questions
 
@@ -176,6 +176,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`later-target-twenty-step-descent`](areas/convergence/results/later-target-twenty-step-descent/README.md) | The thirteenth-target transition of the 11547 family has a complete original-rank decisio… | reviewed | reviewed | — |  |
 | [`lau-density-formal-replay`](areas/convergence/results/lau-density-formal-replay/README.md) | An offline replay of the AxiomMath positive-density Lean development confirms its four st… | reviewed | reviewed | `lau-2026-positive-density` |  |
 | [`leading-digits-and-entry-clocks-test-true-meetings`](areas/convergence/results/leading-digits-and-entry-clocks-test-true-meetings/README.md) | Leading digits and two entrance clocks determine the adjacent meeting test up to a power… | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
+| [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) | The least Gaussian norm visited by a Collatz orbit has a tight distribution | written | written | `leen-2026-brownian-collatz-orbits`, `matomaki-radziwill-short-interval-norms`, `weaver-2026-growing-synchronized-blocks`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`lifted-inverse-ray-cycle`](areas/convergence/results/lifted-inverse-ray-cycle/README.md) | A lifted inverse ray with the rotated minus-twenty-five cycle: a complete threshold table… | reviewed | reviewed | — |  |
 | [`local-law-for-the-grade-and-first-landing`](areas/convergence/results/local-law-for-the-grade-and-first-landing/README.md) | A local law for the odd grade and first physical landing | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`local-packet-calibration-extension`](areas/convergence/results/local-packet-calibration-extension/README.md) | Inner absorption gives an automatic one-sided packet input whose residual is exactly the… | reviewed | reviewed | — |  |
@@ -621,7 +622,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 15 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 27 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 28 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 44 |
 | [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
@@ -662,7 +663,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 10 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 11 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -906,6 +907,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
+- 2026-12-08: [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`nearby-gaussian-records-from-every-source-octave`](areas/convergence/results/nearby-gaussian-records-from-every-source-octave/README.md) added (result)
 - 2026-12-08: [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) added (result)
@@ -915,7 +917,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
 - 2026-12-08: [`prime-support-near-orbit-peaks`](areas/convergence/results/prime-support-near-orbit-peaks/README.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
-- 2026-12-08: [`rational-cover-images-have-zero-orbit-density`](areas/convergence/results/rational-cover-images-have-zero-orbit-density/README.md) added (result)
 
 ## Contributors
 
@@ -937,12 +938,12 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | Codex structural research | 0.8% | 9 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
+| OpenAI Codex research sessions | 0.6% | 4 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | OpenAI Codex | 0.6% | 5 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex arithmetic lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| OpenAI Codex research sessions | 0.4% | 3 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
