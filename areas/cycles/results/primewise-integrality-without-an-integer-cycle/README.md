@@ -8,8 +8,10 @@ claim: >
   has p departures and floor(p log_3 2) odd departures. At each such period there are
   two primitive positive rational cycles with exactly those totals whose
   reduced denominators are coprime. Thus for every prime a whole one of the
-  cycles is integral at that prime, to every power. The choice of cycle may depend
-  on the prime. The construction and the integer exclusion are unconditional.
+  cycles is integral at that prime, to every power. An explicit sequence of such
+  witness pairs has logarithmic gap tending to zero. At most O(sqrt(J)) of its
+  first J indices admit any positive integer cycle of that least period. The
+  construction and counting bound are unconditional.
 authors:
   - OpenAI Codex (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
@@ -25,6 +27,8 @@ tags: [rational-cycles, local-integrality, critical-density, denominators]
 Use the positive, unabsorbed shortcut map, with an even step $x/2$ and an odd step $(3x+1)/2$. On a rational with odd reduced denominator, its numerator determines its parity. A rational cycle is integral at a prime $\ell$ if the reduced denominator of each state is coprime to $\ell$. Its parity itinerary is always the actual one under the shortcut map.
 
 Write $\gamma=\log_3 2$. For infinitely many $p$, the collection of primitive positive rational cycles with period $p$ and exactly $\lfloor p\gamma\rfloor$ odd departures contains **two witnesses with coprime reduced denominators**. At the same totals **every** positive rational cycle of least period $p$ has denominator greater than one. In particular each prime admits a witness integral at that prime on the entire cycle, using the same witness for every power of that prime. No witness is an integer cycle. Two witnesses are the minimum possible whenever every individual cycle has denominator greater than one.
+
+The witnesses can be chosen at explicit periods $p_j$ with logarithmic gap $p_j\log 2-\lfloor p_j\gamma\rfloor\log 3$ tending to zero, so the multiplicative slope $3^{\lfloor p_j\gamma\rfloor}/2^{p_j}$ tends to one from below. Among the first $J$ indices, at most $O(\sqrt J)$ admit a positive integer cycle of least period $p_j$ at **any** odd count. This density statement is indexed by the constructed periods.
 
 The distinction matters for methods that pool words by period and odd count. For one fixed word, integrality at every prime implies ordinary integrality immediately. The result concerns testing whether *some* word at those totals passes, separately at each prime. The [simultaneous local tests result](../simultaneous-local-tests-on-rational-cycles/README.md) gives a single word satisfying a prescribed growing menu of tests. Here the menu contains every prime, with just two choices of word.
 
@@ -110,9 +114,28 @@ Here $3^{3/5}<2$. For some absolute $\eta>0$, both the count of exceptional word
 
 Since the constructed periods tend to infinity and all have gap at least $(\log 3)/2$, all sufficiently large constructed periods have no integer cycle at the stated totals. The proof makes no assumption about abc or a numerical Collatz verification floor.
 
+## Coprime-denominator witnesses with gaps tending to zero
+
+Index the successive lower convergents $q_j/N_j$ to $\gamma=\log_3 2$. At a large index $j$ write $N=N_j$, $q=q_j$, $\delta=N\gamma-q\in(0,1/N)$, $h=\lceil\sqrt j\rceil$ and $b=2^h$. Choose $m$ as the largest integer of the form $3\cdot2^a$ strictly below $16/(h\delta)$. For $p=mN$ and $k=mq$,
+$$
+            8/h\le m\delta<16/h,\qquad m>8N/h,
+            \qquad k=\lfloor\gamma p\rfloor.
+$$
+Here the floor identity holds eventually since $h\to\infty$. The new periods $p_j$ are distinct on this tail because the fraction $\lfloor\gamma p_j\rfloor/p_j=q_j/N_j$ distinguishes them. Consecutive lower convergent denominators grow by a factor greater than two after the initial terms by the continued-fraction recurrence. Hence $3^h=N^{o(1)}$.
+
+We replace the base-16 slots in the six-chunk construction. Recall $F(V)=3^{-v}S(V)$ for a word of grade $v$ and $F(VW)=F(V)+(2^{|V|}/3^v)F(W)$. **Large digits.** For each binary word $V$ of length $h$ and grade $v$, set $g=h+1$ and $P=V1^{g-1-v}$. Append $0^e1$ to $P$. The resulting numerator is $3S(P)+2^{|P|+e}$. Choose $0\le e<2\cdot3^{g-1}$ to make this numerator $1\bmod 3^g$. Indeed $1-3S(P)$ is a unit and 2 generates the units modulo $3^g$ (the order follows from $v_3(4^{3^u}-1)=u+1$). Pad all resulting words with trailing zeros to the same length $O(3^h+h)$. Their grade is $g$.
+
+The numerators cover all residues modulo $b$. In fact the parity cylinder for $V$ is a single residue $n(V)\bmod b$, the length-$h$ cylinders run through every residue, and $3^vn(V)+S(V)\equiv0\pmod b$. The later odd positions are at least $h$, so the full numerator modulo $b$ is $3^{g-v}S(V)\equiv-3^g n(V)$. Relative to any fixed reference digit, the normalized differences $d_u=F(G_u)-F(G_{\rm ref})$ are therefore integers representing all residue classes modulo $b$. Their maximum absolute value $M_h$ satisfies $\log_2(2+M_h)=O(3^h+h)$, by summing at most $g$ terms $2^i/3^{v+1}$ from a word of the displayed length. Append an identical suffix to all large digit words to make each slot length $N+h$ and grade $q$. The normalized differences are unchanged. The suffix fits since $q,N-q\asymp N$ and the digit length is $N^{o(1)}$.
+
+**Finite carries.** Let $D_0=2^N-3^q$ and $L=\lceil\log_bD_0\rceil\le N/h+1$. For an integer target $0\le t<D_0$, start at $t_0=t$. At each of the $L$ steps take $d_u\equiv t_i\pmod b$ and set $t_{i+1}=(t_i-d_u)/b$. The final integer satisfies $|t_L|\le1+M_h/(b-1)$. For the remaining slots use the length-eight, grade-three words with numerators $62,89,116,143$, relative to the second. Their normalized differences are $-1,0,1,2$. Append identical suffixes to obtain length $N+2$ and grade $q$. With $J$ such slots, radix four represents every integer in $[-(4^J-1)/3,2(4^J-1)/3]$ by these four digits. Choose $J=O(3^h+h)$ once for the entire alphabet to contain both possible extremes of $t_L$. The first $L$ slots followed by the $J$ repair slots can consequently produce $t$ exactly as their mixed-radix sum. All four small numerators can be checked explicitly with one-positions $(1,2,5),(0,4,5),(2,4,5),(0,1,7)$, respectively, indexing from zero.
+
+**Fitting the chunks.** Split this ordered list of $L+J\le(1+o(1))N/h$ slots as evenly as possible between the three chunks of the first half. Assign each large slot width $h$ and each repair slot width 2. After the fixed four-bit header in each chunk put as many zeros as the sum of the widths of all slots in earlier chunks. A slot preceded globally by width sum $u$ now has prefix multiplier $(16/9)2^u$ modulo $D_0$. The preceding whole chunks each have multiplier 1, the header contributes $16/9$, and each local preceding length-$(N+w)$,grade-$q$ slot has multiplier $2^w$. Duplicating the half multiplies these digit effects by 2 and the three header swaps contribute a fixed offset. Thus $F(W)$ ranges over a fixed translate of $(32/9)t\bmod D_0$, covering every residue when $D_0>1$. For $D_0=1$ the divisibility is automatic. Each chunk with $s$ slots has $m/6-s\gg N/h$ free nominal blocks. The remaining numbers of ones and zeros are $q(m/6-s)-2$ and $(N-q)(m/6-s)-2-u_{\rm end}$, where $u_{\rm end}$ is the cumulative width through that chunk. Both are nonnegative since $u_{\rm end}\le hL+2J=O(N)$, while $q,N-q\asymp N$. The prescribed absolute lengths and grades of all six chunks are therefore respected. The proper-order word, full-order cancellation, primitivity and both explicit denominator factors follow unchanged from the two-witness construction.
+
+**Integer exceptions.** The total logarithmic gap of all positive integer cycles is finite. Any positive integer cycle of least period $p_j$ has at most $\lfloor\gamma p_j\rfloor$ odd steps by the cycle product, and therefore costs at least $(8\log 3)/\lceil\sqrt j\rceil$ from that sum. Distinct exceptional indices on the tail require distinct cycles. Among the first $J_0$ indices only $O(\sqrt{J_0})$ can support an integer cycle of that period at **any** grade. Thus the two positive rational local witnesses occur on the whole constructed tail, their common gap tends to zero, and a natural-density-one subset of the indices excludes positive integer cycles at the same periods. The density here is among the constructed indices. An individual period can also be decided by enumerating its finite set of primitive words.
+
 ## Certificates
 
-The [exact certificate](check_primewise_cycles.py) and [receipt](check_primewise_cycles.json) enumerate all 2,968 rooted primitive words at period 14 and odd count 8. Two of their reduced denominators are 11 and 893, and none is one. At periods 96 and 3,120 the certificate constructs two primitive witnesses, checks that their denominators are coprime, and excludes all positive integer cycles at the given grades by a separate minimum bound and exact iteration. It evaluates the sixteen digit blocks and checks genuine cycles of each additive control. The infinite conclusion follows from the proof above.
+The [exact certificate](check_primewise_cycles.py) and [receipt](check_primewise_cycles.json) enumerate all 2,968 rooted primitive words at period 14 and odd count 8. Two of their reduced denominators are 11 and 893, and none is one. At periods 96 and 3,120 the certificate constructs two primitive witnesses, checks that their denominators are coprime, and excludes all positive integer cycles at the given grades by a separate minimum bound and exact iteration. It evaluates the sixteen digit blocks, small instances of the variable-base digit construction, and genuine cycles of each additive control. The infinite conclusion follows from the proof above.
 
 ## Remarks
 

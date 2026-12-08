@@ -113,6 +113,64 @@ def radix_sixteen_alphabet():
     return alphabet
 
 
+def check_variable_digits():
+    # With the second word as reference, the four normalized changes are -1,0,1,2.
+    tail_masks = ((1, 2, 5), (0, 4, 5), (2, 4, 5), (0, 1, 7))
+    tail_values = [numerator(bits(8, positions)) for positions in tail_masks]
+    require([value - tail_values[1] for value in tail_values] == [-27, 0, 27, 54],
+            'signed radix-four alphabet')
+    rows = []
+    for h in range(2, 6):
+        base, grade = 2**h, h + 1
+        modulus = 3**grade
+        words = []
+        for mask in range(base):
+            prefix = format(mask, f'0{h}b')[::-1]
+            prefix += '1' * (grade - 1 - prefix.count('1'))
+            initial = 3 * numerator(prefix)
+            for e in range(2 * 3**h):
+                if (initial + (1 << (len(prefix) + e))) % modulus == 1:
+                    words.append(prefix + '0' * e + '1')
+                    break
+            else:
+                raise ValueError('missing exponent for variable digit')
+        width = max(map(len, words))
+        require(width <= 2 * h + 2 * 3**h, 'variable digit length bound')
+        reference = numerator(words[0])
+        digits = {}
+        for word in words:
+            padded = word.ljust(width, '0')
+            require(len(padded) == width and padded.count('1') == grade, 'variable digit budget')
+            value = numerator(padded)
+            require(value % modulus == 1, 'variable digit common residue')
+            digit, remainder = divmod(value - reference, modulus)
+            require(remainder == 0, 'variable digit normalization')
+            digits[digit % base] = digit
+        require(set(digits) == set(range(base)), 'incomplete variable digit residues')
+        magnitude = max(abs(digit) for digit in digits.values())
+        carry_bound = 1 + magnitude // (base - 1)
+        tail_slots = 0
+        while (4**tail_slots - 1) // 3 < carry_bound:
+            tail_slots += 1
+        for target in range(-1024, 1025):
+            carry, value, place = target, 0, 1
+            while place <= abs(target):
+                digit = digits[carry % base]
+                value += place * digit
+                carry = (carry - digit) // base
+                place *= base
+            require(abs(carry) <= carry_bound, 'variable digit carry bound')
+            for _ in range(tail_slots):
+                digit = (carry + 1) % 4 - 1
+                value += place * digit
+                carry = (carry - digit) // 4
+                place *= 4
+            require(carry == 0 and value == target, 'signed radix tail reconstruction')
+        rows.append(dict(prefix_bits=h, grade=grade, padded_length=width, distinct_residues=base,
+                         signed_tail_slots=tail_slots, tested_targets=2049))
+    return rows
+
+
 def proper_word(n, q, m, alphabet):
     digits = [1] * m
     for i, change in ((0, 1), (m // 2, -1), (m // 3, -1), (5 * m // 6, 1)):
@@ -278,6 +336,7 @@ def integer_exclusion(length, grade, cutoff):
 if __name__ == '__main__':
     alphabet = radix_sixteen_alphabet()
     result = dict(critical_census=small_census(), length_eighteen_grade_seven_masks=MASKS,
+                  variable_digit_checks=check_variable_digits(),
                   covers=[cover(8, 5, 3, 2, 12, alphabet), cover(65, 41, 19, 12, 48, alphabet)],
                   integer_exclusions=[integer_exclusion(96, 60, 33), integer_exclusion(3120, 1968, 1201)],
                   controls=control_cycles())

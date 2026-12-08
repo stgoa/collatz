@@ -114,6 +114,40 @@
     133608,
     139791
   ],
+  "variable_digit_checks": [
+    {
+      "prefix_bits": 2,
+      "grade": 3,
+      "padded_length": 17,
+      "distinct_residues": 4,
+      "signed_tail_slots": 6,
+      "tested_targets": 2049
+    },
+    {
+      "prefix_bits": 3,
+      "grade": 4,
+      "padded_length": 59,
+      "distinct_residues": 8,
+      "signed_tail_slots": 26,
+      "tested_targets": 2049
+    },
+    {
+      "prefix_bits": 4,
+      "grade": 5,
+      "padded_length": 147,
+      "distinct_residues": 16,
+      "signed_tail_slots": 68,
+      "tested_targets": 2049
+    },
+    {
+      "prefix_bits": 5,
+      "grade": 6,
+      "padded_length": 461,
+      "distinct_residues": 32,
+      "signed_tail_slots": 224,
+      "tested_targets": 2049
+    }
+  ],
   "covers": [
     {
       "base_length": 8,
