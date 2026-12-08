@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**464 results, 36 attempts, 41 questions, 90 sources.**
+**465 results, 36 attempts, 41 questions, 90 sources.**
 
 ## Frontier: open questions
 
@@ -246,6 +246,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`outer-residual-strong-induction-support`](areas/convergence/results/outer-residual-strong-induction-support/README.md) | The outer residual roots are exactly the shell climbers not reached from [1, N] in one or… | written | written | — |  |
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`pairs-of-stopped-paths-test-convergence`](areas/convergence/results/pairs-of-stopped-paths-test-convergence/README.md) | Independent pairs of stopped paths test Collatz convergence | written | written | `lau-2026-all-cutoff-predecessor-density`, `lau-2026-positive-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
+| [`parity-truncations-resist-three-place-approximation`](areas/convergence/results/parity-truncations-resist-three-place-approximation.md) | Parity truncations resist three-place Diophantine approximation | written | written | — |  |
 | [`perfect-powers-two-odd-steps-apart`](areas/convergence/results/perfect-powers-two-odd-steps-apart/README.md) | Radicals two odd steps after a perfect power | written | written | `alpoge-2026-announced-rational-abc`, `alpoge-2026-announced-rational-truncated-vojta` |  |
 | [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -976,7 +977,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude side lane | 10.0% | 34 | 132 |
 | Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 4.9% | 30 | 0 |
-| OpenAI Codex research sessions | 4.7% | 37 | 0 |
+| OpenAI Codex research sessions | 4.8% | 38 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
