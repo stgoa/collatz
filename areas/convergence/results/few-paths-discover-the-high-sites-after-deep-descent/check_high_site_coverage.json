@@ -1,0 +1,152 @@
+{
+  "scope": "Finite toy intervals; exact reciprocal source weights, ordinary steps and original stops. No asymptotic estimate is tested.",
+  "fixtures": [
+    {
+      "source_interval_inclusive": [
+        37,
+        44
+      ],
+      "R": 17,
+      "W": 11,
+      "Y": 26,
+      "K": 6,
+      "high_sites": [
+        26,
+        34,
+        40,
+        52
+      ],
+      "observed_high_gateways": [
+        11
+      ],
+      "stop_counts": {
+        "one": 2,
+        "original_deadline": 1,
+        "post_entry_deadline": 5
+      },
+      "fixed_target": {
+        "target_subsets": 16,
+        "hits_after_a_low": 69,
+        "hits_before_any_low": 0
+      },
+      "coverage": {
+        "independent_draws": 3,
+        "ordered_tuples": 512,
+        "fresh_trace_has_unseen_high": "4646595732650110114976447497150/25677982090387146482117138583153",
+        "pre_low_high": "0",
+        "gateway_count_over_draws": "1/3"
+      }
+    },
+    {
+      "source_interval_inclusive": [
+        17,
+        26
+      ],
+      "R": 14,
+      "W": 10,
+      "Y": 20,
+      "K": 28,
+      "high_sites": [
+        20,
+        22,
+        26,
+        28,
+        34,
+        40,
+        52
+      ],
+      "observed_high_gateways": [
+        7,
+        9
+      ],
+      "stop_counts": {
+        "one": 10
+      },
+      "fixed_target": {
+        "target_subsets": 128,
+        "hits_after_a_low": 127,
+        "hits_before_any_low": 564
+      },
+      "coverage": {
+        "independent_draws": 3,
+        "ordered_tuples": 1000,
+        "fresh_trace_has_unseen_high": "57062498693917079843155575900/254915040725622100406108222117",
+        "pre_low_high": "3150578088/6340621373",
+        "gateway_count_over_draws": "2/3"
+      }
+    }
+  ],
+  "nested_high_traces": {
+    "37": [
+      34,
+      52
+    ],
+    "38": [
+      34,
+      52,
+      26,
+      40
+    ]
+  },
+  "stopping": {
+    "cycle_controls": [
+      {
+        "d": 1,
+        "odd_site": 1,
+        "padding_halvings": 70,
+        "original_stop_clock": 70,
+        "stop": "one",
+        "terminal": 1
+      },
+      {
+        "d": 5,
+        "odd_site": 19,
+        "padding_halvings": 70,
+        "original_stop_clock": 75,
+        "stop": "repeat",
+        "terminal": 152
+      },
+      {
+        "d": 7,
+        "odd_site": 5,
+        "padding_halvings": 70,
+        "original_stop_clock": 73,
+        "stop": "repeat",
+        "terminal": 40
+      },
+      {
+        "d": 13,
+        "odd_site": 211,
+        "padding_halvings": 70,
+        "original_stop_clock": 79,
+        "stop": "repeat",
+        "terminal": 3376
+      },
+      {
+        "d": 61,
+        "odd_site": 235,
+        "padding_halvings": 70,
+        "original_stop_clock": 175,
+        "stop": "repeat",
+        "terminal": 940
+      }
+    ],
+    "plus_seven_straddling_repeat": [
+      5,
+      22,
+      11
+    ],
+    "no_observed_entry": {
+      "n": 27,
+      "R": 20,
+      "deadline": 40
+    },
+    "zero_budget": {
+      "n": 32,
+      "R": 8,
+      "observed": [
+        8
+      ]
+    }
+  }
+}

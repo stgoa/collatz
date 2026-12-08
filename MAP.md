@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**461 results, 36 attempts, 41 questions, 90 sources.**
+**462 results, 36 attempts, 41 questions, 90 sources.**
 
 ## Frontier: open questions
 
@@ -137,6 +137,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`failed-w9-leader-reduction`](areas/convergence/results/failed-w9-leader-reduction/README.md) | At the original threshold, two critical-nine substitutions reduce every failed R84 leader… | reviewed | reviewed | — |  |
 | [`fast-predecessors-can-stay-below-their-starting-height`](areas/convergence/results/fast-predecessors-can-stay-below-their-starting-height/README.md) | A positive lower density reaches each odd target within the starting height | written | written | `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-positive-density` |  |
 | [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) | Leading digits cannot select a small list containing the low entrance clock | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`few-paths-discover-the-high-sites-after-deep-descent`](areas/convergence/results/few-paths-discover-the-high-sites-after-deep-descent/README.md) | The chance of discovering a new high site after deep descent has a power bound | written | written | `weaver-2026-first-landing-power-bounds` |  |
 | [`fifteen-family-rho-dispatcher`](areas/convergence/results/fifteen-family-rho-dispatcher/README.md) | Fifteen conditional strict-rank families under one fixed-priority dispatcher | reviewed | reviewed | — |  |
 | [`finite-anchor-history-classification`](areas/convergence/results/finite-anchor-history-classification/README.md) | A finite absorbing anchor table classifies every smaller canonical history within a terna… | reviewed | reviewed | — |  |
 | [`finite-current-certificate-identity`](areas/convergence/results/finite-current-certificate-identity/README.md) | A finite signed current with (I − P)J = μ controls the stopping work of μ at every horizon | reviewed | reviewed | — |  |
@@ -700,7 +701,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 2 |
 | [`weaver-2026-first-excursion-peaks`](sources/weaver-2026-first-excursion-peaks.md) | Weaver on peak heights before the first Collatz orbit minimum | cited | 3 |
-| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 27 |
+| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 28 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
 | [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 3 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
@@ -949,6 +950,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) added (result)
 - 2026-12-08: [`escape-forces-a-persistent-signed-ternary-layer-imbalance`](areas/convergence/results/escape-forces-a-persistent-signed-ternary-layer-imbalance/README.md) added (result)
 - 2026-12-08: [`fast-predecessors-can-stay-below-their-starting-height`](areas/convergence/results/fast-predecessors-can-stay-below-their-starting-height/README.md) added (result)
+- 2026-12-08: [`few-paths-discover-the-high-sites-after-deep-descent`](areas/convergence/results/few-paths-discover-the-high-sites-after-deep-descent/README.md) added (result)
 - 2026-12-08: [`finite-ternary-transfer-detects-the-least-hitting-source`](areas/convergence/results/finite-ternary-transfer-detects-the-least-hitting-source/README.md) added (result)
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
 - 2026-12-08: [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) added (result)
@@ -960,7 +962,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`high-target-concentration-tests-convergence`](areas/convergence/results/high-target-concentration-tests-convergence/README.md) added (result)
 - 2026-12-08: [`high-target-hitting-densities-recover-escaping-component-masses`](areas/convergence/results/high-target-hitting-densities-recover-escaping-component-masses.md) added (result)
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
-- 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 
 ## Contributors
 
@@ -973,7 +974,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Claude side lane | 10.0% | 34 | 132 |
 | Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 4.9% | 30 | 0 |
-| OpenAI Codex research sessions | 4.4% | 34 | 0 |
+| OpenAI Codex research sessions | 4.5% | 35 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
