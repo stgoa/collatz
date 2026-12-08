@@ -190,5 +190,14 @@
         }
       ]
     }
-  ]
+  ],
+  "full_depth_cycle_bounds": {
+    "first_odd_period": 1,
+    "last_odd_period": 1023,
+    "verified_floor": 2361183241434822606848,
+    "maximizing_odd_period": 971,
+    "upper_power_of_two_exponent": 1539,
+    "largest_floored_minimum_bound": 330911,
+    "large_period_base_checked": 1024
+  }
 }
