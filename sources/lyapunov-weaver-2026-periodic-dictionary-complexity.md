@@ -36,3 +36,11 @@ The primary manuscript's statement and stated inputs
 were inspected on 2026-11-08. Its infinite arguments and
 attached audits were not independently checked or replayed.
 No conclusion from it is assumed in the repository proof.
+
+## History
+
+2026-12-08. For a later finite-depth transfer estimate we use the manuscript's uniform length bound as an external input. In the dictionary consisting of the single exponent two, a positive odd trajectory starting at $b$ with $d$ exponents greater than one in $t$ odd steps has
+$$
+ t+1\le C\log(b+C)\exp\!\left(C\frac{d+1}{\log(d+2)}\right)
+$$
+with an absolute $C$. The counted-piece cost is at most $d$. Theorem 9 with its fixed dictionary budget gives this bound up to the first visit to 1, and Corollary 3 discusses later steps. We checked the parameter dependence in the primary statement. [Theorems 1 and 9 and Corollary 3](https://rstation.ai/problems/collatz/papers/15)
