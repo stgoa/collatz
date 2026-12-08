@@ -1,0 +1,110 @@
+{
+  "first_landing_cutoff": 63,
+  "physical_octave": [
+    16,
+    32
+  ],
+  "physical_odd_clock": 72,
+  "physical_paths": [
+    {
+      "additive_parameter": 1,
+      "charged_roots": 6,
+      "control_period": 1,
+      "cut_crossings": 90,
+      "distinct_first_landing_labels": 21,
+      "example": {
+        "landing": 19,
+        "landing_to_root": 1,
+        "root": 29,
+        "source": 67,
+        "word_start": 67
+      },
+      "matched_source_root_pairs": 179,
+      "nonunit_selected_endpoints": 0,
+      "remote_cut_crossings": 90,
+      "selected_roots": 6
+    },
+    {
+      "additive_parameter": 5,
+      "charged_roots": 6,
+      "control_period": 3,
+      "cut_crossings": 3,
+      "distinct_first_landing_labels": 21,
+      "example": {
+        "landing": 17,
+        "landing_to_root": 0,
+        "root": 17,
+        "source": 279,
+        "word_start": 317
+      },
+      "matched_source_root_pairs": 275,
+      "nonunit_selected_endpoints": 0,
+      "remote_cut_crossings": 3,
+      "selected_roots": 6
+    },
+    {
+      "additive_parameter": 7,
+      "charged_roots": 6,
+      "control_period": 2,
+      "cut_crossings": 109,
+      "distinct_first_landing_labels": 21,
+      "example": {
+        "landing": 31,
+        "landing_to_root": 1,
+        "root": 25,
+        "source": 81,
+        "word_start": 437
+      },
+      "matched_source_root_pairs": 248,
+      "nonunit_selected_endpoints": 0,
+      "remote_cut_crossings": 109,
+      "selected_roots": 6
+    },
+    {
+      "additive_parameter": 13,
+      "charged_roots": 6,
+      "control_period": 5,
+      "cut_crossings": 28,
+      "distinct_first_landing_labels": 21,
+      "example": {
+        "landing": 11,
+        "landing_to_root": 1,
+        "root": 23,
+        "source": 71,
+        "word_start": 71
+      },
+      "matched_source_root_pairs": 94,
+      "nonunit_selected_endpoints": 0,
+      "remote_cut_crossings": 28,
+      "selected_roots": 6
+    },
+    {
+      "additive_parameter": 61,
+      "charged_roots": 3,
+      "control_period": 41,
+      "cut_crossings": 31,
+      "distinct_first_landing_labels": 21,
+      "example": {
+        "landing": 25,
+        "landing_to_root": 1,
+        "root": 17,
+        "source": 83,
+        "word_start": 281
+      },
+      "matched_source_root_pairs": 524,
+      "nonunit_selected_endpoints": 1,
+      "remote_cut_crossings": 31,
+      "selected_roots": 6
+    }
+  ],
+  "physical_word_length": 3,
+  "residue_pushforward": {
+    "input_modulus": 243,
+    "nonunit_classes_per_word": 3,
+    "terminal_first_moment": "1",
+    "terminal_modulus": 9,
+    "terminal_second_moment": "15/7",
+    "word_length": 3,
+    "words": 64
+  }
+}
