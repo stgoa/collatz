@@ -1,0 +1,98 @@
+{
+  "odd_shell": [
+    256,
+    512
+  ],
+  "starts": 128,
+  "reference_seed": 27,
+  "cutoffs": [
+    {
+      "R": 8,
+      "low_labels_including_cemetery": 3,
+      "unequal_contacts": 65,
+      "outside_low_labels": 65
+    },
+    {
+      "R": 16,
+      "low_labels_including_cemetery": 4,
+      "unequal_contacts": 65,
+      "outside_low_labels": 62
+    },
+    {
+      "R": 32,
+      "low_labels_including_cemetery": 6,
+      "unequal_contacts": 57,
+      "outside_low_labels": 57
+    },
+    {
+      "R": 64,
+      "low_labels_including_cemetery": 12,
+      "unequal_contacts": 37,
+      "outside_low_labels": 25
+    }
+  ],
+  "late_indices": [
+    {
+      "ascents": 2,
+      "reference_seed": 23,
+      "contact_index": 4,
+      "octave_visitors_to_85": 5
+    },
+    {
+      "ascents": 4,
+      "reference_seed": 189781317630756703,
+      "contact_index": 6,
+      "octave_visitors_to_85": 5
+    },
+    {
+      "ascents": 6,
+      "reference_seed": 19682761152704333125362800292698485920873256453416426522328802945131162198493079125968775191170606050853190350973892990156132747246018131029940111891550888597004462130379504893558161747279441156728928971672446874978675909085780257441578159311886107207058966364585544100039527420876430476448606278552409550246898391342331233301586095342156966661995325949972863,
+      "contact_index": 8,
+      "octave_visitors_to_85": 5
+    }
+  ],
+  "noncontact_controls": [
+    {
+      "d": 5,
+      "reference": [
+        5
+      ],
+      "from_one_to_first_repeat": [
+        1
+      ],
+      "first_contact": null
+    },
+    {
+      "d": 7,
+      "reference": [
+        7
+      ],
+      "from_one_to_first_repeat": [
+        1,
+        5,
+        11
+      ],
+      "first_contact": null
+    },
+    {
+      "d": 13,
+      "reference": [
+        13
+      ],
+      "from_one_to_first_repeat": [
+        1
+      ],
+      "first_contact": null
+    },
+    {
+      "d": 61,
+      "reference": [
+        61
+      ],
+      "from_one_to_first_repeat": [
+        1
+      ],
+      "first_contact": null
+    }
+  ]
+}
