@@ -62,7 +62,8 @@ def probability_interval(value):
     return [lo, lo + int(rem != 0)]
 
 
-def check_fixture(offset, target, cutoff, top, horizon, native_window=False, octave_start=None):
+def check_fixture(offset, target, cutoff, top, horizon, native_window=False, octave_start=None,
+                  cutoff_adapted=False):
     require(1 <= target <= cutoff < top, "invalid target or finite window")
     if native_window:
         require(top**1000 <= cutoff**1001 < (top + 1)**1000, "incorrect power-window endpoint")
@@ -73,7 +74,11 @@ def check_fixture(offset, target, cutoff, top, horizon, native_window=False, oct
         weights = {n: common // n for n in starts}
     else:
         require(cutoff < octave_start and top + 1 == 2 * octave_start, "invalid source octave")
-        require(horizon == 5 * top.bit_length(), "incorrect octave horizon")
+        log_ceiling = (top // cutoff).bit_length() if cutoff_adapted else top.bit_length()
+        require(horizon == 5 * log_ceiling, "incorrect octave horizon")
+        if cutoff_adapted:
+            require(cutoff * 2**(log_ceiling - 1) < top + 1 <= cutoff * 2**log_ceiling,
+                    "incorrect exact cutoff-adapted ceiling")
         starts = range(octave_start, top + 1)
         weights = {n: 1 for n in starts}
     total = sum(weights.values())
@@ -228,7 +233,8 @@ def check_fixture(offset, target, cutoff, top, horizon, native_window=False, oct
     }
     if octave_start is not None:
         del record["harmonic_probability_enclosures"]
-        record["window_type"] = "uniform natural octave above the first-landing cutoff"
+        record["window_type"] = ("uniform natural octave, cutoff-adapted theorem clock"
+                                 if cutoff_adapted else "uniform natural octave, longer finite illustration")
         negative = min(n for n in starts if not hits[n] and labels[n] is not None)
         n, volunteer, a = min(dyadic_rescues)
         require(0 < dyadic_winners < dyadic_candidates and n != volunteer,
@@ -248,6 +254,43 @@ def check_fixture(offset, target, cutoff, top, horizon, native_window=False, oct
     return record
 
 
+def check_clock_brackets():
+    """Compare the two exact running-slope tests to actual first entries."""
+    rows = []
+    for start_scale, cutoff, horizon in [(4096, 2048, 9), (4096, 1024, 10),
+                                         (4096, 512, 12)]:
+        require(start_scale % (1 << horizon) == 0, "fixture needs full parity periods")
+        require(3 ** horizon < cutoff * 2 ** (horizon - 1), "intercept exceeds R/2")
+        sufficient_count = actual_count = necessary_count = 0
+        parities = set()
+        for start in range(start_scale, 2 * start_scale):
+            value = start
+            numerator = denominator = 1
+            word = 0
+            sufficient = actual = necessary = False
+            for _ in range(horizon):
+                bit = value % 2
+                word = 2 * word + bit
+                if bit:
+                    numerator *= 3
+                denominator *= 2
+                value = step(value, 1)
+                sufficient |= denominator * cutoff >= 4 * start_scale * numerator
+                necessary |= denominator * cutoff >= start_scale * numerator
+                actual |= value <= cutoff
+            require(not sufficient or actual, "sufficient slope test missed a true entry")
+            require(not actual or necessary, "entry failed the necessary slope test")
+            parities.add(word)
+            sufficient_count += int(sufficient)
+            actual_count += int(actual)
+            necessary_count += int(necessary)
+        require(len(parities) == 1 << horizon, "parity classes missing")
+        rows.append({"octave_start": start_scale, "cutoff": cutoff, "horizon": horizon,
+                     "sufficient": sufficient_count, "physical": actual_count,
+                     "necessary": necessary_count, "parity_words": len(parities)})
+    return rows
+
+
 def run():
     cases = [(1, 1, 4096, 4130, 3, True), (1, 1, 12, 100, 32), (1, 5, 12, 100, 32), (5, 19, 24, 72, 64),
              (7, 5, 16, 72, 64), (13, 211, 220, 320, 96), (61, 235, 235, 500, 160)]
@@ -259,7 +302,10 @@ def run():
             "payout": "one or more capped winners among independent draws sharing a finite landing",
             "nonlanding_by_horizon": "zero payout; actual later target hits are counted separately",
             "probability_interval_denominator": 1 << 32, "fixtures": rows,
-            "uniform_octave": check_fixture(1, 5, 12, 127, 35, octave_start=64)}
+            "finite_clock_brackets": check_clock_brackets(),
+            "uniform_octave": check_fixture(1, 5, 12, 127, 35, octave_start=64),
+            "uniform_octave_cutoff_adapted": check_fixture(1, 5, 12, 127, 20,
+                                                          octave_start=64, cutoff_adapted=True)}
 
 
 if __name__ == "__main__":

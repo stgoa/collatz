@@ -13,7 +13,8 @@ claim: >
   w is the fair-parity doubling probability. This holds on reciprocal
   power windows with the short clock below. Using Leen's natural-sampling
   inputs it holds on every large ordinary octave, at every cutoff
-  t ≤ R=o(X) with the stated longer clock. One prescribed dyadic witness
+  t ≤ R=o(X) with a prefix clock proportional to log(2X/R). The sharp
+  transition is Gaussian for cutoffs with log(X/R)=o(log X). One dyadic witness
   per possible landing suffices to recover the visit mass up to o(1).
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
@@ -39,7 +40,7 @@ a finite clock gives $w\le1/2$.
 | Source distribution | Cutoff and prefix clock |
 |---|---|
 | Integers in $[Y,Z]$, $Z=\lfloor Y^{1001/1000}\rfloor$, with probability proportional to $1/n$ | $R=Y$, $J=\lfloor\log_2 Y/4\rfloor$ |
-| Uniform integers in $[X,2X)$ | Any integer $t\le R=R(X)=o(X)$, $J=5\lceil\log_2(2X)\rceil$ |
+| Uniform integers in $[X,2X)$ | Any integer $t\le R=R(X)=o(X)$, $J=5\lceil\log_2(2X/R)\rceil$ |
 
 The scales $Y,X$ are integers tending to infinity. For each start examine
 at most $J$ shortcut steps and retain the **first** state $a\le R$,
@@ -79,7 +80,10 @@ There are at most $\lceil R/2\rceil$ different candidate suffixes.
 Forming the groups still needs the indicated prefix work per start.
 On the ordinary octave one may, for example, use $R=\lfloor\sqrt X\rfloor$
 for all sufficiently large $X$. One then tests at most
-$\lceil\sqrt X/2\rceil$ prescribed starts for a capped path to $t$.
+$\lceil\sqrt X/2\rceil$ prescribed starts for a capped path to $t$, after
+at most $(5/2)\log_2 X+O(1)$ prefix steps per source. More generally any
+fixed coefficient $c>\kappa=(1-(\log_2 3)/2)^{-1}$ works in
+$J=\lceil c\log_2(2X/R)\rceil$. The transition at $\kappa$ is given below.
 
 ## The common probability calculation
 
@@ -149,16 +153,35 @@ false positives give (2).
 
 ## Ordinary integer counts
 
-Here the following inputs are from research preprints. In Leen's shape
-of descent as used in Weaver's Section 8, the maximum of
-$\log(T^j(n)/n)+j\log(4/3)/2$ through the first global minimum at
-clock $\tau_*$ is $O_P(\sqrt{\log X})$. The notation means it is tight
-after division by $\sqrt{\log X}$. Since $T^{\tau_*}(n)\ge1$, this gives
-$\tau_*\le 2\log(2X)/\log(4/3)+O_P(\sqrt{\log X})$. On $B_t$ a
-first visit to $t$ after the minimum adds at most a fixed number of
-steps by the same finite-segment argument as above. The coefficient
-$2/\log(4/3)$ is smaller than $5/\log 2$ because $(4/3)^5>4$.
-Since $R\ge t$, the timeout on $B_t$ therefore has probability $o(1)$.
+Write $D=1-(\log_2 3)/2=1/\kappa$ and $h=\log_2(X/R)\to\infty$.
+We first verify the cutoff-dependent clock. Accept either clock in the
+statement, so $J=c h+O(1)$ with fixed $c>\kappa$. The concrete
+coefficient 5 qualifies since $(4/3)^5>4$.
+
+When $J\le(\log_2 X)/2$, the first $J$ parities on the octave have total
+variation error at most $2^J/X$ from fair independent bits. Each word
+occupies one class modulo $2^J$. With $K_J$ its odd count, the affine
+formula is
+$$
+ T^J(n)=3^{K_J}2^{-J}n+e_J,\qquad 0\le e_J\le(3/2)^J .
+$$
+Here $R\ge X^{1-1/(2c)+o(1)}$, so $e_J=o(R)$. By the fair weak law,
+$J-K_J\log_2 3=(D+o_P(1))J$; the notation denotes an error tending to
+zero in probability in the coefficient. Since $cD>1$, the image is
+at most $R$ except on $o(1)$ mass. In this case the estimate includes
+all starts.
+
+When $J>(\log_2 X)/2$, $h$ is at least a fixed positive multiple of
+$\log X$. In Leen's shape of descent as used in Weaver's Section 8,
+the maximum of $\log(T^j(n)/n)+D(\log 2)j$ through the first
+global minimum at clock $\tau_*$ is $O_P(\sqrt{\log X})$. The notation
+means it is tight after division by $\sqrt{\log X}$. On $B_t$ an
+earlier minimum has already reached $[1,R]$. Otherwise the upper bound
+at $J$ gives
+$\log_2(T^J(n)/R)\le h+1-DJ+O_P(\sqrt{\log X})$.
+The negative term $(1-cD)h$ dominates. This proves the timeout bound on
+$B_t$ on all the stated cutoffs. These natural-sampling shape and
+synchronization inputs are research preprints.
 [Shape of descent](../../../../sources/leen-2026-brownian-collatz-orbits.md)
 · [Statement for natural sampling](../../../../sources/weaver-2026-first-excursion-peaks.md)
 
@@ -202,6 +225,64 @@ Since $v_a\ge X$, its all-halving prefix and this suffix pass its
 personal cap. Its prefix length is at most $\lceil\log_2(2X/R)\rceil\le J$.
 This proves (2) on ordinary octaves.
 
+## The transition when the cutoff is near the source
+
+Let $h=\log_2(X/R)\to\infty$ with $h=o(\log X)$, and fix real $z$.
+At $J=\lfloor\kappa h+z\sqrt h\rfloor$ define
+$$
+ A(z)=\Phi\left(\frac{2z}{(\log_2 3)\kappa^{3/2}}\right),
+$$
+where $\Phi$ is the standard normal distribution function. The
+ordinary-octave certified fractions at this shorter clock are
+$$
+ S_k=A(z)(1-w^k)\Pr(B_t)+o(1),\qquad
+ \Pr(\text{certified by the prescribed witnesses})=A(z)\Pr(B_t)+o(1).
+                                                                    \tag{4}
+$$
+The first error is again uniform in $k$ through infinity for fixed $z$.
+At the central clock the method observes half of the actual visitors
+asymptotically. If every start visits the target, this still gives only
+half the octave at the central clock. For
+$J=\lfloor ch\rfloor$ with fixed $0<c<\kappa$, even the fraction
+recording any landing tends to zero. Thus a uniformly smaller leading
+coefficient cannot recover the basin by these timed certificates.
+
+To prove this, take $L=\log_2 3$, and on fair words set $V_j=j-L K_j$,
+with $K_j$ the number of odd bits so far. The increments have mean $D$
+and standard deviation $L/2$. Up to $J=O(h)=o(\log X)$, the intercepts
+are bounded by $(3/2)^J=o(R)$, and the word error is $O(2^J/X)=o(1)$.
+Entry by $J$ requires $\max_{j\le J}V_j\ge h$, and is guaranteed by
+$\max_{j\le J}V_j\ge h+2$. By reversal of the independent increments,
+$\max_{j\le J}V_j-V_J$ is tight uniformly in $J$. Indeed, for a
+sufficiently small $\lambda>0$, $\mathbb E e^{-\lambda V_1}<1$.
+The probability that some suffix sum is below $-u$ is bounded, after
+summing the exponential Markov bounds over lengths, by a constant
+times $e^{-\lambda u}$. The central limit
+theorem for $V_J$ now gives $A(z)$ for either threshold. With $c<\kappa$
+the linear drift misses both by more than the square-root fluctuations.
+
+The same word calculation must be valid on the actual visitors to $t$.
+Put $q=2^J=X^{o(1)}$ and shift the input by an independent uniform
+integer from $0$ through $q-1$. Before $s=\lfloor(\log_2 X)/2\rfloor$
+neither start can reach fixed $t$. For each displacement $u<q$, Leen's
+displacement-uniform synchronization bound shows that their terminal
+visit indicators differ on probability at most
+$O(\sqrt{\log(2+q)/s}+2^s/X)=o(1)$. Thus $B_t$ and the first $J$
+parities are asymptotically independent in total variation by the same
+random-shift argument as above, with endpoint cost $q/X$. The two word
+thresholds then give
+$\Pr(B_t,\text{finite landing})=A(z)\Pr(B_t)+o(1)$.
+[Displacement-uniform estimate](../../../../sources/leen-2026-synchronization-rates.md)
+
+For these clocks the earlier fixed-residue proof for the timed label
+still applies since $J>s_0=\lfloor h/2\rfloor$. The second estimate of
+(3) remains valid; its first is replaced by the just-computed recorded
+visitor mass. The same bounded derivative argument proves (4). The
+representative proof loses only $o(1)$ of **recorded** visitors, since
+entry still takes at least $h$ steps. In particular, making more draws
+within a landing group can repair a personal cap miss. It cannot repair
+a first-stage timeout without another observed path.
+
 ## The remaining convergence question
 
 For $t=1$ the deterministic certified fraction in (2) tends to one
@@ -230,12 +311,16 @@ For a multiple, $T_d^j(dm)=dT^j(m)$, including each first crossing and
 the personal cap. Thus the finite groups capable of success correspond
 exactly to the original map with target 1 and cutoff $\lfloor R/d\rfloor$
 on the scaled octave. Its endpoints need only rounding by one integer.
-The original clock and the scaled clock differ by a bounded amount and
-both exceed the concentration bound above. The prescribed witnesses
+The two choices of $\log_2(2X/R)$ before and after rounding the scaled
+cutoff differ by $O_d(1)$. Both clocks have the same strict drift margin
+in the proof. The prescribed witnesses
 scale in the same way. Consequently these maps exhibit the same recovery
 law even though their target basin has mass at most $1/d$.
 
-In the uniform finite example $64\le n<128$, $R=12$, $J=35$, $t=5$,
+In the uniform finite example $64\le n<128$, $R=12$, $t=5$, the
+cutoff-dependent clock gives $J=20$. One trial certifies $1/2$, two
+certify $37/64$, and exhaustive and prescribed witnesses each certify
+$39/64$ of starts. In the same octave at the longer clock $J=35$,
 one trial covers $1/2$ of the octave in expectation, two cover $19/32$,
 and exhaustive groups cover $41/64$. The prescribed witnesses certify
 the same $41/64$. Start 67 crosses its personal cap of 134 at 152.
@@ -247,6 +332,9 @@ later outcomes separately.
 identifies common futures inside a fixed height bound. Section 8 of
 [the peak paper](https://rstation.ai/problems/collatz/papers/215/v1)
 already gives the single-trial fair limit for a fixed target.
+The translated-interval passage theorem already gives the logarithmic
+drift center with a wider error for ordinary octaves.
+[Earlier passage-time estimates](../../../../sources/weaver-2026-first-passage-translated-intervals.md)
 The comparison here is between that personal-cap test and coverage by
 shared timed landings, including a preassigned set of suffix witnesses.
 Priority for the combined statement is undetermined. The

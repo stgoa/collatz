@@ -1,6 +1,35 @@
 {
   "cap": "strict crossing above twice the individual start",
   "clock": "positive shortcut",
+  "finite_clock_brackets": [
+    {
+      "cutoff": 2048,
+      "horizon": 9,
+      "necessary": 3464,
+      "octave_start": 4096,
+      "parity_words": 512,
+      "physical": 2807,
+      "sufficient": 1632
+    },
+    {
+      "cutoff": 1024,
+      "horizon": 10,
+      "necessary": 2832,
+      "octave_start": 4096,
+      "parity_words": 1024,
+      "physical": 2165,
+      "sufficient": 1120
+    },
+    {
+      "cutoff": 512,
+      "horizon": 12,
+      "necessary": 2238,
+      "octave_start": 4096,
+      "parity_words": 4096,
+      "physical": 1862,
+      "sufficient": 948
+    }
+  ],
   "fixtures": [
     {
       "closed_source_interval": [
@@ -479,7 +508,85 @@
       "preselected_dyadic_volunteer": "41/64",
       "two_trials": "19/32"
     },
-    "window_type": "uniform natural octave above the first-landing cutoff"
+    "window_type": "uniform natural octave, longer finite illustration"
+  },
+  "uniform_octave_cutoff_adapted": {
+    "closed_source_interval": [
+      64,
+      127
+    ],
+    "counts": {
+      "capped_hits_with_landing": 32,
+      "landing_groups_with_winner": 5,
+      "mixed_landing_groups": 2,
+      "no_finite_clock_landing": 20,
+      "no_finite_clock_landing_but_later_hit_target": 20,
+      "reached_target": 59,
+      "repeated_before_target": 5,
+      "rescued_sources_with_direct_target_replay": 7
+    },
+    "cutoff": 12,
+    "dyadic_octave_example": {
+      "actual_peak_to_target": 152,
+      "first_dyadic_lift_into_octave": 88,
+      "first_landing": 11,
+      "genuine_miss_first_landing": 8,
+      "genuine_miss_repeated_state": 2,
+      "genuine_miss_source": 64,
+      "personal_cap": 134,
+      "prefix_to_landing": [
+        67,
+        101,
+        152,
+        76,
+        38,
+        19,
+        29,
+        44,
+        22,
+        11
+      ],
+      "rescued_source": 67,
+      "volunteer_suffix_to_target": [
+        11,
+        17,
+        26,
+        13,
+        20,
+        10,
+        5
+      ]
+    },
+    "dyadic_witness": {
+      "example_miss_volunteer_landing": [
+        67,
+        88,
+        11
+      ],
+      "groups_with_capped_lower_half_donor": 0,
+      "personal_cap_misses_replayed": 7,
+      "valid_groups": 6,
+      "winning_groups": 5
+    },
+    "landing_horizon": 20,
+    "mixed_group_witness": {
+      "capped_miss_rescued": 67,
+      "landing": 11,
+      "largest_prefix_admissible_winner": 118,
+      "rescued_actual_peak": 152,
+      "rescued_clock_to_landing": 9,
+      "rescued_personal_cap": 134,
+      "shared_suffix_clock_to_target": 6
+    },
+    "offset": 1,
+    "target": 5,
+    "uniform_probabilities_exact": {
+      "infinite_trials": "39/64",
+      "one_trial": "1/2",
+      "preselected_dyadic_volunteer": "39/64",
+      "two_trials": "37/64"
+    },
+    "window_type": "uniform natural octave, cutoff-adapted theorem clock"
   },
   "weights": "reciprocal in fixtures; equal in the separate uniform octave"
 }
