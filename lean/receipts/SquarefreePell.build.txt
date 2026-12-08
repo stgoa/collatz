@@ -1,0 +1,5 @@
+source sha256: f3ce45abaf2c7019cd8e4ec184d2e25138ea6477fee24f203c8f46ed5ec6ab4c
+command: lake env lean LeanLane/SquarefreePell.lean (from lean/)
+toolchain: Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+mathlib: 065356127b1dc0016f66b7283ce0ce2c4055aa55
+exit=0

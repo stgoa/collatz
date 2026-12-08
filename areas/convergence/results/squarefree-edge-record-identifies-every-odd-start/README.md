@@ -13,6 +13,8 @@ claim: >
 authors:
   - Codex arithmetic research (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-08
+lean:
+  - LeanLane.SquarefreeOrbit.equal_start_of_equal_records
 certificates: [check_squarefree_records.py]
 evidence: [check_squarefree_records.json]
 tags: [squarefree-kernel, odd-only, reconstruction, pell-equations]
@@ -72,3 +74,9 @@ The arithmetic uses both the additive constant one and positivity. On the positi
 The [certificate](check_squarefree_records.py) checks the exponent readout, the horizon on finite pairs, local congruences and these controls. Among the 134,209,536 unordered pairs of distinct odd starts through 32,767, exactly 16 pairs match on the first edge. All 16 differ on the second. For example 7 and 1,925 have first label 77 with opposite exponent parities. The count groups by the first label and replays each collision using literal odd iterates. [Receipt](check_squarefree_records.json)
 
 The fourth-power decoder gives at most two sources for a single edge before any other labels are available. For squarefree labels the earlier Hamming-distance theorem gives a frequency bound on nonrepeating paths under abc. Here exact equality of the whole record supplies a constant relative squareclass, and positivity excludes its only possible alternating pattern without abc, Thue uniqueness or hypotheses about periodic paths. The asymptotic frequency of mismatches remains a separate question. Novelty undetermined. [Fourth-power decoder](../fourth-power-classes-reconstruct-odd-steps/README.md) · [Fourth-power distinguishing horizon](../quartic-edge-labels-identify-positive-odd-orbits/README.md) · [Earlier squarefree Hamming bound](../squarefree-edge-streams-separate-odd-orbits/README.md)
+
+## Lean
+
+[The reconstruction theorem](../../../../lean/LeanLane/SquarefreeOrbit.lean) proves that two positive odd inputs with identical squarefree labels at every odd clock are equal. The inputs are natural numbers with residue one modulo two. Both records are computed by iterating the actual odd-only map. The only data compared are the squarefree parts of consecutive-state products.
+
+[The local Pell theorem](../../../../lean/LeanLane/SquarefreePell.lean) recovers equal exponents from equal labels and equal exponent parity. [The opposite-parity argument](../../../../lean/LeanLane/SquarefreeRecord.lean) excludes the remaining alternative, including the forced alternation of the factors 5 and 7. The combined Lean theorem has no hypotheses about Collatz convergence or external Diophantine conjectures. The finite distinguishing horizon and the infinitely many sources of a single marked label have written proofs above.
