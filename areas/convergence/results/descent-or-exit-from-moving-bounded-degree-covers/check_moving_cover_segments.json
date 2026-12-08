@@ -1,0 +1,115 @@
+{
+  "quadratic_cover_model": "Y^2=a Z+b",
+  "positive_shadow_examples": [
+    {
+      "start": 4095,
+      "additive": 1,
+      "shortcut_clocks": 12,
+      "assigned_odd_departures": 12,
+      "different_covers": 2,
+      "different_colors": 2,
+      "first_last_pairs": [
+        [
+          0,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "pieces": 3,
+      "nonfixed_long_returns": 1
+    },
+    {
+      "start": 360443,
+      "additive": 1,
+      "shortcut_clocks": 15,
+      "assigned_odd_departures": 10,
+      "different_covers": 5,
+      "different_colors": 6,
+      "first_last_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      "pieces": 4,
+      "nonfixed_long_returns": 1
+    },
+    {
+      "start": 3407867,
+      "additive": 1,
+      "shortcut_clocks": 18,
+      "assigned_odd_departures": 12,
+      "different_covers": 5,
+      "different_colors": 6,
+      "first_last_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "pieces": 7,
+      "nonfixed_long_returns": 1
+    }
+  ],
+  "two_period_controls": [
+    {
+      "additive": 1,
+      "start": 1,
+      "shortcut_period": 2,
+      "odd_departures_per_period": 1,
+      "last_return_groups": 1,
+      "pieces": 3
+    },
+    {
+      "additive": 5,
+      "start": 19,
+      "shortcut_period": 5,
+      "odd_departures_per_period": 3,
+      "last_return_groups": 3,
+      "pieces": 5
+    },
+    {
+      "additive": 7,
+      "start": 5,
+      "shortcut_period": 4,
+      "odd_departures_per_period": 2,
+      "last_return_groups": 2,
+      "pieces": 4
+    },
+    {
+      "additive": 13,
+      "start": 211,
+      "shortcut_period": 8,
+      "odd_departures_per_period": 5,
+      "last_return_groups": 5,
+      "pieces": 7
+    },
+    {
+      "additive": 61,
+      "start": 235,
+      "shortcut_period": 66,
+      "odd_departures_per_period": 41,
+      "last_return_groups": 41,
+      "pieces": 61
+    }
+  ]
+}
