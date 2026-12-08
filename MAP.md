@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**404 results, 35 attempts, 41 questions, 63 sources.**
+**405 results, 35 attempts, 41 questions, 63 sources.**
 
 ## Frontier: open questions
 
@@ -233,6 +233,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`reflected-negative-annulus-control`](areas/convergence/results/reflected-negative-annulus-control/README.md) | A reflected annulus on the negative integers has zero work and zero band masses yet admit… | reviewed | reviewed | — |  |
 | [`release-source-packing`](areas/convergence/results/release-source-packing/README.md) | Two further disjoint cancellation families raise the universal partial current's removed… | reviewed | reviewed | — |  |
 | [`repeated-canonical-targets-on-genuine-survivor-towers`](areas/convergence/results/repeated-canonical-targets-on-genuine-survivor-towers/README.md) | Eventually meeting neighbors share targets prescribed at many lower ranks | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) | Six copies of a squarefree edge word certify an actual return | written | written | — |  |
 | [`retained-graph-complement-constructor`](areas/convergence/results/retained-graph-complement-constructor/README.md) | Retaining every cutoff arrow absorbs all seeds up to N and 47/72 of the outer shell, leav… | reviewed | reviewed | — |  |
 | [`retained-history-w9-reduction`](areas/convergence/results/retained-history-w9-reduction/README.md) | Retaining the strict lower history gives a sharp three-node critical-nine reduction on a… | reviewed | reviewed | — |  |
 | [`returning-forward-interface`](areas/convergence/results/returning-forward-interface/README.md) | A complete forward interface on the returning W5 row, with strict-rank subdomains and arb… | reviewed | reviewed | — |  |
@@ -858,6 +859,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
+- 2026-12-08: [`repeated-squarefree-labels-certify-a-return`](areas/convergence/results/repeated-squarefree-labels-certify-a-return/README.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-edge-record-identifies-every-odd-start`](areas/convergence/results/squarefree-edge-record-identifies-every-odd-start/README.md) added (result)
 - 2026-12-08: [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) added (result)
@@ -875,7 +877,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
 - 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
 - 2026-12-08: [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) added (source)
-- 2026-12-08: [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) added (source)
 
 ## Contributors
 
@@ -883,9 +884,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.1% | 203 | 9 |
+| ChatGPT main lane | 44.0% | 203 | 9 |
 | Codex research team | 15.0% | 81 | 0 |
-| Claude side lane | 10.9% | 34 | 132 |
+| Claude side lane | 10.8% | 34 | 132 |
 | Claude review lane | 6.3% | 0 | 126 |
 | Claude cycles lane | 5.3% | 29 | 0 |
 | Claude Lean lane | 4.0% | 3 | 69 |
@@ -895,8 +896,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex root research lane | 1.1% | 18 | 0 |
 | Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
-| Codex residue research lane | 0.6% | 12 | 0 |
 | Codex arithmetic research | 0.6% | 6 | 0 |
+| Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
 | Codex arithmetic lane | 0.4% | 4 | 0 |
@@ -910,6 +911,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic geometry | 0.1% | 1 | 0 |
+| Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
 | Codex cycle-frontier lane | 0.1% | 1 | 0 |
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
