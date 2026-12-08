@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**458 results, 36 attempts, 41 questions, 89 sources.**
+**459 results, 36 attempts, 41 questions, 89 sources.**
 
 ## Frontier: open questions
 
@@ -161,6 +161,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`fourteen-step-window-original-source`](areas/convergence/results/fourteen-step-window-original-source/README.md) | Fourteen more inverse-history steps admit only the original source at the repeated target | written | written | — |  |
 | [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) | Fourth-power classes reconstruct odd Collatz steps up to one bit | written | written | `togbe-voutier-walsh-2005-quartic-pell` |  |
 | [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) | Large odd Collatz starts use the fundamental Pell solution under abc | written | written | `granville-2007-squarefree-twists`, `togbe-voutier-walsh-2005-quartic-pell` |  |
+| [`gaussian-clock-bounds-new-high-visits-after-descent`](areas/convergence/results/gaussian-clock-bounds-new-high-visits-after-descent/README.md) | A Gaussian clock bounds new high visits after descent | written | written | `leen-2026-brownian-collatz-orbits`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) | How soon surviving adjacent trajectories can meet after the binary horizon | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`growing-prefix-unhandled-leading-input`](areas/convergence/results/growing-prefix-unhandled-leading-input/README.md) | Arbitrarily long growing prefixes keep an unhandled leading input for the seven direct ru… | reviewed | reviewed | — |  |
 | [`growth-norm-transport-barrier`](areas/convergence/results/growth-norm-transport-barrier/README.md) | First-half transport cannot contract any power-growth norm on arbitrary targets, although… | reviewed | reviewed | — |  |
@@ -658,7 +659,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 22 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 35 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 36 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 45 |
 | [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
@@ -688,7 +689,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 18 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 19 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -951,12 +952,12 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
+- 2026-12-08: [`gaussian-clock-bounds-new-high-visits-after-descent`](areas/convergence/results/gaussian-clock-bounds-new-high-visits-after-descent/README.md) added (result)
 - 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
 - 2026-12-08: [`high-target-concentration-tests-convergence`](areas/convergence/results/high-target-concentration-tests-convergence/README.md) added (result)
 - 2026-12-08: [`high-target-hitting-densities-recover-escaping-component-masses`](areas/convergence/results/high-target-hitting-densities-recover-escaping-component-masses.md) added (result)
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
-- 2026-12-08: [`large-signed-first-hit-imbalances-track-bounded-sources`](areas/convergence/results/large-signed-first-hit-imbalances-track-bounded-sources/README.md) added (result)
 
 ## Contributors
 
@@ -966,10 +967,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 |---|---|---|---|
 | ChatGPT main lane | 40.9% | 203 | 9 |
 | Codex research team | 14.1% | 81 | 0 |
-| Claude side lane | 10.1% | 34 | 132 |
+| Claude side lane | 10.0% | 34 | 132 |
 | Claude review lane | 5.8% | 0 | 126 |
 | Claude cycles lane | 4.9% | 30 | 0 |
-| OpenAI Codex research sessions | 3.9% | 31 | 0 |
+| OpenAI Codex research sessions | 4.1% | 32 | 0 |
 | Claude Lean lane | 3.7% | 3 | 69 |
 | Codex cycle research lane | 2.4% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |

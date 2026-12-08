@@ -1,0 +1,66 @@
+{
+  "scope": "Exact finite clock and stopping identities",
+  "census": [
+    {
+      "offset": 1,
+      "seed_cutoff_pairs": 96,
+      "dyadic_checks": 192,
+      "target_comparisons": 7200,
+      "hits": 760
+    },
+    {
+      "offset": 5,
+      "seed_cutoff_pairs": 96,
+      "dyadic_checks": 192,
+      "target_comparisons": 9600,
+      "hits": 1929
+    },
+    {
+      "offset": 7,
+      "seed_cutoff_pairs": 96,
+      "dyadic_checks": 192,
+      "target_comparisons": 9600,
+      "hits": 1929
+    },
+    {
+      "offset": 13,
+      "seed_cutoff_pairs": 96,
+      "dyadic_checks": 192,
+      "target_comparisons": 9600,
+      "hits": 1929
+    },
+    {
+      "offset": 61,
+      "seed_cutoff_pairs": 96,
+      "dyadic_checks": 192,
+      "target_comparisons": 9600,
+      "hits": 1929
+    }
+  ],
+  "witnesses": {
+    "native": {
+      "seed": 19,
+      "R": 9,
+      "landing": 5,
+      "ordinary_entry_clock": 15,
+      "first_minimum_clock_after_entry": 5,
+      "target_16_clock_after_entry": 1,
+      "target_1_clock_after_entry": 5
+    },
+    "plus_seven": {
+      "stopped_path": [
+        11,
+        40,
+        20,
+        10,
+        5,
+        22,
+        11
+      ],
+      "R": 8,
+      "terminal_repeat_11_after_entry": 2,
+      "target_40_after_entry": null,
+      "first_entry_at_4": null
+    }
+  }
+}
