@@ -1,0 +1,95 @@
+{
+  "full_prefixes": {
+    "odd_starts": 4096,
+    "largest_start": 8191,
+    "periods_from_one": 8,
+    "six_copy_acceptances_by_period": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "marked_returns": [
+    {
+      "start": 1,
+      "steps": 2,
+      "end": 1,
+      "P": 4,
+      "mark": [
+        1,
+        0
+      ],
+      "integer_norm": -49
+    },
+    {
+      "start": 225,
+      "steps": 17,
+      "end": 1,
+      "P": 35,
+      "mark": [
+        1,
+        0
+      ],
+      "integer_norm": -319787188483821417097
+    }
+  ],
+  "actual_periodic_controls": [
+    {
+      "d": 1,
+      "states": [
+        1
+      ],
+      "labels": [
+        1
+      ],
+      "least_label_period": 1
+    },
+    {
+      "d": 5,
+      "states": [
+        1
+      ],
+      "labels": [
+        1
+      ],
+      "least_label_period": 1
+    },
+    {
+      "d": 7,
+      "states": [
+        5,
+        11
+      ],
+      "labels": [
+        55,
+        55
+      ],
+      "least_label_period": 1
+    },
+    {
+      "d": 13,
+      "states": [
+        1
+      ],
+      "labels": [
+        1
+      ],
+      "least_label_period": 1
+    },
+    {
+      "d": 61,
+      "states": [
+        1
+      ],
+      "labels": [
+        1
+      ],
+      "least_label_period": 1
+    }
+  ]
+}
