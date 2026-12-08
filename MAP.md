@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**400 results, 35 attempts, 41 questions, 61 sources.**
+**401 results, 35 attempts, 41 questions, 62 sources.**
 
 ## Frontier: open questions
 
@@ -220,6 +220,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`progress-measures-control-3x-61`](areas/convergence/results/progress-measures-control-3x-61.md) | On 3x+61 the annular progress measures behave like those of 3x+1, yet a positive componen… | reviewed | reviewed | — |  |
 | [`pure-tripling-replacement-for-adjacent-survivors`](areas/convergence/results/pure-tripling-replacement-for-adjacent-survivors.md) | A power of three replaces one arm of a surviving adjacent pair | written | written | `leen-2026-synchronization-rates` |  |
 | [`qualitative-current-criterion`](areas/convergence/results/qualitative-current-criterion.md) | Collatz convergence is equivalent to finite current certificates for the right-aligned pa… | reviewed | reviewed | — |  |
+| [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) | Fourth-power edge labels identify every positive odd orbit | written | written | `bennett-2001-binomial-thue-uniqueness`, `togbe-voutier-walsh-2005-quartic-pell` |  |
 | [`quotient-prefix-plans-rho-decreasing`](areas/convergence/results/quotient-prefix-plans-rho-decreasing/README.md) | Quotient-orbit prefixes stopped below (8 rho(w) - 5)/9 are strict-rho plans for every W5… | reviewed | reviewed | — |  |
 | [`randomized-smaller-representative-shell-mass`](areas/convergence/results/randomized-smaller-representative-shell-mass.md) | A randomized smaller adjacent representative has bounded mass on arbitrary lower-shell se… | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`rank-averaged-rescues-imply-convergence`](areas/convergence/results/rank-averaged-rescues-imply-convergence/README.md) | A positive share of late adjacent pairs meeting within a near-linear extension would impl… | written | written | `lau-2026-positive-density`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -561,6 +562,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) | Alpöge's announced explicit subspace theorem statement | cited | 1 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 18 |
+| [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) | Bennett on positive solutions of binomial Thue equations | cited | 1 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
 | [`borgatta-2026-physical-inverse-cuts`](sources/borgatta-2026-physical-inverse-cuts.md) | A logarithmic clock for Krasikov–Lagarias inverse-tree cuts | cited | 1 |
 | [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 12 |
@@ -849,6 +851,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
+- 2026-12-08: [`quartic-edge-labels-identify-positive-odd-orbits`](areas/convergence/results/quartic-edge-labels-identify-positive-odd-orbits/README.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-edge-streams-separate-odd-orbits`](areas/convergence/results/squarefree-edge-streams-separate-odd-orbits/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
@@ -858,6 +861,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`primewise-integrality-without-an-integer-cycle`](areas/cycles/results/primewise-integrality-without-an-integer-cycle/README.md) added (result)
 - 2026-12-08: [`simultaneous-local-tests-on-rational-cycles`](areas/cycles/results/simultaneous-local-tests-on-rational-cycles/README.md) added (result)
 - 2026-12-08: [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) added (source)
+- 2026-12-08: [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) added (source)
 - 2026-12-08: [`evertse-schlickewei-schmidt-2002-unit-equations`](sources/evertse-schlickewei-schmidt-2002-unit-equations.md) added (source)
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
@@ -868,8 +872,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
 - 2026-12-01: [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) added (result)
 - 2026-12-01: [`adjacent-savings-limit-individual-stopping-times`](areas/convergence/results/adjacent-savings-limit-individual-stopping-times/README.md) added (result)
-- 2026-12-01: [`annular-deadlines-for-surviving-adjacent-orbits`](areas/convergence/results/annular-deadlines-for-surviving-adjacent-orbits/README.md) added (result)
-- 2026-12-01: [`asymmetric-minima-in-late-adjacent-meetings`](areas/convergence/results/asymmetric-minima-in-late-adjacent-meetings/README.md) added (result)
 
 ## Contributors
 
@@ -895,11 +897,11 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex arithmetic lane | 0.4% | 4 | 0 |
 | OpenAI Codex | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
+| Codex structural research | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic research | 0.3% | 4 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
-| Codex structural research | 0.3% | 3 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
