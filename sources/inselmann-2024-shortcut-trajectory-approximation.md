@@ -24,3 +24,7 @@ Let `T` be the raw positive 3x+1 shortcut map and `b = 1−log₂√3`. For each
 ## How it is checked
 
 The quoted inequality, clock, uniform time range, and exceptional-set convention were checked against version 3. The theorem is used as an external input.
+
+## History
+
+On 2026-12-08 we checked the ordinary-clock statement of Theorem 1.9 in version 3. On a set of natural density one, for any fixed positive ε, every ordinary clock j up to 3 log(m)/log(4/3) has state at most (3/4)^(j/3) m^(1+ε). This includes the inserted value 3x+1 at an odd departure. Its use here requires no numerical convergence rate for the exceptional set. [Primary text, Theorem 1.9](https://arxiv.org/html/2402.03276v3)
