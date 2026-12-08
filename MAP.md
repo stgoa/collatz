@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**435 results, 36 attempts, 41 questions, 85 sources.**
+**436 results, 36 attempts, 41 questions, 85 sources.**
 
 ## Frontier: open questions
 
@@ -300,6 +300,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`time-at-small-count-gaps-before-adjacent-descent`](areas/convergence/results/time-at-small-count-gaps-before-adjacent-descent/README.md) | Surviving integer pairs spend little time at small odd-count gaps before descent | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`tripling-doubling-pair-decomposition`](areas/convergence/results/tripling-doubling-pair-decomposition/README.md) | After the run bridge, every complementary root reduces exactly to tripling and doubling p… | reviewed | reviewed | — |  |
 | [`twelve-family-rho-dispatcher`](areas/convergence/results/twelve-family-rho-dispatcher/README.md) | Twelve conditional strict-rank families under one fixed-priority dispatcher | reviewed | reviewed | — |  |
+| [`two-common-depths-recover-the-escaping-component-weights`](areas/convergence/results/two-common-depths-recover-the-escaping-component-weights/README.md) | Two common inverse depths recover the ordered weights of escaping components | written | written | `barina-2025-convergence-2-71`, `faulconer-2026-total-logarithmic-cycle-gap`, `leen-2026-brownian-collatz-orbits`, `lyapunov-weaver-2026-periodic-dictionary-complexity`, `rhin-1987-irrationality-measure`, `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-ternary-harmonic-moments`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`two-early-branches-represent-local-orbit-pairs`](areas/convergence/results/two-early-branches-represent-local-orbit-pairs/README.md) | Two early affine branches represent a surviving local pair | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
 | [`two-selected-inverse-choices`](areas/convergence/results/two-selected-inverse-choices/README.md) | Two selected inverse choices give exact strict-rank domains and escape arbitrarily long f… | reviewed | reviewed | — |  |
@@ -633,7 +634,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 15 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 30 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 31 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
 | [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 44 |
 | [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
@@ -665,18 +666,18 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 7 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
-| [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 1 |
+| [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 2 |
 | [`valbuena-2026-positive-stationary-envelope`](sources/valbuena-2026-positive-stationary-envelope.md) | Valbuena's arithmetic trace of the Syracuse stationary measure | cited | 6 |
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 2 |
-| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 21 |
+| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 22 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
 | [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 2 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
-| [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 1 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 13 |
+| [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 2 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 14 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -937,15 +938,15 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 42.1% | 203 | 9 |
-| Codex research team | 14.6% | 81 | 0 |
-| Claude side lane | 10.4% | 34 | 132 |
+| ChatGPT main lane | 42.0% | 203 | 9 |
+| Codex research team | 14.5% | 81 | 0 |
+| Claude side lane | 10.3% | 34 | 132 |
 | Claude review lane | 6.0% | 0 | 126 |
 | Claude cycles lane | 5.1% | 29 | 0 |
 | Claude Lean lane | 3.8% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
 | Claude PR1 lane | 1.5% | 6 | 9 |
-| OpenAI Codex research sessions | 1.2% | 10 | 0 |
+| OpenAI Codex research sessions | 1.4% | 11 | 0 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
@@ -964,8 +965,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex Diophantine research | 0.3% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
-| Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex arithmetic and mathematical research lanes | 0.2% | 1 | 0 |
+| Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
 | Codex main lane | 0.2% | 2 | 0 |
 | Codex research and computability sessions | 0.1% | 1 | 0 |

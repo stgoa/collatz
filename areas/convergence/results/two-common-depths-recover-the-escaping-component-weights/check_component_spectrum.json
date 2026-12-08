@@ -1,0 +1,458 @@
+{
+  "native_weight_crosscheck": {
+    "cases": 16,
+    "exponent_cap": 16
+  },
+  "offsets": {
+    "1": {
+      "cycle": {
+        "start": 1,
+        "period": 1,
+        "shared_tail_pairs": 4
+      },
+      "rows": [
+        {
+          "X": 16,
+          "K": 2,
+          "J": 4,
+          "source_mask": "all positive odds",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "26786543617544/222399981598543",
+            "64606165217992/5115199576766489"
+          ],
+          "admissible_tuples": 4,
+          "zero_residual_charges": 5,
+          "asynchronous_only_intersections": 1
+        },
+        {
+          "X": 25,
+          "K": 1,
+          "J": 3,
+          "source_mask": "all positive odds",
+          "targets": [
+            25,
+            29,
+            31,
+            35,
+            37
+          ],
+          "nonzero_ranks": [
+            "2752/40223",
+            "2096/67963",
+            "5240/300979"
+          ],
+          "admissible_tuples": 15,
+          "zero_residual_charges": 32,
+          "asynchronous_only_intersections": 3
+        },
+        {
+          "X": 37,
+          "K": 2,
+          "J": 3,
+          "source_mask": "all positive odds",
+          "targets": [
+            37,
+            41,
+            43,
+            47,
+            49,
+            53,
+            55
+          ],
+          "nonzero_ranks": [
+            "22/371",
+            "16/329",
+            "11/343"
+          ],
+          "admissible_tuples": 31,
+          "zero_residual_charges": 40,
+          "asynchronous_only_intersections": 6
+        },
+        {
+          "X": 16,
+          "K": 8,
+          "J": 9,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "767637/17825792"
+          ],
+          "admissible_tuples": 3,
+          "zero_residual_charges": 0,
+          "asynchronous_only_intersections": 0
+        }
+      ]
+    },
+    "5": {
+      "cycle": {
+        "start": 19,
+        "period": 3,
+        "shared_tail_pairs": 16
+      },
+      "rows": [
+        {
+          "X": 16,
+          "K": 2,
+          "J": 4,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "1143/9728",
+            "1053/47104"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 10,
+          "asynchronous_only_intersections": 1
+        },
+        {
+          "X": 25,
+          "K": 1,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            25,
+            29,
+            31,
+            35,
+            37
+          ],
+          "nonzero_ranks": [
+            "63/992",
+            "837/25600",
+            "405/14848",
+            "81/17920"
+          ],
+          "admissible_tuples": 23,
+          "zero_residual_charges": 72,
+          "asynchronous_only_intersections": 1
+        },
+        {
+          "X": 37,
+          "K": 2,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            37,
+            41,
+            43,
+            47,
+            49,
+            53,
+            55
+          ],
+          "nonzero_ranks": [
+            "387/6272",
+            "243/9472",
+            "567/28160",
+            "135/10496",
+            "27/3008",
+            "189/22016"
+          ],
+          "admissible_tuples": 95,
+          "zero_residual_charges": 144,
+          "asynchronous_only_intersections": 0
+        },
+        {
+          "X": 16,
+          "K": 8,
+          "J": 9,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "413343/9961472",
+            "19683/12058624"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 0,
+          "asynchronous_only_intersections": 1
+        }
+      ]
+    },
+    "7": {
+      "cycle": {
+        "start": 5,
+        "period": 2,
+        "shared_tail_pairs": 9
+      },
+      "rows": [
+        {
+          "X": 16,
+          "K": 2,
+          "J": 4,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "729/11776",
+            "279/8704"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 8,
+          "asynchronous_only_intersections": 1
+        },
+        {
+          "X": 25,
+          "K": 1,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            25,
+            29,
+            31,
+            35,
+            37
+          ],
+          "nonzero_ranks": [
+            "999/29696",
+            "297/12800",
+            "81/3584"
+          ],
+          "admissible_tuples": 17,
+          "zero_residual_charges": 39,
+          "asynchronous_only_intersections": 2
+        },
+        {
+          "X": 37,
+          "K": 2,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            37,
+            41,
+            43,
+            47,
+            49,
+            53,
+            55
+          ],
+          "nonzero_ranks": [
+            "387/6016",
+            "459/10496",
+            "135/5504",
+            "27/6784",
+            "81/25088"
+          ],
+          "admissible_tuples": 63,
+          "zero_residual_charges": 112,
+          "asynchronous_only_intersections": 3
+        },
+        {
+          "X": 16,
+          "K": 8,
+          "J": 9,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "295245/4980736"
+          ],
+          "admissible_tuples": 3,
+          "zero_residual_charges": 1,
+          "asynchronous_only_intersections": 2
+        }
+      ]
+    },
+    "13": {
+      "cycle": {
+        "start": 211,
+        "period": 5,
+        "shared_tail_pairs": 36
+      },
+      "rows": [
+        {
+          "X": 16,
+          "K": 2,
+          "J": 4,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "7857/69632",
+            "63/4864"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 20,
+          "asynchronous_only_intersections": 0
+        },
+        {
+          "X": 25,
+          "K": 1,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            25,
+            29,
+            31,
+            35,
+            37
+          ],
+          "nonzero_ranks": [
+            "297/8960",
+            "243/12800",
+            "135/7936"
+          ],
+          "admissible_tuples": 17,
+          "zero_residual_charges": 36,
+          "asynchronous_only_intersections": 2
+        },
+        {
+          "X": 37,
+          "K": 2,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            37,
+            41,
+            43,
+            47,
+            49,
+            53,
+            55
+          ],
+          "nonzero_ranks": [
+            "783/10496",
+            "189/5504",
+            "189/24064"
+          ],
+          "admissible_tuples": 39,
+          "zero_residual_charges": 58,
+          "asynchronous_only_intersections": 5
+        },
+        {
+          "X": 16,
+          "K": 8,
+          "J": 9,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "531441/17825792",
+            "98415/19922944"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 2,
+          "asynchronous_only_intersections": 0
+        }
+      ]
+    },
+    "61": {
+      "cycle": {
+        "start": 235,
+        "period": 41,
+        "shared_tail_pairs": 1764
+      },
+      "rows": [
+        {
+          "X": 16,
+          "K": 2,
+          "J": 4,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "3645/278528",
+            "405/311296"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 8,
+          "asynchronous_only_intersections": 1
+        },
+        {
+          "X": 25,
+          "K": 1,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            25,
+            29,
+            31,
+            35,
+            37
+          ],
+          "nonzero_ranks": [
+            "243/10240",
+            "837/35840",
+            "189/29696"
+          ],
+          "admissible_tuples": 17,
+          "zero_residual_charges": 33,
+          "asynchronous_only_intersections": 2
+        },
+        {
+          "X": 37,
+          "K": 2,
+          "J": 3,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            37,
+            41,
+            43,
+            47,
+            49,
+            53,
+            55
+          ],
+          "nonzero_ranks": [
+            "837/44032",
+            "27/3520",
+            "1269/167936",
+            "189/48128"
+          ],
+          "admissible_tuples": 47,
+          "zero_residual_charges": 100,
+          "asynchronous_only_intersections": 3
+        },
+        {
+          "X": 16,
+          "K": 8,
+          "J": 9,
+          "source_mask": "positive odds <= 1023",
+          "targets": [
+            17,
+            19,
+            23
+          ],
+          "nonzero_ranks": [
+            "846369/71303168",
+            "19683/79691776"
+          ],
+          "admissible_tuples": 5,
+          "zero_residual_charges": 6,
+          "asynchronous_only_intersections": 0
+        }
+      ]
+    }
+  }
+}
