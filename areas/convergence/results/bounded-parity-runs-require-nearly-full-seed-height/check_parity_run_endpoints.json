@@ -1,0 +1,615 @@
+{
+  "cases": [
+    {
+      "additive": 1,
+      "length": 8,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 255
+        },
+        {
+          "runs": 1,
+          "words": 36,
+          "least_seed": 15
+        },
+        {
+          "runs": 2,
+          "words": 126,
+          "least_seed": 3
+        }
+      ]
+    },
+    {
+      "additive": 1,
+      "length": 10,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1023
+        },
+        {
+          "runs": 1,
+          "words": 55,
+          "least_seed": 63
+        },
+        {
+          "runs": 2,
+          "words": 330,
+          "least_seed": 15
+        }
+      ]
+    },
+    {
+      "additive": 1,
+      "length": 12,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 4095
+        },
+        {
+          "runs": 1,
+          "words": 78,
+          "least_seed": 151
+        },
+        {
+          "runs": 2,
+          "words": 715,
+          "least_seed": 15
+        }
+      ]
+    },
+    {
+      "additive": 1,
+      "length": 24,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 16777215
+        },
+        {
+          "runs": 1,
+          "words": 300,
+          "least_seed": 103935
+        },
+        {
+          "runs": 2,
+          "words": 12650,
+          "least_seed": 4095
+        }
+      ]
+    },
+    {
+      "additive": 1,
+      "length": 40,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1099511627775
+        },
+        {
+          "runs": 1,
+          "words": 820,
+          "least_seed": 798490623
+        }
+      ]
+    },
+    {
+      "additive": 1,
+      "length": 96,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 79228162514264337593543950335
+        },
+        {
+          "runs": 1,
+          "words": 4656,
+          "least_seed": 106989591465286309121097727
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 8,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 251
+        },
+        {
+          "runs": 1,
+          "words": 36,
+          "least_seed": 3
+        },
+        {
+          "runs": 2,
+          "words": 126,
+          "least_seed": 6
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 10,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1019
+        },
+        {
+          "runs": 1,
+          "words": 55,
+          "least_seed": 111
+        },
+        {
+          "runs": 2,
+          "words": 330,
+          "least_seed": 3
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 12,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 4091
+        },
+        {
+          "runs": 1,
+          "words": 78,
+          "least_seed": 251
+        },
+        {
+          "runs": 2,
+          "words": 715,
+          "least_seed": 3
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 24,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 16777211
+        },
+        {
+          "runs": 1,
+          "words": 300,
+          "least_seed": 519675
+        },
+        {
+          "runs": 2,
+          "words": 12650,
+          "least_seed": 4091
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 40,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1099511627771
+        },
+        {
+          "runs": 1,
+          "words": 820,
+          "least_seed": 105903099
+        }
+      ]
+    },
+    {
+      "additive": 5,
+      "length": 96,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 79228162514264337593543950331
+        },
+        {
+          "runs": 1,
+          "words": 4656,
+          "least_seed": 47752569874777852400893947
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 8,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 249
+        },
+        {
+          "runs": 1,
+          "words": 36,
+          "least_seed": 19
+        },
+        {
+          "runs": 2,
+          "words": 126,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 10,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1017
+        },
+        {
+          "runs": 1,
+          "words": 55,
+          "least_seed": 33
+        },
+        {
+          "runs": 2,
+          "words": 330,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 12,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 4089
+        },
+        {
+          "runs": 1,
+          "words": 78,
+          "least_seed": 33
+        },
+        {
+          "runs": 2,
+          "words": 715,
+          "least_seed": 13
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 24,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 16777209
+        },
+        {
+          "runs": 1,
+          "words": 300,
+          "least_seed": 150009
+        },
+        {
+          "runs": 2,
+          "words": 12650,
+          "least_seed": 12937
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 40,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1099511627769
+        },
+        {
+          "runs": 1,
+          "words": 820,
+          "least_seed": 5589434361
+        }
+      ]
+    },
+    {
+      "additive": 7,
+      "length": 96,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 79228162514264337593543950329
+        },
+        {
+          "runs": 1,
+          "words": 4656,
+          "least_seed": 42739057848845350350094329
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 8,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 243
+        },
+        {
+          "runs": 1,
+          "words": 36,
+          "least_seed": 7
+        },
+        {
+          "runs": 2,
+          "words": 126,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 10,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1011
+        },
+        {
+          "runs": 1,
+          "words": 55,
+          "least_seed": 19
+        },
+        {
+          "runs": 2,
+          "words": 330,
+          "least_seed": 3
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 12,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 4083
+        },
+        {
+          "runs": 1,
+          "words": 78,
+          "least_seed": 19
+        },
+        {
+          "runs": 2,
+          "words": 715,
+          "least_seed": 3
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 24,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 16777203
+        },
+        {
+          "runs": 1,
+          "words": 300,
+          "least_seed": 201715
+        },
+        {
+          "runs": 2,
+          "words": 12650,
+          "least_seed": 4851
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 40,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1099511627763
+        },
+        {
+          "runs": 1,
+          "words": 820,
+          "least_seed": 2056511475
+        }
+      ]
+    },
+    {
+      "additive": 13,
+      "length": 96,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 79228162514264337593543950323
+        },
+        {
+          "runs": 1,
+          "words": 4656,
+          "least_seed": 10038068063005693630742515
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 8,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 195
+        },
+        {
+          "runs": 1,
+          "words": 36,
+          "least_seed": 3
+        },
+        {
+          "runs": 2,
+          "words": 126,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 10,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 963
+        },
+        {
+          "runs": 1,
+          "words": 55,
+          "least_seed": 3
+        },
+        {
+          "runs": 2,
+          "words": 330,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 12,
+      "direct_shell": true,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 4035
+        },
+        {
+          "runs": 1,
+          "words": 78,
+          "least_seed": 123
+        },
+        {
+          "runs": 2,
+          "words": 715,
+          "least_seed": 1
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 24,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 16777155
+        },
+        {
+          "runs": 1,
+          "words": 300,
+          "least_seed": 15171
+        },
+        {
+          "runs": 2,
+          "words": 12650,
+          "least_seed": 3747
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 40,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 1099511627715
+        },
+        {
+          "runs": 1,
+          "words": 820,
+          "least_seed": 6682628035
+        }
+      ]
+    },
+    {
+      "additive": 61,
+      "length": 96,
+      "direct_shell": false,
+      "counts": [
+        {
+          "runs": 0,
+          "words": 1,
+          "least_seed": 79228162514264337593543950275
+        },
+        {
+          "runs": 1,
+          "words": 4656,
+          "least_seed": 7970487708272968437453763
+        }
+      ]
+    }
+  ],
+  "linear_budget_checked_through_length": 96
+}
