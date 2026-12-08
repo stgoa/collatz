@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**389 results, 35 attempts, 41 questions, 56 sources.**
+**392 results, 35 attempts, 41 questions, 58 sources.**
 
 ## Frontier: open questions
 
@@ -82,6 +82,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`both-surviving-arms-reach-small-values`](areas/convergence/results/both-surviving-arms-reach-small-values/README.md) | Both surviving adjacent orbits reach small values with time left to meet | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`bounded-history-clock-exclusion`](areas/convergence/results/bounded-history-clock-exclusion/README.md) | No uniformly bounded pair of history clocks reaches every critical input, even over all i… | reviewed | reviewed | — |  |
 | [`bounded-packet-certificate-obstruction`](areas/convergence/results/bounded-packet-certificate-obstruction/README.md) | Some actual right-aligned packet needs more than H current rows, for every H | reviewed | reviewed | — |  |
+| [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) | Boundedly many even runs force nearly maximal starting height | written | written | `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`bounded-runs-exclude-finite-label-potentials`](areas/convergence/results/bounded-runs-exclude-finite-label-potentials/README.md) | Repeating the eight-step word (1,2,1,1,1,1,2,2) gives arbitrarily many increasing run ret… | written | written | — |  |
 | [`bounded-source-cluster-local-bound`](areas/convergence/results/bounded-source-cluster-local-bound/README.md) | All annular sources on one E0 path lie within a sharp span of 63 arrows, but forbidden ex… | written | written | — |  |
 | [`certified-descent-in-rank-4096-blocks`](areas/convergence/results/certified-descent-in-rank-4096-blocks/README.md) | A billion adjacent starts reach 1 in selected rank-4096 blocks | written | written | — |  |
@@ -209,6 +210,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`outer-residual-strong-induction-support`](areas/convergence/results/outer-residual-strong-induction-support/README.md) | The outer residual roots are exactly the shell climbers not reached from [1, N] in one or… | written | written | — |  |
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
+| [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) | Repeated parity blocks force nearly full starting height | written | written | `alpoge-2026-announced-effective-subspace`, `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`predecessor-density-conditional-reconstruction`](areas/convergence/results/predecessor-density-conditional-reconstruction/README.md) | Conditional on Tao's mixing theorem, every target not divisible by 3 has predecessors of… | reviewed | reviewed | `tao-2019-almost-all` |  |
 | [`prefix-rule-cylinder-rate-barrier`](areas/convergence/results/prefix-rule-cylinder-rate-barrier/README.md) | The D, M and H valuation-prefix recognizers leave undecided binary cylinders at the exact… | reviewed | reviewed | — |  |
 | [`prescribed-scale-adjacent-representative`](areas/convergence/results/prescribed-scale-adjacent-representative.md) | Bisection finds a smaller adjacent representative at a prescribed shell loss | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
@@ -352,6 +354,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`general-three-label-four-arc-exclusion`](areas/cycles/results/general-three-label-four-arc-exclusion/README.md) | Integer repetition bounds exclude the three-label equal-outer four-arc family | written | written | `barina-2025-convergence-2-71`, `musson-collatz-gap-all` |  |
 | [`generic-cycle-minimum-baselines`](areas/cycles/results/generic-cycle-minimum-baselines/README.md) | Order-free baselines for cycle minima and denominators (extremal, packing, product) | reviewed | reviewed | — |  |
 | [`global-drift-ceiling`](areas/cycles/results/global-drift-ceiling.md) | The global-drift ceiling: log₂(n_k/L) ≤ k·log₂(3/2) − X_k + δ at every q, with no hypothe… | formal | formal | — | yes |
+| [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) | Growing moduli and the full gcd law for fixed-weight cycle numerators | written | written | — |  |
 | [`half-cancellation-counterexample-rotation-pair`](areas/cycles/results/half-cancellation-counterexample-rotation-pair/README.md) | The half-cancellation bound fails at four mismatches: a word of length 20 with G² ≈ 22·2^A | written | written | — | yes |
 | [`half-defect-imbalance-growth`](areas/cycles/results/half-defect-imbalance-growth/README.md) | Half-period defect magnitudes must have a linear imbalance | written | written | `musson-collatz-gap-all` |  |
 | [`half-defect-minimum-window`](areas/cycles/results/half-defect-minimum-window/README.md) | Half-defect minima obey a weighted short-window bound | written | written | `musson-collatz-gap-all` |  |
@@ -547,6 +550,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | Source | Title | Status | Used by |
 |---|---|---|---|
 | [`adamczewski-2013-mahler-functions`](sources/adamczewski-2013-mahler-functions.md) | Adamczewski–Bell: a problem about Mahler functions | cited | 0 |
+| [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) | Alpöge's announced explicit subspace theorem statement | cited | 1 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 18 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
@@ -590,6 +594,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 0 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 2 |
+| [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
 | [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 1 |
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
@@ -829,8 +834,13 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
+- 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
+- 2026-12-08: [`growing-moduli-for-fixed-weight-cycle-numerators`](areas/cycles/results/growing-moduli-for-fixed-weight-cycle-numerators/README.md) added (result)
+- 2026-12-08: [`alpoge-2026-announced-effective-subspace`](sources/alpoge-2026-announced-effective-subspace.md) added (source)
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
+- 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
 - 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
 - 2026-12-01: [`a-fixed-clock-selects-one-meeting-site-per-leading-cell`](areas/convergence/results/a-fixed-clock-selects-one-meeting-site-per-leading-cell/README.md) added (result)
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
@@ -849,11 +859,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`eight-fork-crossings-on-one-fixed-progression`](areas/convergence/results/eight-fork-crossings-on-one-fixed-progression/README.md) added (result)
 - 2026-12-01: [`endpoint-and-occupation-counts-determine-two-clock-meetings`](areas/convergence/results/endpoint-and-occupation-counts-determine-two-clock-meetings/README.md) added (result)
 - 2026-12-01: [`extra-ternary-digits-of-a-syracuse-offset`](areas/convergence/results/extra-ternary-digits-of-a-syracuse-offset/README.md) added (result)
-- 2026-12-01: [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) added (result)
-- 2026-12-01: [`finite-rank-windows-detect-orbit-boundaries`](areas/convergence/results/finite-rank-windows-detect-orbit-boundaries.md) added (result)
-- 2026-12-01: [`first-uncounted-meetings-track-the-later-entrance`](areas/convergence/results/first-uncounted-meetings-track-the-later-entrance/README.md) added (result)
-- 2026-12-01: [`fixed-product-tail-controls-every-finite-meeting`](areas/convergence/results/fixed-product-tail-controls-every-finite-meeting.md) added (result)
-- 2026-12-01: [`fixed-root-power-tails-require-pointwise-stopping-times`](areas/convergence/results/fixed-root-power-tails-require-pointwise-stopping-times.md) added (result)
 
 ## Contributors
 
@@ -861,27 +866,29 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.9% | 203 | 9 |
-| Codex research team | 15.0% | 79 | 0 |
-| Claude side lane | 11.1% | 34 | 132 |
+| ChatGPT main lane | 44.8% | 203 | 9 |
+| Codex research team | 14.9% | 79 | 0 |
+| Claude side lane | 11.0% | 34 | 132 |
 | Claude review lane | 6.4% | 0 | 126 |
 | Claude cycles lane | 5.4% | 29 | 0 |
 | Claude Lean lane | 4.1% | 3 | 69 |
-| Codex cycle research lane | 2.7% | 22 | 0 |
+| Codex cycle research lane | 2.6% | 22 | 0 |
 | Claude PR1 lane | 1.6% | 6 | 9 |
 | Codex four-arc research lane | 1.2% | 16 | 0 |
 | Codex root research lane | 1.1% | 18 | 0 |
-| Codex signed-endpoint formalisation lane | 0.9% | 5 | 0 |
+| Codex signed-endpoint formalisation lane | 0.8% | 5 | 0 |
 | ChatGPT handoff conversation | 0.7% | 2 | 0 |
 | Codex residue research lane | 0.6% | 12 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
 | Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| Codex arithmetic lane | 0.5% | 4 | 0 |
+| Codex arithmetic lane | 0.4% | 4 | 0 |
 | Codex research lane | 0.4% | 4 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
 | Codex arithmetic research lane | 0.3% | 3 | 0 |
+| Codex arithmetic research | 0.2% | 2 | 0 |
+| Codex structural research | 0.2% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex closed-prefix research lane | 0.1% | 1 | 0 |
@@ -889,7 +896,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex negative-interface research lane | 0.1% | 1 | 0 |
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
-| Codex structural research | 0.1% | 1 | 0 |
+| OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
