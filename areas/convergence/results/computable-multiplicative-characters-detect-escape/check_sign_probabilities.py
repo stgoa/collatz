@@ -55,6 +55,29 @@ def overlapping_count(bits, word):
     return sum(bits.startswith(word, i) for i in range(len(bits) - len(word) + 1))
 
 
+def translated_distribution(distribution, states, order):
+    prediction = [(1 + (x % 5)) % order for x in states]
+    errors = Counter()
+    for word, weight in distribution.items():
+        letters = [int(letter) for letter in word]
+        translated = tuple((v - f) % order for v, f in zip(letters, prediction))
+        require([(e + f) % order for e, f in zip(translated, prediction)] == letters,
+                "periodic translation did not invert")
+        errors[translated] += weight
+    require(Counter(errors.values()) == Counter(distribution.values()), "changed coset sizes")
+    forced = {}
+    for j in range(len(states)):
+        values = {word[j] for word in errors}
+        if len(values) == 1:
+            forced[j] = next(iter(values))
+    if order == 3:
+        require(forced.get(2) == 2, "cube-letter phase was not translated")
+    return {"modulus": 5, "prediction_table": [(1 + r) % order for r in range(5)],
+            "predicted_letters": prediction, "distinct_error_words": len(errors),
+            "assignments_per_error_word": next(iter(errors.values())),
+            "forced_error_letters_at_zero_based_positions": forced}
+
+
 def finite_distribution(start, length):
     x = start
     states = []
@@ -102,7 +125,8 @@ def finite_distribution(start, length):
             "prime_sign_variables": primes, "assignments": assignment_count,
             "iid_strings": iid_count, "squareclass_rank": rank, "realized_strings": image_size,
             "assignments_per_realized_string": assignment_count // image_size,
-            "sharp_probability_multiplier": multiplier, "deviation_tests": tests}
+            "sharp_probability_multiplier": multiplier, "deviation_tests": tests,
+            "periodic_prediction": translated_distribution(distribution, states, 2)}
 
 
 def cycle_record(d, start, expected_period):
@@ -185,6 +209,7 @@ def cubic_comparison():
             "assignments_per_realized_string": total // len(distribution),
             "sharp_probability_multiplier": multiplier,
             "third_color_zero": {"character_assignments": color_zero, "iid_strings": iid_zero},
+            "periodic_prediction": translated_distribution(distribution, states, 3),
             "fixed_cubic_character_mod_9": {"color_of_2": 1, "divisions": divisions,
                                            "output_colors": [unit_colors[x % 9] for x in states]},
             "entropy_integer_comparison": {"8^8": lhs, "3^8*5^5": rhs,

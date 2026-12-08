@@ -56,7 +56,36 @@
           "bad_character_assignments": 112,
           "bad_iid_strings": 97
         }
-      ]
+      ],
+      "periodic_prediction": {
+        "modulus": 5,
+        "prediction_table": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "predicted_letters": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "distinct_error_words": 2048,
+        "assignments_per_error_word": 2,
+        "forced_error_letters_at_zero_based_positions": {
+          "6": 0
+        }
+      }
     },
     {
       "d": 1,
@@ -112,7 +141,34 @@
           "bad_character_assignments": 194,
           "bad_iid_strings": 97
         }
-      ]
+      ],
+      "periodic_prediction": {
+        "modulus": 5,
+        "prediction_table": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "predicted_letters": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "distinct_error_words": 4096,
+        "assignments_per_error_word": 2,
+        "forced_error_letters_at_zero_based_positions": {}
+      }
     }
   ],
   "order_three_comparison": {
@@ -143,6 +199,29 @@
     "third_color_zero": {
       "character_assignments": 729,
       "iid_strings": 243
+    },
+    "periodic_prediction": {
+      "modulus": 5,
+      "prediction_table": [
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "predicted_letters": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "distinct_error_words": 243,
+      "assignments_per_error_word": 3,
+      "forced_error_letters_at_zero_based_positions": {
+        "2": 2
+      }
     },
     "fixed_cubic_character_mod_9": {
       "color_of_2": 1,
