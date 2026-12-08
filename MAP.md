@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**396 results, 35 attempts, 41 questions, 58 sources.**
+**397 results, 35 attempts, 41 questions, 59 sources.**
 
 ## Frontier: open questions
 
@@ -143,6 +143,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`forward-closed-landing-meetings`](areas/convergence/results/forward-closed-landing-meetings/README.md) | First entries into a finite forward-closed set give an exact two-clock meeting test | written | written | — |  |
 | [`four-target-history-classification`](areas/convergence/results/four-target-history-classification/README.md) | On a whole remaining cell, only the original source reaches the direct target and its fir… | reviewed | reviewed | — |  |
 | [`fourteen-step-window-original-source`](areas/convergence/results/fourteen-step-window-original-source/README.md) | Fourteen more inverse-history steps admit only the original source at the repeated target | written | written | — |  |
+| [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) | Fourth-power classes reconstruct odd Collatz steps up to one bit | written | written | `togbe-voutier-walsh-2005-quartic-pell` |  |
 | [`genuine-adjacent-meetings-after-the-binary-horizon`](areas/convergence/results/genuine-adjacent-meetings-after-the-binary-horizon/README.md) | How soon surviving adjacent trajectories can meet after the binary horizon | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`growing-prefix-unhandled-leading-input`](areas/convergence/results/growing-prefix-unhandled-leading-input/README.md) | Arbitrarily long growing prefixes keep an unhandled leading input for the seven direct ru… | reviewed | reviewed | — |  |
 | [`growth-norm-transport-barrier`](areas/convergence/results/growth-norm-transport-barrier/README.md) | First-half transport cannot contract any power-growth norm on arbitrary targets, although… | reviewed | reviewed | — |  |
@@ -606,6 +607,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
 | [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 7 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
+| [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 1 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 1 |
 | [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 12 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
@@ -839,6 +841,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 ## Recent activity
 
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
+- 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`squareclass-rank-of-shortcut-odd-step-outputs`](areas/convergence/results/squareclass-rank-of-shortcut-odd-step-outputs/README.md) added (result)
 - 2026-12-08: [`squarefree-height-along-odd-orbits`](areas/convergence/results/squarefree-height-along-odd-orbits/README.md) added (result)
@@ -850,6 +853,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) added (source)
 - 2026-12-08: [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) added (source)
 - 2026-12-08: [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) added (source)
+- 2026-12-08: [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) added (source)
 - 2026-12-01: [`a-fixed-clock-selects-one-meeting-site-per-leading-cell`](areas/convergence/results/a-fixed-clock-selects-one-meeting-site-per-leading-cell/README.md) added (result)
 - 2026-12-01: [`adjacent-first-octave-entrances`](areas/convergence/results/adjacent-first-octave-entrances/README.md) added (result)
 - 2026-12-01: [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) added (result)
@@ -861,8 +865,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-01: [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) added (result)
 - 2026-12-01: [`discounted-post-horizon-adjacent-mergers`](areas/convergence/results/discounted-post-horizon-adjacent-mergers/README.md) added (result)
 - 2026-12-01: [`disjoint-descent-stages-can-all-miss-before-a-true-meeting`](areas/convergence/results/disjoint-descent-stages-can-all-miss-before-a-true-meeting/README.md) added (result)
-- 2026-12-01: [`double-surviving-neighbors-reach-a-prescribed-target`](areas/convergence/results/double-surviving-neighbors-reach-a-prescribed-target/README.md) added (result)
-- 2026-12-01: [`early-survival-preserves-low-landing-exponents`](areas/convergence/results/early-survival-preserves-low-landing-exponents/README.md) added (result)
 
 ## Contributors
 
@@ -870,8 +872,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 44.6% | 203 | 9 |
-| Codex research team | 14.9% | 79 | 0 |
+| ChatGPT main lane | 44.5% | 203 | 9 |
+| Codex research team | 15.0% | 80 | 0 |
 | Claude side lane | 11.0% | 34 | 132 |
 | Claude review lane | 6.4% | 0 | 126 |
 | Claude cycles lane | 5.4% | 29 | 0 |

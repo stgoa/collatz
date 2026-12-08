@@ -1,0 +1,64 @@
+{
+  "inverse": {
+    "targets": 44,
+    "fiber_size_histogram": {
+      "0": 35,
+      "1": 9
+    }
+  },
+  "strings": {
+    "start_count": 50,
+    "labels_per_string": 6,
+    "marked_bits_checked": 300
+  },
+  "collisions": {
+    "residue_at_14": [
+      175,
+      751
+    ],
+    "period_unit_mod_900": [
+      1,
+      0
+    ],
+    "first": {
+      "index": 14,
+      "n": 23922120145,
+      "m": 422887334375,
+      "successors": [
+        17941590109,
+        634331001563
+      ],
+      "exponents": [
+        2,
+        1
+      ]
+    }
+  },
+  "controls": [
+    {
+      "additive": 1,
+      "initial": 1,
+      "odd_period": 1
+    },
+    {
+      "additive": 5,
+      "initial": 19,
+      "odd_period": 3
+    },
+    {
+      "additive": 7,
+      "initial": 5,
+      "odd_period": 2
+    },
+    {
+      "additive": 13,
+      "initial": 131,
+      "odd_period": 15
+    },
+    {
+      "additive": 61,
+      "initial": 235,
+      "odd_period": 41
+    }
+  ]
+}
