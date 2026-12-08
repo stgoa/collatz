@@ -1,0 +1,444 @@
+{
+  "control_cycles": [
+    {
+      "additive": 1,
+      "least_odd_period": 1,
+      "odd_peak": 1,
+      "peak_window": {
+        "odd_sites": 1,
+        "shortcut_span": 0,
+        "active_tested_primes": [],
+        "largest_valuation_tested": 0,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 0,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "two_full_laps": {
+        "odd_sites": 3,
+        "shortcut_span": 4,
+        "active_tested_primes": [],
+        "largest_valuation_tested": 0,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 0,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "additive": 5,
+      "least_odd_period": 3,
+      "odd_peak": 49,
+      "peak_window": {
+        "odd_sites": 1,
+        "shortcut_span": 0,
+        "active_tested_primes": [
+          7
+        ],
+        "largest_valuation_tested": 2,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 0,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            8,
+            1,
+            0
+          ]
+        ]
+      },
+      "two_full_laps": {
+        "odd_sites": 7,
+        "shortcut_span": 10,
+        "active_tested_primes": [
+          7,
+          19,
+          31
+        ],
+        "largest_valuation_tested": 2,
+        "checked_consecutive_level_gaps": 6,
+        "squarefree_kernel_hits": 4,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            7,
+            0
+          ],
+          [
+            2,
+            7,
+            0
+          ],
+          [
+            4,
+            7,
+            0
+          ],
+          [
+            8,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "additive": 7,
+      "least_odd_period": 2,
+      "odd_peak": 11,
+      "peak_window": {
+        "odd_sites": 1,
+        "shortcut_span": 0,
+        "active_tested_primes": [
+          11
+        ],
+        "largest_valuation_tested": 1,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 1,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            8,
+            1,
+            0
+          ]
+        ]
+      },
+      "two_full_laps": {
+        "odd_sites": 5,
+        "shortcut_span": 8,
+        "active_tested_primes": [
+          5,
+          11
+        ],
+        "largest_valuation_tested": 1,
+        "checked_consecutive_level_gaps": 3,
+        "squarefree_kernel_hits": 5,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            2,
+            5,
+            0
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            8,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "additive": 13,
+      "least_odd_period": 5,
+      "odd_peak": 1121,
+      "peak_window": {
+        "odd_sites": 1,
+        "shortcut_span": 0,
+        "active_tested_primes": [
+          19,
+          59
+        ],
+        "largest_valuation_tested": 1,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 2,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ]
+        ]
+      },
+      "two_full_laps": {
+        "odd_sites": 11,
+        "shortcut_span": 16,
+        "active_tested_primes": [
+          17,
+          19,
+          59,
+          211,
+          491,
+          743
+        ],
+        "largest_valuation_tested": 1,
+        "checked_consecutive_level_gaps": 10,
+        "squarefree_kernel_hits": 16,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            16,
+            0
+          ],
+          [
+            2,
+            16,
+            0
+          ],
+          [
+            4,
+            14,
+            2
+          ],
+          [
+            8,
+            6,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "additive": 61,
+      "least_odd_period": 41,
+      "odd_peak": 33257,
+      "peak_window": {
+        "odd_sites": 1,
+        "shortcut_span": 0,
+        "active_tested_primes": [
+          7,
+          4751
+        ],
+        "largest_valuation_tested": 1,
+        "checked_consecutive_level_gaps": 0,
+        "squarefree_kernel_hits": 2,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ]
+        ]
+      },
+      "two_full_laps": {
+        "odd_sites": 83,
+        "shortcut_span": 132,
+        "active_tested_primes": [
+          5,
+          7,
+          11,
+          13,
+          17,
+          29,
+          37,
+          41,
+          43,
+          47,
+          67,
+          73,
+          83,
+          89,
+          97,
+          101,
+          103,
+          109,
+          137,
+          199,
+          227,
+          293,
+          317,
+          347,
+          353,
+          367,
+          383,
+          487,
+          761,
+          971,
+          1091,
+          1303,
+          1439,
+          1459,
+          1657,
+          1667,
+          2011,
+          2531,
+          3359,
+          4751,
+          5113,
+          9811,
+          12479,
+          14747,
+          18749
+        ],
+        "largest_valuation_tested": 2,
+        "checked_consecutive_level_gaps": 95,
+        "squarefree_kernel_hits": 134,
+        "short_pair_checks_g_long_hits_pairs": [
+          [
+            1,
+            138,
+            0
+          ],
+          [
+            2,
+            136,
+            2
+          ],
+          [
+            4,
+            126,
+            12
+          ],
+          [
+            8,
+            110,
+            28
+          ]
+        ]
+      }
+    }
+  ],
+  "finite_rising_orbit": {
+    "initial": 340282366920938463463374607431768211455,
+    "odd_record": 7860123051825722114347248574275012443785474394850560739397973,
+    "tested_prime_limit": 97,
+    "peak_window": {
+      "odd_sites": 13,
+      "shortcut_span": 12,
+      "active_tested_primes": [
+        5,
+        7,
+        11,
+        23,
+        29,
+        43,
+        53,
+        73,
+        83
+      ],
+      "largest_valuation_tested": 3,
+      "checked_consecutive_level_gaps": 8,
+      "squarefree_kernel_hits": 16,
+      "short_pair_checks_g_long_hits_pairs": [
+        [
+          1,
+          17,
+          0
+        ],
+        [
+          2,
+          12,
+          5
+        ],
+        [
+          4,
+          12,
+          5
+        ],
+        [
+          8,
+          10,
+          7
+        ]
+      ]
+    }
+  }
+}
