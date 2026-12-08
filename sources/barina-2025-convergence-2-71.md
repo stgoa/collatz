@@ -27,3 +27,15 @@ Legacy results using it: C011 (period bound, EXCLUSION.md §2); S06; S07 (Barina
 ## How it is checked
 
 `cited`. Published computation; not rerun here, not formal.
+
+## History
+
+2026-12-08. The full citation is David Bařina, “Improved verification limit
+for the convergence of the Collatz conjecture”, *The Journal of Supercomputing*
+81, article 810 (2025). Section 6 reports the search below $2^{71}$ and
+lists the last five strict path-record starts. The author's accompanying
+table gives all 98 rows, numbered 0 through 97, with maxima for the
+shortcut map. The post-landing gate calculation uses this reported
+completeness and independently replays the named record trajectories.
+[Article and results](https://link.springer.com/article/10.1007/s11227-025-07337-0#Sec14) ·
+[Author's path-record table](https://pcbarina.fit.vut.cz/path-records.htm)
