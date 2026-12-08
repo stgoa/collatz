@@ -1,0 +1,6 @@
+source sha256: ab87e8ec1b41d61c5f5b71f55afb7677c597f304d20eb1c95295b14135614832
+'LeanLane.QuarticEdge.eq_K4_mul_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanLane.QuarticEdge.K4_mul_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanLane.QuarticEdge.alternating_coprime_factors' depends on axioms: [propext, Quot.sound]
+'LeanLane.QuarticEdge.no_two_matched_cost_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanLane.QuarticEdge.two_cheap_edges_cannot_match' depends on axioms: [propext, Classical.choice, Quot.sound]

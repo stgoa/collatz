@@ -1,0 +1,1 @@
+ab87e8ec1b41d61c5f5b71f55afb7677c597f304d20eb1c95295b14135614832  LeanLane/QuarticEdge.lean
