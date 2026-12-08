@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**443 results, 36 attempts, 41 questions, 86 sources.**
+**444 results, 36 attempts, 41 questions, 86 sources.**
 
 ## Frontier: open questions
 
@@ -180,6 +180,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`later-target-twenty-step-descent`](areas/convergence/results/later-target-twenty-step-descent/README.md) | The thirteenth-target transition of the 11547 family has a complete original-rank decisio… | reviewed | reviewed | — |  |
 | [`lau-density-formal-replay`](areas/convergence/results/lau-density-formal-replay/README.md) | An offline replay of the AxiomMath positive-density Lean development confirms its four st… | reviewed | reviewed | `lau-2026-positive-density` |  |
 | [`leading-digits-and-entry-clocks-test-true-meetings`](areas/convergence/results/leading-digits-and-entry-clocks-test-true-meetings/README.md) | Leading digits and two entrance clocks determine the adjacent meeting test up to a power… | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
+| [`leading-digits-are-independent-of-orbit-components`](areas/convergence/results/leading-digits-are-independent-of-orbit-components/README.md) | Leading digits and residues together carry no information about the orbit component on lo… | proposed | proposed | `lau-2026-positive-density`, `tao-2019-almost-all` |  |
 | [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) | The least Gaussian norm visited by a Collatz orbit has a tight distribution | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `matomaki-radziwill-short-interval-norms`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-growing-synchronized-blocks`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`lifted-inverse-ray-cycle`](areas/convergence/results/lifted-inverse-ray-cycle/README.md) | A lifted inverse ray with the rotated minus-twenty-five cycle: a complete threshold table… | reviewed | reviewed | — |  |
 | [`local-law-for-the-grade-and-first-landing`](areas/convergence/results/local-law-for-the-grade-and-first-landing/README.md) | A local law for the odd grade and first physical landing | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-capped-syracuse-density`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -670,7 +671,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2005-m-cycles`](sources/simons-2005-m-cycles.md) | Simons–de Weger (2005): no m-cycles for small m | cited | 0 |
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 11 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 12 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 2 |
@@ -933,12 +934,12 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`independent-orbit-meeting-clock-profile`](areas/convergence/results/independent-orbit-meeting-clock-profile/README.md) added (result)
 - 2026-12-08: [`inverse-history-entropy-vanishes-at-high-trace-roots`](areas/convergence/results/inverse-history-entropy-vanishes-at-high-trace-roots/README.md) added (result)
 - 2026-12-08: [`large-signed-first-hit-imbalances-track-bounded-sources`](areas/convergence/results/large-signed-first-hit-imbalances-track-bounded-sources/README.md) added (result)
+- 2026-12-08: [`leading-digits-are-independent-of-orbit-components`](areas/convergence/results/leading-digits-are-independent-of-orbit-components/README.md) added (result)
 - 2026-12-08: [`least-gaussian-norm-on-an-orbit-has-a-tight-law`](areas/convergence/results/least-gaussian-norm-on-an-orbit-has-a-tight-law.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`moving-radicals-bound-square-loss-in-short-orbit-windows`](areas/convergence/results/moving-radicals-bound-square-loss-in-short-orbit-windows/README.md) added (result)
 - 2026-12-08: [`nearby-gaussian-records-from-every-source-octave`](areas/convergence/results/nearby-gaussian-records-from-every-source-octave/README.md) added (result)
 - 2026-12-08: [`one-first-hit-layer-detects-orbit-escape-at-every-scale`](areas/convergence/results/one-first-hit-layer-detects-orbit-escape-at-every-scale/README.md) added (result)
-- 2026-12-08: [`orbit-components-are-independent-of-finite-residue-data`](areas/convergence/results/orbit-components-are-independent-of-finite-residue-data/README.md) added (result)
 
 ## Contributors
 
@@ -950,7 +951,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research team | 14.4% | 81 | 0 |
 | Claude side lane | 10.2% | 34 | 132 |
 | Claude review lane | 5.9% | 0 | 126 |
-| Claude cycles lane | 5.0% | 29 | 0 |
+| Claude cycles lane | 5.0% | 30 | 0 |
 | Claude Lean lane | 3.8% | 3 | 69 |
 | Codex cycle research lane | 2.5% | 22 | 0 |
 | OpenAI Codex research sessions | 2.2% | 18 | 0 |
