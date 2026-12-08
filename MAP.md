@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**415 results, 36 attempts, 41 questions, 70 sources.**
+**416 results, 36 attempts, 41 questions, 71 sources.**
 
 ## Frontier: open questions
 
@@ -218,6 +218,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`outer-profile-closure-obstruction`](areas/convergence/results/outer-profile-closure-obstruction/README.md) | Forward pushforwards of the annulus need ever finer ternary moduli, so no fixed-modulus p… | reviewed | reviewed | — |  |
 | [`outer-residual-strong-induction-support`](areas/convergence/results/outer-residual-strong-induction-support/README.md) | The outer residual roots are exactly the shell climbers not reached from [1, N] in one or… | written | written | — |  |
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
+| [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
 | [`permanent-adjacent-boundaries-persist-across-ranks`](areas/convergence/results/permanent-adjacent-boundaries-persist-across-ranks.md) | A permanent adjacent boundary at one rank forces boundaries throughout lower rank interva… | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) | Repeated parity blocks force nearly full starting height | written | written | `alpoge-2026-announced-effective-subspace`, `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) | Every predecessor cone reproduces the stationary trace along every local orbit | written | written | `valbuena-2026-positive-stationary-envelope` |  |
@@ -634,7 +635,8 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 7 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
-| [`valbuena-2026-positive-stationary-envelope`](sources/valbuena-2026-positive-stationary-envelope.md) | Valbuena's arithmetic trace of the Syracuse stationary measure | cited | 1 |
+| [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 1 |
+| [`valbuena-2026-positive-stationary-envelope`](sources/valbuena-2026-positive-stationary-envelope.md) | Valbuena's arithmetic trace of the Syracuse stationary measure | cited | 2 |
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 1 |
 | [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 13 |
@@ -880,6 +882,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
+- 2026-12-08: [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) added (result)
 - 2026-12-08: [`powered-parity-blocks-force-nearly-full-seed-height`](areas/convergence/results/powered-parity-blocks-force-nearly-full-seed-height.md) added (result)
 - 2026-12-08: [`predecessor-cones-reproduce-local-orbit-traces`](areas/convergence/results/predecessor-cones-reproduce-local-orbit-traces/README.md) added (result)
 - 2026-12-08: [`prescribed-distance-to-every-smaller-odd-start`](areas/convergence/results/prescribed-distance-to-every-smaller-odd-start/README.md) added (result)
@@ -894,7 +897,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`three-odd-squareclasses-bound-orbit-visits`](areas/convergence/results/three-odd-squareclasses-bound-orbit-visits/README.md) added (result)
 - 2026-12-08: [`two-squarefree-edge-labels-have-uniformly-finite-fibers`](areas/convergence/results/two-squarefree-edge-labels-have-uniformly-finite-fibers/README.md) added (result)
 - 2026-12-08: [`thin-set-exits-do-not-force-early-descent`](areas/convergence/attempts/thin-set-exits-do-not-force-early-descent/README.md) added (attempt)
-- 2026-12-08: [`denominator-gap-for-a-candidate-cycle-minimum`](areas/cycles/results/denominator-gap-for-a-candidate-cycle-minimum/README.md) added (result)
 
 ## Contributors
 
@@ -902,7 +904,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 43.4% | 203 | 9 |
+| ChatGPT main lane | 43.3% | 203 | 9 |
 | Codex research team | 14.8% | 81 | 0 |
 | Claude side lane | 10.7% | 34 | 132 |
 | Claude review lane | 6.2% | 0 | 126 |
@@ -926,10 +928,11 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
 | Codex crossing research lane | 0.3% | 2 | 0 |
+| Codex structural lane | 0.2% | 3 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex Diophantine research | 0.2% | 5 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
-| Codex structural lane | 0.2% | 2 | 0 |
+| Codex main lane | 0.1% | 2 | 0 |
 | Codex formal research lane | 0.1% | 4 | 0 |
 | Codex directing research lane | 0.1% | 3 | 0 |
 | Codex arithmetic, structural and Diophantine research | 0.1% | 1 | 0 |
@@ -939,7 +942,6 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex proportional-block research lane | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
-| Codex main lane | 0.1% | 1 | 0 |
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |

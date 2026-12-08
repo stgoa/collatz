@@ -1,0 +1,66 @@
+{
+  "short_unit_exponents_by_target_mod_9": {
+    "1": [
+      2,
+      4
+    ],
+    "2": [
+      1,
+      3
+    ],
+    "4": [
+      2,
+      6
+    ],
+    "5": [
+      3,
+      5
+    ],
+    "7": [
+      4,
+      6
+    ],
+    "8": [
+      1,
+      5
+    ]
+  },
+  "genuine_odd_edges_checked": 2048,
+  "cycle_controls": [
+    {
+      "d": 1,
+      "minimum": 1,
+      "odd_sites": 1,
+      "even_sites": 1,
+      "return_multiplier": "3/4"
+    },
+    {
+      "d": 5,
+      "minimum": 19,
+      "odd_sites": 3,
+      "even_sites": 2,
+      "return_multiplier": "27/32"
+    },
+    {
+      "d": 7,
+      "minimum": 5,
+      "odd_sites": 2,
+      "even_sites": 2,
+      "return_multiplier": "9/16"
+    },
+    {
+      "d": 13,
+      "minimum": 131,
+      "odd_sites": 15,
+      "even_sites": 9,
+      "return_multiplier": "14348907/16777216"
+    },
+    {
+      "d": 61,
+      "minimum": 235,
+      "odd_sites": 41,
+      "even_sites": 25,
+      "return_multiplier": "36472996377170786403/73786976294838206464"
+    }
+  ]
+}
