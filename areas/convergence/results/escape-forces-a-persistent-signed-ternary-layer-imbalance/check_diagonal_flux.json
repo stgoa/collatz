@@ -1,0 +1,44 @@
+{
+  "max_raw_depth": 4,
+  "odd_map_return_masks_through_64": {
+    "1": {
+      "observed_periods": [
+        1
+      ],
+      "sampled_periodic_roots": 1
+    },
+    "13": {
+      "observed_periods": [
+        1
+      ],
+      "sampled_periodic_roots": 2
+    },
+    "5": {
+      "observed_periods": [
+        1,
+        3
+      ],
+      "sampled_periodic_roots": 8
+    },
+    "61": {
+      "observed_periods": [
+        1
+      ],
+      "sampled_periodic_roots": 2
+    },
+    "7": {
+      "observed_periods": [
+        1,
+        2
+      ],
+      "sampled_periodic_roots": 3
+    }
+  },
+  "physical_shortcut_normalization": {
+    "depth_zero_activations": 128,
+    "edge_depth_tests": 768
+  },
+  "raw_signed_jump_at_fixed_point_1_depth_1": "1/7",
+  "signed_residues_checked": 120,
+  "signed_value_at_nonunit_3_depth_0": -1
+}
