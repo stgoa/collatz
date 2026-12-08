@@ -1,0 +1,274 @@
+{
+  "pair_laws": [
+    {
+      "k": 8,
+      "width": 4,
+      "coefficient": 1,
+      "d": 1,
+      "norm_targets": 83,
+      "pairs": 331,
+      "left_marginal_tv": "20735/84736",
+      "right_marginal_tv": "579/27473",
+      "times": [
+        {
+          "t": 2,
+          "marked_tv": "173/256",
+          "mismatched_pairs": 331,
+          "pairs_at_bad_blocks": 331
+        },
+        {
+          "t": 4,
+          "marked_tv": "137/256",
+          "mismatched_pairs": 302,
+          "pairs_at_bad_blocks": 331
+        },
+        {
+          "t": 8,
+          "marked_tv": "4347/10624",
+          "mismatched_pairs": 287,
+          "pairs_at_bad_blocks": 330
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "width": 4,
+      "coefficient": 2,
+      "d": 1,
+      "norm_targets": 94,
+      "pairs": 376,
+      "left_marginal_tv": "3049/12032",
+      "right_marginal_tv": "9/376",
+      "times": [
+        {
+          "t": 2,
+          "marked_tv": "81/128",
+          "mismatched_pairs": 376,
+          "pairs_at_bad_blocks": 376
+        },
+        {
+          "t": 4,
+          "marked_tv": "137/256",
+          "mismatched_pairs": 366,
+          "pairs_at_bad_blocks": 376
+        },
+        {
+          "t": 8,
+          "marked_tv": "2501/6016",
+          "mismatched_pairs": 337,
+          "pairs_at_bad_blocks": 374
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "width": 8,
+      "coefficient": 1,
+      "d": 1,
+      "norm_targets": 1083,
+      "pairs": 8659,
+      "left_marginal_tv": "3075869/17733632",
+      "right_marginal_tv": "6854/3125899",
+      "times": [
+        {
+          "t": 2,
+          "marked_tv": "3013/4096",
+          "mismatched_pairs": 8659,
+          "pairs_at_bad_blocks": 8659
+        },
+        {
+          "t": 4,
+          "marked_tv": "2469/4096",
+          "mismatched_pairs": 8267,
+          "pairs_at_bad_blocks": 8659
+        },
+        {
+          "t": 8,
+          "marked_tv": "2064625/4435968",
+          "mismatched_pairs": 7837,
+          "pairs_at_bad_blocks": 8659
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "width": 8,
+      "coefficient": 2,
+      "d": 1,
+      "norm_targets": 1236,
+      "pairs": 9885,
+      "left_marginal_tv": "7463647/40488960",
+      "right_marginal_tv": "2471/814524",
+      "times": [
+        {
+          "t": 2,
+          "marked_tv": "715/1024",
+          "mismatched_pairs": 9885,
+          "pairs_at_bad_blocks": 9885
+        },
+        {
+          "t": 4,
+          "marked_tv": "2481/4096",
+          "mismatched_pairs": 9740,
+          "pairs_at_bad_blocks": 9885
+        },
+        {
+          "t": 8,
+          "marked_tv": "37061/79104",
+          "mismatched_pairs": 9260,
+          "pairs_at_bad_blocks": 9885
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "width": 6,
+      "coefficient": 2,
+      "d": 5,
+      "norm_targets": 340,
+      "pairs": 2040,
+      "left_marginal_tv": "16273/87040",
+      "right_marginal_tv": "1/120",
+      "times": [
+        {
+          "t": 4,
+          "marked_tv": "73/128",
+          "mismatched_pairs": 1961,
+          "pairs_at_bad_blocks": 2040
+        },
+        {
+          "t": 8,
+          "marked_tv": "2369/5120",
+          "mismatched_pairs": 1903,
+          "pairs_at_bad_blocks": 2040
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "width": 6,
+      "coefficient": 2,
+      "d": 7,
+      "norm_targets": 340,
+      "pairs": 2040,
+      "left_marginal_tv": "16273/87040",
+      "right_marginal_tv": "1/120",
+      "times": [
+        {
+          "t": 4,
+          "marked_tv": "293/512",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        },
+        {
+          "t": 8,
+          "marked_tv": "39421/87040",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "width": 6,
+      "coefficient": 2,
+      "d": 13,
+      "norm_targets": 340,
+      "pairs": 2040,
+      "left_marginal_tv": "16273/87040",
+      "right_marginal_tv": "1/120",
+      "times": [
+        {
+          "t": 4,
+          "marked_tv": "73/128",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        },
+        {
+          "t": 8,
+          "marked_tv": "9771/21760",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "width": 6,
+      "coefficient": 2,
+      "d": 61,
+      "norm_targets": 340,
+      "pairs": 2040,
+      "left_marginal_tv": "16273/87040",
+      "right_marginal_tv": "1/120",
+      "times": [
+        {
+          "t": 4,
+          "marked_tv": "291/512",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        },
+        {
+          "t": 8,
+          "marked_tv": "41043/87040",
+          "mismatched_pairs": 2040,
+          "pairs_at_bad_blocks": 2040
+        }
+      ]
+    }
+  ],
+  "scaled_norm_octave": {
+    "k": 14,
+    "norms": 4585,
+    "rows": [
+      {
+        "d": 5,
+        "norm_multiples": 226,
+        "all_multiples": 3277,
+        "finite_fraction_gap": "11322261/75120640"
+      },
+      {
+        "d": 7,
+        "norm_multiples": 122,
+        "all_multiples": 2341,
+        "finite_fraction_gap": "8734637/75120640"
+      },
+      {
+        "d": 13,
+        "norm_multiples": 40,
+        "all_multiples": 1260,
+        "finite_fraction_gap": "256087/3756032"
+      },
+      {
+        "d": 61,
+        "norm_multiples": 2,
+        "all_multiples": 269,
+        "finite_fraction_gap": "1200597/75120640"
+      }
+    ]
+  },
+  "gaussian_first_returns": {
+    "parameters": [
+      0,
+      255
+    ],
+    "primitive_pairs": 205,
+    "examples": [
+      [
+        25,
+        19,
+        29
+      ],
+      [
+        1145,
+        859,
+        1289
+      ]
+    ],
+    "additional_example": [
+      857,
+      643,
+      965
+    ]
+  }
+}
