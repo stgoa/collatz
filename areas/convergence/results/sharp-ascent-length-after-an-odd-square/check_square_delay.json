@@ -1,0 +1,86 @@
+{
+  "odd_square_roots_through": 8191,
+  "initial_delay_histogram": {
+    "0": 2048,
+    "1": 1024,
+    "2": 512,
+    "3": 256,
+    "4": 128,
+    "5": 64,
+    "6": 32,
+    "7": 16,
+    "8": 8,
+    "9": 4,
+    "10": 2,
+    "11": 1,
+    "15": 1
+  },
+  "unit_lift_levels_checked": [
+    3,
+    64
+  ],
+  "selected_exact_lifts": [
+    {
+      "level": 3,
+      "unit_square_root": 17,
+      "delay": 0
+    },
+    {
+      "level": 8,
+      "unit_square_root": 371,
+      "delay": 5
+    },
+    {
+      "level": 16,
+      "unit_square_root": 104179,
+      "delay": 13
+    },
+    {
+      "level": 32,
+      "unit_square_root": 7146706675,
+      "delay": 29
+    },
+    {
+      "level": 64,
+      "unit_square_root": 54935150697683490547,
+      "delay": 61
+    }
+  ],
+  "native_cycle_controls": [
+    {
+      "parameter": 1,
+      "start": 1,
+      "odd_period": 1
+    },
+    {
+      "parameter": 5,
+      "start": 49,
+      "odd_period": 3
+    },
+    {
+      "parameter": 7,
+      "start": 5,
+      "odd_period": 2
+    },
+    {
+      "parameter": 13,
+      "start": 211,
+      "odd_period": 5
+    },
+    {
+      "parameter": 61,
+      "start": 235,
+      "odd_period": 41
+    }
+  ],
+  "rational_cycle_numerators_over_five": [
+    49,
+    19,
+    31
+  ],
+  "rational_cycle_division_exponents": [
+    3,
+    1,
+    1
+  ]
+}
