@@ -1,0 +1,486 @@
+{
+  "controls": {
+    "1": {
+      "actual_cycle": [
+        1,
+        1,
+        "3/4"
+      ],
+      "actual_merger": {
+        "first_common": 47,
+        "odd_clocks": [
+          2,
+          3
+        ],
+        "shortcut_clocks": [
+          5,
+          5
+        ],
+        "sources": [
+          165,
+          55
+        ],
+        "weights": [
+          "9/32",
+          "27/32"
+        ]
+      },
+      "common_deadline": {
+        "samples_X_J_seed_first_clock_y": [
+          [
+            16,
+            8,
+            7,
+            2,
+            17
+          ],
+          [
+            128,
+            64,
+            27,
+            6,
+            161
+          ],
+          [
+            511,
+            256,
+            27,
+            16,
+            593
+          ],
+          [
+            1024,
+            512,
+            27,
+            26,
+            1079
+          ]
+        ],
+        "scales_checked": 116
+      },
+      "depths_with_positive_return_subtraction": 4,
+      "exact_diagonal_comparisons": 123,
+      "example_removed_nonpositive_weight": "0",
+      "example_root_depth_for_removed_weight": [
+        1,
+        1
+      ],
+      "physical_target_depths_checked": 25,
+      "record_samples_seed_clock_height_half_height": [
+        [
+          3,
+          1,
+          5,
+          2
+        ],
+        [
+          7,
+          1,
+          11,
+          5
+        ],
+        [
+          7,
+          2,
+          17,
+          8
+        ]
+      ],
+      "short_parent_replay_at_cycle_root": {
+        "cyclic_parents_avoided": 1,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 64,
+        "literal_first_hits": 8,
+        "native_finite_unit_floor": "32229341141792/222399981598543",
+        "small_control_prefixes_without_short_parent": 0
+      },
+      "short_parent_replay_at_transient_17": {
+        "cyclic_parents_avoided": 0,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 85,
+        "literal_first_hits": 10,
+        "native_finite_unit_floor": "32229341141792/222399981598543",
+        "small_control_prefixes_without_short_parent": 0
+      }
+    },
+    "13": {
+      "actual_cycle": [
+        211,
+        5,
+        "243/256"
+      ],
+      "actual_merger": {
+        "first_common": 611,
+        "odd_clocks": [
+          2,
+          3
+        ],
+        "shortcut_clocks": [
+          5,
+          5
+        ],
+        "sources": [
+          2145,
+          715
+        ],
+        "weights": [
+          "9/32",
+          "27/32"
+        ]
+      },
+      "common_deadline": {
+        "samples_X_J_seed_first_clock_y": [
+          [
+            16,
+            8,
+            3,
+            2,
+            23
+          ],
+          [
+            128,
+            64,
+            19,
+            4,
+            149
+          ],
+          [
+            511,
+            256,
+            19,
+            9,
+            635
+          ],
+          [
+            1024,
+            512,
+            19,
+            11,
+            1445
+          ]
+        ],
+        "scales_checked": 116
+      },
+      "depths_with_positive_return_subtraction": 8,
+      "exact_diagonal_comparisons": 153,
+      "example_removed_nonpositive_weight": "3/4",
+      "example_root_depth_for_removed_weight": [
+        1,
+        1
+      ],
+      "physical_target_depths_checked": 35,
+      "record_samples_seed_clock_height_half_height": [
+        [
+          3,
+          1,
+          11,
+          5
+        ],
+        [
+          3,
+          2,
+          23,
+          11
+        ],
+        [
+          3,
+          3,
+          41,
+          20
+        ]
+      ],
+      "short_parent_replay_at_cycle_root": {
+        "cyclic_parents_avoided": 4,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 85,
+        "literal_first_hits": 10,
+        "small_control_prefixes_without_short_parent": 0
+      }
+    },
+    "5": {
+      "actual_cycle": [
+        19,
+        3,
+        "27/32"
+      ],
+      "actual_merger": {
+        "first_common": 235,
+        "odd_clocks": [
+          2,
+          3
+        ],
+        "shortcut_clocks": [
+          5,
+          5
+        ],
+        "sources": [
+          825,
+          275
+        ],
+        "weights": [
+          "9/32",
+          "27/32"
+        ]
+      },
+      "common_deadline": {
+        "samples_X_J_seed_first_clock_y": [
+          [
+            16,
+            8,
+            3,
+            4,
+            19
+          ],
+          [
+            128,
+            64,
+            27,
+            4,
+            157
+          ],
+          [
+            511,
+            256,
+            99,
+            9,
+            517
+          ],
+          [
+            1024,
+            512,
+            123,
+            6,
+            1453
+          ]
+        ],
+        "scales_checked": 116
+      },
+      "depths_with_positive_return_subtraction": 10,
+      "exact_diagonal_comparisons": 123,
+      "example_removed_nonpositive_weight": "3/2",
+      "example_root_depth_for_removed_weight": [
+        1,
+        1
+      ],
+      "physical_target_depths_checked": 30,
+      "record_samples_seed_clock_height_half_height": [
+        [
+          3,
+          1,
+          7,
+          3
+        ],
+        [
+          3,
+          2,
+          13,
+          6
+        ],
+        [
+          7,
+          1,
+          13,
+          6
+        ]
+      ],
+      "short_parent_replay_at_cycle_root": {
+        "cyclic_parents_avoided": 3,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 84,
+        "literal_first_hits": 10,
+        "small_control_prefixes_without_short_parent": 0
+      }
+    },
+    "61": {
+      "actual_cycle": [
+        235,
+        41,
+        "36472996377170786403/73786976294838206464"
+      ],
+      "actual_merger": {
+        "first_common": 2867,
+        "odd_clocks": [
+          2,
+          3
+        ],
+        "shortcut_clocks": [
+          5,
+          5
+        ],
+        "sources": [
+          10065,
+          3355
+        ],
+        "weights": [
+          "9/32",
+          "27/32"
+        ]
+      },
+      "common_deadline": {
+        "samples_X_J_seed_first_clock_y": [
+          [
+            16,
+            8,
+            3,
+            1,
+            35
+          ],
+          [
+            128,
+            64,
+            3,
+            3,
+            155
+          ],
+          [
+            511,
+            256,
+            67,
+            4,
+            587
+          ],
+          [
+            1024,
+            512,
+            67,
+            6,
+            1397
+          ]
+        ],
+        "scales_checked": 116
+      },
+      "depths_with_positive_return_subtraction": 8,
+      "exact_diagonal_comparisons": 159,
+      "example_removed_nonpositive_weight": "15/16",
+      "example_root_depth_for_removed_weight": [
+        1,
+        1
+      ],
+      "physical_target_depths_checked": 35,
+      "record_samples_seed_clock_height_half_height": [
+        [
+          3,
+          1,
+          35,
+          17
+        ],
+        [
+          3,
+          2,
+          83,
+          41
+        ],
+        [
+          3,
+          3,
+          155,
+          77
+        ]
+      ],
+      "short_parent_replay_at_cycle_root": {
+        "cyclic_parents_avoided": 4,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 85,
+        "literal_first_hits": 10,
+        "small_control_prefixes_without_short_parent": 0
+      }
+    },
+    "7": {
+      "actual_cycle": [
+        5,
+        2,
+        "9/16"
+      ],
+      "actual_merger": {
+        "first_common": 329,
+        "odd_clocks": [
+          2,
+          3
+        ],
+        "shortcut_clocks": [
+          5,
+          5
+        ],
+        "sources": [
+          1155,
+          385
+        ],
+        "weights": [
+          "9/32",
+          "27/32"
+        ]
+      },
+      "common_deadline": {
+        "samples_X_J_seed_first_clock_y": [
+          [
+            16,
+            8,
+            9,
+            1,
+            17
+          ],
+          [
+            128,
+            64,
+            25,
+            4,
+            155
+          ],
+          [
+            511,
+            256,
+            57,
+            7,
+            545
+          ],
+          [
+            1024,
+            512,
+            57,
+            9,
+            1235
+          ]
+        ],
+        "scales_checked": 116
+      },
+      "depths_with_positive_return_subtraction": 7,
+      "exact_diagonal_comparisons": 110,
+      "example_removed_nonpositive_weight": "3/4",
+      "example_root_depth_for_removed_weight": [
+        1,
+        1
+      ],
+      "physical_target_depths_checked": 25,
+      "record_samples_seed_clock_height_half_height": [
+        [
+          3,
+          2,
+          5,
+          2
+        ],
+        [
+          3,
+          3,
+          11,
+          5
+        ],
+        [
+          5,
+          1,
+          11,
+          5
+        ]
+      ],
+      "short_parent_replay_at_cycle_root": {
+        "cyclic_parents_avoided": 2,
+        "disjoint_weight_sums": 10,
+        "first_prefixes": 75,
+        "literal_first_hits": 9,
+        "small_control_prefixes_without_short_parent": 0
+      }
+    }
+  },
+  "floor_half_height": "(y-1)//2",
+  "literal_valuation_cap": 12,
+  "maximum_exact_depth": 4
+}
