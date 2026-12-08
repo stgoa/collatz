@@ -1,0 +1,106 @@
+{
+  "harmonic_residues": {
+    "inclusive_interval": [
+      257,
+      1023
+    ],
+    "modulus": 16,
+    "odd_terms": 384,
+    "tv_times_million_rounded_up": 4226
+  },
+  "native_census": {
+    "directly_replayed_through": 4096,
+    "rows": [
+      {
+        "inclusive_first": 1,
+        "inclusive_last": 65536,
+        "one_before_strict_doubling": 37202
+      },
+      {
+        "inclusive_first": 1,
+        "inclusive_last": 1048576,
+        "one_before_strict_doubling": 602691
+      }
+    ]
+  },
+  "parity": {
+    "crossings_after_prefixed_halvings": {
+      "0": 378,
+      "1": 132,
+      "2": 40,
+      "3": 15,
+      "4": 2
+    },
+    "first_crossings": 378,
+    "survivors": 646,
+    "word_length": 10,
+    "words_per_control": 1024
+  },
+  "passage": {
+    "cutoffs": [
+      1,
+      5,
+      16,
+      37,
+      64
+    ],
+    "inclusive_seeds": [
+      257,
+      512
+    ],
+    "ordinary_shortcut_controls": {
+      "1": {
+        "double_before_one": 146,
+        "even_bridge_halvings": 568,
+        "nested": 2560,
+        "one_before_double": 110
+      },
+      "13": {
+        "double_before_one": 139,
+        "even_bridge_halvings": 609,
+        "miss_at_both": 850,
+        "miss_only_at_lower": 396,
+        "neither": 18,
+        "nested": 2560,
+        "one_before_double": 99
+      },
+      "5": {
+        "double_before_one": 99,
+        "even_bridge_halvings": 971,
+        "miss_at_both": 404,
+        "miss_only_at_lower": 1108,
+        "neither": 137,
+        "nested": 2560,
+        "one_before_double": 20
+      },
+      "61": {
+        "double_before_one": 138,
+        "even_bridge_halvings": 1107,
+        "miss_at_both": 134,
+        "miss_only_at_lower": 16,
+        "neither": 3,
+        "nested": 2560,
+        "one_before_double": 115
+      },
+      "7": {
+        "double_before_one": 107,
+        "even_bridge_halvings": 1420,
+        "miss_at_both": 37,
+        "miss_only_at_lower": 390,
+        "neither": 55,
+        "nested": 2560,
+        "one_before_double": 94
+      }
+    },
+    "scaled_full_plus_five_traces": 512
+  },
+  "scale_margins": {
+    "clock_per_binary_digit": "1/4",
+    "comparison_log_height_drop": "3003001/1001000000",
+    "endpoint_log_height_drop_budget": "1/100",
+    "initial_log_height_drop": "5010010005001/1004006004001000",
+    "later_peak_buffer": "1002001/1000000000",
+    "square_root_moment_upper_bound": "967/1000",
+    "terminal_markov_power_saving": "1/200"
+  }
+}
