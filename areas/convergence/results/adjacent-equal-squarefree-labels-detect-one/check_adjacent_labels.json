@@ -1,0 +1,108 @@
+{
+  "positive_census": {
+    "start_bound_exclusive": 131072,
+    "odd_starts": 65536,
+    "matches": [
+      1
+    ]
+  },
+  "positive_cycle_controls": [
+    {
+      "d": 5,
+      "start": 1,
+      "period": 1,
+      "adjacent_matches": [
+        1
+      ]
+    },
+    {
+      "d": 5,
+      "start": 19,
+      "period": 3,
+      "adjacent_matches": []
+    },
+    {
+      "d": 5,
+      "start": 23,
+      "period": 3,
+      "adjacent_matches": []
+    },
+    {
+      "d": 5,
+      "start": 187,
+      "period": 17,
+      "adjacent_matches": []
+    },
+    {
+      "d": 5,
+      "start": 347,
+      "period": 17,
+      "adjacent_matches": []
+    },
+    {
+      "d": 7,
+      "start": 5,
+      "period": 2,
+      "adjacent_matches": [
+        5,
+        11
+      ]
+    },
+    {
+      "d": 13,
+      "start": 1,
+      "period": 1,
+      "adjacent_matches": [
+        1
+      ]
+    },
+    {
+      "d": 13,
+      "start": 131,
+      "period": 15,
+      "adjacent_matches": []
+    },
+    {
+      "d": 13,
+      "start": 211,
+      "period": 5,
+      "adjacent_matches": []
+    },
+    {
+      "d": 61,
+      "start": 1,
+      "period": 1,
+      "adjacent_matches": [
+        1
+      ]
+    },
+    {
+      "d": 61,
+      "start": 235,
+      "period": 41,
+      "adjacent_matches": []
+    }
+  ],
+  "signed_cycle_control": {
+    "d": 1,
+    "start": -5,
+    "period": 2,
+    "adjacent_matches": [
+      -5,
+      -7
+    ]
+  },
+  "separated_repeat": {
+    "states": [
+      65,
+      49,
+      37,
+      7,
+      11,
+      17,
+      13,
+      5
+    ],
+    "label": 65
+  }
+}
