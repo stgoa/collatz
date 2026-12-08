@@ -114,3 +114,5 @@ The [finite checker](check_ancestor_codes.py) replays 31,581 first-landing inclu
 ## History
 
 - 2026-12-08. Written for the unabsorbed positive odd map and its canonical inverse law.
+
+2026-12-08. The full growth depth $J(y)=\lceil\log_{3/2} y\rceil$ is also within the entropy theorem. Along any escaping orbit the largest inverse word probability tends to one at this depth. The proposed ceiling at every odd unit exceeding the verified floor would therefore exclude escape.
