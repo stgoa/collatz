@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**444 results, 36 attempts, 41 questions, 86 sources.**
+**445 results, 36 attempts, 41 questions, 86 sources.**
 
 ## Frontier: open questions
 
@@ -68,6 +68,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`adjacent-rescue-forces-a-common-site-after-descent`](areas/convergence/results/adjacent-rescue-forces-a-common-site-after-descent/README.md) | A power saving on adjacent survivors forces one common site shortly after descent | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`adjacent-savings-limit-individual-stopping-times`](areas/convergence/results/adjacent-savings-limit-individual-stopping-times/README.md) | A power saving on adjacent survivors limits every individual stopping time | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`adjacent-source-defect-equivalence`](areas/convergence/results/adjacent-source-defect-equivalence/README.md) | The whole returning absorption defect is an adjacent-source comparison, modulo strictly s… | reviewed | reviewed | — |  |
+| [`adjacent-unverified-ratios-test-convergence`](areas/convergence/results/adjacent-unverified-ratios-test-convergence/README.md) | Adjacent ratios among unverified starts test convergence | written | written | `lau-2026-positive-density`, `matomaki-radziwill-short-interval-norms`, `weaver-2026-growing-synchronized-blocks` |  |
 | [`affine-common-tail-tree-lifting`](areas/convergence/results/affine-common-tail-tree-lifting/README.md) | Finite common-tail Syracuse trees lift to affine families of exact currents, and one such… | reviewed | reviewed | — |  |
 | [`algebraic-norm-starts-sample-the-full-collatz-future`](areas/convergence/results/algebraic-norm-starts-sample-the-full-collatz-future/README.md) | Algebraic norm starts sample the full Collatz future | written | written | `matomaki-radziwill-short-interval-norms`, `weaver-2026-growing-synchronized-blocks`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`annular-complement-outer-descent`](areas/convergence/results/annular-complement-outer-descent/README.md) | A capacity-checked annular block certifies its negative atoms and the outer roots whose e… | reviewed | reviewed | — |  |
@@ -639,7 +640,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`kurtz-simon-2007-generalized-collatz`](sources/kurtz-simon-2007-generalized-collatz.md) | Kurtz–Simon (2007): the generalized Collatz problem is Π⁰₂-complete | cited | 0 |
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
-| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 19 |
+| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 20 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
 | [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 33 |
@@ -651,7 +652,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lyapunov-weaver-2026-finite-mechanical-approximation`](sources/lyapunov-weaver-2026-finite-mechanical-approximation.md) | Lyapunov Weaver (2026): finite approximation bounds for mechanical itineraries | cited | 0 |
 | [`lyapunov-weaver-2026-periodic-dictionary-complexity`](sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md) | lyapunov_weaver (2026): periodic-dictionary complexity claims | cited | 1 |
 | [`mathlib-065356127b1d`](sources/mathlib-065356127b1d.md) | Mathlib at the repository Lean toolchain pin | cited | 4 |
-| [`matomaki-radziwill-short-interval-norms`](sources/matomaki-radziwill-short-interval-norms.md) | Matomäki and Radziwiłł on integer norms in short intervals | cited | 3 |
+| [`matomaki-radziwill-short-interval-norms`](sources/matomaki-radziwill-short-interval-norms.md) | Matomäki and Radziwiłł on integer norms in short intervals | cited | 4 |
 | [`matveev-2000-linear-forms`](sources/matveev-2000-linear-forms.md) | Matveev (2000): explicit lower bound for linear forms in logarithms | cited | 2 |
 | [`mazur-2026-predecessor-density`](sources/mazur-2026-predecessor-density.md) | Mazur: positive lower density of Collatz predecessors (manuscript) | cited | 0 |
 | [`monks-2006-sufficiency`](sources/monks-2006-sufficiency.md) | Monks (2006): sufficiency of arithmetic progressions | cited | 0 |
@@ -681,7 +682,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-first-excursion-peaks`](sources/weaver-2026-first-excursion-peaks.md) | Weaver on peak heights before the first Collatz orbit minimum | cited | 2 |
 | [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 23 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
-| [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 2 |
+| [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 3 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
@@ -917,6 +918,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
+- 2026-12-08: [`adjacent-unverified-ratios-test-convergence`](areas/convergence/results/adjacent-unverified-ratios-test-convergence/README.md) added (result)
 - 2026-12-08: [`algebraic-norm-starts-sample-the-full-collatz-future`](areas/convergence/results/algebraic-norm-starts-sample-the-full-collatz-future/README.md) added (result)
 - 2026-12-08: [`any-prescribed-inverse-history-can-have-probability-near-one`](areas/convergence/results/any-prescribed-inverse-history-can-have-probability-near-one/README.md) added (result)
 - 2026-12-08: [`aperiodic-parity-series-with-integer-real-limit`](areas/convergence/results/aperiodic-parity-series-with-integer-real-limit/README.md) added (result)
@@ -939,7 +941,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`maximal-squarefree-height-allows-long-ascent`](areas/convergence/results/maximal-squarefree-height-allows-long-ascent/README.md) added (result)
 - 2026-12-08: [`moving-radicals-bound-square-loss-in-short-orbit-windows`](areas/convergence/results/moving-radicals-bound-square-loss-in-short-orbit-windows/README.md) added (result)
 - 2026-12-08: [`nearby-gaussian-records-from-every-source-octave`](areas/convergence/results/nearby-gaussian-records-from-every-source-octave/README.md) added (result)
-- 2026-12-08: [`one-first-hit-layer-detects-orbit-escape-at-every-scale`](areas/convergence/results/one-first-hit-layer-detects-orbit-escape-at-every-scale/README.md) added (result)
 
 ## Contributors
 
@@ -947,15 +948,15 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 41.7% | 203 | 9 |
+| ChatGPT main lane | 41.6% | 203 | 9 |
 | Codex research team | 14.4% | 81 | 0 |
 | Claude side lane | 10.2% | 34 | 132 |
 | Claude review lane | 5.9% | 0 | 126 |
 | Claude cycles lane | 5.0% | 30 | 0 |
 | Claude Lean lane | 3.8% | 3 | 69 |
-| Codex cycle research lane | 2.5% | 22 | 0 |
+| Codex cycle research lane | 2.4% | 22 | 0 |
 | OpenAI Codex research sessions | 2.2% | 18 | 0 |
-| Claude PR1 lane | 1.5% | 6 | 9 |
+| Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 1.0% | 12 | 0 |
@@ -991,6 +992,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research | 0.1% | 2 | 0 |
 | Codex research and arithmetic sessions | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
+| OpenAI Codex research session | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
 | Codex formalization lane | 0.1% | 1 | 0 |
