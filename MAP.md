@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**475 results, 37 attempts, 41 questions, 91 sources.**
+**476 results, 37 attempts, 41 questions, 91 sources.**
 
 ## Frontier: open questions
 
@@ -154,6 +154,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`first-uncounted-meetings-track-the-later-entrance`](areas/convergence/results/first-uncounted-meetings-track-the-later-entrance/README.md) | First uncounted meetings track the later entrance below a polynomial height | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`five-ray-current-criterion`](areas/convergence/results/five-ray-current-criterion/README.md) | Finite current certificates on five dyadic rays of cutoffs are equivalent to Collatz conv… | reviewed | reviewed | — |  |
 | [`five-ray-profile-completion-suffices`](areas/convergence/results/five-ray-profile-completion-suffices/README.md) | Completing the complementary outer profile at every interleaved five-ray cutoff would pro… | written | written | — |  |
+| [`five-steps-change-the-weight-of-a-first-rebound`](areas/convergence/results/five-steps-change-the-weight-of-a-first-rebound/README.md) | Five extra steps can change the weight of a first rebound | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`fixed-factor-stopping-explicit-constants`](areas/convergence/results/fixed-factor-stopping-explicit-constants/README.md) | Fixed-factor stopping with explicit horizons and cutoffs, and its W5 pullback (a calibrat… | reviewed | reviewed | — |  |
 | [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) | Fixed congruences and descent estimates allow a common high rebound | written | written | `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-all-cutoff-predecessor-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`fixed-product-tail-controls-every-finite-meeting`](areas/convergence/results/fixed-product-tail-controls-every-finite-meeting.md) | A power tail for the fixed component product controls every finite meeting | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -708,7 +709,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 31 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 32 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -723,7 +724,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
 | [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 2 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 19 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 20 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -954,6 +955,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 - 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
 - 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
+- 2026-12-09: [`five-steps-change-the-weight-of-a-first-rebound`](areas/convergence/results/five-steps-change-the-weight-of-a-first-rebound/README.md) added (result)
 - 2026-12-09: [`high-mergers-select-one-incoming-branch`](areas/convergence/results/high-mergers-select-one-incoming-branch/README.md) added (result)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
@@ -976,7 +978,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
 - 2026-12-08: [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) added (result)
 - 2026-12-08: [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) added (result)
-- 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 
 ## Contributors
 
@@ -987,8 +988,8 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT main lane | 39.8% | 203 | 9 |
 | Codex research team | 13.7% | 81 | 0 |
 | Claude side lane | 9.8% | 34 | 132 |
-| OpenAI Codex research sessions | 6.5% | 49 | 0 |
-| Claude review lane | 5.7% | 0 | 126 |
+| OpenAI Codex research sessions | 6.7% | 50 | 0 |
+| Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.8% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
 | Codex cycle research lane | 2.3% | 22 | 0 |
