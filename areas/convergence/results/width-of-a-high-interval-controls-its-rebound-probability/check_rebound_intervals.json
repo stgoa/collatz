@@ -1,0 +1,227 @@
+{
+  "scope": "Multiplier-word identities and rigorous bounds on two walk constants. The independent native clock replays continue through 1 to check ordering and repeated sites.",
+  "upward_passage": [
+    {
+      "level": "1",
+      "horizon": 0,
+      "passage": ">=",
+      "hit_prefixes": 1,
+      "fair_hit": "1",
+      "tilted_hit": "1",
+      "recovered_fair": "1",
+      "max_hit_over_level": "1"
+    },
+    {
+      "level": "1",
+      "horizon": 0,
+      "passage": ">",
+      "hit_prefixes": 0,
+      "fair_hit": "0",
+      "tilted_hit": "0",
+      "recovered_fair": "0",
+      "max_hit_over_level": null
+    },
+    {
+      "level": "1",
+      "horizon": 8,
+      "passage": ">=",
+      "hit_prefixes": 1,
+      "fair_hit": "1",
+      "tilted_hit": "1",
+      "recovered_fair": "1",
+      "max_hit_over_level": "1"
+    },
+    {
+      "level": "1",
+      "horizon": 8,
+      "passage": ">",
+      "hit_prefixes": 4,
+      "fair_hit": "21/32",
+      "tilted_hit": "1905/2048",
+      "recovered_fair": "21/32",
+      "max_hit_over_level": "3/2"
+    },
+    {
+      "level": "9/8",
+      "horizon": 7,
+      "passage": ">=",
+      "hit_prefixes": 4,
+      "fair_hit": "21/32",
+      "tilted_hit": "1905/2048",
+      "recovered_fair": "21/32",
+      "max_hit_over_level": "4/3"
+    },
+    {
+      "level": "9/8",
+      "horizon": 7,
+      "passage": ">",
+      "hit_prefixes": 5,
+      "fair_hit": "39/64",
+      "tilted_hit": "3747/4096",
+      "recovered_fair": "39/64",
+      "max_hit_over_level": "3/2"
+    },
+    {
+      "level": "3/2",
+      "horizon": 6,
+      "passage": ">=",
+      "hit_prefixes": 2,
+      "fair_hit": "9/16",
+      "tilted_hit": "219/256",
+      "recovered_fair": "9/16",
+      "max_hit_over_level": "9/8"
+    },
+    {
+      "level": "3/2",
+      "horizon": 6,
+      "passage": ">",
+      "hit_prefixes": 3,
+      "fair_hit": "3/8",
+      "tilted_hit": "99/128",
+      "recovered_fair": "3/8",
+      "max_hit_over_level": "3/2"
+    },
+    {
+      "level": "7/3",
+      "horizon": 10,
+      "passage": ">=",
+      "hit_prefixes": 13,
+      "fair_hit": "65/256",
+      "tilted_hit": "49761/65536",
+      "recovered_fair": "65/256",
+      "max_hit_over_level": "81/56"
+    },
+    {
+      "level": "7/3",
+      "horizon": 10,
+      "passage": ">",
+      "hit_prefixes": 13,
+      "fair_hit": "65/256",
+      "tilted_hit": "49761/65536",
+      "recovered_fair": "65/256",
+      "max_hit_over_level": "81/56"
+    },
+    {
+      "level": "27/8",
+      "horizon": 11,
+      "passage": ">=",
+      "hit_prefixes": 16,
+      "fair_hit": "25/128",
+      "tilted_hit": "45873/65536",
+      "recovered_fair": "25/128",
+      "max_hit_over_level": "81/64"
+    },
+    {
+      "level": "27/8",
+      "horizon": 11,
+      "passage": ">",
+      "hit_prefixes": 19,
+      "fair_hit": "39/256",
+      "tilted_hit": "87885/131072",
+      "recovered_fair": "39/256",
+      "max_hit_over_level": "3/2"
+    },
+    {
+      "level": "7",
+      "horizon": 3,
+      "passage": ">=",
+      "hit_prefixes": 0,
+      "fair_hit": "0",
+      "tilted_hit": "0",
+      "recovered_fair": "0",
+      "max_hit_over_level": null
+    },
+    {
+      "level": "7",
+      "horizon": 3,
+      "passage": ">",
+      "hit_prefixes": 0,
+      "fair_hit": "0",
+      "tilted_hit": "0",
+      "recovered_fair": "0",
+      "max_hit_over_level": null
+    }
+  ],
+  "strict_downward_ladders": {
+    "horizon": 10,
+    "strict_records_counted_with_full_word_multiplicity": 3908,
+    "fair_first_drop_by_horizon": "15/16",
+    "fair_first_drop_at_multiplier_one_half": "1/2",
+    "tilted_first_drop_at_multiplier_one_half": "1/4"
+  },
+  "ordinary_vs_shortcut": [
+    {
+      "start": 27,
+      "shortcut": [
+        27,
+        41
+      ],
+      "ordinary_raw": [
+        27,
+        82,
+        41
+      ]
+    },
+    {
+      "start": 5,
+      "shortcut": [
+        5,
+        8,
+        4,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "ordinary_raw": [
+        5,
+        16,
+        8,
+        4,
+        2,
+        1,
+        4,
+        2,
+        1,
+        4,
+        2,
+        1
+      ]
+    }
+  ],
+  "endpoint_constants": {
+    "prefix_horizon": 768,
+    "atanh_terms": 14,
+    "decimal_places": 12,
+    "lambda": [
+      "0.143841036225",
+      "0.143841036226"
+    ],
+    "by_F": {
+      "1": {
+        "strict_fair_hit_probability": [
+          "0.713684603469",
+          "0.713684603470"
+        ],
+        "unresolved_tail_upper": "0.000000000000000884",
+        "g_F_at_1": [
+          "8.437679783980",
+          "8.437679783981"
+        ]
+      },
+      "2": {
+        "strict_fair_hit_probability": [
+          "0.427369206939",
+          "0.427369206940"
+        ],
+        "unresolved_tail_upper": "0.000000000000001767",
+        "g_F_at_1": [
+          "6.447181077614",
+          "6.447181077615"
+        ]
+      }
+    }
+  }
+}
