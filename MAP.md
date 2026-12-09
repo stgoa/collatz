@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**482 results, 37 attempts, 41 questions, 92 sources.**
+**483 results, 37 attempts, 41 questions, 92 sources.**
 
 ## Frontier: open questions
 
@@ -112,6 +112,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`delayed-release-cancellation`](areas/convergence/results/delayed-release-cancellation/README.md) | After an arbitrarily long isolation, two further negative sources cancel the three-source… | reviewed | reviewed | — |  |
 | [`depth-32-aggregate-exposure-obstruction`](areas/convergence/results/depth-32-aggregate-exposure-obstruction/README.md) | An exact inverse oracle finds a complete positive depth-32 exposed component of a require… | reviewed | reviewed | — |  |
 | [`depth-32-obstruction-infinite-family`](areas/convergence/results/depth-32-obstruction-infinite-family/README.md) | The complete depth-32 obstruction lifts to every cutoff N = 96 2^24 q with q = 1 mod 3^22 | reviewed | reviewed | — |  |
+| [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) | Complete descent histories allow opposite late rebound behaviors | written | written | `blackwell-1948-renewal-theorem`, `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-all-cutoff-predecessor-density`, `monks-2006-sufficiency`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) | A large odd start must descend or leave any fixed thin set | written | written | `alpoge-2026-announced-effective-subspace`, `levin-2008-effective-runge`, `schlickewei-1976-p-adic-subspace-theorem`, `serre-1992-thin-sets`, `walsh-1992-quantitative-runge` |  |
 | [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) | A large undescended Collatz prefix escapes every low-height family of covers | written | written | `alpoge-2026-announced-effective-subspace`, `levin-2008-effective-runge`, `schlickewei-1976-p-adic-subspace-theorem`, `serre-1992-thin-sets`, `walsh-1992-quantitative-runge` |  |
 | [`discounted-post-horizon-adjacent-mergers`](areas/convergence/results/discounted-post-horizon-adjacent-mergers/README.md) | A logarithmic mean for actual adjacent mergers after the binary horizon | written | written | `leen-2026-synchronization-rates` |  |
@@ -675,13 +676,13 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
 | [`hindry-silverman-weil-height-machine`](sources/hindry-silverman-weil-height-machine.md) | The Weil height machine on projective varieties | cited | 1 |
-| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 5 |
+| [`inselmann-2024-shortcut-trajectory-approximation`](sources/inselmann-2024-shortcut-trajectory-approximation.md) | Inselmann's power-saving approximation for shortcut trajectories | cited | 6 |
 | [`knight-2026-high-cycles`](sources/knight-2026-high-cycles.md) | Knight: Collatz high cycles do not exist | cited | 0 |
 | [`krasikov-2003-predecessors`](sources/krasikov-2003-predecessors.md) | Krasikov–Lagarias: predecessor counts at least X^0.84 | cited | 1 |
 | [`kurtz-simon-2007-generalized-collatz`](sources/kurtz-simon-2007-generalized-collatz.md) | Kurtz–Simon (2007): the generalized Collatz problem is Π⁰₂-complete | cited | 0 |
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
-| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 5 |
+| [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 6 |
 | [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 22 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
@@ -697,7 +698,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`matomaki-radziwill-short-interval-norms`](sources/matomaki-radziwill-short-interval-norms.md) | Matomäki and Radziwiłł on integer norms in short intervals | cited | 4 |
 | [`matveev-2000-linear-forms`](sources/matveev-2000-linear-forms.md) | Matveev (2000): explicit lower bound for linear forms in logarithms | cited | 2 |
 | [`mazur-2026-predecessor-density`](sources/mazur-2026-predecessor-density.md) | Mazur: positive lower density of Collatz predecessors (manuscript) | cited | 0 |
-| [`monks-2006-sufficiency`](sources/monks-2006-sufficiency.md) | Monks (2006): sufficiency of arithmetic progressions | cited | 0 |
+| [`monks-2006-sufficiency`](sources/monks-2006-sufficiency.md) | Monks (2006): sufficiency of arithmetic progressions | cited | 1 |
 | [`monks-2013-strongly-sufficient`](sources/monks-2013-strongly-sufficient.md) | Monks–Monks–Monks–Monks (2013): strongly sufficient sets | cited | 0 |
 | [`musson-collatz-gap-all`](sources/musson-collatz-gap-all.md) | mmusson/collatz: the effective gap Collatz.gap_all (Lean 4) | replayed | 42 |
 | [`neary-2015-binary-pcp-five-pairs`](sources/neary-2015-binary-pcp-five-pairs.md) | Neary (2015): the Post correspondence problem is undecidable for five pairs of binary words | cited | 1 |
@@ -715,7 +716,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 38 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 39 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -962,6 +963,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 - 2026-12-09: [`arrival-time-and-height-of-a-rare-rebound`](areas/convergence/results/arrival-time-and-height-of-a-rare-rebound/README.md) added (result)
 - 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
+- 2026-12-09: [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) added (result)
 - 2026-12-09: [`extremes-of-climbs-above-descending-records`](areas/convergence/results/extremes-of-climbs-above-descending-records/README.md) added (result)
 - 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
 - 2026-12-09: [`five-steps-change-the-weight-of-a-first-rebound`](areas/convergence/results/five-steps-change-the-weight-of-a-first-rebound/README.md) added (result)
@@ -984,7 +986,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) added (result)
 - 2026-12-08: [`escape-forces-a-persistent-signed-ternary-layer-imbalance`](areas/convergence/results/escape-forces-a-persistent-signed-ternary-layer-imbalance/README.md) added (result)
-- 2026-12-08: [`fast-descent-between-low-thresholds-has-a-gaussian-bound`](areas/convergence/results/fast-descent-between-low-thresholds-has-a-gaussian-bound.md) added (result)
 
 ## Contributors
 
@@ -995,7 +996,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT main lane | 39.3% | 203 | 9 |
 | Codex research team | 13.6% | 81 | 0 |
 | Claude side lane | 9.7% | 34 | 132 |
-| OpenAI Codex research sessions | 7.6% | 56 | 0 |
+| OpenAI Codex research sessions | 7.7% | 57 | 0 |
 | Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
