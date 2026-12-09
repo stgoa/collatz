@@ -25,3 +25,7 @@ For the positive shortcut map, Theorem B constructs arbitrarily large odd starts
 ## How it is checked
 
 The versioned primary text, in particular equations (3.2)–(3.4), Corollary 4.4, Lemma 5.1 and the proof of Theorem B, was inspected on 2026-12-01. Its density-floor and sampling inputs are used as stated in the preprint.
+
+## History
+
+2026-12-09. For the count of convergent polynomial rebounds we checked Input 3.3, equation (3.4), of version 2. For $N$ sufficiently large, $|d-2N|\le\sqrt N$, $0\le h\le\delta N$ and **every unit class** modulo $3^{N+h}$, the input supplies at least $c2^d/(3^{N+h}\sqrt N)$ inverse words with $N$ odd-to-odd transitions, total division count $d$, offset in that class and real offset at most a fixed $F$. The constants are absolute. The manuscript attributes this estimate to Weaver and Wren, Lemma 7 and the proof of Theorem 8 in its reference [8]. This is a written analytic input. [Version 2, §3](https://rstation.ai/problems/collatz/papers/200)

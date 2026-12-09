@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**471 results, 37 attempts, 41 questions, 91 sources.**
+**472 results, 37 attempts, 41 questions, 91 sources.**
 
 ## Frontier: open questions
 
@@ -136,6 +136,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`exposure-potential-boundary-flux`](areas/convergence/results/exposure-potential-boundary-flux/README.md) | On an exposed graph, positive component masses are exact dual obstructions, and the scale… | reviewed | reviewed | — |  |
 | [`extra-ternary-digits-of-a-syracuse-offset`](areas/convergence/results/extra-ternary-digits-of-a-syracuse-offset/README.md) | Extra ternary digits of a Syracuse offset at a fixed valuation total | written | written | `tao-2019-almost-all` |  |
 | [`failed-w9-leader-reduction`](areas/convergence/results/failed-w9-leader-reduction/README.md) | At the original threshold, two critical-nine substitutions reduce every failed R84 leader… | reviewed | reviewed | — |  |
+| [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) | Fast-converging paths make polynomial rebounds at every large gate | written | written | `blackwell-1948-renewal-theorem`, `freelan-lab-2026-predecessor-density-growth`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`fast-descent-between-low-thresholds-has-a-gaussian-bound`](areas/convergence/results/fast-descent-between-low-thresholds-has-a-gaussian-bound.md) | Fast descent between two low thresholds has a Gaussian upper bound | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`fast-predecessors-can-stay-below-their-starting-height`](areas/convergence/results/fast-predecessors-can-stay-below-their-starting-height/README.md) | A positive lower density reaches each odd target within the starting height | written | written | `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-positive-density` |  |
 | [`few-entrance-clocks-can-be-selected-by-leading-digits`](areas/convergence/results/few-entrance-clocks-can-be-selected-by-leading-digits/README.md) | Leading digits cannot select a small list containing the low entrance clock | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
@@ -659,7 +660,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`evertse-schlickewei-schmidt-2002-unit-equations`](sources/evertse-schlickewei-schmidt-2002-unit-equations.md) | Evertse, Schlickewei and Schmidt on linear equations in a multiplicative group | cited | 2 |
 | [`faulconer-2026-total-logarithmic-cycle-gap`](sources/faulconer-2026-total-logarithmic-cycle-gap.md) | A bound on the total logarithmic gap of positive Collatz cycles | cited | 1 |
 | [`fourier-wren-2026-two-periodic-stretches`](sources/fourier-wren-2026-two-periodic-stretches.md) | fourier_wren (2026): Collatz cycles with two periodic stretches | cited | 0 |
-| [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 2 |
+| [`freelan-lab-2026-predecessor-density-growth`](sources/freelan-lab-2026-predecessor-density-growth.md) | Freelan Lab (2026) on relative growth of Collatz predecessor densities | cited | 3 |
 | [`granville-2007-squarefree-twists`](sources/granville-2007-squarefree-twists.md) | Granville’s abc bound for integral points on quadratic twists | cited | 4 |
 | [`halbeisen-1997-rational-cycles`](sources/halbeisen-1997-rational-cycles.md) | Halbeisen–Hungerbühler (1997): optimal bounds for rational Collatz cycles | cited | 0 |
 | [`hercher-2023-cycle-length`](sources/hercher-2023-cycle-length.md) | Hercher (2023): no Collatz m-cycles with m ≤ 91, and the period bound | cited | 2 |
@@ -704,7 +705,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 27 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 28 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -712,14 +713,14 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`walsh-1992-quantitative-runge`](sources/walsh-1992-quantitative-runge.md) | Walsh's quantitative Runge bound for integral points with split branches at infinity | cited | 2 |
 | [`weaver-2026-capped-syracuse-density`](sources/weaver-2026-capped-syracuse-density.md) | Weaver on finite moments with a cap on the real Syracuse multiplier | cited | 2 |
 | [`weaver-2026-first-excursion-peaks`](sources/weaver-2026-first-excursion-peaks.md) | Weaver on peak heights before the first Collatz orbit minimum | cited | 3 |
-| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 29 |
+| [`weaver-2026-first-landing-power-bounds`](sources/weaver-2026-first-landing-power-bounds.md) | Power bounds for first Collatz landings and moments of ancestor labels | cited | 30 |
 | [`weaver-2026-first-passage-translated-intervals`](sources/weaver-2026-first-passage-translated-intervals.md) | Weaver on Collatz first passage in translated intervals | cited | 3 |
 | [`weaver-2026-growing-synchronized-blocks`](sources/weaver-2026-growing-synchronized-blocks.md) | Weaver on synchronization of growing blocks of consecutive Collatz starts | cited | 3 |
 | [`weaver-2026-inverse-minima-and-positive-comparison-roots`](sources/weaver-2026-inverse-minima-and-positive-comparison-roots.md) | Weaver on inverse minima and positive comparison roots | cited | 0 |
 | [`weaver-2026-prime-power-return-incidences`](sources/weaver-2026-prime-power-return-incidences.md) | Weaver on joint prime-power returns and the rank of odd Collatz orbits | cited | 2 |
 | [`weaver-2026-small-gains-at-first-doublings`](sources/weaver-2026-small-gains-at-first-doublings.md) | Weaver on small basin gains at a first odd doubling | cited | 3 |
 | [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 2 |
-| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 17 |
+| [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 18 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
 
 ## Legacy IDs
@@ -948,6 +949,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
 - 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
@@ -972,7 +974,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
 - 2026-12-08: [`gaussian-clock-bounds-new-high-visits-after-descent`](areas/convergence/results/gaussian-clock-bounds-new-high-visits-after-descent/README.md) added (result)
-- 2026-12-08: [`harmonic-descent-within-arbitrary-sets-of-odd-units`](areas/convergence/results/harmonic-descent-within-arbitrary-sets-of-odd-units/README.md) added (result)
 
 ## Contributors
 
@@ -980,14 +981,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 40.1% | 203 | 9 |
+| ChatGPT main lane | 40.0% | 203 | 9 |
 | Codex research team | 13.8% | 81 | 0 |
-| Claude side lane | 9.9% | 34 | 132 |
-| OpenAI Codex research sessions | 5.9% | 45 | 0 |
+| Claude side lane | 9.8% | 34 | 132 |
+| OpenAI Codex research sessions | 6.0% | 46 | 0 |
 | Claude review lane | 5.7% | 0 | 126 |
 | Claude cycles lane | 4.8% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
-| Codex cycle research lane | 2.4% | 22 | 0 |
+| Codex cycle research lane | 2.3% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
@@ -999,14 +1000,14 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex residue research lane | 0.5% | 12 | 0 |
 | Codex arithmetic lane | 0.5% | 5 | 0 |
 | Claude explicit-Tao lane | 0.5% | 5 | 0 |
-| Codex signed-endpoint research lane | 0.5% | 6 | 0 |
-| Codex research lane | 0.4% | 4 | 0 |
+| Codex signed-endpoint research lane | 0.4% | 6 | 0 |
+| Codex research lane | 0.3% | 4 | 0 |
 | Codex structural lane | 0.3% | 3 | 0 |
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
 | Codex Diophantine research | 0.3% | 6 | 0 |
 | Codex formalisation lane | 0.3% | 2 | 0 |
-| Codex crossing research lane | 0.3% | 2 | 0 |
+| Codex crossing research lane | 0.2% | 2 | 0 |
 | Codex arithmetic and mathematical research lanes | 0.2% | 1 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
 | Codex convergence research | 0.2% | 4 | 0 |
@@ -1030,7 +1031,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex formalization lane | 0.1% | 1 | 0 |
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
-| Codex first-block research lane | 0.1% | 1 | 0 |
+| Codex first-block research lane | 0.0% | 1 | 0 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 
 **By accountable person** (agents are credited to the person who directed them; [`conventions/CREDIT.md`](conventions/CREDIT.md) §4):
