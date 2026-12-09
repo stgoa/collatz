@@ -252,3 +252,15 @@ climb is the running minimum on the same orbit. Its order-$\ln H$ gains
 can occur far below either absolute gate. The unrestricted square-log
 high-site question remains open. Novelty beyond the cited comparisons
 is undetermined.
+
+## History
+
+**2026-12-09.** Weaver credits §§5–7 of the 19 November 2026 draft
+*High excursions through the first Collatz orbit minimum* with studying
+climbs above running minima over a finite horizon and the ascent and return
+times with a lower barrier. This node samples starts with weight $1/n$ on
+$[X,X^{1.001}]$ and counts large climbs in disjoint intervals of log depth
+between first entry at $H$ and first entry at $\lfloor H^{.99}\rfloor$.
+A versioned copy of the November draft was unavailable for checking its
+sampling law and depth intervals, so exact priority remains open.
+[Weaver, paper 215, §1](https://rstation.ai/problems/collatz/papers/215/v1)
