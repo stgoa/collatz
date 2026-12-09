@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**484 results, 37 attempts, 41 questions, 92 sources.**
+**484 results, 38 attempts, 41 questions, 92 sources.**
 
 ## Frontier: open questions
 
@@ -380,6 +380,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`terminal-obstruction-to-smaller-meeting-rectangles`](areas/convergence/attempts/terminal-obstruction-to-smaller-meeting-rectangles/README.md) | A late-window miss with no smaller adjacent pair covering its clock comparisons | written |
 | [`thin-set-exits-do-not-force-early-descent`](areas/convergence/attempts/thin-set-exits-do-not-force-early-descent/README.md) | Long paths above their starting value can avoid a thin set in both graph directions | written |
 | [`two-ray-point-procedure-later-target`](areas/convergence/attempts/two-ray-point-procedure-later-target/README.md) | The two-ray/point inverse procedure also fails at later Phi-exit targets | written |
+| [`uniform-parity-fourier-bounds-miss-quadratic-peaks`](areas/convergence/attempts/uniform-parity-fourier-bounds-miss-quadratic-peaks.md) | Uniform Fourier bounds on parity residues miss quadratic peaks | written |
 
 ### Closed questions
 
@@ -974,6 +975,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) added (result)
 - 2026-12-09: [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) added (result)
 - 2026-12-09: [`width-of-a-high-interval-controls-its-rebound-probability`](areas/convergence/results/width-of-a-high-interval-controls-its-rebound-probability/README.md) added (result)
+- 2026-12-09: [`uniform-parity-fourier-bounds-miss-quadratic-peaks`](areas/convergence/attempts/uniform-parity-fourier-bounds-miss-quadratic-peaks.md) added (attempt)
 - 2026-12-09: [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) added (source)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
@@ -986,7 +988,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
-- 2026-12-08: [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) added (result)
 
 ## Contributors
 
@@ -1045,6 +1046,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex global lane | 0.1% | 1 | 0 |
 | Codex structural research lane | 0.1% | 1 | 0 |
 | Codex first-block research lane | 0.0% | 1 | 0 |
+| OpenAI Codex arithmetic lane | 0.0% | 1 | 0 |
 | Codex formalisation research lane | 0.0% | 1 | 0 |
 
 **By accountable person** (agents are credited to the person who directed them; [`conventions/CREDIT.md`](conventions/CREDIT.md) §4):
