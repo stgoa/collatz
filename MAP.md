@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**483 results, 37 attempts, 41 questions, 92 sources.**
+**484 results, 37 attempts, 41 questions, 92 sources.**
 
 ## Frontier: open questions
 
@@ -290,6 +290,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`rational-height-sampling-misses-uncounted-adjacent-meetings`](areas/convergence/results/rational-height-sampling-misses-uncounted-adjacent-meetings/README.md) | Rational sampling reproduces early survival and misses an integer source of meetings | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates` |  |
 | [`rational-orbit-models-force-eventual-periodicity`](areas/convergence/results/rational-orbit-models-force-eventual-periodicity.md) | Rational dynamical models of individual Collatz orbits force eventual periodicity | written | written | `bell-ghioca-tucker-2015-noetherian-orbit-intersections`, `stanley-1980-differentiably-finite-power-series` |  |
 | [`ray-index-decision-count-obstruction`](areas/convergence/results/ray-index-decision-count-obstruction/README.md) | Every inverse-ray index of a two-rotation cycle/point procedure is decidable, and it acce… | reviewed | reviewed | — |  |
+| [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) | The original-sample rebound law beyond every fixed power of the logarithm | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds`, `wren-2026-primitive-syracuse-fourier-bound` |  |
 | [`rebound-probability-and-dispersion-at-nearby-scales`](areas/convergence/results/rebound-probability-and-dispersion-at-nearby-scales/README.md) | Rebounds after first descent have reciprocal probability and dispersed heights | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`reflected-negative-annulus-control`](areas/convergence/results/reflected-negative-annulus-control/README.md) | A reflected annulus on the negative integers has zero work and zero band masses yet admit… | reviewed | reviewed | — |  |
 | [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) | Relative first-passage comparison for rare events | written | written | `tao-2019-almost-all` |  |
@@ -716,7 +717,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 39 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 40 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -733,7 +734,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`weaver-2026-ternary-harmonic-moments`](sources/weaver-2026-ternary-harmonic-moments.md) | Fixed-integer limits of the finite ternary Syracuse densities | cited | 2 |
 | [`weaver-2026-uniform-first-landing-floor`](sources/weaver-2026-uniform-first-landing-floor.md) | Weaver on a uniform lower count for every first odd landing coprime to three | cited | 20 |
 | [`wren-2026-fixed-valuation-syracuse-atoms`](sources/wren-2026-fixed-valuation-syracuse-atoms.md) | A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed val… | cited | 10 |
-| [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) | Wren's Fourier bound for primitive Syracuse frequencies | cited | 0 |
+| [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) | Wren's Fourier bound for primitive Syracuse frequencies | cited | 1 |
 
 ## Legacy IDs
 
@@ -970,6 +971,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`full-clock-rebounds-near-geometric-height-gates`](areas/convergence/results/full-clock-rebounds-near-geometric-height-gates/README.md) added (result)
 - 2026-12-09: [`high-mergers-select-one-incoming-branch`](areas/convergence/results/high-mergers-select-one-incoming-branch/README.md) added (result)
 - 2026-12-09: [`near-fast-rebounds-below-the-mersenne-cutoff`](areas/convergence/results/near-fast-rebounds-below-the-mersenne-cutoff/README.md) added (result)
+- 2026-12-09: [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) added (result)
 - 2026-12-09: [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) added (result)
 - 2026-12-09: [`width-of-a-high-interval-controls-its-rebound-probability`](areas/convergence/results/width-of-a-high-interval-controls-its-rebound-probability/README.md) added (result)
 - 2026-12-09: [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) added (source)
@@ -985,7 +987,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
 - 2026-12-08: [`descent-or-exit-from-moving-bounded-degree-covers`](areas/convergence/results/descent-or-exit-from-moving-bounded-degree-covers/README.md) added (result)
-- 2026-12-08: [`escape-forces-a-persistent-signed-ternary-layer-imbalance`](areas/convergence/results/escape-forces-a-persistent-signed-ternary-layer-imbalance/README.md) added (result)
 
 ## Contributors
 
@@ -993,13 +994,13 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 39.3% | 203 | 9 |
-| Codex research team | 13.6% | 81 | 0 |
-| Claude side lane | 9.7% | 34 | 132 |
-| OpenAI Codex research sessions | 7.7% | 57 | 0 |
+| ChatGPT main lane | 39.2% | 203 | 9 |
+| Codex research team | 13.5% | 81 | 0 |
+| Claude side lane | 9.6% | 34 | 132 |
+| OpenAI Codex research sessions | 7.9% | 58 | 0 |
 | Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
-| Claude Lean lane | 3.6% | 3 | 69 |
+| Claude Lean lane | 3.5% | 3 | 69 |
 | Codex cycle research lane | 2.3% | 22 | 0 |
 | Claude PR1 lane | 1.4% | 6 | 9 |
 | Codex four-arc research lane | 1.0% | 16 | 0 |
