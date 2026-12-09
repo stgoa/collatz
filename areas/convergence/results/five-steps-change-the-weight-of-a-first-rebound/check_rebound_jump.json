@@ -1,0 +1,170 @@
+{
+  "scope": "Native ordinary 3x+1. Small rows enumerate every positive start up to R. Large rows replay one prescribed source each. Peaks are measured from landing.",
+  "exhaustive": [
+    {
+      "k": 4,
+      "starts_checked_1_through_R": 15,
+      "ordinary_budget_K": 7,
+      "maximum_except_R_by_K": 52,
+      "witness_in_upper_half": 11,
+      "maximum_through_K_plus_4": 160,
+      "sole_start_reaching_it": 15,
+      "first_clock": 7,
+      "exact_hit_deadline": 21,
+      "starts_hitting_H_exactly": [
+        15
+      ]
+    },
+    {
+      "k": 6,
+      "starts_checked_1_through_R": 63,
+      "ordinary_budget_K": 11,
+      "maximum_except_R_by_K": 484,
+      "witness_in_upper_half": 47,
+      "maximum_through_K_plus_4": 1456,
+      "sole_start_reaching_it": 63,
+      "first_clock": 11,
+      "exact_hit_deadline": 25,
+      "starts_hitting_H_exactly": [
+        63
+      ]
+    },
+    {
+      "k": 8,
+      "starts_checked_1_through_R": 255,
+      "ordinary_budget_K": 15,
+      "maximum_except_R_by_K": 4372,
+      "witness_in_upper_half": 191,
+      "maximum_through_K_plus_4": 13120,
+      "sole_start_reaching_it": 255,
+      "first_clock": 15,
+      "exact_hit_deadline": 29,
+      "starts_hitting_H_exactly": [
+        255
+      ]
+    },
+    {
+      "k": 10,
+      "starts_checked_1_through_R": 1023,
+      "ordinary_budget_K": 19,
+      "maximum_except_R_by_K": 39364,
+      "witness_in_upper_half": 767,
+      "maximum_through_K_plus_4": 118096,
+      "sole_start_reaching_it": 1023,
+      "first_clock": 19,
+      "exact_hit_deadline": 33,
+      "starts_hitting_H_exactly": [
+        1023
+      ]
+    },
+    {
+      "k": 12,
+      "starts_checked_1_through_R": 4095,
+      "ordinary_budget_K": 23,
+      "maximum_except_R_by_K": 354292,
+      "witness_in_upper_half": 3071,
+      "maximum_through_K_plus_4": 1062880,
+      "sole_start_reaching_it": 4095,
+      "first_clock": 23,
+      "exact_hit_deadline": 37,
+      "starts_hitting_H_exactly": [
+        4095
+      ]
+    },
+    {
+      "k": 14,
+      "starts_checked_1_through_R": 16383,
+      "ordinary_budget_K": 27,
+      "maximum_except_R_by_K": 3188644,
+      "witness_in_upper_half": 12287,
+      "maximum_through_K_plus_4": 9565936,
+      "sole_start_reaching_it": 16383,
+      "first_clock": 27,
+      "exact_hit_deadline": 41,
+      "starts_hitting_H_exactly": [
+        16383
+      ]
+    },
+    {
+      "k": 16,
+      "starts_checked_1_through_R": 65535,
+      "ordinary_budget_K": 31,
+      "maximum_except_R_by_K": 28697812,
+      "witness_in_upper_half": 49151,
+      "maximum_through_K_plus_4": 86093440,
+      "sole_start_reaching_it": 65535,
+      "first_clock": 31,
+      "exact_hit_deadline": 45,
+      "starts_hitting_H_exactly": [
+        65535
+      ]
+    }
+  ],
+  "congruence": {
+    "modulus": 128,
+    "three_to_32_mod_128": 1,
+    "k_mod_32_with_128_dividing_15_times_3_to_k_minus_4_plus_1": [
+      24
+    ]
+  },
+  "individual_witnesses": [
+    {
+      "k": 24,
+      "odd_unit_start": 15728639,
+      "R": 16777215,
+      "H": 564859072960,
+      "maximum_before_last_clock": 397166535682,
+      "V": 595749803524,
+      "first_clock_at_or_above_H": 52
+    },
+    {
+      "k": 56,
+      "odd_unit_start": 67553994410557439,
+      "R": 72057594037927935,
+      "H": 1046695266054721074427023040,
+      "maximum_before_last_clock": 735957608944725755456500582,
+      "V": 1103936413417088633184750874,
+      "first_clock_at_or_above_H": 116
+    },
+    {
+      "k": 88,
+      "odd_unit_start": 290142196707511001929482239,
+      "R": 309485009821345068724781055,
+      "H": 1939547459575047205753643884328161631120320,
+      "maximum_before_last_clock": 1363744307513705066545530856168238646881482,
+      "V": 2045616461270557599818296284252357970322224,
+      "first_clock_at_or_above_H": 180
+    }
+  ],
+  "exact_hit_congruence": {
+    "modulus": 2187,
+    "period": 1458,
+    "k_residues": [
+      992
+    ],
+    "joint_period": 23328,
+    "joint_k_residues": [
+      18488
+    ]
+  },
+  "delayed_exact_hits": [
+    {
+      "k": 992,
+      "landing_bits": 992,
+      "H_bits": 1574,
+      "first_common_ordinary_clock": 16,
+      "first_common_odd_site_ordinary_clock": 17,
+      "R_first_exact_H_clock": 1983,
+      "unit_first_exact_H_clock": 1998
+    },
+    {
+      "k": 2450,
+      "landing_bits": 2450,
+      "H_bits": 3885,
+      "first_common_ordinary_clock": 16,
+      "first_common_odd_site_ordinary_clock": 17,
+      "R_first_exact_H_clock": 4899,
+      "unit_first_exact_H_clock": 4914
+    }
+  ]
+}
