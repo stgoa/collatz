@@ -1,0 +1,35 @@
+{
+  "scope": "Bounds for the walk constants in the ordinary-clock limit law.",
+  "ladder_prefix_horizon": 1024,
+  "logarithm_series_terms": 48,
+  "unhit_probability_each_own_law_less_than": "1e-15",
+  "decimal_places_outward": 12,
+  "tilted_ascending_c_plus": [
+    "0.831837568522",
+    "0.831837568523"
+  ],
+  "fair_descending_c_minus": [
+    "0.756490420020",
+    "0.756490420021"
+  ],
+  "rebound_kappa": [
+    "1.258554303200",
+    "1.258554303201"
+  ],
+  "tilted_shortcut_log_drift": [
+    "0.130812035941",
+    "0.130812035942"
+  ],
+  "ordinary_clock_center_lambda": [
+    "13.377973879922",
+    "13.377973879923"
+  ],
+  "ordinary_clock_variance_sigma_squared": [
+    "268.916576475033",
+    "268.916576475034"
+  ],
+  "ordinary_clock_standard_deviation_sigma": [
+    "16.398676058604",
+    "16.398676058605"
+  ]
+}
