@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**477 results, 37 attempts, 41 questions, 91 sources.**
+**478 results, 37 attempts, 41 questions, 91 sources.**
 
 ## Frontier: open questions
 
@@ -354,6 +354,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`variable-depth-inverse-escape-barrier`](areas/convergence/results/variable-depth-inverse-escape-barrier/README.md) | A variable-depth two-block inverse escape with smaller W5 inputs, and fixed-precision inv… | reviewed | reviewed | — |  |
 | [`weighted-ordinary-decoder-boundary-forces-convergence`](areas/convergence/results/weighted-ordinary-decoder-boundary-forces-convergence.md) | A weighted ordinary single-integer test suffices for convergence | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`whole-packet-historical-certificates`](areas/convergence/results/whole-packet-historical-certificates/README.md) | Whole-packet historical searches give an exact current at N = 65536 and a one-sided curre… | reviewed | reviewed | — |  |
+| [`width-of-a-high-interval-controls-its-rebound-probability`](areas/convergence/results/width-of-a-high-interval-controls-its-rebound-probability/README.md) | The width of a high interval controls its rebound probability | written | written | `blackwell-1948-renewal-theorem`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 
 ### Attempts (approaches that failed or stalled)
 
@@ -710,7 +711,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 33 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 34 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -959,6 +960,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`five-steps-change-the-weight-of-a-first-rebound`](areas/convergence/results/five-steps-change-the-weight-of-a-first-rebound/README.md) added (result)
 - 2026-12-09: [`full-clock-rebounds-near-geometric-height-gates`](areas/convergence/results/full-clock-rebounds-near-geometric-height-gates/README.md) added (result)
 - 2026-12-09: [`high-mergers-select-one-incoming-branch`](areas/convergence/results/high-mergers-select-one-incoming-branch/README.md) added (result)
+- 2026-12-09: [`width-of-a-high-interval-controls-its-rebound-probability`](areas/convergence/results/width-of-a-high-interval-controls-its-rebound-probability/README.md) added (result)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
 - 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
@@ -978,7 +980,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`finite-ternary-transfer-detects-the-least-hitting-source`](areas/convergence/results/finite-ternary-transfer-detects-the-least-hitting-source/README.md) added (result)
 - 2026-12-08: [`first-attainable-rebound-cutoffs-have-vanishing-weight`](areas/convergence/results/first-attainable-rebound-cutoffs-have-vanishing-weight/README.md) added (result)
 - 2026-12-08: [`first-contact-entropy-on-a-fixed-orbit`](areas/convergence/results/first-contact-entropy-on-a-fixed-orbit/README.md) added (result)
-- 2026-12-08: [`fixed-moduli-do-not-control-late-rebounds`](areas/convergence/results/fixed-moduli-do-not-control-late-rebounds/README.md) added (result)
 
 ## Contributors
 
@@ -986,10 +987,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 39.7% | 203 | 9 |
+| ChatGPT main lane | 39.6% | 203 | 9 |
 | Codex research team | 13.7% | 81 | 0 |
-| Claude side lane | 9.8% | 34 | 132 |
-| OpenAI Codex research sessions | 6.8% | 51 | 0 |
+| Claude side lane | 9.7% | 34 | 132 |
+| OpenAI Codex research sessions | 7.0% | 52 | 0 |
 | Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.8% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
@@ -998,7 +999,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex four-arc research lane | 1.1% | 16 | 0 |
 | Codex root research lane | 1.0% | 18 | 0 |
 | Codex arithmetic research | 0.9% | 12 | 0 |
-| Codex structural research | 0.8% | 9 | 0 |
+| Codex structural research | 0.7% | 9 | 0 |
 | Codex signed-endpoint formalisation lane | 0.7% | 5 | 0 |
 | ChatGPT handoff conversation | 0.6% | 2 | 0 |
 | OpenAI Codex | 0.5% | 5 | 0 |
