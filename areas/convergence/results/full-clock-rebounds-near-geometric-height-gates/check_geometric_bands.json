@@ -1,0 +1,67 @@
+{
+  "scope": "Finite ordinary paths and integer spacing comparisons. Clocks start at landing.",
+  "exact_gate_witnesses": {
+    "j_checked_inclusive": [
+      2,
+      64
+    ],
+    "examples": [
+      {
+        "j": 2,
+        "R_j": 5,
+        "H_j": 16,
+        "first_hit_clock": 1
+      },
+      {
+        "j": 8,
+        "R_j": 383,
+        "H_j": 13120,
+        "first_hit_clock": 13
+      },
+      {
+        "j": 32,
+        "R_j": 6442450943,
+        "H_j": 3706040377703680,
+        "first_hit_clock": 61
+      },
+      {
+        "j": 64,
+        "R_j": 27670116110564327423,
+        "H_j": 6867367640585024969315698178560,
+        "first_hit_clock": 125
+      }
+    ]
+  },
+  "odd_step_with_no_halving": {
+    "Q": 19,
+    "j_checked_inclusive": [
+      2,
+      40
+    ],
+    "valid_j_inclusive": [
+      8,
+      40
+    ],
+    "first_example": {
+      "from_band": [
+        13120,
+        13126
+      ],
+      "to_band": [
+        39364,
+        39384
+      ],
+      "odd_x": 13123,
+      "ordinary_next": 39370
+    }
+  },
+  "spacing": {
+    "P": 12,
+    "Q": 19,
+    "b_checked_inclusive": [
+      1,
+      9
+    ],
+    "strict_lower_spacing": "1/38"
+  }
+}
