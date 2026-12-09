@@ -1,0 +1,233 @@
+{
+  "scope": "Finite native ordinary trajectories, dyadic entry guards and exact conditional counts. Density and growth asymptotics use the proof.",
+  "search_ranges": {
+    "k": [
+      12,
+      256
+    ],
+    "i": [
+      2,
+      8
+    ],
+    "c": [
+      1,
+      4
+    ]
+  },
+  "two_run_trajectories": [
+    {
+      "c": 1,
+      "replayed": 28,
+      "first_k": 22,
+      "first_i": 6,
+      "first_case": {
+        "u": 63,
+        "first_odd_shortcuts": 16,
+        "second_odd_shortcuts": 7,
+        "ordinary_clocks_to_record": 46,
+        "start_bits": 22,
+        "record_bits": 36
+      }
+    },
+    {
+      "c": 2,
+      "replayed": 12,
+      "first_k": 24,
+      "first_i": 4,
+      "first_case": {
+        "u": 15,
+        "first_odd_shortcuts": 20,
+        "second_odd_shortcuts": 6,
+        "ordinary_clocks_to_record": 52,
+        "start_bits": 24,
+        "record_bits": 40
+      }
+    },
+    {
+      "c": 3,
+      "replayed": 6,
+      "first_k": 56,
+      "first_i": 4,
+      "first_case": {
+        "u": 15,
+        "first_odd_shortcuts": 52,
+        "second_odd_shortcuts": 7,
+        "ordinary_clocks_to_record": 118,
+        "start_bits": 56,
+        "record_bits": 91
+      }
+    },
+    {
+      "c": 4,
+      "replayed": 2,
+      "first_k": 120,
+      "first_i": 4,
+      "first_case": {
+        "u": 15,
+        "first_odd_shortcuts": 116,
+        "second_odd_shortcuts": 8,
+        "ordinary_clocks_to_record": 248,
+        "start_bits": 120,
+        "record_bits": 193
+      }
+    }
+  ],
+  "overlap_counts": {
+    "c_range": [
+      1,
+      4
+    ],
+    "i_range": [
+      3,
+      7
+    ],
+    "j_minus_i_range": [
+      1,
+      5
+    ],
+    "complete_old_residue_classes_tested": 18600,
+    "classes_with_earlier_success": 80,
+    "simultaneous_successes_counted_across_parameter_triples": 7
+  },
+  "fixed_cofactor_13": [
+    {
+      "d": 2,
+      "k": 5,
+      "clocks": 14,
+      "start_bits": 9,
+      "record_bits": 13
+    },
+    {
+      "d": 3,
+      "k": 11,
+      "clocks": 28,
+      "start_bits": 15,
+      "record_bits": 23
+    },
+    {
+      "d": 4,
+      "k": 19,
+      "clocks": 46,
+      "start_bits": 23,
+      "record_bits": 37
+    },
+    {
+      "d": 5,
+      "k": 43,
+      "clocks": 96,
+      "start_bits": 47,
+      "record_bits": 75
+    },
+    {
+      "d": 6,
+      "k": 91,
+      "clocks": 194,
+      "start_bits": 95,
+      "record_bits": 152
+    },
+    {
+      "d": 7,
+      "k": 187,
+      "clocks": 388,
+      "start_bits": 191,
+      "record_bits": 305
+    },
+    {
+      "d": 8,
+      "k": 315,
+      "clocks": 646,
+      "start_bits": 319,
+      "record_bits": 508
+    },
+    {
+      "d": 9,
+      "k": 699,
+      "clocks": 1416,
+      "start_bits": 703,
+      "record_bits": 1117
+    }
+  ],
+  "shell_pair_counts": {
+    "aligned_parameter_tuples": 80,
+    "unmarked_pairs": 4352,
+    "both_entries_divisible_by_three": 461,
+    "unaligned_control": {
+      "n": 12,
+      "i": 10,
+      "e": 7,
+      "r": 3,
+      "v": 1,
+      "independence_predicts": 2,
+      "observed": 0
+    }
+  },
+  "variable_word_controls": {
+    "n": 17,
+    "i": 15,
+    "d": 1,
+    "native_words": [
+      {
+        "zero_positions": [
+          0,
+          9
+        ],
+        "k": 44,
+        "u": 24933,
+        "b_word": 81407,
+        "ordinary_spike_clock": 89,
+        "spike_bits": 69
+      },
+      {
+        "zero_positions": [
+          0,
+          10
+        ],
+        "k": 53,
+        "u": 30999,
+        "b_word": 54271,
+        "ordinary_spike_clock": 107,
+        "spike_bits": 83
+      },
+      {
+        "zero_positions": [
+          0,
+          9,
+          11
+        ],
+        "k": 72,
+        "u": 30837,
+        "b_word": 58879,
+        "ordinary_spike_clock": 144,
+        "spike_bits": 112
+      },
+      {
+        "zero_positions": [
+          0,
+          10,
+          11
+        ],
+        "k": 33,
+        "u": 27399,
+        "b_word": 31743,
+        "ordinary_spike_clock": 66,
+        "spike_bits": 50
+      }
+    ],
+    "word_pairs": [
+      {
+        "first_difference_at": 9,
+        "slope": 27137,
+        "residue_mod_8": 7,
+        "unmarked_pairs": 64,
+        "both_entries_divisible_by_three": 9
+      },
+      {
+        "first_difference_at": 9,
+        "slope": 27137,
+        "residue_mod_8": 7,
+        "unmarked_pairs": 64,
+        "both_entries_divisible_by_three": 9
+      }
+    ]
+  }
+}
