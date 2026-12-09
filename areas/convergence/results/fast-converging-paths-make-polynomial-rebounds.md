@@ -10,7 +10,8 @@ claim: >
   clock, where R=floor(Y^beta). Even across the entire square-log
   observation, a set of at most Y^(1-delta) high sites catches a
   power-small fraction of these paths for beta sufficiently close to
-  one depending on delta. The construction uses written inverse-tree
+  one depending on delta. In the same populations the probability of any
+  high after first square-root entry is power-small. The construction uses written inverse-tree
   counts with their stated mixing inputs.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
@@ -41,6 +42,8 @@ $$
        \ll_\xi Y^{-c_\xi}.                                                 \tag{2}
 $$
 The same (1) and (2) hold for the larger event that the path makes any rebound and reaches 1 by $L\ln Y$, with no separate early cutoff for its first high. Its denominator is at least $\Pr(E)$, and the same sparse-set numerator bound applies.
+
+There is also a conclusion at the original cutoff $R_0=\lfloor\sqrt Y\rfloor$. For either of those two populations, the conditional probability of **any** visit to $[Y,\infty)$ in the full square-log window from first $R_0$-entry is $O(Y^{-c})$ when $\beta$ is sufficiently close to one. Thus the guaranteed polynomial rebounds in (1) are predominantly observed before the deeper entry, even allowing a second climb after that entry.
 
 The lower bound uses Freelan Lab's stated fixed-total input and Weaver's clocked first-landing theorem. The input to (2) is the corrected-Tao fast-passage bound. The earlier polynomial-rebound estimate, with its additional first-landing upper input, also gives $\Pr(E)=F^{-1+o(1)}$. This last equality specifies the power exponent. It does not assert an asymptotic constant.
 
@@ -89,5 +92,11 @@ The return from $y$ to $b$ takes $N+d=\mu\ln Y+O(\sqrt{\ln Y})$ ordinary steps. 
 For each selected $x$ apply [Weaver's Theorem 14, equations (40)–(41)](../../../sources/weaver-2026-uniform-first-landing-floor.md) in a source interval $(Q/4,Q]$. It gives $\gg Q/R$ odd sources whose first odd landing below or at $R$ is $x$. Since $x>R/2$, the final halving chain reaches $x$ as its first physical landing as well. Their arrival takes $\mu\ln(Q/R)+\log_2(R/x)+O(\sqrt{\ln Q}+1)$ ordinary steps. The labels give disjoint sources. Disjoint complete factor-four intervals in $[X,X^{1.001}]$ cover all except a bounded reciprocal mass at the endpoints. Each contributes $\gg (R^2/Y)/R$ *unnormalized* reciprocal mass of successes, while its full reciprocal mass is bounded. After normalization this gives (1) with the original denominator. Because $\mu<8/\ln2$, the arrival leaves room for $L\ln Y=O(\ln\ln X)$ steps under the absolute deadline. Eventual arrival at 1 prevents a prior repeat or an earlier stop at 1 before the selected landing.
 
 For (2) keep $\beta$ in a fixed interval near one with $\mu\beta+h-L\ge h/4$. Equation (2) of the [fast-descent bound](fast-descent-between-low-thresholds-has-a-gaussian-bound.md) gives, uniformly in this interval and in sets of size at most $Y^{1-\xi}$, an original probability $O_\xi(Y^{-a_\xi})$ of a visit by $L\ln Y$, for some $a_\xi>0$. This follows by using a clock deficit that is a fixed positive multiple of $\ln Y$, hence a positive multiple of $\sqrt{\ln Y}$ in standardized units. On $E$, every observed visit is by $L\ln Y$ because the observation stops at 1. Divide by (1) and restrict $1-\beta<a_\xi/2$ to obtain (2).
+
+For the square-root conclusion let $A_s$ be the first raw entry at or below $s$. On either population, $A_{R_0}$ is finite before or at the observed arrival at 1. The finite-early bound (1) in the same source shows that, outside an original probability $O(Y^{-c_1})$,
+$$
+ A_{R_0}-A_R\ge\mu\ln(R/R_0)-(h/8)\ln Y .
+$$
+The remaining time to 1 on these paths is at most $\mu\ln R_0+h\ln Y-(h/8)\ln Y+O(1)$, using $\mu\beta+h-L\ge h/4$. At $R_0$ the power-gap case of (2) in the same source bounds the original probability of **any** high within this remaining time by $O(Y^{-c_2})$. Both exponents are uniform for $\beta$ in the indicated interval near one. Dividing the two errors by (1) gives the claim once $1-\beta<\min(c_1,c_2)/2$.
 
 For the optional upper exponent, apply the [polynomial-rebound estimate](polynomial-rebounds-after-first-descent/README.md) at tilt $p=3/4$ and $\epsilon=(1-\beta)/\beta$. Its critical ordinary-clock coefficient is $\kappa$, since its shortcut drift is $3v/4$. Its larger-clock clause applies to $(\kappa+1)\ln F$ once $\beta$ is sufficiently close to one. The probability of an early high of any eventual fate is then $F^{-1+o(1)}$, which bounds $\Pr(E)$ from above. The additional first-landing upper input is used only here. The construction imposes a certified return and reaches a power gap at every large gate. It leaves the full-clock probability of high visits on paths whose subsequent fate is unknown open.
