@@ -217,6 +217,27 @@ source-mass floor use the written arguments above.
 
 ## Scope
 
+Even at a merger where **both** parents are coprime to three, their
+original visit probabilities need not be comparable. In the range of
+(2), take the largest site $V$ observed among all sources. The two-arm
+construction gives $V\ge4z>3Y+1$. On its first observed occurrence its
+predecessor must be the odd $v=(V-1)/3$: an arrival from $2V$ would
+contradict maximality. An earlier odd departure after $R$-entry was
+needed to reach $v>R$, so $v$ and $2V$ are both units modulo three.
+One is observed and the other has zero observed weight.
+
+There is a quantitative version when also $F\to\infty$. Take $V$ to
+be the largest site seen from a unit first $R$-landing. It still exceeds
+$3Y+1$. The [complete unit-landing cohort](../how-many-paths-reveal-a-new-high-site.md)
+gives the odd parent original visit probability $\gg1/R$. The even
+parent $2V$ can only be observed by sources whose landing $m$ is
+divisible by three. All such sources are dyadic multiples of $m$, as
+every odd departure makes a unit. For each $m$ their unnormalized
+reciprocal weights sum to at most $2/X$, and the full normalizer is
+of order $\ln X$. Thus the other parent has probability
+$O(R/(X\ln X))$. This separates the two individual weights without
+giving a positive lower limit for the larger one.
+
 Deleting the unselected incoming edges leaves at most one incoming and
 one outgoing edge per vertex. At a growing height gap the probability
 that any observed high parent uses a deleted edge tends to zero. Many
