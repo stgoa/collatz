@@ -1,0 +1,139 @@
+{
+  "scope": "Exact finite trajectory and model identities. These cases do not estimate a limit law.",
+  "high_native_representative_per_parity_word": {
+    "shortcut_steps": 8,
+    "words": 256,
+    "strict_ordinary_site_pairs_compared": 20224,
+    "completed_excursions_across_words": 808
+  },
+  "ordinary_first_passages": [
+    {
+      "start": 257,
+      "upper": 128,
+      "lower": 32,
+      "entry_clock": 9,
+      "exit_clock": 16,
+      "entry_site": 109,
+      "exit_site": 31,
+      "record_clocks_from_entry": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "peak_clocks_from_entry": [
+        1,
+        3,
+        5
+      ],
+      "maximum_ordinary_drawup": "124/41"
+    },
+    {
+      "start": 123,
+      "upper": 60,
+      "lower": 18,
+      "entry_clock": 14,
+      "exit_clock": 32,
+      "entry_site": 59,
+      "exit_site": 11,
+      "record_clocks_from_entry": [
+        0,
+        11,
+        12,
+        18
+      ],
+      "peak_clocks_from_entry": [
+        8,
+        11,
+        15
+      ],
+      "maximum_ordinary_drawup": "304/59"
+    },
+    {
+      "start": 203,
+      "upper": 100,
+      "lower": 30,
+      "entry_clock": 9,
+      "exit_clock": 21,
+      "entry_site": 86,
+      "exit_site": 28,
+      "record_clocks_from_entry": [
+        0,
+        1,
+        9,
+        12
+      ],
+      "peak_clocks_from_entry": [
+        0,
+        4,
+        10
+      ],
+      "maximum_ordinary_drawup": "196/43"
+    },
+    {
+      "start": 90,
+      "upper": 45,
+      "lower": 12,
+      "entry_clock": 1,
+      "exit_clock": 11,
+      "entry_site": 45,
+      "exit_site": 10,
+      "record_clocks_from_entry": [
+        0,
+        3,
+        4,
+        7,
+        10
+      ],
+      "peak_clocks_from_entry": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "maximum_ordinary_drawup": "40/13"
+    },
+    {
+      "start": 256,
+      "upper": 128,
+      "lower": 16,
+      "entry_clock": 1,
+      "exit_clock": 4,
+      "entry_site": 128,
+      "exit_site": 16,
+      "record_clocks_from_entry": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "peak_clocks_from_entry": [
+        0,
+        1,
+        2
+      ],
+      "maximum_ordinary_drawup": "1"
+    }
+  ],
+  "small_height_control": {
+    "raw_unstopped_cycle": [
+      1,
+      4,
+      2,
+      1
+    ],
+    "model": [
+      "1",
+      "3",
+      "3/2",
+      "3/4"
+    ],
+    "native_record_clocks": [
+      0
+    ],
+    "model_record_clocks": [
+      0,
+      3
+    ]
+  }
+}
