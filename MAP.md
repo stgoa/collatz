@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**472 results, 37 attempts, 41 questions, 91 sources.**
+**473 results, 37 attempts, 41 questions, 91 sources.**
 
 ## Frontier: open questions
 
@@ -98,6 +98,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`common-clock-restart-before-adjacent-descent`](areas/convergence/results/common-clock-restart-before-adjacent-descent/README.md) | Restart both adjacent orbits at a common clock just before descent | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`common-critical-rank-basis`](areas/convergence/results/common-critical-rank-basis/README.md) | Keeping both critical pair types lets sigma rules and rho rules share one strict rank aft… | reviewed | reviewed | — |  |
 | [`complementary-run-bridges`](areas/convergence/results/complementary-run-bridges/README.md) | Complete run-block bridges on the complementary family certify about 55.28% of its leadin… | reviewed | reviewed | — |  |
+| [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) | Completed rebounds have summable visit weights | written | written | `blackwell-1948-renewal-theorem`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) | Computable multiplicative characters distinguish escape from eventual periodicity | written | written | — |  |
 | [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) | Adjacent first landings remain far from independent after conditioning | written | written | `shaik-2026-polylogarithmic-descent` |  |
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
@@ -705,7 +706,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`simons-2008-generalized-syracuse-cycles`](sources/simons-2008-generalized-syracuse-cycles.md) | Simons (2008): bounds for cycles of generalized Syracuse sequences | cited | 0 |
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
-| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 28 |
+| [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 29 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -949,6 +950,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
 - 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
@@ -973,7 +975,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`fixed-target-odd-orbit-tuples-are-zariski-dense`](areas/convergence/results/fixed-target-odd-orbit-tuples-are-zariski-dense/README.md) added (result)
 - 2026-12-08: [`fourth-power-classes-reconstruct-odd-steps`](areas/convergence/results/fourth-power-classes-reconstruct-odd-steps/README.md) added (result)
 - 2026-12-08: [`fundamental-pell-solutions-at-large-odd-starts`](areas/convergence/results/fundamental-pell-solutions-at-large-odd-starts/README.md) added (result)
-- 2026-12-08: [`gaussian-clock-bounds-new-high-visits-after-descent`](areas/convergence/results/gaussian-clock-bounds-new-high-visits-after-descent/README.md) added (result)
 
 ## Contributors
 
@@ -984,7 +985,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT main lane | 40.0% | 203 | 9 |
 | Codex research team | 13.8% | 81 | 0 |
 | Claude side lane | 9.8% | 34 | 132 |
-| OpenAI Codex research sessions | 6.0% | 46 | 0 |
+| OpenAI Codex research sessions | 6.2% | 47 | 0 |
 | Claude review lane | 5.7% | 0 | 126 |
 | Claude cycles lane | 4.8% | 30 | 0 |
 | Claude Lean lane | 3.6% | 3 | 69 |
@@ -1006,7 +1007,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex main research lane | 0.3% | 6 | 0 |
 | Codex arithmetic geometry | 0.3% | 3 | 0 |
 | Codex Diophantine research | 0.3% | 6 | 0 |
-| Codex formalisation lane | 0.3% | 2 | 0 |
+| Codex formalisation lane | 0.2% | 2 | 0 |
 | Codex crossing research lane | 0.2% | 2 | 0 |
 | Codex arithmetic and mathematical research lanes | 0.2% | 1 | 0 |
 | Codex arithmetic research lane | 0.2% | 3 | 0 |
