@@ -1,0 +1,27 @@
+{
+  "signed_target_magnitude": 11,
+  "endpoint_cap": 1496519,
+  "positive_odd_sources_checked": 748260,
+  "sources_reaching_target": 99948,
+  "maximum_hit_depth": 149,
+  "maximum_uncached_routing_segment": 124,
+  "proper_sources_with_inverse_multiplier_at_most_two": [
+    {
+      "source": 15,
+      "odd_depth": 1,
+      "total_divisions": 2
+    }
+  ],
+  "positive_forward_checks": {
+    "targets_checked": 23,
+    "maximum_precision": 6,
+    "two_dip_orbit": [
+      763,
+      1145,
+      859,
+      1289,
+      967
+    ],
+    "least_proper_ancestor_at_precision_two": 1017
+  }
+}
