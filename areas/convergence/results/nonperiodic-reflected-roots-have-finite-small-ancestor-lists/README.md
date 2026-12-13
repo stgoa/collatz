@@ -1,7 +1,7 @@
 ---
 id: nonperiodic-reflected-roots-have-finite-small-ancestor-lists
 kind: result
-title: A nonperiodic reflected root determines a finite list of small Collatz ancestors
+title: Small Collatz ancestors and the ternary limits of record highs
 status: written
 claim: >
   Use the positive unabsorbed odd-only 3x+1 map. Fix a negative rational
@@ -14,6 +14,11 @@ claim: >
   through K+floor(c log base 3/2 of K) at density-one precisions for
   every positive c below 1/H_2(log base 3 of 2). On every fixed positive
   orbit, running highs have bounded ternary precision at this root.
+  Among lowest-term rationals with odd numerator and odd denominator
+  prime to three, the ternary limits of long positive record segments
+  with varying starts are exactly the negative cycle phases with all
+  reverse prefix multipliers below one through one lap. The entire set
+  of ternary record limits is the closure of those phases.
   In particular the minimum including depth zero is
   eventually one fixed affine function. At −11, for every K≥1 and
   every such target, the least proper ancestor (depths 1 through K)
@@ -26,7 +31,7 @@ evidence: [check_minus_eleven_ancestors.json]
 tags: [convergence, inverse-orbits, ternary-residues, boundedness, minimum-ancestor]
 ---
 
-# A nonperiodic reflected root determines a finite list of small Collatz ancestors
+# Small Collatz ancestors and the ternary limits of record highs
 
 ## Statement
 
@@ -67,6 +72,12 @@ entropy. Along any one positive odd orbit, a site that matches an
 increasing number $K$ of ternary digits of the comparison root must
 have a site $K$ steps earlier that is increasingly large relative to it.
 Thus running highs along one orbit have bounded precision at that root.
+Among odd-over-odd rationals with denominator prime to three, a ternary
+limit of arbitrarily long finite record segments occurs exactly at a
+negative cycle phase whose every reverse prefix through one lap has
+multiplier below one. The full set of ternary record limits, including
+irrational points, is the closure of these phases. The starts of those
+segments may vary.
 
 At $p=11,q=1$ the finite calculation gives a sharp result at **every**
 precision $K\ge1$. The unique least proper source through depth $K$
@@ -230,12 +241,85 @@ negative rational comparison point. The bound may depend on the
 point and the start. For instance $-13$ satisfies the nonperiodicity hypothesis. The
 reflected numerator follows $13\to19\to7\to5\to7$, so 13 itself never returns.
 
-Finite records can still approach other ternary limits. For any $d\ge1$,
-start at $2^d b-1$ with $b$ positive and even. The next $d$ odd steps
-all have exponent one, so $3^d b-1$ is a strict running high congruent to
-$-1$ modulo $3^d$. These witnesses can start on different orbits.
-Boundedness would require control on the sequence of records from
-one fixed positive integer.
+### Which odd rational numbers can be limits of record highs?
+
+Call $r\in\mathbb Z_3$ a record limit if there are positive odd orbit
+segments of lengths tending to infinity whose endpoints strictly exceed
+all preceding sites of their respective segments and converge to $r$ in
+the ternary metric. A congruence modulo each fixed power of three must
+hold eventually. The starting integer may vary between segments.
+
+For a rational $r=a/q$ in lowest terms with $a,q$ odd, $q>0$ and
+$3\nmid q$, the following is an exact criterion. The number $r$ must lie
+on a negative odd-rational cycle, and, going backwards around that cycle
+from $r$, the multiplier $F_j=2^{S_j}/3^j$ must be below one at every
+nonempty prefix through one lap. Here $S_j$ is the sum of the first $j$
+reverse exponents. Conversely every such phase is a record limit.
+
+To prove necessity, denote a sequence of record endpoints by $y$.
+Their real heights go to infinity because a segment ending in a strict
+high has distinct positive sites. For the last $j$ odd steps, read the
+exponents in reverse order. The $i$-th ancestor on the segment equals
+$$
+           F_i(y-A_i),\qquad A_i=\sum_{l=1}^i\frac{1}{3F_l}.
+$$
+Since every exponent is at least one, $A_i\le(3/2)^i-1$. For fixed $i$,
+the strict record gives $F_i<y/(y-A_i)$ at large $y$. The possible
+values $2^S/3^i$ are discrete above one and never equal one for $i\ge1$.
+Thus $F_i<1$ eventually. At each fixed depth this leaves finitely many
+words. Successive subsequences yield an infinite reverse word with
+$F_i<1$ at every prefix. For each prefix, ternary convergence and the
+inverse formulas show that the corresponding sites $z_i=F_i(r-A_i)$
+have denominators dividing $q$. They have odd numerators and denominators,
+so each step forward is exact and returns to the preceding site.
+
+Now $A_i\ge i/3$ and hence $z_i<0$ for all sufficiently large $i$.
+Fix any such site. Every further prefix has relative multiplier
+$F_{i+j}/F_i<1/F_i$. If $z_i$ were nonperiodic, the finite signed
+word list would allow only finitely many such prefixes. Thus every
+sufficiently late $z_i$ is periodic. Following their deterministic
+forward orbits shows that every site in the ray, including $r$, lies
+on the same negative cycle. A positive site cannot return to a negative
+site. The reverse word must follow that cycle at every step.
+
+For sufficiency, repeat the indicated cycle backwards. The full-lap
+multiplier is below one, so every nonempty prefix has multiplier below
+one. At depth $d$, choose arbitrarily large positive odd $y$ congruent
+to $r$ modulo $3^d$. All $d$ inverse steps lift to integers, and their
+positive sources are $F_i(y-A_i)<y$. They form a segment with a strict
+final high. Letting $d$ increase proves the claimed ternary convergence.
+
+The same argument describes the full record-limit set, including its
+irrational members. For an arbitrary ternary limit the diagonal selection
+still gives a coherent legal word with every $F_i<1$. Conversely any
+such word gives finite records by taking positive odd lifts at each depth.
+Each length-$d$ prefix determines one target residue modulo $3^d$,
+as the inverse has the form $(2^{S_d}y-D_d)/3^d$. Its integral endpoint
+forces each prefix to be integral by reduction modulo successive powers
+of three. Here $D_1=1$ for the first inverse step and
+$D_{i+1}=2^{e_{i+1}}D_i+3^i$ for subsequent steps, so all $D_i$ are odd.
+
+Periodically repeat this length-$d$ word. Each prefix multiplier of the
+repetition is below one. Its fixed rational target is
+$-D_d/(3^d-2^{S_d})$, a negative odd-over-odd rational with denominator
+prime to three. It satisfies the same target congruence through depth $d$.
+All its reverse steps are therefore exact, and it is one of the allowed
+cycle phases. Every finite ternary neighborhood of any record limit thus
+contains an allowed phase. The record-limit set is closed. If points of
+the set approach $v$, then for each $d$ choose such a point congruent to
+$v$ modulo $3^d$, and one of its strict record segments of length at least
+$d$ in the same residue class. Their endpoints tend to $v$. This proves
+the closure assertion.
+
+For example, $-5$ and $-7$ are phases of the same negative odd cycle.
+At $-7$ the reverse multipliers are $2/3$ and $8/9$, so it is a record
+limit. At $-5$ the first multiplier is $4/3$, so it is excluded. No positive
+integer, even or odd, can be a record limit. From such an integer,
+every legal inverse step stays a positive integer, whereas
+$F_i(r-A_i)<0$ eventually. The rational equivalence above uses the
+specified parity. An infinite
+sequence of records from one start could have an irrational ternary
+limit, and the construction for an allowed phase uses varying starts.
 
 ### The root at minus eleven
 
@@ -295,7 +379,10 @@ to 967. The least proper ancestor of 763 through two steps is 1017.
 The [receipt](check_minus_eleven_ancestors.json) records the routing
 counts, maximum checked hit depth, and the unique qualifying proper
 source. It also records an independent positive forward search over 23
-targets through precision six and the four-step example. The comparisons
+targets through precision six and the four-step example. It also checks every
+reverse word through depth eight whose prefix multipliers stay below one.
+For each of the 313 words it reconstructs both a negative rational cycle
+and a positive segment ending at a strict high. The comparisons
 deciding the count use integer arithmetic.
 The checker also verifies the rational constants used in the large-site
 estimate.
@@ -309,9 +396,11 @@ nonperiodic negative integers to bound sums of weights. The argument
 here uses distinct leaf numerators to extract the entire eventual
 list under a fixed positive source budget. Lean Assurance Lab gives a sharper uniform correction bound
 for simple reflected integer paths avoiding 1. The notebook has earlier
-examples of roots whose inverse searches miss smaller sources. Novelty
+examples of roots whose inverse searches miss smaller sources. Weaver
+also treats a larger set defined by asymptotic inverse-word cost. Novelty
 undetermined.
 [Weaver, Theorem 7](https://rstation.ai/problems/collatz/papers/108)
 · [Freelan, Proposition 4.3](../../../../sources/freelan-lab-2026-predecessor-density-growth.md)
 · [Lean Assurance Lab, reflected product bound](https://rstation.ai/problems/collatz/papers/339)
+· [Weaver, inverse-cost set, Theorem 4](https://rstation.ai/problems/collatz/papers/184)
 · [Earlier inverse-only exclusions](../inverse-only-exclusions-short-forward/README.md)

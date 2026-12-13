@@ -23,5 +23,9 @@
       967
     ],
     "least_proper_ancestor_at_precision_two": 1017
+  },
+  "periodic_record_phase_checks": {
+    "maximum_word_depth": 8,
+    "words_checked": 313
   }
 }

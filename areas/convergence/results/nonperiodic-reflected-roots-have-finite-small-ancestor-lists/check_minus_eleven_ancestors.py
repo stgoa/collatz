@@ -66,6 +66,44 @@ def verify_positive_examples():
             "two_dip_orbit": path, "least_proper_ancestor_at_precision_two": 1017}
 
 
+def verify_periodic_record_phases():
+    words = [()]
+    checked = 0
+    maximum_depth = 8
+    for depth in range(1, maximum_depth + 1):
+        next_words = []
+        for prefix in words:
+            exponent = 1
+            while 2**(sum(prefix) + exponent) < 3**depth:
+                word = prefix + (exponent,)
+                next_words.append(word)
+                divisions = sum(word)
+                intercept = 0
+                for index, letter in enumerate(word):
+                    intercept = 2**letter * intercept + 3**index
+                phase = Fraction(-intercept, 3**depth - 2**divisions)
+                modulus = 3**depth
+                residue = phase.numerator * pow(phase.denominator, -1, modulus) % modulus
+                target = residue + (2 if residue % 2 else 3) * modulus
+                source = target
+                site = phase
+                for letter in word:
+                    site = (2**letter * site - 1) / 3
+                    require(site < 0 and site.denominator % 3 and site.numerator % 2,
+                            "signed cycle phase left the odd ternary-integral lattice")
+                    numerator = 2**letter * source - 1
+                    require(numerator % 3 == 0, "nonintegral positive record ancestor")
+                    parent = numerator // 3
+                    require(0 < parent < target and odd_step(parent) == source,
+                            "positive lift did not end at a strict record")
+                    source = parent
+                require(site == phase, "signed word did not close")
+                checked += 1
+                exponent += 1
+        words = next_words
+    return {"maximum_word_depth": maximum_depth, "words_checked": checked}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="compare with the committed receipt")
@@ -115,7 +153,8 @@ def main():
                "positive_odd_sources_checked": (cap + 1) // 2, "sources_reaching_target": hits,
                "maximum_hit_depth": max_depth, "maximum_uncached_routing_segment": max_chunk,
                "proper_sources_with_inverse_multiplier_at_most_two": small,
-               "positive_forward_checks": positive_examples}
+               "positive_forward_checks": positive_examples,
+               "periodic_record_phase_checks": verify_periodic_record_phases()}
     receipt_path = Path(__file__).resolve().with_suffix(".json")
     expected = json.dumps(receipt, indent=2) + "\n"
     if args.check:
