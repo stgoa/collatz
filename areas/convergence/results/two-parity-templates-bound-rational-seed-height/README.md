@@ -196,6 +196,11 @@ This tests a candidate description of a full surviving square-log window:
 a partition of that window into 512 blocks on the scale $(\ln Y)^2$
 cannot have only two distinct blocks with a common odd count at
 arbitrarily large $Y$. A first visit to a high can occur much earlier.
+Before the *first* crossing of $Y$, there is also an elementary check:
+two equal $p$-bit words require congruent starting sites modulo $2^p$.
+If $2^p\ge Y$, two distinct positive starts below $Y$ cannot have that
+property. The additional information in (7) is that it depends only
+on the entrance height, even if intermediate states cross $Y$.
 
 **A family with arbitrary choices at every scale.** Choose independently
 a sign $\epsilon_j\in\{-1,1\}$ for each binary digit position. Use the
