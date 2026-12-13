@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**484 results, 38 attempts, 41 questions, 92 sources.**
+**485 results, 38 attempts, 41 questions, 92 sources.**
 
 ## Frontier: open questions
 
@@ -348,6 +348,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`two-common-depths-recover-the-escaping-component-weights`](areas/convergence/results/two-common-depths-recover-the-escaping-component-weights/README.md) | Two common inverse depths recover the ordered weights of escaping components | written | written | `barina-2025-convergence-2-71`, `faulconer-2026-total-logarithmic-cycle-gap`, `leen-2026-brownian-collatz-orbits`, `lyapunov-weaver-2026-periodic-dictionary-complexity`, `rhin-1987-irrationality-measure`, `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-ternary-harmonic-moments`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`two-early-branches-represent-local-orbit-pairs`](areas/convergence/results/two-early-branches-represent-local-orbit-pairs/README.md) | Two early affine branches represent a surviving local pair | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
+| [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) | Two parity templates bound the height of a rational seed | written | written | — |  |
 | [`two-parity-truncations-avoid-algebraic-curves`](areas/convergence/results/two-parity-truncations-avoid-algebraic-curves.md) | When two parity truncations avoid every fixed algebraic curve | written | written | `corvaja-zannier-2002-integral-points-on-curves`, `ridout-1958-p-adic-roth` |  |
 | [`two-selected-inverse-choices`](areas/convergence/results/two-selected-inverse-choices/README.md) | Two selected inverse choices give exact strict-rank domains and escape arbitrarily long f… | reviewed | reviewed | — |  |
 | [`two-source-normalisation-first-departure`](areas/convergence/results/two-source-normalisation-first-departure/README.md) | Both original histories normalise the coupled pair to [864z - 257] - [z], with a complete… | reviewed | reviewed | — |  |
@@ -963,6 +964,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-13: [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) added (result)
 - 2026-12-09: [`arrival-time-and-height-of-a-rare-rebound`](areas/convergence/results/arrival-time-and-height-of-a-rare-rebound/README.md) added (result)
 - 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
 - 2026-12-09: [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) added (result)
@@ -987,7 +989,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`averaging-high-visits-over-moving-height-gates`](areas/convergence/results/averaging-high-visits-over-moving-height-gates/README.md) added (result)
 - 2026-12-08: [`bounded-parity-runs-require-nearly-full-seed-height`](areas/convergence/results/bounded-parity-runs-require-nearly-full-seed-height/README.md) added (result)
 - 2026-12-08: [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) added (result)
-- 2026-12-08: [`descent-or-exit-from-every-fixed-thin-set`](areas/convergence/results/descent-or-exit-from-every-fixed-thin-set/README.md) added (result)
 
 ## Contributors
 
@@ -995,10 +996,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 39.2% | 203 | 9 |
+| ChatGPT main lane | 39.1% | 203 | 9 |
 | Codex research team | 13.5% | 81 | 0 |
 | Claude side lane | 9.6% | 34 | 132 |
-| OpenAI Codex research sessions | 7.9% | 58 | 0 |
+| OpenAI Codex research sessions | 8.0% | 59 | 0 |
 | Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
