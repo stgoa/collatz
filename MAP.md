@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**490 results, 38 attempts, 41 questions, 93 sources.**
+**491 results, 38 attempts, 41 questions, 93 sources.**
 
 ## Frontier: open questions
 
@@ -297,6 +297,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`ray-index-decision-count-obstruction`](areas/convergence/results/ray-index-decision-count-obstruction/README.md) | Every inverse-ray index of a two-rotation cycle/point procedure is decidable, and it acce… | reviewed | reviewed | — |  |
 | [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) | The original-sample rebound law beyond every fixed power of the logarithm | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds`, `wren-2026-primitive-syracuse-fourier-bound` |  |
 | [`rebound-probability-and-dispersion-at-nearby-scales`](areas/convergence/results/rebound-probability-and-dispersion-at-nearby-scales/README.md) | Rebounds after first descent have reciprocal probability and dispersed heights | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
+| [`record-growth-at-the-half-height-threshold`](areas/convergence/results/record-growth-at-the-half-height-threshold/README.md) | Record growth at the half-height threshold | written | written | `bugeaud-2022-two-logarithms` |  |
 | [`reflected-negative-annulus-control`](areas/convergence/results/reflected-negative-annulus-control/README.md) | A reflected annulus on the negative integers has zero work and zero band masses yet admit… | reviewed | reviewed | — |  |
 | [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) | Relative first-passage comparison for rare events | written | written | `tao-2019-almost-all` |  |
 | [`release-source-packing`](areas/convergence/results/release-source-packing/README.md) | Two further disjoint cancellation families raise the universal partial current's removed… | reviewed | reviewed | — |  |
@@ -663,7 +664,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
 | [`blackwell-1948-renewal-theorem`](sources/blackwell-1948-renewal-theorem.md) | Blackwell's renewal theorem for nonarithmetic increments | cited | 3 |
 | [`borgatta-2026-physical-inverse-cuts`](sources/borgatta-2026-physical-inverse-cuts.md) | A logarithmic clock for Krasikov–Lagarias inverse-tree cuts | cited | 1 |
-| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 12 |
+| [`bugeaud-2022-two-logarithms`](sources/bugeaud-2022-two-logarithms.md) | Bugeaud: effective lower bound for two logarithms | cited | 13 |
 | [`bugeaud-evertse-gyory-polynomial-s-parts`](sources/bugeaud-evertse-gyory-polynomial-s-parts.md) | Bugeaud, Evertse and Győry on prime-power factors of polynomial values | cited | 1 |
 | [`cerda-bennassar-2026-periodic-perturbations`](sources/cerda-bennassar-2026-periodic-perturbations.md) | Cerdá Bennassar (2026): perturbations of the periodic word (1,2) | cited | 0 |
 | [`chim-2025-padic-two-logarithms`](sources/chim-2025-padic-two-logarithms.md) | Chim (2025): explicit bounds for two p-adic logarithms | cited | 1 |
@@ -975,6 +976,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-13: [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) added (result)
 - 2026-12-13: [`nonperiodic-reflected-roots-have-finite-small-ancestor-lists`](areas/convergence/results/nonperiodic-reflected-roots-have-finite-small-ancestor-lists/README.md) added (result)
 - 2026-12-13: [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) added (result)
+- 2026-12-13: [`record-growth-at-the-half-height-threshold`](areas/convergence/results/record-growth-at-the-half-height-threshold/README.md) added (result)
 - 2026-12-13: [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) added (result)
 - 2026-12-13: [`banthia-2026-growth-of-individual-orbits`](sources/banthia-2026-growth-of-individual-orbits.md) added (source)
 - 2026-12-09: [`arrival-time-and-height-of-a-rare-rebound`](areas/convergence/results/arrival-time-and-height-of-a-rare-rebound/README.md) added (result)
@@ -994,7 +996,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
 - 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
-- 2026-12-08: [`adjacent-unverified-ratios-test-convergence`](areas/convergence/results/adjacent-unverified-ratios-test-convergence/README.md) added (result)
 
 ## Contributors
 
@@ -1002,10 +1003,10 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 39.0% | 203 | 9 |
+| ChatGPT main lane | 38.9% | 203 | 9 |
 | Codex research team | 13.4% | 81 | 0 |
 | Claude side lane | 9.6% | 34 | 132 |
-| OpenAI Codex research sessions | 8.4% | 64 | 0 |
+| OpenAI Codex research sessions | 8.5% | 65 | 0 |
 | Claude review lane | 5.5% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
