@@ -1,0 +1,67 @@
+{
+  "periodic_approximants": [
+    {
+      "p": 3,
+      "q": 2,
+      "next_denominator": 5,
+      "matched_digits": 6,
+      "real_sign": -1,
+      "height_bits": 3
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "next_denominator": 12,
+      "matched_digits": 16,
+      "real_sign": 1,
+      "height_bits": 10
+    },
+    {
+      "p": 19,
+      "q": 12,
+      "next_denominator": 41,
+      "matched_digits": 52,
+      "real_sign": -1,
+      "height_bits": 22
+    },
+    {
+      "p": 65,
+      "q": 41,
+      "next_denominator": 53,
+      "matched_digits": 93,
+      "real_sign": 1,
+      "height_bits": 70
+    },
+    {
+      "p": 84,
+      "q": 53,
+      "next_denominator": 306,
+      "matched_digits": 358,
+      "real_sign": -1,
+      "height_bits": 89
+    }
+  ],
+  "positive_lifts_checked_through": 80,
+  "positive_lift_examples": [
+    {
+      "depth": 2,
+      "least_odd_lift": "11"
+    },
+    {
+      "depth": 5,
+      "least_odd_lift": "479"
+    },
+    {
+      "depth": 10,
+      "least_odd_lift": "77267"
+    },
+    {
+      "depth": 20,
+      "least_odd_lift": "2639095175"
+    },
+    {
+      "depth": 80,
+      "least_odd_lift": "11171492432874466667090830255102516865"
+    }
+  ]
+}

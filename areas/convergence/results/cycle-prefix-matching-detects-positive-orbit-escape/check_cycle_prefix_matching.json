@@ -1,0 +1,369 @@
+{
+  "positive_native_matching": {
+    "last_depth": 10,
+    "seeds": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      19,
+      27,
+      47,
+      97
+    ],
+    "record_words_by_depth": [
+      1,
+      2,
+      3,
+      7,
+      12,
+      30,
+      85,
+      173,
+      476,
+      961
+    ],
+    "individual_comparisons": 15975,
+    "binary_scores_by_seed": {
+      "1": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        5
+      ],
+      "3": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        4
+      ],
+      "5": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "7": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "9": [
+        0,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "19": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      "27": [
+        1,
+        1,
+        3,
+        4,
+        5,
+        6,
+        6,
+        7,
+        7,
+        9
+      ],
+      "47": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        6,
+        6,
+        9,
+        9
+      ],
+      "97": [
+        0,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        9
+      ]
+    }
+  },
+  "bounded_law_checks": [
+    {
+      "additive": 1,
+      "start": 1,
+      "cycle_minimum": 1,
+      "entry": 0,
+      "period": 1,
+      "lap_divisions": 2,
+      "first_and_last_binary_scores": [
+        0,
+        116
+      ],
+      "first_test_depth": 1,
+      "last_test_depth": 200
+    },
+    {
+      "additive": 1,
+      "start": 3,
+      "cycle_minimum": 1,
+      "entry": 2,
+      "period": 1,
+      "lap_divisions": 2,
+      "first_and_last_binary_scores": [
+        103,
+        150
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 1,
+      "start": 7,
+      "cycle_minimum": 1,
+      "entry": 5,
+      "period": 1,
+      "lap_divisions": 2,
+      "first_and_last_binary_scores": [
+        103,
+        149
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 1,
+      "start": 27,
+      "cycle_minimum": 1,
+      "entry": 41,
+      "period": 1,
+      "lap_divisions": 2,
+      "first_and_last_binary_scores": [
+        110,
+        157
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 5,
+      "start": 19,
+      "cycle_minimum": 19,
+      "entry": 0,
+      "period": 3,
+      "lap_divisions": 5,
+      "first_and_last_binary_scores": [
+        158,
+        227
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 7,
+      "start": 5,
+      "cycle_minimum": 5,
+      "entry": 0,
+      "period": 2,
+      "lap_divisions": 4,
+      "first_and_last_binary_scores": [
+        105,
+        151
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 13,
+      "start": 211,
+      "cycle_minimum": 211,
+      "entry": 0,
+      "period": 5,
+      "lap_divisions": 8,
+      "first_and_last_binary_scores": [
+        174,
+        249
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    },
+    {
+      "additive": 61,
+      "start": 235,
+      "cycle_minimum": 235,
+      "entry": 0,
+      "period": 41,
+      "lap_divisions": 66,
+      "first_and_last_binary_scores": [
+        162,
+        241
+      ],
+      "first_test_depth": 180,
+      "last_test_depth": 260
+    }
+  ],
+  "ternary_minimax": {
+    "direct_all_residue_crosscheck_through": 6,
+    "first_positive_minimax_depth": 2,
+    "rows": [
+      {
+        "depth": 1,
+        "attained_residues": 1,
+        "inaccessible_residues": 2,
+        "maximum_minimum_excess": 0,
+        "extremal_residue_count": 1,
+        "least_extremal_residue": 2,
+        "saturated_word_total": 1,
+        "saturated_word_residue": 2,
+        "saturated_word_phase": "-1"
+      },
+      {
+        "depth": 2,
+        "attained_residues": 2,
+        "inaccessible_residues": 7,
+        "maximum_minimum_excess": 1,
+        "extremal_residue_count": 1,
+        "least_extremal_residue": 2,
+        "saturated_word_total": 3,
+        "saturated_word_residue": 2,
+        "saturated_word_phase": "-7"
+      },
+      {
+        "depth": 3,
+        "attained_residues": 3,
+        "inaccessible_residues": 24,
+        "maximum_minimum_excess": 1,
+        "extremal_residue_count": 2,
+        "least_extremal_residue": 17,
+        "saturated_word_total": 4,
+        "saturated_word_residue": 20,
+        "saturated_word_phase": "-23/11"
+      },
+      {
+        "depth": 4,
+        "attained_residues": 6,
+        "inaccessible_residues": 75,
+        "maximum_minimum_excess": 2,
+        "extremal_residue_count": 2,
+        "least_extremal_residue": 44,
+        "saturated_word_total": 6,
+        "saturated_word_residue": 74,
+        "saturated_word_phase": "-7"
+      },
+      {
+        "depth": 5,
+        "attained_residues": 10,
+        "inaccessible_residues": 233,
+        "maximum_minimum_excess": 2,
+        "extremal_residue_count": 5,
+        "least_extremal_residue": 20,
+        "saturated_word_total": 7,
+        "saturated_word_residue": 236,
+        "saturated_word_phase": "-319/115"
+      },
+      {
+        "depth": 6,
+        "attained_residues": 22,
+        "inaccessible_residues": 707,
+        "maximum_minimum_excess": 3,
+        "extremal_residue_count": 7,
+        "least_extremal_residue": 188,
+        "saturated_word_total": 9,
+        "saturated_word_residue": 722,
+        "saturated_word_phase": "-7"
+      },
+      {
+        "depth": 7,
+        "attained_residues": 50,
+        "inaccessible_residues": 2137,
+        "maximum_minimum_excess": 4,
+        "extremal_residue_count": 10,
+        "least_extremal_residue": 449,
+        "saturated_word_total": 11,
+        "saturated_word_residue": 722,
+        "saturated_word_phase": "-6805/139"
+      },
+      {
+        "depth": 8,
+        "attained_residues": 104,
+        "inaccessible_residues": 6457,
+        "maximum_minimum_excess": 4,
+        "extremal_residue_count": 39,
+        "least_extremal_residue": 161,
+        "saturated_word_total": 12,
+        "saturated_word_residue": 5096,
+        "saturated_word_phase": "-15797/2465"
+      },
+      {
+        "depth": 9,
+        "attained_residues": 254,
+        "inaccessible_residues": 19429,
+        "maximum_minimum_excess": 5,
+        "extremal_residue_count": 63,
+        "least_extremal_residue": 161,
+        "saturated_word_total": 14,
+        "saturated_word_residue": 18218,
+        "saturated_word_phase": "-69749/3299"
+      },
+      {
+        "depth": 10,
+        "attained_residues": 538,
+        "inaccessible_residues": 58511,
+        "maximum_minimum_excess": 5,
+        "extremal_residue_count": 218,
+        "least_extremal_residue": 182,
+        "saturated_word_total": 15,
+        "saturated_word_residue": 18218,
+        "saturated_word_phase": "-159181/26281"
+      }
+    ]
+  }
+}
