@@ -1,0 +1,13 @@
+{
+  "finite_shells": [
+    11,
+    350
+  ],
+  "finite_sum_upper_millionths": 16391323,
+  "tail_upper_millionths": 763244,
+  "unfinished_positions_upper_millionths": 11719,
+  "affine_errors_upper_millionths": 168941,
+  "total_upper_millionths": 17335226,
+  "all_positive_starts_through": 2048,
+  "maximum_shortcut_steps_to_one_in_range": 115
+}
