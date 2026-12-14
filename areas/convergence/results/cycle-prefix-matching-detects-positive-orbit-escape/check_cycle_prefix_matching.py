@@ -102,6 +102,7 @@ def residue_of(phase, modulus):
 
 def finite_check(max_depth, seeds):
     data = {x: prefix_data(trajectory(x, 1, max_depth)[1]) for x in seeds}
+    letters = {x: tuple(trajectory(x, 1, max_depth)[1]) for x in seeds}
     word_counts = []
     comparisons = 0
     binary_scores = {x: [] for x in seeds}
@@ -112,17 +113,22 @@ def finite_check(max_depth, seeds):
         excesses[b] = {v: terminal_excess(v, b) for v in residues}
 
     for depth in range(1, max_depth + 1):
-        phases = [periodic_phase(word, 1) for word in record_words(depth)]
+        words = list(record_words(depth))
+        phases = [periodic_phase(word, 1) for word in words]
         word_counts.append(len(phases))
         for seed in seeds:
             totals, maxima = data[seed]
             # Record every matching prefix length by testing rational
             # 2-adic congruences at the constructed periodic phase.
             matches = {b: {v: set() for v in excesses[b]} for b in range(depth + 1)}
-            for phase in phases:
+            for word, phase in zip(words, phases):
                 difference = phase.denominator * seed - phase.numerator
                 dyadic = [k for k in range(depth + 1)
                           if difference % (2**(totals[k] + 1)) == 0]
+                # Statement (1) phase by phase: the congruence with the extra bit
+                # holds exactly for the common prefixes of the start and the word.
+                require(dyadic == [k for k in range(depth + 1) if letters[seed][:k] == word[:k]],
+                        f"statement (1) failed at {(depth, seed, word)}")
                 for b in range(depth + 1):
                     v = residue_of(phase, 3**b)
                     if v in matches[b]:

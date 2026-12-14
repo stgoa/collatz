@@ -2,26 +2,33 @@
 id: parity-entropy-forces-frequent-orbit-drawdowns
 kind: result
 title: Many distinct visits below a height force deep Collatz drawdowns
-status: written
+status: reviewed
 claim: >
   Fix a positive odd d and use the unabsorbed positive shortcut 3x+d map.
-  On any simple prefix with M distinct visits below or at X, if X≤C M^b,
-  the number of strict falls by any fixed factor 1<D<3^(1+1/b) from the
-  peak since the previous fall is at least cM for M sufficiently large,
-  uniformly for fixed d,b,D,C. For each fixed e>0 one can count only falls
-  ending at or below X^(1+e). Intervening heights are unrestricted.
-  If the count of strict factor-three falls is o(t) on a nonrepeating
-  orbit, the fraction of clocks i<t with x_i≤t^b tends to zero for every
-  fixed b>0. Subexponential peak and zero factor-three restart frequency
-  together are equivalent to the critical irrational rotation parity law.
-  For d=1 subexponential peak forces strict factor-two falls at lower
-  frequency at least (2−3 log₃2)/4. On a subsequence whose parity law
-  has entropy rate h, the upper fraction of states at or below t^b is at most bh.
+  For fixed b,C>0 and 1<D<3^(1+1/b) there are c>0 and M₀, depending only
+  on d,b,C,D, such that on any simple prefix with M≥M₀ distinct visits
+  below or at X, where X≤C M^b, the number of strict falls by the factor D
+  from the peak since the previous fall is at least cM. For each fixed e>0
+  one can count only falls ending at or below X^(1+e), with c and M₀ then
+  depending on e as well. Intervening heights are unrestricted.
+  The remaining statements concern a nonrepeating orbit. If its count of
+  strict factor-three falls is o(t), the fraction of clocks i<t with
+  x_i≤t^b tends to zero for every fixed b>0. Subexponential peak and zero
+  factor-three restart frequency together are equivalent to the critical
+  irrational rotation parity law. For d=1 subexponential peak forces strict
+  factor-two falls at lower frequency at least (2−3 log₃2)/4. On a
+  subsequence of clocks whose parity law has entropy rate h, the upper
+  fraction of states at or below t^b is at most bh.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
 certificates: [check_drawdown_entropy.py]
 evidence: [check_drawdown_entropy.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit fc8de8c: every identity, inequality, constant, case split and limit of the proof re-derived; the certificate under four Python versions with and without optimisation, with five mutated copies all failing; nine independent scripts; controls (the argument covers every positive odd d and excludes no cycle; only the explicit factor-two count uses d = 1, and its inequality fails for d = 7 as it should). Verdict: holds with corrections of wording, applied (see History). Not checked: the conclusions in their asymptotic regime, since c and M_0 are not explicit and actual 3x+1 prefixes meet the hypothesis only up to M = 121 or 274 for starts below 300000; the preprints cited in the Remarks, which are comparisons and not inputs; negative integers; novelty; no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [boundedness, shortcut, orbit-growth, parity-words, entropy]
 ---
 
@@ -249,7 +256,7 @@ $v_i$. Thus $z_i$ modulo one is equidistributed.
 
 For a fixed block length $r$, discard starts whose phases are within
 $\delta$ of any of $-j\alpha$ modulo one, $0\le j\le r$, and starts
-whose next $r$ errors sum in absolute value to more than $\delta/2$.
+whose next $r$ errors have absolute values summing to more than $\delta/2$.
 Their upper proportion is at most $2(r+1)\delta+o(1)$. On the other
 starts, $z_{i+j}$ is the representative in $[0,1]$ of
 $z_i+j\alpha+\sum_{k<j}e_{i+k}$ modulo one. No integer is crossed by
@@ -296,8 +303,13 @@ cap equalities, incomplete terminal windows and restarts above the cap.
 For instance, on $15,23,35,53,80,40,20$ with $D=4/3$, $X=24$ and
 $Y=35$, two low starts reach the cap and only the reset at $20$ ends
 below it. The [receipt](check_drawdown_entropy.json)
-records all finite ranges. The strict strips tested have widths $3,7/2,5$.
-At those widths equality of the ratio of two distinct prefix gains
+records the strip lengths and counts, the clocks and state counts of the
+future-word check, the starts and prefixes of the even-count check and the
+counters of the cap audit. The other ranges are fixed in the script: starts 1
+to 256 over 96 steps for the future words, 256 clocks per start for the even
+count, and twelve starts with drops $3/2$, $2$, $7/2$ and low levels 8, 16, 32
+for the caps. The strict strips tested have factors $D=3,7/2,5$.
+At those factors equality of the ratio of two distinct prefix gains
 is impossible by prime factorization, so the closed-strip counts agree.
 The limiting assertions use the proof above.
 
@@ -324,3 +336,15 @@ The estimates allow successive restart values to tend to infinity.
 Boundedness would follow if every positive trajectory revisited some
 bounded interval infinitely often. None of the frequency conclusions
 establishes this return.
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections of wording only. Applied: the last sentences of the claim are now scoped to a nonrepeating
+  orbit, as the Statement always was (without that scope three of them were false for the orbit
+  `1, 2, 1, 2, ...` of the unabsorbed map); the first sentences of the claim introduce the constants `c`
+  and `M₀` in the order of the Statement; the Certificates section says what the receipt records and
+  which ranges are fixed in the script, and speaks of factors instead of widths; one phrase of the proof
+  is reworded. Not applied: the remark that `m`, `b`, `h` and `E` are each used for more than one thing
+  and that the claim's `e` is the Statement's `a`. No inequality, constant or proof step changed.
+  Status set to `reviewed`.

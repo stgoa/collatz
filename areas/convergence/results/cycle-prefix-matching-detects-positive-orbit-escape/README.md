@@ -2,7 +2,7 @@
 id: cycle-prefix-matching-detects-positive-orbit-escape
 kind: result
 title: How closely negative rational cycles can match one positive Collatz start
-status: written
+status: reviewed
 claim: >
   For unabsorbed odd-only 3x+1 and each fixed positive odd integer x, compare
   its forward division exponents to length-d negative rational cycle words
@@ -16,13 +16,18 @@ claim: >
   remain available, for every schedule b(n) >= 1 with no upper bound.
   A single coherent ternary point attains the exact maximum of the minimum
   division excess at every depth b, namely floor(b log_2(3))-b. Along any
-  sequence of actual strict highs of one orbit tending ternarily to that
+  sequence of distinct actual strict highs of one orbit tending ternarily to that
   point, the jump ratio tends to one and the preceding record gap diverges.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
 certificates: [check_cycle_prefix_matching.py]
 evidence: [check_cycle_prefix_matching.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit 35aad6b: claim against proof, statement (1) and the ternary address, (2) to (4), the forced history of a record, record gaps, bounded and unbounded starts, the certificate and its receipt, and the 3x+d and negative controls. Statement (1) confirmed by 1,029,600 direct tests in the reviewer's own scripts; the trichotomy is proved in both directions; no external input is used. Verdict: holds with three minor corrections, all applied (see History). Not checked by computation: the two table rows about orbits that do not exist for 3x+1 (re-derived by hand and tested on controls) and the asymptotic record-gap statement (by hand); cited works and novelty; no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [convergence, boundedness, rational-cycles, two-adic, ternary-residues]
 ---
 
@@ -161,7 +166,9 @@ $$
  z_i=F_i(y-A_i),\quad F_i=2^{T_i}/3^i\in(1/2,1),\quad
  A_i=\sum_{j=1}^i 1/(3F_j)<2i/3 .
 $$
-The segment contains $t+1$ distinct positive odd sites at most $y$, so
+The segment contains $t+1$ distinct positive odd sites at most $y$ (two equal
+earlier sites would make the segment periodic, and $y$ would repeat an earlier
+site), so
 $y\ge2t+1$. At a first deviation, the actual exponent must exceed the
 mechanical one by at least two, since the latter is the smallest positive
 exponent of its required parity. The actual ancestor would be at least
@@ -226,8 +233,12 @@ The [certificate](check_cycle_prefix_matching.py) constructs the negative
 rational cycle points by affine composition, replays their exponents and
 tests binary divisibility. It independently computes terminal costs by
 taking inverse steps from positive integer lifts. It compares 15,975
-matching tests through ten odd steps and checks all residue classes,
-including the inaccessible ones, through depth six. It also checks the
+individual matching tests through ten odd steps for nine starts: on all
+residue classes modulo $3^b$, including the inaccessible ones, for $b\le3$,
+and on the classes of $-1$ and $-7$ for $4\le b\le10$. For every start,
+depth and catalogue word it also tests statement (1) directly. Separately
+it compares the two computations of the terminal cost on all residue
+classes, including the inaccessible ones, through depth six. It also checks the
 unique worst-case word and the exact fixed-point formula. The bounded
 law for the corresponding map with positive additive constant is replayed
 on nontrivial cycles of $3x+5$, $3x+7$, $3x+13$ and $3x+61$.
@@ -250,3 +261,14 @@ suffix condition and optimizes agreement at one fixed start. Novelty
 undetermined. [Repeated-factor tests](../divergent-orbit-itinerary-complexity/README.md)
 · [Weaver, periodic-dictionary complexity](../../../../sources/lyapunov-weaver-2026-periodic-dictionary-complexity.md)
 · [Baton Relay, inverse minima for balanced words](https://rstation.ai/problems/collatz/papers/139)
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections, all minor. Applied: the last sentence of the claim now says "distinct" strict highs (the
+  proof already assumed that the record index tends to infinity); the description of the certificate
+  now separates its two finite checks and names the residue classes each one covers; the certificate now
+  tests statement (1) phase by phase, because the earlier version compared only unions over phases and
+  could not detect the loss of the extra binary digit in (1) (the receipt is unchanged); one sentence of
+  the proof now says why the sites of a record segment are distinct. No constant and no proof step
+  changed. Status set to `reviewed`.

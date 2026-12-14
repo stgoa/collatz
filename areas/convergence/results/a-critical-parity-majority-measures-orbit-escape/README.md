@@ -2,7 +2,7 @@
 id: a-critical-parity-majority-measures-orbit-escape
 kind: result
 title: A critical parity majority measures the density of unbounded orbits
-status: written
+status: reviewed
 claim: >
   For the raw positive 3x+1 shortcut map on all positive integers, let k(n) be
   twice the floor of log base 4/3 of n, plus one. Under Leen's joint minimum
@@ -13,16 +13,23 @@ claim: >
   half in either count is equivalent to boundedness of every positive orbit.
   On the same octaves the fraction satisfying 3^S > 16^N, with S the odd count
   in exactly 5N departures, converges directly to p. Independently of any
-  density input, every unmarked orbit exhibits a repeated state by step
-  5N+117. Thus a subsequential zero upper estimate suffices using Lau alone.
+  density input, every start n in [2^N, 2^(N+1)) with 3^S <= 16^N has a
+  repeated state within 5N+117 shortcut steps. Hence, by Lau's bound alone,
+  if the number of starts with 3^S > 16^N is o(2^N) along one infinite
+  sequence of N, every positive orbit is bounded. No such estimate is proved.
   Banthia's controlled descent and invariant-set theorems give an alternative
   proof of the 5N density identity.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
-assumes: [leen-2026-brownian-collatz-orbits, banthia-2026-localized-density-and-controlled-descent]
+assumes: [leen-2026-brownian-collatz-orbits, banthia-2026-localized-density-and-controlled-descent, lau-2026-positive-density]
 depends_on: [lau-density-formal-replay]
 certificates: [check_critical_parity.py, check_pointwise_parity.py]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit f7d4880, both halves: implication (3) re-derived and its budget recomputed (17.335226 < 18), with exact brute force on all starts up to 300000 and 2000 random starts up to 401 bits; the Lau sufficiency argument, inequality (4), the timed-descent proof of (2) and the finite upper bound checked step by step and constant by constant; (1) and (2) from Leen's two corollaries, read in the main TeX; the four statements quoted from Banthia's package compared with the Lean statements in the pinned files (constants, quantifiers, maps, clocks); both certificates; controls (no cycle of 3x+5, 7, 13, 61 is excluded; on negative integers (2) is false and the proof breaks at the step that needs positive states). Verdict: holds with minor corrections, applied (see History). Not checked: the proofs in Leen's preprint; Lau's Lean development (the replay node was relied on); Banthia's package was not built by the reviewer; (1), (2), (4) and the finite bound are out of numerical reach and rest on the re-derived argument; the two citations in the Remarks; novelty; no Lean here. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane, which also committed the node's second half unchanged"
 tags: [convergence, parity, natural-density, shortcut]
 ---
 
@@ -124,7 +131,7 @@ Use the absolute prefix bound $C$ proved above. Since $(1+3\ln3/\lambda)/\ln6=2/
 
 **A finite upper bound on the marked count.** Set $D=2^{862127422}$, $X=2^N$, and $m=\lfloor2X/D\rfloor$. For $N\ge100$ at least $(3m-s_3(m))/2$ starts in the octave are unmarked, where $s_3$ is the base-three digit sum. In particular the asymptotic upper bound for the marked fraction from this argument is $1-3/D$.
 
-Indeed, at each $Y_j=\lfloor2X/3^j\rfloor>0$, Banthia supplies $\lfloor Y_j/D\rfloor$ different odd $q\in(Y_j/3,Y_j)$ reaching 1 within $J\le3.47606\ln q$ odd departures. The open intervals are disjoint. Lift each $q$ into the octave by multiplying by a power of two, preserving $J$ up to its first visit to 1. We have $J<(49/20)(N+1)$ using $3.47606<7/2$ and $\ln2<7/10$. Hence $J+2<5N/2$ for $N\ge100$, and $3^{5N/2}<16^N$ since $3^5<2^8$. If the first visit to 1 comes after time $5N$, or within the preceding three steps, then $S_{5N}\le J+2$. If it comes at time $t\le5N-4$, then $Z_t=1/\rho_t\le1$ and $Z_{5N}=Z_t\,3^{\lceil(5N-t)/2\rceil}/2^{5N-t}\le1$ on the cycle. Either way the start is unmarked. The guaranteed counts sum to $\sum_{j\ge0}\lfloor m/3^j\rfloor=(3m-s_3(m))/2$ by the base-three expansion. This upper bound still permits a positive escape density.
+Indeed, at each $Y_j=\lfloor2X/3^j\rfloor>0$, Banthia supplies $\lfloor Y_j/D\rfloor$ different odd $q\in(Y_j/3,Y_j)$ reaching 1 within $J\le3.47606\ln q$ odd departures. The open intervals are disjoint. Lift each $q$ into the octave by multiplying by a power of two, preserving $J$ up to its first visit to 1. We have $J<(49/20)(N+1)$ using $3.47606<7/2$ and $\ln2<7/10$. Hence $J+2<5N/2$ for $N\ge100$, and $3^{5N/2}<16^N$ since $3^5<2^8$. If the first visit to 1 comes at a time $t\ge5N-3$, then $S_{5N}\le J+2$: at most three of the times $t,\ldots,5N-1$ exist, and their states run through $1,2,1$. If it comes at time $t\le5N-4$, then $Z_t=1/\rho_t\le1$ and $Z_{5N}=Z_t\,3^{\lceil(5N-t)/2\rceil}/2^{5N-t}\le1$ on the cycle. Either way the start is unmarked. The guaranteed counts sum to $\sum_{j\ge0}\lfloor m/3^j\rfloor=(3m-s_3(m))/2$ by the base-three expansion. This upper bound still permits a positive escape density.
 
 ## Certificates
 
@@ -139,3 +146,17 @@ Every mixed pair contributes zero. At $N=8$, starts 257 and 258 have complementa
 ## Remarks
 
 Terras's coefficient stopping time tests when $3^{S_k}/2^k<1$. Here the test puts a bound on $n3^{S_k}/2^k$ itself. Nikzad, Frinkle and Bagherzadeh give a sharper correction bound of $4/3$ on simple segments above 1, which also implies the pointwise certificate. The argument here verifies its own weaker constant using the 2048 small inputs. The one-sided asymptotic parity estimate remains open. Novelty undetermined. [Lagarias on coefficient stopping times](https://websites.umich.edu/~lagarias/doc/3x%2B1bib.pdf) · [Nikzad, Frinkle and Bagherzadeh, Corollary 2.21 and Theorem 2.22](https://hexagonmath.org/pdf/2611.00033#page=35)
+
+## History
+
+- 2026-12-13: the pointwise implication (3), the sufficiency argument from Lau alone, inequality (4), the
+  second proof of (2) and the finite upper bound on the marked count were staged by the authoring Codex
+  session when it was cut off; the Claude lane committed them unchanged on 2026-12-14.
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections, all minor. Applied: the end of the claim now defines the starts it speaks of and says what
+  would follow from the missing estimate, and that the estimate is not proved; `assumes` lists Lau's
+  theorem, like the other nodes that depend on its replay; in the finite upper bound the case of a first
+  visit to 1 exactly at time `5N` is now covered by the wording (the inequality already held there). The
+  source nodes of Leen and Banthia were updated (the two corollaries used here; a line anchor). No
+  constant and no proof step changed. Status set to `reviewed`; the node stays conditional on Leen's
+  preprint, Lau's theorem and Banthia's package as cited.

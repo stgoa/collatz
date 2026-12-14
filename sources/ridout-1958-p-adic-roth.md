@@ -68,6 +68,12 @@ rational number, which Bilu's survey attributes to Mahler "using the theorem of 
 
 Used by [`half-period-four-mismatch-finiteness`](../areas/cycles/results/half-period-four-mismatch-finiteness/README.md).
 
+Also the case `S = {infinity, 3}` of Bilu's form with `alpha_infinity = 0` and `alpha_3` an algebraic 3-adic
+number: such a number has only finitely many rational approximants `xi` with
+`|alpha_3 - xi|_3 < H(xi)^(-2-epsilon)`. Waldschmidt's form does not cover an irrational target at a finite
+prime, so this use rests on Bilu's statement alone. Used by
+[`critical-ternary-record-address-is-transcendental`](../areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md).
+
 **The theorem is ineffective.** It gives no bound on the size of the solutions. Every result resting on it is a
 finiteness statement without an explicit bound.
 

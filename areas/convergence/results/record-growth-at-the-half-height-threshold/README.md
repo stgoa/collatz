@@ -2,7 +2,7 @@
 id: record-growth-at-the-half-height-threshold
 kind: result
 title: Record growth at the half-height threshold
-status: written
+status: reviewed
 claim: >
   On one unbounded positive odd-only 3x+1 orbit let M_t be the running high
   and D=limsup M_t/x_t. For D<2 put f_j={j log_2 3} and let q be the first
@@ -22,6 +22,11 @@ authors:
 created: 2026-12-13
 assumes: [bugeaud-2022-two-logarithms]
 certificates: [check_record_returns.py]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit bb0286d: all four sections of the proof re-derived and the constants recomputed (9/8 at cap 3/2, g <= 2 ceil(log_3 y) + 1, the bound 1/(2Q) on the distance to an integer, t = O(Q^3), the band count); Bugeaud's Theorem 1.1 read in the linked PDF and found to give the exponent as used; brute force of the first-return lemma for every odd y below 10^6 and 15 caps (failing only at y = 9 and y = 33, as an asymptotic lemma may), 46 extremal segments ending at 1, the octave bound on 1,987,917 prefixes and by exact enumeration for 400 random heights up to 133 bits, the word list for k <= 13 and the Diophantine step for 12 convergent denominators; the certificate, with five mutated copies all failing; controls (the conclusions are conditional on an unbounded orbit, so no cycle is excluded; the unconditional octave bound holds on 194 actual 3x+d cycles). Verdict: holds. Not checked: the asymptotic conclusions on data (no unbounded orbit is known); the proof of Bugeaud's theorem; the paper cited in the Remarks; novelty; no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [convergence, records, drawdown, irrational-rotation]
 ---
 
@@ -253,6 +258,16 @@ a first return of the logarithmic phase to bound the growth along one
 seed. Novelty of the record-rate conclusions is undetermined.
 [Weaver, Theorem 1 and §2](https://rstation.ai/problems/collatz/papers/222/v1)
 
-There is no general bound on $M_t/x_t$ in this argument. A trajectory
-may cross below half its running high and still escape. Even uniform
+There is no general bound on $M_t/x_t$ in this argument. Nothing here
+excludes an escaping trajectory that crosses below half its running high. Even uniform
 exponential growth is compatible with the necessary inequalities above.
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds, with no
+  error and no gap. Applied: one sentence of the Remarks now says "nothing here excludes" instead of
+  "may", so that it cannot be read as asserting that an escaping orbit exists. Not applied (optional
+  suggestions): a longer wording of the claim's sentence on the sharpness of the rate `f_q/q`, which is
+  true as it stands; renaming `eta`, `b`, `m` and `Y`, each of which carries two meanings in the proof.
+  The statement and the proof are unchanged. Status set to `reviewed`; the node stays conditional on
+  Bugeaud's bound for the Diophantine exponent.
