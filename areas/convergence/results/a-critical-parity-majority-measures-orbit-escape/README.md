@@ -12,13 +12,17 @@ claim: >
   the clock frozen at the left endpoint. With Lau's bound, a liminf at most one
   half in either count is equivalent to boundedness of every positive orbit.
   On the same octaves the fraction satisfying 3^S > 16^N, with S the odd count
-  in exactly 5N departures, converges directly to p.
+  in exactly 5N departures, converges directly to p. Independently of any
+  density input, every unmarked orbit exhibits a repeated state by step
+  5N+117. Thus a subsequential zero upper estimate suffices using Lau alone.
+  Banthia's controlled descent and invariant-set theorems give an alternative
+  proof of the 5N density identity.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
-assumes: [leen-2026-brownian-collatz-orbits]
+assumes: [leen-2026-brownian-collatz-orbits, banthia-2026-localized-density-and-controlled-descent]
 depends_on: [lau-density-formal-replay]
-certificates: [check_critical_parity.py]
+certificates: [check_critical_parity.py, check_pointwise_parity.py]
 tags: [convergence, parity, natural-density, shortcut]
 ---
 
@@ -47,7 +51,14 @@ $$
 \lim_{N\to\infty} 2^{-N}\#\{2^N\le n<2^{N+1}:3^{S}>16^N\}=p. \tag{2}
 $$
 
-In particular, bounding that count by $o(2^N)$ along any infinite subsequence would prove universal boundedness. Both sides of the finite comparison are integers.
+Call a start counted in (2) marked. For every $n$ and integer $k\ge0$ there is a pointwise implication
+
+$$
+n3^{S_k(n)}\le 2^{k+1}\quad\Longrightarrow\quad
+T^in=T^\ell n\ \text{for some }0\le i<\ell\le k+117. \tag{3}
+$$
+
+Thus every unmarked start in an octave exhibits a repeat by step $5N+117$. No distributional assumptions enter (3). Lau alone then makes an $o(2^N)$ upper bound on the marked count along any infinite subsequence sufficient for universal boundedness. The full limit (2) can be obtained either from Leen or from [Banthia's timed descent and invariant-set theorems](../../../../sources/banthia-2026-localized-density-and-controlled-descent.md). The proof also gives a finite upper bound for the marked count from Banthia's separate fast-predecessor theorem.
 
 ## Proof
 
@@ -67,6 +78,18 @@ $$
 
 The first term bounds the homogeneous part. The increments of at most $1/2$ at each step, multiplied by at most $3/2$ per subsequent step, sum to at most $(3/2)^j-1$. Along a simple segment the endpoints for different departing positions are distinct. At most the last $j$ positions lack a $j$-step endpoint in the segment. Thus the number of shell visits is $O(j+2^{\theta j})$ for $\theta=\max\{H_2(3/5),(3/5)\log_2 3,\log_2(3/2)\}<1$. Divide by $2^j$ and sum over $j$, counting the state 1 at most once. This bounds $\sum_i1/T^in$ uniformly, and $\ln(1+v)\le v$ gives $C$.
 
+**The pointwise bound.** Suppose the segment through time $k$ has distinct states, all above $2^{11}$. In shell $[2^j,2^{j+1})$ count only odd departures and set $s=\lfloor3j/5\rfloor-2$. At most $\sum_{a>s}\binom{j-1}{a-1}$ possible odd starts have a $j$-bit word of weight above $s$. For the other starts their $j$-step endpoints are distinct when available on the segment, and at most $2\cdot3^s+(3/2)^j$. At most $j$ positions lack a $j$-step endpoint. The shell's contribution to the reciprocal sum of odd departures is at most $U_j/2^j+(3/4)^j+j/2^j$, where
+
+$$
+U_j=2\cdot3^s+\sum_{a=s+1}^{j}\binom{j-1}{a-1}.
+$$
+
+The [exact replay](check_pointwise_parity.py) sums the first term for $11\le j\le350$. To bound the rest, weight all binary words by $(3/2)^a$. Their mean weight under uniform bits is $(5/4)^j$. Since $a>s$ implies $a>3j/5-2$, the high-word fraction is at most $(9/4)[(5/4)(2/3)^{3/5}]^j$. The low-endpoint term divided by $2^j$ is at most $(2/9)(3^{3/5}/2)^j$. Taking fifth powers verifies that both geometric bases are at most $63/64$. The two prefactors sum to less than three. Hence the omitted sum of $U_j/2^j$ is at most $192(63/64)^{351}$. Adding $\sum_{j\ge11}[(3/4)^j+j/2^j]$ gives a total less than $18$, using rational arithmetic.
+
+It follows that $\rho_k<e^6<3^6=729$. If $Z_k=n3^{S_k}/2^k\le2$, this puts $T^kn<1458$, contradicting the assumption that the whole segment is above $2048$. Hence either it already has a repeat or it visits an integer at most $2048$. The [small-range receipt](check_pointwise_parity.json) verifies that each such integer hits 1 within 115 further shortcut steps. Two more steps repeat 1, proving (3).
+
+For $X=2^N$ and $X\le n<2X$, an unmarked start has $Z_{5N}\le n/X<2$. In particular any escaping start is marked in its own octave. If an odd unit $a$ modulo three escapes, take every odd Lau predecessor $q<2X$ of $a$ and multiply by the unique power of two placing it in $[X,2X)$. These integers are distinct by their odd parts and all escape. Lau supplies at least $2X/(a^4 L)$ of them for $2X\ge 2^{a^3L}$ with his constant $L$. This gives a uniform positive lower bound on the marked fraction of **each** sufficiently large octave. Every unbounded orbit contains such an $a$. This proof of sufficiency uses the predecessor count and (3) alone.
+
 **At the critical time.** Write $r=m(n)=\min_{i\ge0}T^in$ and $\tau(n)=\min\{i:T^in=r\}$. These exist on every positive orbit. Put $\mu=2/\lambda$ and $\sigma^2=2(\ln3)^2/\lambda^3$. The cited preprint gives masses $p_r=d\{m(n)=r\}$ summing to one. In each fixed cell the joint natural density with $(\tau-\mu\ln n)/(\sigma\sqrt{\ln n})\le u$ is $p_r\Phi(u)$, where $\Phi$ is the standard normal distribution function. Each cell belongs wholly to $E$ or wholly to its complement according to the orbit of $r$. Truncate the labels at $R$ and use the tail mass $1-\sum_{r\le R}p_r\to0$. This gives $p=\sum_{r\in E}p_r$.
 
 For clarity, allow a clock $h(n)=\mu\ln n+u\sigma\sqrt{\ln n}+O(1)$ rounded to a nonnegative integer, for fixed real $u$. In each cell discard the strip $|\tau-h|\le(\ln n)^{1/4}$, which has density zero by continuity of $\Phi$ at $u$. The side $\tau>h+(\ln n)^{1/4}$ has density $p_r(1-\Phi(u))$ and the side $\tau<h-(\ln n)^{1/4}$ has density $p_r\Phi(u)$.
@@ -83,6 +106,26 @@ For (2), let $N=\lfloor\log_2 n\rfloor$ and $h=5N$. The inequality $(4/3)^5>4$ g
 
 Finally, an unbounded positive orbit contains an odd state and hence a subsequent odd state $a$ coprime to three, obtained by removing all powers of two from $3x+1$. Every positive start reaching $a$ has an unbounded orbit. Lau gives its odd predecessors positive lower density among all integers. On an odd target, ordinary and shortcut reachability agree because shortcut steps skip only even intermediate states. Thus $p=0$ forces $E$ empty. The reverse implication is immediate.
 
+Banthia's finite first-entry bound also gives an inequality in the reverse direction across scales. Write $M_N$ for the number marked in the octave, and $e(B)$ for the number of escaping odd integers $b\le B$ coprime to three. For $B\ge1$ and $2X\ge2^{4269617743}B$,
+
+$$
+e(B) \le \frac{2^{3746232315}B}{2X}\,M_N. \tag{4}
+$$
+
+Indeed, each such $b$ is the first odd site at or below $B$ of at least $2X/(2^{3746232315}B)$ odd starts in $(2X/3,2X)$. Different $b$ give disjoint starting sets. Doubling each odd start into the octave preserves escape, so all images contribute to $M_N$ by (3). This is a finite inequality. Its scale and denominator are large, and it needs an upper bound on $M_N$ to exclude a target. [Pinned first-entry theorem](../../../../sources/banthia-2026-localized-density-and-controlled-descent.md)
+
+**An alternative proof of (2) from timed descent.** By Banthia's cutoff density theorem the invariant escape set has a natural density $p$. Fix a sufficiently large integer $j$ and put $B=2^{312j}$. Outside at most $2^{40-j}Y$ exceptions among positive $n<Y$, Banthia gives an ordinary visit below $B$ within time $t\le(3/\lambda)[(1+64/\lfloor\sqrt{2^j}\rfloor)\ln n+2^{23+2j}]$. For $n\ge B$ the first such ordinary visit comes at a shortcut endpoint $y$ since an ordinary odd step increases the state. Its ordinary time $t'\le t$ equals $u+S_u$ for its shortcut time $u$. This first-passage prefix is simple. Taking logarithms of the product formula gives
+
+$$
+u=(\ln n+t'\ln3+\ln\rho_u-\ln y)/\ln6.
+$$
+
+Use the absolute prefix bound $C$ proved above. Since $(1+3\ln3/\lambda)/\ln6=2/\lambda<5/\ln2$, for all sufficiently large fixed $j$, the time $u$ lies below $5N$ by a positive multiple of $N$ for large $N=\lfloor\log_2 n\rfloor$. Among the finitely many $y<B$, each bounded $y$ has $Z_d(y)\to0$ as $d\to\infty$, by the cycle product argument. The identity $Z_{5N}(n)=Z_{5N-u}(y)/\rho_u(n)$ then makes every such bounded good start unmarked for all sufficiently large $N$. Every escaping start is marked by (3). Thus the upper limiting fraction of disagreements on an octave is at most $2^{41-j}$, from applying the exceptional count with $Y=2^{N+1}$. Let $j\to\infty$ and use the density of the escape set. This recovers (2) without the minimum-clock normal law.
+
+**A finite upper bound on the marked count.** Set $D=2^{862127422}$, $X=2^N$, and $m=\lfloor2X/D\rfloor$. For $N\ge100$ at least $(3m-s_3(m))/2$ starts in the octave are unmarked, where $s_3$ is the base-three digit sum. In particular the asymptotic upper bound for the marked fraction from this argument is $1-3/D$.
+
+Indeed, at each $Y_j=\lfloor2X/3^j\rfloor>0$, Banthia supplies $\lfloor Y_j/D\rfloor$ different odd $q\in(Y_j/3,Y_j)$ reaching 1 within $J\le3.47606\ln q$ odd departures. The open intervals are disjoint. Lift each $q$ into the octave by multiplying by a power of two, preserving $J$ up to its first visit to 1. We have $J<(49/20)(N+1)$ using $3.47606<7/2$ and $\ln2<7/10$. Hence $J+2<5N/2$ for $N\ge100$, and $3^{5N/2}<16^N$ since $3^5<2^8$. If the first visit to 1 comes after time $5N$, or within the preceding three steps, then $S_{5N}\le J+2$. If it comes at time $t\le5N-4$, then $Z_t=1/\rho_t\le1$ and $Z_{5N}=Z_t\,3^{\lceil(5N-t)/2\rceil}/2^{5N-t}\le1$ on the cycle. Either way the start is unmarked. The guaranteed counts sum to $\sum_{j\ge0}\lfloor m/3^j\rfloor=(3m-s_3(m))/2$ by the base-three expansion. This upper bound still permits a positive escape density.
+
 ## Certificates
 
 The [finite replay](check_critical_parity.py) enumerates the binary octaves $4\le N\le15$ and checks a pairing that isolates the missing sign estimate. For $n$ in an octave, pair its first $N$ parity bits with their bitwise complement. Each word occurs once. If $B_N$ counts unordered pairs with two critical-clock strict majorities and $D_N$ counts pairs with two minorities, and $P_N$ is the fraction of starts with a majority, then
@@ -95,4 +138,4 @@ Every mixed pair contributes zero. At $N=8$, starts 257 and 258 have complementa
 
 ## Remarks
 
-All orbits contribute to the observable after exactly the prescribed finite number of steps, without an oracle for the attained minimum or eventual cycle. The external minimum law enters the proof interpreting the count. The one-sided asymptotic parity estimate remains open. Novelty undetermined.
+Terras's coefficient stopping time tests when $3^{S_k}/2^k<1$. Here the test puts a bound on $n3^{S_k}/2^k$ itself. Nikzad, Frinkle and Bagherzadeh give a sharper correction bound of $4/3$ on simple segments above 1, which also implies the pointwise certificate. The argument here verifies its own weaker constant using the 2048 small inputs. The one-sided asymptotic parity estimate remains open. Novelty undetermined. [Lagarias on coefficient stopping times](https://websites.umich.edu/~lagarias/doc/3x%2B1bib.pdf) · [Nikzad, Frinkle and Bagherzadeh, Corollary 2.21 and Theorem 2.22](https://hexagonmath.org/pdf/2611.00033#page=35)
