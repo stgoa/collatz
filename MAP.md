@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**489 results, 38 attempts, 41 questions, 93 sources.**
+**490 results, 38 attempts, 41 questions, 93 sources.**
 
 ## Frontier: open questions
 
@@ -105,6 +105,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
 | [`critical-image-rank-composition`](areas/convergence/results/critical-image-rank-composition/README.md) | The critical-image rank rho(w) = nu(3w) bounds every formal request and composes strict-r… | reviewed | reviewed | — |  |
 | [`critical-nine-elimination`](areas/convergence/results/critical-nine-elimination/README.md) | Complete critical-nine elimination leaves the W5 tripling pairs as the only sufficient pa… | reviewed | reviewed | — |  |
+| [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) | The critical ternary address of Collatz record highs is transcendental | written | written | `ridout-1958-p-adic-roth` |  |
 | [`critical-tripling-domain-equivalence`](areas/convergence/results/critical-tripling-domain-equivalence/README.md) | Tripling currents on the binary domain W = {5 mod 8} u {9 mod 16} biject onto the critica… | reviewed | reviewed | — |  |
 | [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) | How closely negative rational cycles can match one positive Collatz start | written | written | — |  |
 | [`decreasing-inverse-ancestry`](areas/convergence/results/decreasing-inverse-ancestry/README.md) | Complete decreasing canonical inverse chains extend the run-bridge cutoff test to lower p… | reviewed | reviewed | — |  |
@@ -715,7 +716,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`rational-isogeny-degrees-and-cm-values`](sources/rational-isogeny-degrees-and-cm-values.md) | Rational cyclic isogeny degrees and rational CM invariants | cited | 2 |
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 1 |
 | [`ribet-1990-frey-curves-and-residual-ramification`](sources/ribet-1990-frey-curves-and-residual-ramification.md) | Ribet's local ramification test for the torsion of a Frey curve | cited | 1 |
-| [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 4 |
+| [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 5 |
 | [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 5 |
 | [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
@@ -969,6 +970,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-13: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) added (result)
 - 2026-12-13: [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) added (result)
 - 2026-12-13: [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) added (result)
 - 2026-12-13: [`nonperiodic-reflected-roots-have-finite-small-ancestor-lists`](areas/convergence/results/nonperiodic-reflected-roots-have-finite-small-ancestor-lists/README.md) added (result)
@@ -993,7 +995,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
 - 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
 - 2026-12-08: [`adjacent-unverified-ratios-test-convergence`](areas/convergence/results/adjacent-unverified-ratios-test-convergence/README.md) added (result)
-- 2026-12-08: [`algebraic-norm-starts-sample-the-full-collatz-future`](areas/convergence/results/algebraic-norm-starts-sample-the-full-collatz-future/README.md) added (result)
 
 ## Contributors
 
@@ -1002,9 +1003,9 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
 | ChatGPT main lane | 39.0% | 203 | 9 |
-| Codex research team | 13.5% | 81 | 0 |
+| Codex research team | 13.4% | 81 | 0 |
 | Claude side lane | 9.6% | 34 | 132 |
-| OpenAI Codex research sessions | 8.4% | 63 | 0 |
+| OpenAI Codex research sessions | 8.4% | 64 | 0 |
 | Claude review lane | 5.5% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
