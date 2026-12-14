@@ -1,0 +1,84 @@
+{
+  "arithmetic": {
+    "centered_recurrences": 25200,
+    "clean_block_endpoints": 4860,
+    "equal_population_substitutions": 4257,
+    "negative_errors": 9942,
+    "positive_errors": 10398,
+    "reference_switches": 2280,
+    "switches_on_matching_blocks": 1140,
+    "switches_on_mismatched_blocks": 1140,
+    "trace_checks": 3780
+  },
+  "cycle_controls": [
+    {
+      "additive": 1,
+      "seed": 1,
+      "shortcut_period": 2
+    },
+    {
+      "additive": 5,
+      "seed": 1,
+      "shortcut_period": 3
+    },
+    {
+      "additive": 5,
+      "seed": 19,
+      "shortcut_period": 5
+    },
+    {
+      "additive": 5,
+      "seed": 23,
+      "shortcut_period": 5
+    },
+    {
+      "additive": 5,
+      "seed": 187,
+      "shortcut_period": 27
+    },
+    {
+      "additive": 5,
+      "seed": 347,
+      "shortcut_period": 27
+    },
+    {
+      "additive": 7,
+      "seed": 5,
+      "shortcut_period": 4
+    },
+    {
+      "additive": 13,
+      "seed": 1,
+      "shortcut_period": 4
+    },
+    {
+      "additive": 13,
+      "seed": 131,
+      "shortcut_period": 24
+    },
+    {
+      "additive": 13,
+      "seed": 211,
+      "shortcut_period": 8
+    },
+    {
+      "additive": 61,
+      "seed": 1,
+      "shortcut_period": 6
+    },
+    {
+      "additive": 61,
+      "seed": 235,
+      "shortcut_period": 66
+    }
+  ],
+  "symbolic": {
+    "aligned_widths": 64,
+    "length": 2048,
+    "marker_cube_tests": 43605,
+    "minimum_adaptive_defect_count": 16,
+    "minimum_aligned_defect_count": 16,
+    "ones": 1792,
+    "projected_power_tests": 348840
+  }
+}
