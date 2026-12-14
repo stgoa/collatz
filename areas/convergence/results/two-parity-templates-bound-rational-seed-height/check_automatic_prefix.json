@@ -1,0 +1,111 @@
+{
+  "additives": [
+    1,
+    5,
+    7,
+    13,
+    61
+  ],
+  "all_phase_factors": 94,
+  "auxiliary_coefficients": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0
+  ],
+  "block_pairs": [
+    [
+      "10",
+      "01"
+    ],
+    [
+      "110",
+      "101"
+    ],
+    [
+      "0100",
+      "0001"
+    ],
+    [
+      "11101111",
+      "11111110"
+    ]
+  ],
+  "counts": {
+    "contracting_evaluations": 150,
+    "damaged_prefix_pullbacks": 120,
+    "expanding_evaluations": 150,
+    "negative_sources": 60,
+    "nonintegral_pullbacks": 114,
+    "nonintegral_sources": 205,
+    "shifted_source_evaluations": 80,
+    "shifted_sources_requiring_alignment": 60,
+    "source_evaluations": 300,
+    "umbrella_cases": 5
+  },
+  "maximum_shifted_order": 10,
+  "prefix_lengths_in_blocks": [
+    32,
+    72,
+    120
+  ],
+  "shifted_auxiliary_orders": {
+    "7": 70,
+    "8": 8,
+    "9": 8,
+    "10": 8
+  },
+  "two_template_umbrella": {
+    "alternating": {
+      "fixed_point": false,
+      "period": 2,
+      "repeated_blocks": 494
+    },
+    "constant_cycle": {
+      "fixed_point": true,
+      "period": 1,
+      "repeated_blocks": 494
+    },
+    "late_change": {
+      "leading_coefficient": 2,
+      "order": 508
+    },
+    "scrambled": {
+      "leading_coefficient": -2,
+      "order": 15
+    },
+    "thue_morse": {
+      "leading_coefficient": 2,
+      "order": 15
+    }
+  },
+  "two_to_62_minus_three_to_39": 559130865408411637
+}
