@@ -1,0 +1,124 @@
+{
+  "v1_constants": {
+    "odd_descent_limit": 131072,
+    "odd_descent_max_steps": 85,
+    "alpha_lo": "4953/3125",
+    "alpha_hi": "158497/100000",
+    "m0": 4194304,
+    "ext1_plus_tau_at_m0": "241/131072",
+    "eta": "1/400",
+    "eps": "1/50",
+    "delta": "1/40"
+  },
+  "v2_farkas_certificates": [
+    {
+      "s": 2,
+      "below": 0,
+      "mode": "size_infeasible",
+      "active_rows": 2,
+      "y_dot_b": "-37003/516994",
+      "y_dot_b_approx": -0.071573
+    },
+    {
+      "s": 3,
+      "below": 0,
+      "mode": "size_infeasible",
+      "active_rows": 2,
+      "y_dot_b": "-37003/516994",
+      "y_dot_b_approx": -0.071573
+    },
+    {
+      "s": 3,
+      "below": 1,
+      "mode": "forced_relation",
+      "active_rows": 3,
+      "y_dot_b": "-2117432494575003/5097079901000000",
+      "y_dot_b_approx": -0.415421
+    },
+    {
+      "s": 4,
+      "below": 0,
+      "mode": "size_infeasible",
+      "active_rows": 2,
+      "y_dot_b": "-37003/516994",
+      "y_dot_b_approx": -0.071573
+    },
+    {
+      "s": 4,
+      "below": 1,
+      "mode": "forced_relation",
+      "active_rows": 4,
+      "y_dot_b": "-139525859/990600000",
+      "y_dot_b_approx": -0.14085
+    },
+    {
+      "s": 4,
+      "below": 2,
+      "mode": "forced_relation",
+      "active_rows": 4,
+      "y_dot_b": "-271633254589073243/1404845620480000000",
+      "y_dot_b_approx": -0.193355
+    },
+    {
+      "s": 5,
+      "below": 0,
+      "mode": "size_infeasible",
+      "active_rows": 2,
+      "y_dot_b": "-37003/516994",
+      "y_dot_b_approx": -0.071573
+    },
+    {
+      "s": 5,
+      "below": 1,
+      "mode": "forced_relation",
+      "active_rows": 5,
+      "y_dot_b": "-138457528579831099/31081251865820000000",
+      "y_dot_b_approx": -0.004455
+    },
+    {
+      "s": 5,
+      "below": 2,
+      "mode": "forced_relation",
+      "active_rows": 5,
+      "y_dot_b": "-3046494165349997/459665114557997244",
+      "y_dot_b_approx": -0.006628
+    },
+    {
+      "s": 5,
+      "below": 3,
+      "mode": "forced_relation",
+      "active_rows": 5,
+      "y_dot_b": "-3938733636018143580024009/51298256088928372703000000",
+      "y_dot_b_approx": -0.076781
+    }
+  ],
+  "v3_controls": {
+    "control_ds": [
+      5,
+      7,
+      13,
+      19,
+      23,
+      25,
+      35,
+      37,
+      47,
+      61
+    ],
+    "cycles_per_d": {
+      "5": 4,
+      "7": 1,
+      "13": 8,
+      "19": 1,
+      "23": 3,
+      "25": 4,
+      "35": 5,
+      "37": 3,
+      "47": 7,
+      "61": 1
+    },
+    "cycles_checked": 37,
+    "rotations_checked": 116,
+    "relations_checked": 2318
+  }
+}
