@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**491 results, 38 attempts, 41 questions, 93 sources.**
+**492 results, 38 attempts, 41 questions, 93 sources.**
 
 ## Frontier: open questions
 
@@ -102,6 +102,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) | Completed rebounds have summable visit weights | written | written | `blackwell-1948-renewal-theorem`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) | Computable multiplicative characters distinguish escape from eventual periodicity | written | written | — |  |
 | [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) | Adjacent first landings remain far from independent after conditioning | written | written | `shaik-2026-polylogarithmic-descent` |  |
+| [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) | Consecutive endpoint histograms measure the density of unbounded orbits | written | written | `barina-2025-convergence-2-71`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-synchronization-rates` |  |
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
 | [`critical-image-rank-composition`](areas/convergence/results/critical-image-rank-composition/README.md) | The critical-image rank rho(w) = nu(3w) bounds every formal request and composes strict-r… | reviewed | reviewed | — |  |
 | [`critical-nine-elimination`](areas/convergence/results/critical-nine-elimination/README.md) | Complete critical-nine elimination leaves the W5 tripling pairs as the only sufficient pa… | reviewed | reviewed | — |  |
@@ -658,7 +659,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`alpoge-2026-announced-rational-truncated-vojta`](sources/alpoge-2026-announced-rational-truncated-vojta.md) | Alpöge's announced truncated Vojta inequality on rational points | cited | 2 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
 | [`banthia-2026-growth-of-individual-orbits`](sources/banthia-2026-growth-of-individual-orbits.md) | Banthia on the spacing of even inputs along individual Collatz orbits | cited | 1 |
-| [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 20 |
+| [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 21 |
 | [`bell-ghioca-tucker-2015-noetherian-orbit-intersections`](sources/bell-ghioca-tucker-2015-noetherian-orbit-intersections.md) | Bell, Ghioca and Tucker on returns to subvarieties | cited | 1 |
 | [`bennett-2001-binomial-thue-uniqueness`](sources/bennett-2001-binomial-thue-uniqueness.md) | Bennett on positive solutions of binomial Thue equations | cited | 1 |
 | [`berg-1994-analytic-encoding`](sources/berg-1994-analytic-encoding.md) | Berg–Meinardus (1994): analytic formulations of the Collatz problem | cited | 0 |
@@ -693,12 +694,12 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
 | [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 6 |
-| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 22 |
+| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 23 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
-| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 38 |
+| [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 39 |
 | [`leen-2026-late-synchronization`](sources/leen-2026-late-synchronization.md) | Leen on late synchronization and merger times for three Collatz trajectories | cited | 17 |
-| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 45 |
+| [`leen-2026-synchronization-rates`](sources/leen-2026-synchronization-rates.md) | Leen on rates of counted Collatz synchronization | cited | 46 |
 | [`levin-2008-effective-runge`](sources/levin-2008-effective-runge.md) | Effective Runge theorem for an integral function on a curve | cited | 1 |
 | [`log-resolution-preserving-the-snc-locus`](sources/log-resolution-preserving-the-snc-locus.md) | Log resolution preserving a simple-normal-crossings open set | cited | 1 |
 | [`lopez-stoll-2021-real-parity-series`](sources/lopez-stoll-2021-real-parity-series.md) | López and Stoll on the real and 2-adic parity series | cited | 1 |
@@ -971,6 +972,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-13: [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) added (result)
 - 2026-12-13: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) added (result)
 - 2026-12-13: [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) added (result)
 - 2026-12-13: [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) added (result)
@@ -995,7 +997,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) added (source)
 - 2026-12-08: [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) added (result)
 - 2026-12-08: [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) added (result)
-- 2026-12-08: [`adjacent-equal-squarefree-labels-detect-one`](areas/convergence/results/adjacent-equal-squarefree-labels-detect-one/README.md) added (result)
 
 ## Contributors
 
@@ -1006,7 +1007,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT main lane | 38.9% | 203 | 9 |
 | Codex research team | 13.4% | 81 | 0 |
 | Claude side lane | 9.6% | 34 | 132 |
-| OpenAI Codex research sessions | 8.5% | 65 | 0 |
+| OpenAI Codex research sessions | 8.6% | 66 | 0 |
 | Claude review lane | 5.5% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
