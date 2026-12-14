@@ -83,9 +83,9 @@ def check_source(first, second, b, count, x, counters):
         require(valuation(r - truncated) >= width * count - valuation(delta),
                 "source precision bound failed")
     scale = 1
-    while 12 * scale <= count - 8:
+    while 12 * scale <= count - 4:
         scale *= 2
-    require(6 * scale <= count - 8, "sample too short for this scale")
+    require(6 * scale <= count - 4, "sample too short for this scale")
     dilation = Fraction(1)
     integer_product = 1
     factor = 1

@@ -2,27 +2,36 @@
 id: critical-ternary-record-address-is-transcendental
 kind: result
 title: The critical ternary address of Collatz record highs is transcendental
-status: written
+status: reviewed
 claim: >
   For the unabsorbed positive odd-only 3x+1 map put λ = log₂3 and
-  a_j = floor(jλ). The 3-adic integer v = sum over j ≥ 1 of
+  a_j = floor(jλ). Assuming Ridout's p-adic Roth theorem (used for this
+  sentence only), the 3-adic integer v = sum over j ≥ 1 of
   3^(j−1) / 2^a_j is transcendental over the rationals. At every depth b
-  its residue admits exactly one inverse word having multiplier below
+  its residue admits exactly one inverse word of length b having multiplier below
   one at every nonempty reverse prefix, and that word attains the largest
   possible total a_b. Positive odd targets y congruent to v modulo 3^b
   satisfy y > 3^floor((b−1)/2) for every b ≥ 1. There are infinitely
   many rational approximants R satisfying 0 < |v−R|₃ < H(R)^(−9/4)
   for the ordinary rational height H. Its unrestricted 3-adic rational
   approximation exponent equals 1 + limsup q_(n+1)/q_n for the convergent
-  denominators of log₂3. All rational approximants of exponent above 2
-  by a fixed positive margin and sufficiently large height belong to the
-  displayed sequence of rational continued-fraction approximants.
+  denominators of log₂3. For a convergent denominator q of log₂3 with
+  next denominator Q, let R_q be the rational 3-adic number whose inverse
+  word keeps the first letter of v and then repeats its next q letters
+  periodically. Then v_3(v − R_q) = q + Q − 1, and for every ε > 0 each
+  rational x of sufficiently large height with
+  v_3(v − x) ≥ (2 + ε) log_3 H(x) is one of the R_q.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
 assumes: [ridout-1958-p-adic-roth]
 certificates: [check_critical_ternary_approximants.py]
 evidence: [check_critical_ternary_approximants.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit 55fd06b: every sentence of the claim against the proof, the floor identity and its failure at the next denominator, the exact valuation of v - R_q in exact integers for ten convergent pairs (up to 111,201 digits), reduced denominators and heights, the characterisation of approximants of exponent above two, the lift bound, the certificate and its receipt. Ridout's theorem is applied in Bilu's form at the places infinity and 3; Bilu's wording was compared with arXiv:0907.2098. Verdict: holds with minor corrections, applied (see History). Not checked: Ridout's original papers; the theorem numbers of the external references in the Remarks; novelty; the asymptotic statements numerically beyond ten convergent pairs (re-derived instead); no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [convergence, ternary-residues, record-highs, diophantine-approximation, mechanical-words]
 ---
 
@@ -38,7 +47,8 @@ unique prime factorization. The series
 $$
           v=\sum_{j\ge1}\frac{3^{j-1}}{2^{a_j}}
 $$
-converges in $\mathbb Z_3$. It is **transcendental over $\mathbb Q$**.
+converges in $\mathbb Z_3$. Assuming [Ridout's theorem](../../../../sources/ridout-1958-p-adic-roth.md),
+which is used for this sentence only, it is **transcendental over $\mathbb Q$**.
 There are infinitely many rationals $R$ in lowest terms with nonzero
 $|v-R|_3<H(R)^{-9/4}$, where $|3|_3=1/3$ and
 $H(P/Q)=\max(|P|,|Q|)$. In the real metric the terms of the displayed
@@ -53,8 +63,11 @@ $$
 $$
 This is an equality in the extended reals. No assertion about boundedness
 of these partial quotients is required. The proof identifies a sequence
-of rationals that contains every sufficiently high approximation of
-exponent $2+\varepsilon$, for each fixed $\varepsilon>0$. The real
+of rationals $R_q$, one for each continued-fraction denominator $q$ of
+$\lambda$: $R_q$ is the ternary address of the word that keeps $e_1$ and
+then repeats $e_2,\ldots,e_{q+1}$ periodically. This sequence contains every
+sufficiently high approximation of exponent $2+\varepsilon$, for each fixed
+$\varepsilon>0$. The real
 absolute values of those distinguished rationals tend to infinity.
 
 This ternary point describes positive finite record segments. At each
@@ -220,10 +233,13 @@ For distinct ternary-integral rationals $v$ and $R$ the nonzero
 integer determinant gives $|v-R|_3\ge1/(2H(v)H(R))$. This rules
 out rational $v$. On the subsequence with $Q/q\ge3/2$, the exact
 valuations and heights yield infinitely many distinct approximants of
-exponent greater than $9/4$. Ridout's theorem at the 3-adic place then
-rules out an algebraic irrational target. In the product formulation
-one can take zero as the additional Archimedean target, whose truncated
-distance factor is at most one. [Ridout's theorem](../../../../sources/ridout-1958-p-adic-roth.md)
+exponent greater than $9/4$. Suppose $v$ were algebraic. Ridout's theorem
+in Bilu's form, with $S=\{\infty,3\}$, $\alpha_3=v$, $\alpha_\infty=0$ and
+$\varepsilon=1/4$, allows only finitely many rationals $\xi$ with
+$\min(1,|\xi|_\infty)\cdot\min(1,|v-\xi|_3)<H(\xi)^{-9/4}$. The first factor
+is at most one, so each of the infinitely many approximants above is a
+solution, a contradiction. Waldschmidt's form in the source node is not the
+one used. [Ridout's theorem](../../../../sources/ridout-1958-p-adic-roth.md)
 
 ## Certificates
 
@@ -267,3 +283,16 @@ The balanced-cycle denominator used here is proved above and also appears in ear
 The positive lifts realize arbitrarily long finite records with
 varying starts. Whether the record highs from a single positive integer orbit approach this
 point at unbounded precision remains open.
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections, all minor. Applied: the claim and the Statement now say that the transcendence, and only
+  it, assumes Ridout's theorem; the claim says "of length b"; its last sentence, which pointed to a
+  "displayed sequence" defined nowhere, now defines the rationals `R_q` and states their exact valuation
+  (both taken from the proof); the last paragraph of the proof names the form of Ridout's theorem that
+  is applied (Bilu's, at the places infinity and 3); one check of the certificate that could not fail
+  is replaced by a real forward replay (the receipt is unchanged). Not applied: a cross-reference to
+  `mechanical-word-exact-denominator`, whose coprimality statement the reviewer says is re-proved here.
+  No constant and no proof step changed. Status set to `reviewed`; the node stays conditional on
+  Ridout's theorem for the transcendence.

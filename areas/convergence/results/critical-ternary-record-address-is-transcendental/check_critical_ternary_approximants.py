@@ -119,7 +119,10 @@ def check_positive_lifts(last_depth):
             source = numerator // 3
             require(0 < source < target and source % 2 and source not in visited,
                     "positive lift failed strict terminal record")
-            require(3*source + 1 == (site << exponent), "incorrect forward replay")
+            image = 3 * source + 1
+            valuation = (image & -image).bit_length() - 1
+            require(valuation == exponent and image >> valuation == site,
+                    "incorrect forward replay")
             visited.add(source)
             site = source
         if b in (2, 5, 10, 20, last_depth):

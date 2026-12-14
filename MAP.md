@@ -59,7 +59,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 |---|---|---|---|---|---|
 | [`a-capped-first-doubling-test-characterizes-convergence`](areas/convergence/results/a-capped-first-doubling-test-characterizes-convergence/README.md) | A capped first doubling test characterizes convergence | written | written | `lau-2026-positive-density`, `tao-2019-almost-all` |  |
 | [`a-censored-octave-histogram-bounds-every-counterexample`](areas/convergence/results/a-censored-octave-histogram-bounds-every-counterexample/README.md) | A censored octave histogram bounds every Collatz counterexample | written | written | `lau-2026-all-cutoff-predecessor-density`, `lau-2026-positive-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
-| [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) | A critical parity majority measures the density of unbounded orbits | written | written | `banthia-2026-localized-density-and-controlled-descent`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits` |  |
+| [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) | A critical parity majority measures the density of unbounded orbits | reviewed | reviewed | `banthia-2026-localized-density-and-controlled-descent`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits` |  |
 | [`a-fixed-clock-selects-one-meeting-site-per-leading-cell`](areas/convergence/results/a-fixed-clock-selects-one-meeting-site-per-leading-cell/README.md) | One prescribed clock selects a meeting site from leading digits alone | written | written | `bugeaud-2022-two-logarithms`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds`, `wren-2026-fixed-valuation-syracuse-atoms` |  |
 | [`absorbed-fibre-uniform-counts`](areas/convergence/results/absorbed-fibre-uniform-counts/README.md) | A supplied current through N certifies the infinite elementary closure I_N, whose count i… | reviewed | reviewed | — |  |
 | [`absorption-defect-original-rank-resolution`](areas/convergence/results/absorption-defect-original-rank-resolution/README.md) | Sigma/rho compatibility and the original-rank resolution of the unique fifth-family absor… | reviewed | reviewed | — |  |
@@ -103,18 +103,18 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) | Completed rebounds have summable visit weights | written | written | `blackwell-1948-renewal-theorem`, `leen-2026-brownian-collatz-orbits`, `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
 | [`computable-multiplicative-characters-detect-escape`](areas/convergence/results/computable-multiplicative-characters-detect-escape/README.md) | Computable multiplicative characters distinguish escape from eventual periodicity | written | written | — |  |
 | [`conditioned-adjacent-landings`](areas/convergence/results/conditioned-adjacent-landings.md) | Adjacent first landings remain far from independent after conditioning | written | written | `shaik-2026-polylogarithmic-descent` |  |
-| [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) | Consecutive endpoint histograms measure the density of unbounded orbits | written | written | `barina-2025-convergence-2-71`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-synchronization-rates` |  |
+| [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) | Consecutive endpoint histograms measure the density of unbounded orbits | reviewed | reviewed | `barina-2025-convergence-2-71`, `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-synchronization-rates` |  |
 | [`coupled-even-pair-recursion`](areas/convergence/results/coupled-even-pair-recursion/README.md) | A coupled source C(v) = delta_(18v+3) - delta_v recurses where the split pair catalogue p… | reviewed | reviewed | — |  |
 | [`critical-image-rank-composition`](areas/convergence/results/critical-image-rank-composition/README.md) | The critical-image rank rho(w) = nu(3w) bounds every formal request and composes strict-r… | reviewed | reviewed | — |  |
 | [`critical-nine-elimination`](areas/convergence/results/critical-nine-elimination/README.md) | Complete critical-nine elimination leaves the W5 tripling pairs as the only sufficient pa… | reviewed | reviewed | — |  |
-| [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) | The critical ternary address of Collatz record highs is transcendental | written | written | `ridout-1958-p-adic-roth` |  |
+| [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) | The critical ternary address of Collatz record highs is transcendental | reviewed | reviewed | `ridout-1958-p-adic-roth` |  |
 | [`critical-tripling-domain-equivalence`](areas/convergence/results/critical-tripling-domain-equivalence/README.md) | Tripling currents on the binary domain W = {5 mod 8} u {9 mod 16} biject onto the critica… | reviewed | reviewed | — |  |
-| [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) | How closely negative rational cycles can match one positive Collatz start | written | written | — |  |
+| [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) | How closely negative rational cycles can match one positive Collatz start | reviewed | reviewed | — |  |
 | [`decreasing-inverse-ancestry`](areas/convergence/results/decreasing-inverse-ancestry/README.md) | Complete decreasing canonical inverse chains extend the run-bridge cutoff test to lower p… | reviewed | reviewed | — |  |
 | [`decreasing-w5-phase-inverse-barrier`](areas/convergence/results/decreasing-w5-phase-inverse-barrier/README.md) | A whole decreasing W5 phase, an exact returning self-request, and an exhaustive bounded-d… | reviewed | reviewed | — |  |
 | [`deferred-original-rank-testing`](areas/convergence/results/deferred-original-rank-testing/README.md) | Deferring the original-rank test until exact signed expansion, with two complete new doma… | reviewed | reviewed | — |  |
 | [`delayed-release-cancellation`](areas/convergence/results/delayed-release-cancellation/README.md) | After an arbitrarily long isolation, two further negative sources cancel the three-source… | reviewed | reviewed | — |  |
-| [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) | Positive orbits must depart from periodic parity blocks at every period length | written | written | `banthia-2026-growth-of-individual-orbits` |  |
+| [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) | Positive orbits depart from periodic parity blocks at every period length unless a block… | reviewed | reviewed | — |  |
 | [`depth-32-aggregate-exposure-obstruction`](areas/convergence/results/depth-32-aggregate-exposure-obstruction/README.md) | An exact inverse oracle finds a complete positive depth-32 exposed component of a require… | reviewed | reviewed | — |  |
 | [`depth-32-obstruction-infinite-family`](areas/convergence/results/depth-32-obstruction-infinite-family/README.md) | The complete depth-32 obstruction lifts to every cutoff N = 96 2^24 q with q = 1 mod 3^22 | reviewed | reviewed | — |  |
 | [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) | Complete descent histories allow opposite late rebound behaviors | written | written | `blackwell-1948-renewal-theorem`, `inselmann-2024-shortcut-trajectory-approximation`, `lau-2026-all-cutoff-predecessor-density`, `monks-2006-sufficiency`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
@@ -242,7 +242,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`negative-cycle-backward-word`](areas/convergence/results/negative-cycle-backward-word/README.md) | The backward word of the negative cycle -17 gives an exact seven-arrow ancestor and stric… | reviewed | reviewed | — |  |
 | [`no-finite-affine-valuation-rank`](areas/convergence/results/no-finite-affine-valuation-rank/README.md) | No finite affine-valuation rank for the two fixed mixed phases | reviewed | reviewed | — |  |
 | [`nonabsorbing-set-linear-lower-density`](areas/convergence/results/nonabsorbing-set-linear-lower-density/README.md) | A nonempty nonabsorbing set inherits every fixed-target predecessor lower bound, so it is… | reviewed | reviewed | `krasikov-2003-predecessors`, `lau-2026-positive-density` | yes |
-| [`nonperiodic-reflected-roots-have-finite-small-ancestor-lists`](areas/convergence/results/nonperiodic-reflected-roots-have-finite-small-ancestor-lists/README.md) | Small Collatz ancestors and the ternary limits of record highs | written | written | — |  |
+| [`nonperiodic-reflected-roots-have-finite-small-ancestor-lists`](areas/convergence/results/nonperiodic-reflected-roots-have-finite-small-ancestor-lists/README.md) | Small Collatz ancestors and the ternary limits of record highs | reviewed | reviewed | — |  |
 | [`nonselected-multiples-inverse-interface`](areas/convergence/results/nonselected-multiples-inverse-interface/README.md) | A complete two-block inverse interface for nonselected multiples of three in W5 | reviewed | reviewed | — |  |
 | [`observed-landing-groups-miss-reciprocal-scale-mass`](areas/convergence/results/observed-landing-groups-miss-reciprocal-scale-mass.md) | Capped witnesses miss reciprocal-scale mass after an observed landing | written | written | `lau-2026-positive-density`, `leen-2026-brownian-collatz-orbits`, `leen-2026-synchronization-rates`, `tao-2019-almost-all`, `weaver-2026-first-excursion-peaks` |  |
 | [`odd-h-pair-interface-compiler`](areas/convergence/results/odd-h-pair-interface-compiler/README.md) | Every odd-h paired run has one exact tripling child, shrinking for h >= 7, and the missin… | reviewed | written | — |  |
@@ -266,7 +266,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`outer-residual-strong-induction-support`](areas/convergence/results/outer-residual-strong-induction-support/README.md) | The outer residual roots are exactly the shell climbers not reached from [1, N] in one or… | written | written | — |  |
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`pairs-of-stopped-paths-test-convergence`](areas/convergence/results/pairs-of-stopped-paths-test-convergence/README.md) | Independent pairs of stopped paths test Collatz convergence | written | written | `lau-2026-all-cutoff-predecessor-density`, `lau-2026-positive-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
-| [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) | Many distinct visits below a height force deep Collatz drawdowns | written | written | — |  |
+| [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) | Many distinct visits below a height force deep Collatz drawdowns | reviewed | reviewed | — |  |
 | [`parity-truncations-resist-three-place-approximation`](areas/convergence/results/parity-truncations-resist-three-place-approximation.md) | Parity truncations resist three-place Diophantine approximation | written | written | — |  |
 | [`perfect-powers-two-odd-steps-apart`](areas/convergence/results/perfect-powers-two-odd-steps-apart/README.md) | Radicals two odd steps after a perfect power | written | written | `alpoge-2026-announced-rational-abc`, `alpoge-2026-announced-rational-truncated-vojta` |  |
 | [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
@@ -299,7 +299,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`ray-index-decision-count-obstruction`](areas/convergence/results/ray-index-decision-count-obstruction/README.md) | Every inverse-ray index of a two-rotation cycle/point procedure is decidable, and it acce… | reviewed | reviewed | — |  |
 | [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) | The original-sample rebound law beyond every fixed power of the logarithm | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds`, `wren-2026-primitive-syracuse-fourier-bound` |  |
 | [`rebound-probability-and-dispersion-at-nearby-scales`](areas/convergence/results/rebound-probability-and-dispersion-at-nearby-scales/README.md) | Rebounds after first descent have reciprocal probability and dispersed heights | written | written | `blackwell-1948-renewal-theorem`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
-| [`record-growth-at-the-half-height-threshold`](areas/convergence/results/record-growth-at-the-half-height-threshold/README.md) | Record growth at the half-height threshold | written | written | `bugeaud-2022-two-logarithms` |  |
+| [`record-growth-at-the-half-height-threshold`](areas/convergence/results/record-growth-at-the-half-height-threshold/README.md) | Record growth at the half-height threshold | reviewed | reviewed | `bugeaud-2022-two-logarithms` |  |
 | [`reflected-negative-annulus-control`](areas/convergence/results/reflected-negative-annulus-control/README.md) | A reflected annulus on the negative integers has zero work and zero band masses yet admit… | reviewed | reviewed | — |  |
 | [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) | Relative first-passage comparison for rare events | written | written | `tao-2019-almost-all` |  |
 | [`release-source-packing`](areas/convergence/results/release-source-packing/README.md) | Two further disjoint cancellation families raise the universal partial current's removed… | reviewed | reviewed | — |  |
@@ -356,7 +356,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`two-common-depths-recover-the-escaping-component-weights`](areas/convergence/results/two-common-depths-recover-the-escaping-component-weights/README.md) | Two common inverse depths recover the ordered weights of escaping components | written | written | `barina-2025-convergence-2-71`, `faulconer-2026-total-logarithmic-cycle-gap`, `leen-2026-brownian-collatz-orbits`, `lyapunov-weaver-2026-periodic-dictionary-complexity`, `rhin-1987-irrationality-measure`, `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope`, `weaver-2026-first-landing-power-bounds`, `weaver-2026-ternary-harmonic-moments`, `weaver-2026-uniform-first-landing-floor` |  |
 | [`two-early-branches-represent-local-orbit-pairs`](areas/convergence/results/two-early-branches-represent-local-orbit-pairs/README.md) | Two early affine branches represent a surviving local pair | written | written | `leen-2026-late-synchronization`, `leen-2026-synchronization-rates`, `shaik-2026-polylogarithmic-descent`, `weaver-2026-first-landing-power-bounds` |  |
 | [`two-inverse-phases-intermediate-increase`](areas/convergence/results/two-inverse-phases-intermediate-increase/README.md) | Two inverse phases cross an intermediate increase and reach strict rank decrease | reviewed | reviewed | — |  |
-| [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) | Two parity templates bound the height of a rational seed | written | written | — |  |
+| [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) | Two parity templates bound the height of a rational seed | reviewed | reviewed | — |  |
 | [`two-parity-truncations-avoid-algebraic-curves`](areas/convergence/results/two-parity-truncations-avoid-algebraic-curves.md) | When two parity truncations avoid every fixed algebraic curve | written | written | `corvaja-zannier-2002-integral-points-on-curves`, `ridout-1958-p-adic-roth` |  |
 | [`two-selected-inverse-choices`](areas/convergence/results/two-selected-inverse-choices/README.md) | Two selected inverse choices give exact strict-rank domains and escape arbitrarily long f… | reviewed | reviewed | — |  |
 | [`two-source-normalisation-first-departure`](areas/convergence/results/two-source-normalisation-first-departure/README.md) | Both original histories normalise the coupled pair to [864z - 257] - [z], with a complete… | reviewed | reviewed | — |  |
@@ -659,7 +659,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`alpoge-2026-announced-rational-abc`](sources/alpoge-2026-announced-rational-abc.md) | Alpöge's announced rational abc inequality with an explicit constant | cited | 2 |
 | [`alpoge-2026-announced-rational-truncated-vojta`](sources/alpoge-2026-announced-rational-truncated-vojta.md) | Alpöge's announced truncated Vojta inequality on rational points | cited | 2 |
 | [`ansari-2025-recursive-sieve`](sources/ansari-2025-recursive-sieve.md) | Ansari (2025): recursively sufficient sets and a ternary-digit sieve | cited | 0 |
-| [`banthia-2026-growth-of-individual-orbits`](sources/banthia-2026-growth-of-individual-orbits.md) | Banthia on the spacing of even inputs along individual Collatz orbits | cited | 1 |
+| [`banthia-2026-growth-of-individual-orbits`](sources/banthia-2026-growth-of-individual-orbits.md) | Banthia on the spacing of even inputs along individual Collatz orbits | cited | 0 |
 | [`banthia-2026-localized-density-and-controlled-descent`](sources/banthia-2026-localized-density-and-controlled-descent.md) | Banthia on localized fast predecessors and timed visits below fixed ceilings | cited | 1 |
 | [`barina-2025-convergence-2-71`](sources/barina-2025-convergence-2-71.md) | Barina (2025): convergence verified below 2^71 | cited | 21 |
 | [`bell-ghioca-tucker-2015-noetherian-orbit-intersections`](sources/bell-ghioca-tucker-2015-noetherian-orbit-intersections.md) | Bell, Ghioca and Tucker on returns to subvarieties | cited | 1 |
@@ -696,7 +696,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`lagarias-1985-survey`](sources/lagarias-1985-survey.md) | Lagarias (1985): survey of the 3x+1 problem | cited | 0 |
 | [`languasco-2025-two-primes`](sources/languasco-2025-two-primes.md) | Languasco–Luca–Moree–Togbe: rational form of Matveev's bound | cited | 2 |
 | [`lau-2026-all-cutoff-predecessor-density`](sources/lau-2026-all-cutoff-predecessor-density/README.md) | Lau's all-cutoff lower bound for fast Collatz predecessors | replayed | 6 |
-| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 23 |
+| [`lau-2026-positive-density`](sources/lau-2026-positive-density.md) | Lau / AxiomMath: explicit positive lower density of predecessors (Lean) | replayed | 24 |
 | [`laurent-mignotte-nesterenko-1995-two-logarithms`](sources/laurent-mignotte-nesterenko-1995-two-logarithms.md) | Laurent, Mignotte and Nesterenko (1995): an explicit two-logarithm bound | cited | 6 |
 | [`lean-assurance-lab-2026-affine-branch-separation`](sources/lean-assurance-lab-2026-affine-branch-separation.md) | Distinct affine branches of the signed Collatz maps have distinguishable continuations | cited | 4 |
 | [`leen-2026-brownian-collatz-orbits`](sources/leen-2026-brownian-collatz-orbits.md) | Leen on the joint clock and landing point of positive Collatz passages | cited | 40 |
@@ -974,6 +974,15 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-14: [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`cycle-prefix-matching-detects-positive-orbit-escape`](areas/convergence/results/cycle-prefix-matching-detects-positive-orbit-escape/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`nonperiodic-reflected-roots-have-finite-small-ancestor-lists`](areas/convergence/results/nonperiodic-reflected-roots-have-finite-small-ancestor-lists/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`record-growth-at-the-half-height-threshold`](areas/convergence/results/record-growth-at-the-half-height-threshold/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+- 2026-12-14: [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-12-13: [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) added (result)
 - 2026-12-13: [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) added (result)
 - 2026-12-13: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) added (result)
@@ -990,15 +999,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) added (result)
 - 2026-12-09: [`extremes-of-climbs-above-descending-records`](areas/convergence/results/extremes-of-climbs-above-descending-records/README.md) added (result)
 - 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
-- 2026-12-09: [`five-steps-change-the-weight-of-a-first-rebound`](areas/convergence/results/five-steps-change-the-weight-of-a-first-rebound/README.md) added (result)
-- 2026-12-09: [`full-clock-rebounds-near-geometric-height-gates`](areas/convergence/results/full-clock-rebounds-near-geometric-height-gates/README.md) added (result)
-- 2026-12-09: [`high-mergers-select-one-incoming-branch`](areas/convergence/results/high-mergers-select-one-incoming-branch/README.md) added (result)
-- 2026-12-09: [`near-fast-rebounds-below-the-mersenne-cutoff`](areas/convergence/results/near-fast-rebounds-below-the-mersenne-cutoff/README.md) added (result)
-- 2026-12-09: [`rebound-laws-beyond-fixed-logarithmic-powers`](areas/convergence/results/rebound-laws-beyond-fixed-logarithmic-powers.md) added (result)
-- 2026-12-09: [`relative-first-passage-comparison-for-rare-events`](areas/convergence/results/relative-first-passage-comparison-for-rare-events.md) added (result)
-- 2026-12-09: [`width-of-a-high-interval-controls-its-rebound-probability`](areas/convergence/results/width-of-a-high-interval-controls-its-rebound-probability/README.md) added (result)
-- 2026-12-09: [`uniform-parity-fourier-bounds-miss-quadratic-peaks`](areas/convergence/attempts/uniform-parity-fourier-bounds-miss-quadratic-peaks.md) added (attempt)
-- 2026-12-09: [`wren-2026-primitive-syracuse-fourier-bound`](sources/wren-2026-primitive-syracuse-fourier-bound.md) added (source)
 
 ## Contributors
 
@@ -1006,11 +1006,11 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Contributor | Share of credit | Nodes authored | Reviews given |
 |---|---|---|---|
-| ChatGPT main lane | 38.9% | 203 | 9 |
-| Codex research team | 13.4% | 81 | 0 |
+| ChatGPT main lane | 38.7% | 203 | 9 |
+| Codex research team | 13.3% | 81 | 0 |
 | Claude side lane | 9.5% | 34 | 132 |
-| OpenAI Codex research sessions | 8.7% | 67 | 0 |
-| Claude review lane | 5.5% | 0 | 126 |
+| OpenAI Codex research sessions | 8.8% | 67 | 0 |
+| Claude review lane | 5.8% | 0 | 135 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
 | Codex cycle research lane | 2.3% | 22 | 0 |

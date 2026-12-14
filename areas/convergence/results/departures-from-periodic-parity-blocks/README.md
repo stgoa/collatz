@@ -1,28 +1,35 @@
 ---
 id: departures-from-periodic-parity-blocks
 kind: result
-title: Positive orbits must depart from periodic parity blocks at every period length
-status: written
+title: Positive orbits depart from periodic parity blocks at every period length unless a block returns to its start
+status: reviewed
 claim: >
-  For the unabsorbed positive shortcut 3x+1 map from each fixed integer x,
+  For the unabsorbed positive shortcut 3x+1 map from each fixed positive integer x,
   for all sufficiently large m depending only on x, split the first dm inputs
   into m blocks of arbitrary length d. Assign each block a reference binary
   word with a common number of ones. Count indices at which the actual block
   differs or the next reference word changes. Either an assigned word is
   realized by a block returning to its own start, or the count is at least
   floor(log2 m)^2/4096. The length, common odd count and reference words can
-  be chosen after seeing the orbit. A binary sequence with exponential
-  multiplicative growth satisfies a stronger linear bound for the same test.
+  be chosen after seeing the orbit. There is an explicit binary sequence,
+  not claimed to be the parity sequence of any integer, with at least three
+  ones in every aligned block of four, for which the same count is at least
+  floor(m/12) for every block length, common odd count and choice of
+  reference words.
 authors:
   - OpenAI Codex research sessions (GPT-6, directed by Santiago Armstrong)
 created: 2026-12-13
-assumes: [banthia-2026-growth-of-individual-orbits]
 certificates: [check_periodic_blocks.py]
 evidence: [check_periodic_blocks.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit 33e09a1: every inequality and constant re-derived (contracting case, (2), (3), the local estimate, the window count, the uniform version, the Thue-Morse remark); all hold with slack. The new source node compared with the pinned paper. The certificate run under four Python versions with and without optimisation; eight independent scripts; all 22 positive cycles of 3x+b for b = 1, 5, 7, 13, 61 fall under the first alternative. Verdict: holds with corrections of wording and metadata, applied (see History). Not checked: (1) numerically, since its regime is unreachable (derivation only); the proofs and Lean build of the source; novelty. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [shortcut, parity-words, orbit-growth, periodicity, fixed-seed]
 ---
 
-# Positive orbits must depart from periodic parity blocks at every period length
+# Positive orbits depart from periodic parity blocks at every period length unless a block returns to its start
 
 ## Statement
 
@@ -79,7 +86,8 @@ If $u_i=0$, the first block returns to its starting point.
 If $a<B$, one clean block takes its input toward $c_w/(B-a)\le3^d$,
 so $\max(x_i+1,3^d+1)$ never increases at a clean block. At a charged
 block it grows at most by $(3/2)^d$. Therefore each clean run without
-a return has length at most $\log|u_i|/d\le C_x+f$, with for example
+a return has length at most $\log|u_i|/d\le C_x+f$ (because
+$|u_i|<2^d\max(x_i+1,3^d+1)$ and $\log(3^d+1)\le2d$), with for example
 $C_x=5+\log(x+1)/d$ (we retain the shorter notation). There are at most $f+1$ runs. The inequality
 $m\le f+(f+1)(C_x+f)$ gives the square-root claim.
 
@@ -112,6 +120,8 @@ $$
 $$
 We adapt the simultaneous grid and collision argument of
 [Banthia, Sections 2–5](../../../../sources/banthia-2026-growth-of-individual-orbits.md).
+No statement of that source is used: its method is adapted and every step
+is proved here.
 In the mixed-word case the errors can have either sign and the
 multiplicative gain per step can be arbitrarily close to one.
 
@@ -148,7 +158,8 @@ Over a full interval (5) reads $Q Z_{j+1}=A Z_j+D h_j$, with
 $|h_j|\le U=2^{9dr}$: the first $2r$ steps accumulate at most
 $2^{5dr}(a^{2r}-B^{2r})/(a-B)\le2^{5dr}a^{2r}$, and the final
 $62r$ steps are clean. In particular $D$ is odd. Put $K=2^{11dr}$;
-then $DU/(A-Q)\le K$, since $A/Q=2^{\delta dM}\ge2$ and $D\le A$.
+then $DU/(A-Q)\le K$, since $A/Q=2^{\delta dM}\ge2$ and $D\le A$
+(here $\delta dM=64\delta dr\ge512r/H$, with $\delta\ge8/H$ and $r\ge1024G\ge65536H$).
 
 Take $n$ digits $0\le e_i<R=2^{48dr}$ and form
 $$
@@ -235,3 +246,16 @@ measures the number of pieces. Our references have a common length and
 odd count, and we count contaminated blocks. Global novelty is
 undetermined. The [fixed-seed clock problem](../sparse-edits-realize-the-post-descent-clock-bound/README.md)
 still requires control of parity excess on a genuine trajectory.
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections of wording and metadata only. Applied: the title and heading now carry the alternative
+  "unless a block returns to its start" (the old title, read as a sentence, was false for an orbit that
+  enters a cycle); the claim says "positive integer" and its last sentence now states the existence of
+  one explicit binary sequence with the linear bound instead of a universal statement, which was false
+  (the periodic sequence `1110` repeated has count 0); `assumes` no longer lists Banthia's paper, because
+  no statement of it is used (the method is adapted and proved here; the source is still linked from the
+  proof); two terse steps of the proof carry their one-line justification. Not applied: the remark that
+  `q`, `k` and `p` each denote two things and that three words are used without definition. No
+  inequality or constant changed. Status set to `reviewed`.

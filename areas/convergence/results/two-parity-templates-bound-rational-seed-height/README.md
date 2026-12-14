@@ -2,7 +2,7 @@
 id: two-parity-templates-bound-rational-seed-height
 kind: result
 title: Two parity templates bound the height of a rational seed
-status: written
+status: reviewed
 claim: >
   In 512 consecutive equal-length p-bit blocks from two distinct templates
   with the same odd count in arbitrary order, even after fewer than p steps
@@ -18,6 +18,11 @@ authors:
 created: 2026-12-13
 certificates: [check_automatic_prefix.py]
 evidence: [check_automatic_prefix.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit 52dd60b: (7), (8), (1), (5), lemma (6) and both corollaries, constants included; the claim against the proof (unabsorbed shortcut 3x+d, shortcut clock, rational seeds with odd denominator, the repeat alternative on (7) and (8), nothing asymptotic, no external input); the certificate, with seven mutated copies all failing; eight independent scripts confirming each proof step (exact valuations, numerator bounds, all 2^15 initial sign patterns) and (1), (5) on 4,686 and 144 sample cylinders; controls on 251 actual cycle points of 3x+5, 7, 13, 61 and of negative 3x+1 cycles (the bound of (7) alone fails on 58 of them and the repeat alternative holds on all) and on 544 rational cycles with Thue-Morse words. Verdict: holds with corrections of wording, applied (see History). Not checked: the links under 'Relation to earlier work' and novelty (no proof step uses them); the conclusions of (7) and (8) themselves, which are non-trivial only for p >= 333 and out of numerical reach; no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [shortcut, parity-words, orbit-growth, fixed-seed, thue-morse, two-adic]
 ---
 
@@ -154,8 +159,10 @@ at $q$ makes this term strictly larger in 2-adic norm than all later
 terms. Substituting $R$ for $G(q)$ preserves the norm: the perturbation
 has norm $<B^{-510}<2^{-44}B^{-m}$. Thus $P(q,R)$ has a nonzero
 numerator divisible by $B^m$ in lowest terms. Its absolute size is at
-most $16(15!)H(R)J^7<2^{45}H(R)J^7$. The height before alignment
-satisfies $H(y)\le(d+1)(3/2)^pH(x)$. Using $m\ge15$, $M=3^p$ and
+most $16(15!)H(R)J^7<2^{45}H(R)J^7$. The aligned state
+$y=T_d^h(x)$ satisfies $H(y)\le(d+1)(3/2)^hH(x)\le(d+1)(3/2)^pH(x)$,
+because every step obeys $|T_d(z)|+d\le(3/2)(|z|+d)$ and every iterate has
+a denominator dividing the original odd denominator. Using $m\ge15$, $M=3^p$ and
 $J\le3^p$, the quotient of $B^{15}$ by $J^7 M^2(3/2)^p$ is at least
 $(2^{16}/3^{10})^p$, proving (7).
 
@@ -459,3 +466,14 @@ and spread hypotheses and uses a positive original integer. Equation
 both signs of rational source, and contracting as well as expanding
 slopes, with a genuine repeat as the other alternative.
 [Weaver, Theorems 1–4](https://rstation.ai/problems/collatz/papers/104)
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections of wording only. Applied: in the first case of "Arbitrary order of two blocks" the height
+  bound is now stated for the aligned state, with its one-line reason (it said "before alignment" and
+  gave the reason only later); the certificate now chooses the scale by the rule of the proof,
+  `L <= (N-4)/6` (it used `(N-8)/6`, which gives the same scale on the three tested lengths, so the
+  receipt is unchanged). Not applied: the suggestion to rename `b`, `a`, `u`, `h` and `C`, each of which
+  carries several meanings in the proof. No inequality, constant or proof step changed. Status set to
+  `reviewed`.

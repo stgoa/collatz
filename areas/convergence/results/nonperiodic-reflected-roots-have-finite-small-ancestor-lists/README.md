@@ -2,7 +2,7 @@
 id: nonperiodic-reflected-roots-have-finite-small-ancestor-lists
 kind: result
 title: Small Collatz ancestors and the ternary limits of record highs
-status: written
+status: reviewed
 claim: >
   Use the positive unabsorbed odd-only 3x+1 map. Fix a negative rational
   comparison root −p/q with p,q coprime positive odd integers, 3 not
@@ -10,7 +10,10 @@ claim: >
   every sufficiently large precision K, the complete list of ancestors
   at most By of any positive odd y with 3^K dividing qy+p, through K
   odd steps, consists of the same finite list of affine functions of y
-  at fixed depths. The list persists through K+J for each fixed J, and
+  at fixed depths, namely the legal reverse words at the root with
+  multiplier at most B. In particular, with B=1 the minimum over depths 0
+  through K is, for all sufficiently large K, one fixed affine function
+  of y. The list persists through K+J for each fixed J, and
   through K+floor(c log base 3/2 of K) at density-one precisions for
   every positive c below 1/H_2(log base 3 of 2). On every fixed positive
   orbit, running highs have bounded ternary precision at this root.
@@ -19,8 +22,7 @@ claim: >
   with varying starts are exactly the negative cycle phases with all
   reverse prefix multipliers below one through one lap. The entire set
   of ternary record limits is the closure of those phases.
-  In particular the minimum including depth zero is
-  eventually one fixed affine function. At −11, for every K≥1 and
+  At −11, for every K≥1 and
   every such target, the least proper ancestor (depths 1 through K)
   is exactly (4y−1)/3. At y>1 all those proper ancestors exceed y.
 authors:
@@ -28,6 +30,11 @@ authors:
 created: 2026-12-13
 certificates: [check_minus_eleven_ancestors.py]
 evidence: [check_minus_eleven_ancestors.json]
+reviewed_by:
+  - by: Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
+    date: 2026-12-14
+    link: REVIEW-2026-12-14-claude-review-lane.md
+    scope: "The whole node at commit 28dcdcc, both parts: the site-count lemma and the constant 11 giving C_1 = e^11, count (1), the entropy count and density one, the one-orbit corollary, the statements at -11, the rising minimum, and the record-limit theorem (rational criterion and closure), every step and constant re-derived; the certificate with and without optimisation under four Python versions; nine independent scripts reproducing the receipt (748,260 starts, 99,948 hits, only leaf 15) and testing the list by brute force on 48 roots, the -11 claims on 3,720 targets and the record criterion on 15,348 rationals and all odd integers up to 30001 in absolute value; controls (the finite list fails exactly at the periodic roots -1, -5, -7, -17, -91, and the same argument gives true statements for 3x+5, 7, 13, 61). Verdict: holds with corrections of wording, applied (see History). Not checked: the asymptotic statements beyond K = 13 (by proof only); the regime N > k^2 of the site-count lemma on real segments (it never occurs; its steps and combinatorial core were tested for k <= 300); the papers cited in the Remarks, which are not inputs; novelty; no Lean. The reviewer is not an author of this node (author: Codex, GPT-6); it was launched by the Claude lane"
 tags: [convergence, inverse-orbits, ternary-residues, boundedness, minimum-ancestor]
 ---
 
@@ -192,6 +199,12 @@ was required to match the signed root.
 
 In particular, for every fixed $J$, the same finite list is complete
 through $K+J$ for all sufficiently large $K$.
+
+With $J=0$ this is the exact-depth statement: for all but finitely many
+$K$ no admissible $y$ has an ancestor $x\le By$ at exact depth $K$. A
+target admissible at a precision $K\ge h$ is admissible at precision $h$,
+so for every large $h$, every $K\ge h$ and every admissible $y$, each
+ancestor at exact depth $h$ exceeds $By$. Here $B$ is arbitrary.
 
 ### Counting distinct signed arrival depths
 
@@ -404,3 +417,16 @@ undetermined.
 · [Lean Assurance Lab, reflected product bound](https://rstation.ai/problems/collatz/papers/339)
 · [Weaver, inverse-cost set, Theorem 4](https://rstation.ai/problems/collatz/papers/184)
 · [Earlier inverse-only exclusions](../inverse-only-exclusions-short-forward/README.md)
+
+## History
+
+- 2026-12-14: independently reviewed (see `reviewed_by` and the review file); verdict holds with
+  corrections of wording only, for both parts of the node (the list of small ancestors and the
+  record-limit theorem). Applied: in the claim, the sentence about the minimum over depths 0 through K
+  is moved back to the list of ancestors, of which it is the case `B = 1` (since the second commit it
+  stood after the record-limit sentence, from which it does not follow), and the list is named as the
+  legal reverse words with multiplier at most `B`; the proof now derives the "exact-depth statement"
+  that the Statement and the one-orbit section refer to (it is count (1) with `J = 0`). Not applied:
+  the suggestion to rename `h`, `u` and `r`, each of which has two meanings, and the remark that the
+  record-limit theorem is a second result in the same node. No inequality, constant or proof step
+  changed. Status set to `reviewed`.
