@@ -1,0 +1,87 @@
+{
+  "record_returns": [
+    {
+      "drawdown_cap": "1",
+      "q": 1,
+      "homogeneous_gain": "3/2",
+      "word": [
+        1
+      ]
+    },
+    {
+      "drawdown_cap": "4/3",
+      "q": 2,
+      "homogeneous_gain": "9/8",
+      "word": [
+        2,
+        1
+      ]
+    },
+    {
+      "drawdown_cap": "3/2",
+      "q": 2,
+      "homogeneous_gain": "9/8",
+      "word": [
+        2,
+        1
+      ]
+    },
+    {
+      "drawdown_cap": "16/9",
+      "q": 7,
+      "homogeneous_gain": "2187/2048",
+      "word": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "drawdown_cap": "19/10",
+      "q": 12,
+      "homogeneous_gain": "531441/524288",
+      "word": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "drawdown_cap": "4096/2187",
+      "q": 12,
+      "homogeneous_gain": "531441/524288",
+      "word": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    }
+  ],
+  "physical_octaves": {
+    "odd_starts_below": 6000,
+    "distinct_prefixes_tested": 3963,
+    "longest_internal_steps": 9
+  }
+}
