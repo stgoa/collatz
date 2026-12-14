@@ -1,0 +1,266 @@
+{
+  "futures": [
+    {
+      "clocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cycle_phases": 2,
+      "cycles": 1,
+      "distinct_states": 395,
+      "offset": 1,
+      "state_clock_checks": 2375
+    },
+    {
+      "clocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15
+      ],
+      "cycle_phases": 69,
+      "cycles": 6,
+      "distinct_states": 475,
+      "offset": 5,
+      "state_clock_checks": 2599
+    },
+    {
+      "clocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15
+      ],
+      "cycle_phases": 6,
+      "cycles": 2,
+      "distinct_states": 451,
+      "offset": 7,
+      "state_clock_checks": 2487
+    },
+    {
+      "clocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cycle_phases": 38,
+      "cycles": 4,
+      "distinct_states": 393,
+      "offset": 13,
+      "state_clock_checks": 2376
+    },
+    {
+      "clocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "cycle_phases": 74,
+      "cycles": 3,
+      "distinct_states": 524,
+      "offset": 61,
+      "state_clock_checks": 2745
+    }
+  ],
+  "half_drawdowns": {
+    "equalities": 3991,
+    "simple_prefixes": 264283,
+    "starts": 5000
+  },
+  "local_caps": {
+    "by_offset": [
+      {
+        "cap_cases": 923,
+        "complete_crossings": 119,
+        "first_hits_exactly_at_cap": 57,
+        "first_hits_on_terminal_state": 17,
+        "max_simultaneous_charges": 4,
+        "offset": 1,
+        "resets_above_cap": 1019,
+        "resets_at_cap": 8,
+        "terminal_clipped_crossings": 43
+      },
+      {
+        "cap_cases": 742,
+        "complete_crossings": 112,
+        "first_hits_exactly_at_cap": 76,
+        "first_hits_on_terminal_state": 3,
+        "max_simultaneous_charges": 6,
+        "offset": 5,
+        "resets_above_cap": 185,
+        "resets_at_cap": 2,
+        "terminal_clipped_crossings": 64
+      },
+      {
+        "cap_cases": 864,
+        "complete_crossings": 130,
+        "first_hits_exactly_at_cap": 57,
+        "first_hits_on_terminal_state": 28,
+        "max_simultaneous_charges": 3,
+        "offset": 7,
+        "resets_above_cap": 401,
+        "resets_at_cap": 8,
+        "terminal_clipped_crossings": 62
+      },
+      {
+        "cap_cases": 948,
+        "complete_crossings": 271,
+        "first_hits_exactly_at_cap": 110,
+        "first_hits_on_terminal_state": 46,
+        "max_simultaneous_charges": 4,
+        "offset": 13,
+        "resets_above_cap": 535,
+        "resets_at_cap": 15,
+        "terminal_clipped_crossings": 91
+      },
+      {
+        "cap_cases": 1084,
+        "complete_crossings": 696,
+        "first_hits_exactly_at_cap": 156,
+        "first_hits_on_terminal_state": 13,
+        "max_simultaneous_charges": 4,
+        "offset": 61,
+        "resets_above_cap": 1820,
+        "resets_at_cap": 39,
+        "terminal_clipped_crossings": 131
+      }
+    ],
+    "witness": {
+      "cap": 35,
+      "clock": 5,
+      "complete_crossings": 2,
+      "drop": [
+        4,
+        3
+      ],
+      "local_resets": 1,
+      "low": 24,
+      "native_path": [
+        15,
+        23,
+        35,
+        53,
+        80,
+        40,
+        20
+      ],
+      "upward_product": [
+        7,
+        3
+      ]
+    }
+  },
+  "strips": {
+    "lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "strict_strip_counts": {
+      "3/1": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "5/1": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        16,
+        24,
+        36,
+        56,
+        80,
+        120,
+        180,
+        248
+      ],
+      "7/2": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        16,
+        19,
+        22,
+        28,
+        34
+      ]
+    }
+  }
+}
