@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**486 results, 38 attempts, 41 questions, 93 sources.**
+**487 results, 38 attempts, 41 questions, 93 sources.**
 
 ## Frontier: open questions
 
@@ -261,6 +261,7 @@ Overview: [`areas/convergence/OVERVIEW.md`](areas/convergence/OVERVIEW.md)
 | [`outer-residual-strong-induction-support`](areas/convergence/results/outer-residual-strong-induction-support/README.md) | The outer residual roots are exactly the shell climbers not reached from [1, N] in one or… | written | written | — |  |
 | [`packet-currents-snapshot`](areas/convergence/results/packet-currents-snapshot/README.md) | Exact-source ternary packets, with all-horizon current certificates at two named cutoffs… | reviewed | reviewed | — |  |
 | [`pairs-of-stopped-paths-test-convergence`](areas/convergence/results/pairs-of-stopped-paths-test-convergence/README.md) | Independent pairs of stopped paths test Collatz convergence | written | written | `lau-2026-all-cutoff-predecessor-density`, `lau-2026-positive-density`, `tao-2019-almost-all`, `weaver-2026-first-landing-power-bounds` |  |
+| [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) | Many distinct visits below a height force deep Collatz drawdowns | written | written | — |  |
 | [`parity-truncations-resist-three-place-approximation`](areas/convergence/results/parity-truncations-resist-three-place-approximation.md) | Parity truncations resist three-place Diophantine approximation | written | written | — |  |
 | [`perfect-powers-two-odd-steps-apart`](areas/convergence/results/perfect-powers-two-odd-steps-apart/README.md) | Radicals two odd steps after a perfect power | written | written | `alpoge-2026-announced-rational-abc`, `alpoge-2026-announced-rational-truncated-vojta` |  |
 | [`periodic-sites-have-a-uniform-normalized-trace-gap`](areas/convergence/results/periodic-sites-have-a-uniform-normalized-trace-gap/README.md) | Periodic sites have a uniform positive normalized trace | written | written | `valbuena-2026-basin-densities-and-canonical-traces`, `valbuena-2026-positive-stationary-envelope` |  |
@@ -967,6 +968,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 ## Recent activity
 
 - 2026-12-13: [`departures-from-periodic-parity-blocks`](areas/convergence/results/departures-from-periodic-parity-blocks/README.md) added (result)
+- 2026-12-13: [`parity-entropy-forces-frequent-orbit-drawdowns`](areas/convergence/results/parity-entropy-forces-frequent-orbit-drawdowns/README.md) added (result)
 - 2026-12-13: [`two-parity-templates-bound-rational-seed-height`](areas/convergence/results/two-parity-templates-bound-rational-seed-height/README.md) added (result)
 - 2026-12-13: [`banthia-2026-growth-of-individual-orbits`](sources/banthia-2026-growth-of-individual-orbits.md) added (source)
 - 2026-12-09: [`arrival-time-and-height-of-a-rare-rebound`](areas/convergence/results/arrival-time-and-height-of-a-rare-rebound/README.md) added (result)
@@ -990,7 +992,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-08: [`algebraic-norm-starts-sample-the-full-collatz-future`](areas/convergence/results/algebraic-norm-starts-sample-the-full-collatz-future/README.md) added (result)
 - 2026-12-08: [`any-prescribed-inverse-history-can-have-probability-near-one`](areas/convergence/results/any-prescribed-inverse-history-can-have-probability-near-one/README.md) added (result)
 - 2026-12-08: [`aperiodic-parity-series-with-integer-real-limit`](areas/convergence/results/aperiodic-parity-series-with-integer-real-limit/README.md) added (result)
-- 2026-12-08: [`averaging-high-visits-over-moving-height-gates`](areas/convergence/results/averaging-high-visits-over-moving-height-gates/README.md) added (result)
 
 ## Contributors
 
@@ -1001,7 +1002,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | ChatGPT main lane | 39.1% | 203 | 9 |
 | Codex research team | 13.5% | 81 | 0 |
 | Claude side lane | 9.6% | 34 | 132 |
-| OpenAI Codex research sessions | 8.1% | 60 | 0 |
+| OpenAI Codex research sessions | 8.2% | 61 | 0 |
 | Claude review lane | 5.6% | 0 | 126 |
 | Claude cycles lane | 4.7% | 30 | 0 |
 | Claude Lean lane | 3.5% | 3 | 69 |
