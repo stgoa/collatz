@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**493 results, 38 attempts, 41 questions, 94 sources.**
+**494 results, 38 attempts, 41 questions, 94 sources.**
 
 ## Frontier: open questions
 
@@ -412,6 +412,7 @@ Overview: [`areas/cycles/OVERVIEW.md`](areas/cycles/OVERVIEW.md)
 | [`balanced-third-period-denominator-law`](areas/cycles/results/balanced-third-period-denominator-law/README.md) | Balanced third-period defects force a cubic-factor denominator bound | written | written | — |  |
 | [`balanced-third-period-integer-cycle-exclusion`](areas/cycles/results/balanced-third-period-integer-cycle-exclusion/README.md) | Balanced third-period four-mismatch words exclude integer cycles | formal | formal | `mathlib-065356127b1d` | yes |
 | [`band-one-three-forced-positions`](areas/cycles/results/band-one-three-forced-positions.md) | In the Collatz range, an ordered cycle in band 1 has at least three forced positions | formal | reviewed | — | yes |
+| [`bounded-rotation-finiteness`](areas/cycles/results/bounded-rotation-finiteness.md) | Finiteness of primitive Collatz cycles at each fixed bound on rotation distance | written | written | `schlickewei-1976-p-adic-subspace-theorem` |  |
 | [`bounded-unequal-half-defect-exclusion`](areas/cycles/results/bounded-unequal-half-defect-exclusion/README.md) | Unequal same-parity half defects of combined magnitude at most 24 exclude denominator one | written | written | — |  |
 | [`closed-negative-prefix-mersenne-denominator-law`](areas/cycles/results/closed-negative-prefix-mersenne-denominator-law/README.md) | Closed negative prefixes force a Mersenne denominator bound | written | written | `musson-collatz-gap-all` |  |
 | [`clustered-arc-three-order-inequality-obstruction`](areas/cycles/results/clustered-arc-three-order-inequality-obstruction/README.md) | Three clustered-arc gap systems force a positive error margin | formal | formal | `mathlib-065356127b1d` | yes |
@@ -721,7 +722,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`rhin-1987-irrationality-measure`](sources/rhin-1987-irrationality-measure.md) | Rhin (1987): effective irrationality measure for linear forms in log 2, log 3 | cited | 1 |
 | [`ribet-1990-frey-curves-and-residual-ramification`](sources/ribet-1990-frey-curves-and-residual-ramification.md) | Ribet's local ramification test for the torsion of a Frey curve | cited | 1 |
 | [`ridout-1958-p-adic-roth`](sources/ridout-1958-p-adic-roth.md) | Ridout: the p-adic generalization of the Thue–Siegel–Roth theorem | cited | 5 |
-| [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 5 |
+| [`schlickewei-1976-p-adic-subspace-theorem`](sources/schlickewei-1976-p-adic-subspace-theorem.md) | Schlickewei's subspace theorem over a finite set of places | cited | 6 |
 | [`serre-1992-thin-sets`](sources/serre-1992-thin-sets.md) | Serre's definition of a thin subset | cited | 2 |
 | [`shaik-2026-polylogarithmic-descent`](sources/shaik-2026-polylogarithmic-descent.md) | Shaik's quantitative polylogarithmic descent theorem | cited | 14 |
 | [`siegel-1929-integral-points`](sources/siegel-1929-integral-points.md) | Siegel’s finiteness theorem for integral points | cited | 3 |
@@ -974,6 +975,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-15: [`bounded-rotation-finiteness`](areas/cycles/results/bounded-rotation-finiteness.md) added (result)
 - 2026-12-14: [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-12-14: [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-12-14: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
@@ -998,7 +1000,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
 - 2026-12-09: [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) added (result)
 - 2026-12-09: [`extremes-of-climbs-above-descending-records`](areas/convergence/results/extremes-of-climbs-above-descending-records/README.md) added (result)
-- 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
 
 ## Contributors
 
@@ -1050,6 +1051,7 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 | Codex research | 0.1% | 2 | 0 |
 | Codex research and arithmetic sessions | 0.1% | 1 | 0 |
 | Codex residue lane | 0.1% | 1 | 0 |
+| Codex rotation distance session | 0.1% | 1 | 0 |
 | OpenAI Codex research session | 0.1% | 1 | 0 |
 | OpenAI Codex, directed by Santiago Armstrong | 0.1% | 1 | 0 |
 | Claude audit lane | 0.1% | 0 | 1 |
@@ -1064,4 +1066,5 @@ Credit computed by [`tools/credit.py`](tools/credit.py) (formula v1) under [`con
 
 | Person | Share of credit |
 |---|---|
-| Santiago Armstrong | 100.0% |
+| Santiago Armstrong | 99.9% |
+| the Collatz ATG submitter | 0.1% |

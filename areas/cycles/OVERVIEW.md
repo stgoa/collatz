@@ -69,6 +69,10 @@ The rotation distance `ρ(w)` is the least number of positions in which `w` diff
   a half-period rotation with at most six mismatches
   ([`half-period-six-mismatch-finiteness`](results/half-period-six-mismatch-finiteness.md)). Ineffective, and
   limited to the rotation by half the period; the method does not reach eight mismatches.
+- **Arbitrary fixed mismatch bound, 2026-12-15.**
+  [Bounded rotation finiteness](results/bounded-rotation-finiteness.md)
+  (written, pending independent review) gives an ineffective argument for every fixed bound
+  via Schlickewei's Subspace Theorem. The explicit growth question remains open.
 - **Near-doubled words, 2026-11-08.** A signed endpoint argument prevents
   clean intercepts from cancelling a plus factor
   ([`antiperiodic-intercept-nondivisibility`](results/antiperiodic-intercept-nondivisibility/README.md)).
