@@ -38,6 +38,9 @@ size of the minimum.
 
 ## Known progress
 
+- 2026-12-15: [Bounded rotation finiteness](../results/bounded-rotation-finiteness.md)
+  gives a written argument for all fixed bounds using Schlickewei's Subspace Theorem.
+  Independent review is pending. It gives no effective rate.
 - `s <= 3`: no cycle, by [`three-mismatch-exclusion`](../results/three-mismatch-exclusion/README.md) and the
   results it combines, under EXT-1 with the period and minimum imports.
 - Exactly four mismatches: finitely many cycles, under EXT-1 and Ridout's theorem.
