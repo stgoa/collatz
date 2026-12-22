@@ -116,6 +116,7 @@ def summarise_listing(files):
         folders[folder(entry["path"])] = folders.get(folder(entry["path"]), 0) + 1
     with_sorry = {e["path"]: e["sorries"] for e in files if e.get("sorries")}
     ledger = [e for e in files if e["path"].startswith("Collatz/Ledger/")]
+    community = [e for e in files if e["path"].startswith("Collatz/Community/")]
     return {
         "files": len(files),
         "tree_digest": digest.hexdigest(),
@@ -126,7 +127,25 @@ def summarise_listing(files):
         "ledger_folder_listed_sorries": sum(e.get("sorries", 0) for e in ledger),
         "files_not_lean": sorted(e["path"] for e in files if not e["path"].endswith(".lean")),
         "atg_files": sum(1 for e in files if "ATG" in e["path"]),
+        "community_folder_files_with_author": sum(1 for e in community if e.get("author")),
+        "other_files_with_author": sum(1 for e in files if e.get("author")) - sum(1 for e in community if e.get("author")),
     }
+
+
+def route_table(ledger):
+    """Count the rows of the table under the heading "Open route steps" of LEDGER.md."""
+    lines = ledger.split("\n")
+    start = next((i for i, line in enumerate(lines) if line.startswith("## Open route steps")), None)
+    if start is None:
+        return None
+    rows = []
+    for line in lines[start + 1:]:
+        if line.startswith("#"):
+            break
+        if line.startswith("|"):
+            rows.append(line)
+    rows = rows[2:]  # the header line and the separator line
+    return {"rows": len(rows), "rows_naming_a_lean_declaration": sum(1 for row in rows if row.startswith("| `"))}
 
 
 def snapshot(cache):
@@ -145,6 +164,8 @@ def snapshot(cache):
             imports = re.findall(r"^import (\S+)", data.decode("utf-8"), re.M)
             record["imports"] = len(imports)
             record["imports_from_ledger_folder"] = sum(1 for m in imports if m.startswith("Collatz.Ledger."))
+        if path == "LEDGER.md":
+            record["open_route_steps"] = route_table(data.decode("utf-8"))
         pinned[path] = record
     return {"api": API, "listing": summarise_listing(files), "pinned": pinned}
 

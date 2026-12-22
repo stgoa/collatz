@@ -2,6 +2,7 @@
   "api": "https://principia-math.com/api/collatz",
   "listing": {
     "atg_files": 38,
+    "community_folder_files_with_author": 22543,
     "files": 26280,
     "files_by_folder": {
       "(root)": 9,
@@ -53,6 +54,7 @@
       "Collatz/Routes/LastExit.lean": 1,
       "Collatz/Routes/MixedDescent.lean": 1
     },
+    "other_files_with_author": 0,
     "tree_digest": "1d6c792b28810661030ba69b8033b5e6314f63bc33379d7408d3b2a468a459ff"
   },
   "pinned": {
@@ -191,6 +193,10 @@
     "LEDGER.md": {
       "bytes": 1416493,
       "equals_listed_sha": true,
+      "open_route_steps": {
+        "rows": 58,
+        "rows_naming_a_lean_declaration": 56
+      },
       "sha256": "004cfcc08dbdf564b3c0752d0d6356a9d2876aa275968e3e5e75cde01c2c2e6e"
     },
     "MazurDependencyAudit.lean": {
