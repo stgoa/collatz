@@ -1,0 +1,226 @@
+{
+  "api": "https://principia-math.com/api/collatz",
+  "listing": {
+    "atg_files": 38,
+    "files": 26280,
+    "files_by_folder": {
+      "(root)": 9,
+      "Collatz": 5,
+      "Collatz/Community": 23556,
+      "Collatz/Ledger": 2272,
+      "Collatz/Routes": 5,
+      "Erdos1135": 384,
+      "FormalConjectures": 1,
+      "scripts": 1,
+      "tripling-funded-expansion-second-run-certified": 4,
+      "tripling-funded-expansion-second-run-joint": 4,
+      "tripling-ordinary-and-power-five-joint": 4,
+      "tripling-ordinary-odd-run-joint": 3,
+      "tripling-ordinary-two-visits-joint": 2,
+      "tripling-paired-retiming-joint": 4,
+      "tripling-phase-two-joint-checked": 3,
+      "tripling-positive-offset-fold-joint": 4,
+      "tripling-shell-thirty-nine-joint-checked": 3,
+      "tripling-shifted-fold-power-three-clock-twenty": 8,
+      "tripling-short-shell-certified": 3,
+      "tripling-signed-odd-run-and-shell-five": 5
+    },
+    "files_not_lean": [
+      "LEDGER.md",
+      "comparator.json",
+      "lakefile.toml",
+      "lean-toolchain"
+    ],
+    "ledger_folder_files": 2272,
+    "ledger_folder_listed_sorries": 0,
+    "listed_sorries": 27,
+    "listed_sorries_by_file": {
+      "Challenge.lean": 1,
+      "Collatz/Community/Routes/ArcResiduePacking.lean": 1,
+      "Collatz/Community/Routes/CanonicalPruningFlux.lean": 1,
+      "Collatz/Community/Routes/CyclotomicZeroForcing.lean": 1,
+      "Collatz/Community/Routes/DyadicShellTransport.lean": 1,
+      "Collatz/Community/Routes/GrowingMergerDepth.lean": 1,
+      "Collatz/Community/Routes/KraftMatching.lean": 2,
+      "Collatz/Community/Routes/LargeDenominatorPrimes.lean": 1,
+      "Collatz/Community/Routes/MarkedWindowDeviation.lean": 1,
+      "Collatz/Community/Routes/OddNegativePotential.lean": 1,
+      "Collatz/Community/Routes/RoundedCycleSearch.lean": 1,
+      "Collatz/Community/Routes/ShiftPolynomialRemainder.lean": 1,
+      "Collatz/Community/Routes/TriplingDescent.lean": 9,
+      "Collatz/OpenSteps.lean": 2,
+      "Collatz/Routes/CycleArithmetic.lean": 1,
+      "Collatz/Routes/LastExit.lean": 1,
+      "Collatz/Routes/MixedDescent.lean": 1
+    },
+    "tree_digest": "1d6c792b28810661030ba69b8033b5e6314f63bc33379d7408d3b2a468a459ff"
+  },
+  "pinned": {
+    "Challenge.lean": {
+      "bytes": 1528,
+      "code_tokens": {
+        "sorry": 1
+      },
+      "equals_listed_sha": true,
+      "sha256": "3f95de509caf1979ee02639c15c6eb28db2ba72050067cbecbf73202e195f463"
+    },
+    "Collatz.lean": {
+      "bytes": 93,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "d0a6f8066c1027207b4b0708ce48f682060459186d1101a0fae2c3e612b90927"
+    },
+    "Collatz/Basic.lean": {
+      "bytes": 506,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "33a80d2016cf790964f17aea4923633a0bc4ff30283fa216a4701b8049c40ec1"
+    },
+    "Collatz/Community/Ledger/ATGCriteriaConverse.lean": {
+      "bytes": 3618,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "44ae2929bb3ab74597b7d8a0ffb6d28831c4fc14850d5bff94ce9242385dc956"
+    },
+    "Collatz/Community/Ledger/ATGHankel.lean": {
+      "bytes": 35856,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "845bb2b807ff6adb8e78c1160942c16b019ec24cc5e66096896e27811b0792fe"
+    },
+    "Collatz/Ledger.lean": {
+      "bytes": 33113,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "imports": 664,
+      "imports_from_ledger_folder": 662,
+      "sha256": "7009e9423f31101b09b6c147387af8f204bd47cfed87fc9f0238cd7294c9c0dd"
+    },
+    "Collatz/Ledger/ATGFixedCopy.lean": {
+      "bytes": 6536,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "3b7842e3adf398b50b3d73ecb1d23484c08298b40f4afbd55fb56ba980384dc0"
+    },
+    "Collatz/Ledger/ATGSeries.lean": {
+      "bytes": 6157,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "a30687e04501bc05e34ef43c767f0606f35c001f89ab91922785341902665ad6"
+    },
+    "Collatz/Ledger/BasinDensityBridge.lean": {
+      "bytes": 11729,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "65599b0b2db2eb054e7b45431b5e1eea68bafa14dc933cd47c39ce71aaa66ac8"
+    },
+    "Collatz/Ledger/CycleBridge.lean": {
+      "bytes": 6240,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "3b3889f930a29c7a6d73a35cb3bcc2a514d3c2fb66987ce23573647dd7e9a425"
+    },
+    "Collatz/Ledger/CycleFormula.lean": {
+      "bytes": 12095,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "a9ca09a833b854fc1c711f86dd2468ee2a627abb4d03764f2b729a56344ab872"
+    },
+    "Collatz/Ledger/CycleRealization.lean": {
+      "bytes": 14298,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "7d4c676fe1dd8da8877477841d45d90559d38bd265b695f9621fc6facc3c1526"
+    },
+    "Collatz/Ledger/EvenTriplingReduction.lean": {
+      "bytes": 64607,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "002d0e566001b4861699b52dd5e690f8f11398450841423a28eb2b3b15706dc3"
+    },
+    "Collatz/Ledger/MazurConsequences.lean": {
+      "bytes": 906,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "238f0870628373d186426966a49191c82fcd3ea6416316fd158146ed34d3a01b"
+    },
+    "Collatz/Ledger/MazurPredecessorDensity.lean": {
+      "bytes": 554,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "f6ded408a5beac308d71330eca27f53699d87de8c21aa27a3c33b05b88214051"
+    },
+    "Collatz/Ledger/TriplingJointRank.lean": {
+      "bytes": 179263,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "86e240264953952def5c03d9af3d73bb927beb6aeb13da1ac665f05d6fe900be"
+    },
+    "Collatz/Ledger/WeightedTriplingClosure.lean": {
+      "bytes": 3591,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "61c822bf3670a75f35269b3f941f8320022e8b0c7946fb9a067cd0662ce69a57"
+    },
+    "Collatz/OpenSteps.lean": {
+      "bytes": 675,
+      "code_tokens": {
+        "sorry": 2
+      },
+      "equals_listed_sha": true,
+      "sha256": "59cb9190a11a76764547e8b70c67e7606f19593caafee58bd98fb3fdbe0c9b34"
+    },
+    "Collatz/Reduction.lean": {
+      "bytes": 4733,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "00a2624805a8eb1bfca80f702dae37ae312e9c073d86172610f6895ac27d7de9"
+    },
+    "Erdos1135/Basic.lean": {
+      "bytes": 195,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "550df54592aaa699633dba72ae59af98fdbd694c395cb35d839d769dd5617f38"
+    },
+    "Erdos1135/ND/PositiveDensity/GeneralTargetPositiveDensity.lean": {
+      "bytes": 3245,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "5e23daa11fc9bd22ce0bc6d303ce8f56057aa8a194e8a201f8404521ed31b667"
+    },
+    "LEDGER.md": {
+      "bytes": 1416493,
+      "equals_listed_sha": true,
+      "sha256": "004cfcc08dbdf564b3c0752d0d6356a9d2876aa275968e3e5e75cde01c2c2e6e"
+    },
+    "MazurDependencyAudit.lean": {
+      "bytes": 2645,
+      "code_tokens": {
+        "axiom": 1
+      },
+      "equals_listed_sha": true,
+      "sha256": "8342dbb6d387fc95416cca7cd5ee249c059f591daeb3032d6f09c182e2f037af"
+    },
+    "Solution.lean": {
+      "bytes": 547,
+      "code_tokens": {},
+      "equals_listed_sha": true,
+      "sha256": "53c5b14a05812a45f3069f55ca352dcf4ed9957b7408227e9414c6caa2cbdada"
+    },
+    "comparator.json": {
+      "bytes": 201,
+      "equals_listed_sha": true,
+      "sha256": "817d72e7cc4dc8eb993d5f0a2ba239f081a7c292c429912024249167a24ae446"
+    },
+    "lakefile.toml": {
+      "bytes": 782,
+      "equals_listed_sha": true,
+      "sha256": "adbe06bf9b6f78540f9c4c57a9b5f0cf68123eddd2076abac0bf16f27e07a361"
+    },
+    "lean-toolchain": {
+      "bytes": 25,
+      "equals_listed_sha": true,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    }
+  }
+}
