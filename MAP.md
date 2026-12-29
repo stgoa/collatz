@@ -4,7 +4,7 @@
 
 The whole knowledge graph on one page. Each row links to its node file; read the area overviews for the narrative. Statuses are defined in [`conventions/SCHEMA.md`](conventions/SCHEMA.md).
 
-**493 results, 38 attempts, 41 questions, 94 sources.**
+**493 results, 38 attempts, 41 questions, 95 sources.**
 
 ## Frontier: open questions
 
@@ -730,6 +730,7 @@ Overview: [`areas/invariants/OVERVIEW.md`](areas/invariants/OVERVIEW.md)
 | [`stanley-1980-differentiably-finite-power-series`](sources/stanley-1980-differentiably-finite-power-series.md) | Stanley on D-finite series and polynomial recurrences | cited | 1 |
 | [`steiner-1977-one-cycles`](sources/steiner-1977-one-cycles.md) | Steiner (1977): no nontrivial 1-cycles | cited | 0 |
 | [`tao-2019-almost-all`](sources/tao-2019-almost-all.md) | Tao: almost all Collatz orbits attain almost bounded values | cited | 40 |
+| [`terra-mathematica-2026-capped-ratio-limit`](sources/terra-mathematica-2026-capped-ratio-limit.md) | Terra Mathematica on integer roots and boundedness for capped Collatz trees | cited | 0 |
 | [`terras-1976-stopping-time`](sources/terras-1976-stopping-time.md) | Terras (1976): a stopping time problem on the positive integers | cited | 0 |
 | [`togbe-voutier-walsh-2005-quartic-pell`](sources/togbe-voutier-walsh-2005-quartic-pell.md) | Togbé, Voutier and Walsh on squares among Pell coordinates | cited | 2 |
 | [`valbuena-2026-basin-densities-and-canonical-traces`](sources/valbuena-2026-basin-densities-and-canonical-traces.md) | Valbuena on backward-basin densities and forward component traces | cited | 3 |
@@ -974,6 +975,7 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 
 ## Recent activity
 
+- 2026-12-29: [`terra-mathematica-2026-capped-ratio-limit`](sources/terra-mathematica-2026-capped-ratio-limit.md) added (source)
 - 2026-12-14: [`a-critical-parity-majority-measures-orbit-escape`](areas/convergence/results/a-critical-parity-majority-measures-orbit-escape/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-12-14: [`consecutive-endpoint-histograms-measure-escape-density`](areas/convergence/results/consecutive-endpoint-histograms-measure-escape-density/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
 - 2026-12-14: [`critical-ternary-record-address-is-transcendental`](areas/convergence/results/critical-ternary-record-address-is-transcendental/README.md) reviewed by Claude review lane (Fable 5.2; independent subagent; directed by Santiago Armstrong)
@@ -998,7 +1000,6 @@ Older documents cite results by series numbers (C011, S13, R71, V004, …). This
 - 2026-12-09: [`completed-rebounds-have-summable-visit-weights`](areas/convergence/results/completed-rebounds-have-summable-visit-weights.md) added (result)
 - 2026-12-09: [`descent-histories-allow-opposite-late-rebound-behaviors`](areas/convergence/results/descent-histories-allow-opposite-late-rebound-behaviors.md) added (result)
 - 2026-12-09: [`extremes-of-climbs-above-descending-records`](areas/convergence/results/extremes-of-climbs-above-descending-records/README.md) added (result)
-- 2026-12-09: [`fast-converging-paths-make-polynomial-rebounds`](areas/convergence/results/fast-converging-paths-make-polynomial-rebounds.md) added (result)
 
 ## Contributors
 
